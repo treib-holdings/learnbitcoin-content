@@ -283,7 +283,10 @@
       "label": "BitcoinTalk, Gavin Andresen, June 11, 2010 - Get 5 free bitcoins from freebitcoins.appspot.com",
       "url": "https://bitcointalk.org/index.php?topic=183.msg1488#msg1488",
       "publisher": "Gavin Andresen, Bitcoin forum"
-    }
+    },
+    "people": [
+      "gavin-andresen"
+    ]
   },
   {
     "id": "2010-06-18-satoshi-welcomes-the-faucet-as-a-first-project",
@@ -594,7 +597,7 @@
     "id": "2011-04-26-satoshi-passes-the-network-s-alert-key-to-gavin",
     "date": "2011-04-26",
     "title": "Satoshi passes the network's alert key to Gavin Andresen",
-    "line": "A 2024 High Court judgment's agreed chronology records that Satoshi \"transferred a file containing the network alert key\" to Andresen. Andresen testified in 2020 that he heard nothing after it.",
+    "line": "In an email Andresen published in 2022, Satoshi writes: \"I've moved on to other things and will probably be unavailable. Here's the CAlert key and broadcast code in case you need it.\"",
     "page": "/people/satoshi-nakamoto",
     "importance": 3,
     "people": [
@@ -602,15 +605,38 @@
       "gavin-andresen"
     ],
     "source": {
-      "label": "High Court of Justice of England and Wales (The National Archives, Find Case Law) - [2024] EWHC 1198 (Ch), paragraph 23.11, in the court's short agreed chronology",
-      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
-      "publisher": "High Court judgment, agreed chronology"
+      "label": "Gavin Andresen, his blog - Eleven years ago today... (April 26, 2022: his last email exchange with Satoshi, of April 26, 2011, published by him; the page as the Wayback Machine kept it on October 6, 2025)",
+      "url": "https://web.archive.org/web/20251006173237/http://gavinandresen.ninja/eleven-years-ago-today",
+      "publisher": "the email, as Gavin Andresen published it"
     },
     "support": [
       {
-        "label": "US District Court, Southern District of Florida - Kleiman v. Wright, No. 9:18-cv-80176, Document 590-5: deposition of Gavin Andresen taken February 26, 2020 (transcript pages 22 to 26)",
-        "url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.521536/gov.uscourts.flsd.521536.590.5.pdf",
-        "publisher": "Andresen's deposition, 2020"
+        "label": "High Court of Justice of England and Wales (The National Archives, Find Case Law) - [2024] EWHC 1198 (Ch), paragraph 23.11, in the court's short agreed chronology: the alert key was sent on April 26, 2011",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+        "publisher": "a court's agreed chronology"
+      }
+    ]
+  },
+  {
+    "id": "2011-04-27-tells-the-forum-he-will-speak-at-the-cia",
+    "date": "2011-04-27",
+    "title": "Tells the forum he will speak at the CIA",
+    "line": "\"I want to get this out in the open because it is the kind of thing that will generate conspiracy theories\", he writes: he has accepted an invitation to present Bitcoin at CIA headquarters that June.",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, BitcoinTalk - Gavin will visit the CIA (April 27, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=6652.msg97181#msg97181",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen, BitcoinTalk - Re: Gavin will visit the CIA (after the talk of June 14, 2011: 'I just uploaded pdf and KeyNote versions of the talk I gave at the CIA last Tuesday')",
+        "url": "https://bitcointalk.org/index.php?topic=6652.msg251755#msg251755",
+        "publisher": "his post after the talk"
       }
     ]
   },
@@ -654,6 +680,34 @@
     }
   },
   {
+    "id": "2012-01-02-backs-pay-to-script-hash-over-his-own-op-eval",
+    "date": "2012-01-02",
+    "title": "Backs pay to script hash over his own OP_EVAL",
+    "line": "After a reviewer finds bugs in his OP_EVAL patch, he tells the developer list a simpler design \"is cleaner than OP_EVAL, more straightforward to implement\". He writes it up as BIP 16.",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, bitcoin-development mailing list - the mail of January 2, 2012 on an alternative to OP_EVAL",
+      "url": "https://www.learnbitcoin.com/archive/m/CABsx9T3Hvx-A5%2BtdPi%3D-wMWXd_3mW6GbLoponZUjwBA_A%3DgMMA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen - BIP 16, Pay to Script Hash: 'This BIP replaces BIP 12, which proposed a new Script opcode (\"OP_EVAL\")'",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki",
+        "publisher": "BIP 16"
+      },
+      {
+        "label": "Gavin Andresen, bitcoin-development mailing list - the mail of December 29, 2011 thanking the reviewer who 'found two bugs'",
+        "url": "https://www.learnbitcoin.com/archive/m/CABsx9T06H29R4CpL9hXF_yyB4chko1YdkhbCZ8rdwo1gLmF1BQ%40mail.gmail.com",
+        "publisher": "his mail of December 29, 2011"
+      }
+    ]
+  },
+  {
     "id": "2012-02-11-bip-32-proposes-hd-wallets-one-seed",
     "date": "2012-02-11",
     "title": "BIP-32 proposes HD wallets: one seed, every future key",
@@ -667,6 +721,34 @@
     },
     "people": [
       "pieter-wuille"
+    ]
+  },
+  {
+    "id": "2012-09-27-announces-the-bitcoin-foundation",
+    "date": "2012-09-27",
+    "title": "Announces the Bitcoin Foundation",
+    "line": "\"I'm pleased to announce the launch of the Bitcoin Foundation\", he writes; it \"is modeled on the Linux Foundation\". He becomes its chief scientist, and it pays him to work on Bitcoin's software.",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, BitcoinTalk - [ANN] Bitcoin Foundation (September 27, 2012)",
+      "url": "https://bitcointalk.org/index.php?topic=113400.msg1224721#msg1224721",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen, BitcoinTalk - a later post in the same thread: 'more \"Chief Scientist\" stuff'",
+        "url": "https://bitcointalk.org/index.php?topic=113400.msg1272155#msg1272155",
+        "publisher": "his later post"
+      },
+      {
+        "label": "Gavin Andresen, BitcoinTalk - 'The Bitcoin Foundation does help pay for dev efforts; it pays me, Wladimir, and Cory Fields'",
+        "url": "https://bitcointalk.org/index.php?topic=631056.msg7025989#msg7025989",
+        "publisher": "his post of 2014"
+      }
     ]
   },
   {
@@ -779,6 +861,29 @@
         "label": "Pieter Wuille, bitcoin-development mailing list - the second mail (March 12, 2013, 01:01 UTC): get the majority of mining power back on the chain 0.7 accepts",
         "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjm%2Be%3DA%2BedSRHXU7JSqyfSc4hou_SRdQHF48xhKQGA4zA%40mail.gmail.com",
         "publisher": "his second mail"
+      }
+    ]
+  },
+  {
+    "id": "2013-03-12-agrees-to-turn-the-forked-chain-back",
+    "date": "2013-03-12",
+    "title": "Agrees to turn the forked chain back",
+    "line": "In the developers' chat he writes \"first rule of bitcoin: majority hashpower wins\", then backs a return to the chain all versions accept and tells 0.8 miners to stop. BIP 50, the post-mortem, is his.",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "#bitcoin-dev IRC log, March 12, 2013 (UTC; the evening of March 11 in US time), as the Wayback Machine kept it",
+      "url": "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "publisher": "the developers' chat log"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen - BIP 50, March 2013 Chain Fork Post-Mortem",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0050.mediawiki",
+        "publisher": "BIP 50"
       }
     ]
   },
@@ -910,6 +1015,22 @@
     }
   },
   {
+    "id": "2014-04-07-hands-the-maintainer-s-role-to-wladimir-van-der",
+    "date": "2014-04-07",
+    "title": "Hands the maintainer's role to Wladimir van der Laan",
+    "line": "He writes that van der Laan \"has agreed to take over for me\" as Bitcoin Core's maintainer, and adds: \"I'm not going to disappear; I'll still be writing and reviewing code\".",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, Bitcoin Foundation blog - Bitcoin Core Maintainer: Wladimir van der Laan (April 7, 2014; the page as the Wayback Machine kept it on May 11, 2014)",
+      "url": "https://web.archive.org/web/20140511084233/https://bitcoinfoundation.org/2014/04/07/bitcoin-core-maintainer-wladimir-van-der-laan/",
+      "publisher": "Bitcoin Foundation blog, archived copy"
+    }
+  },
+  {
     "id": "2014-06-13-ghash-io-briefly-holds-51-percent-of",
     "date": "2014-06-13",
     "title": "GHash.io briefly holds 51 percent of mining power",
@@ -969,6 +1090,50 @@
     ]
   },
   {
+    "id": "2015-04-22-joins-the-mit-media-lab-s-digital-currency",
+    "date": "2015-04-22",
+    "title": "Joins the MIT Media Lab's Digital Currency Initiative",
+    "line": "He joins \"to continue my work on the Bitcoin project\", writing that the Bitcoin Foundation \"wouldn't be able to raise the funds necessary to continue supporting Wladimir, Cory, and me\".",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, GavinTech - Joining the MIT Media Lab Digital Currency Initiative (April 22, 2015)",
+      "url": "https://gavintech.blogspot.com/2015/04/joining-mit-media-lab-digital-currency.html",
+      "publisher": "his own blog"
+    }
+  },
+  {
+    "id": "2015-06-22-proposes-bigger-blocks-on-a-fixed-schedule-bip",
+    "date": "2015-06-22",
+    "title": "Proposes bigger blocks on a fixed schedule, BIP 101",
+    "line": "\"I promised to write a BIP after I'd implemented increase-the-maximum-block-size code, so here it is\", he tells the developer list: 8,000,000 bytes in January 2016, doubling every two years.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, bitcoin-dev mailing list - Draft BIP : fixed-schedule block size increase (June 22, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CABsx9T2HegqOBqd1jijk1bZBE6N%2BNH8x6nfwbaoLBACVf8-WBQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen - BIP 101, Increase maximum block size (status Closed)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0101.mediawiki",
+        "publisher": "BIP 101"
+      },
+      {
+        "label": "Gavin Andresen, his blog - Time to roll out bigger blocks (May 4, 2015; the page as the Wayback Machine kept it)",
+        "url": "https://web.archive.org/web/20250909071337/http://gavinandresen.ninja/time-to-roll-out-bigger-blocks",
+        "publisher": "the first post of his series that May"
+      }
+    ]
+  },
+  {
     "id": "2015-07-04-miners-build-on-an-invalid-block-during",
     "date": "2015-07-04",
     "title": "Miners build on an invalid block during BIP-66 soft fork",
@@ -1015,7 +1180,10 @@
       "label": "Mike Hearn, bitcoin-dev mailing list (gnusha.org public-inbox archive) - [bitcoin-dev] Bitcoin XT 0.11A",
       "url": "https://gnusha.org/pi/bitcoindev/CA+w+GKT7t5OahS-+P=QAmOyFzPnOs4J6KSo+mhSrC0YggmMupg@mail.gmail.com/",
       "publisher": "Mike Hearn, bitcoin-dev"
-    }
+    },
+    "people": [
+      "gavin-andresen"
+    ]
   },
   {
     "id": "2015-09-17-cftc-holds-that-bitcoin-is-a-commodity",
@@ -1119,6 +1287,34 @@
       "url": "https://web.archive.org/web/20160220204109/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
       "publisher": "Bitcoin Roundtable statement, archive copy"
     }
+  },
+  {
+    "id": "2016-05-02-writes-that-he-believes-craig-wright-invented",
+    "date": "2016-05-02",
+    "title": "Writes that he believes Craig Wright invented Bitcoin",
+    "line": "His post opens: \"I believe Craig Steven Wright is the person who invented Bitcoin.\" That day his rights over the project's repository are revoked; its maintainer calls it \"the prudent thing to do\".",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, his blog - Satoshi (May 2, 2016; the page as the Wayback Machine kept it that day)",
+      "url": "https://web.archive.org/web/20160502073829/http://gavinandresen.ninja/satoshi",
+      "publisher": "his own blog, archived copy"
+    },
+    "support": [
+      {
+        "label": "Wladimir J. van der Laan, his own blog - a post written May 6, 2016, which says of itself that it is a personal reflection and not an official statement of Bitcoin Core",
+        "url": "https://laanwj.github.io/2016/05/06/hostility-scams-and-moving-forward.html",
+        "publisher": "the lead maintainer's own account"
+      },
+      {
+        "label": "#bitcoin-core-dev IRC log, May 2, 2016, 23:38 UTC: 'Is gavin's commit access still revoked?' 'Yes.'",
+        "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2016-05-02.html",
+        "publisher": "the developers' chat log"
+      }
+    ]
   },
   {
     "id": "2016-07-09-second-halving-cuts-the-subsidy-to-12",
@@ -1695,6 +1891,29 @@
     }
   },
   {
+    "id": "2023-02-adds-a-note-above-the-2016-post",
+    "date": "2023-02",
+    "title": "Adds a note above the 2016 post",
+    "line": "He leaves the post up and writes above it: \"I now know it was a mistake to trust Craig Wright as much as I did.\" In November 2016 he had already written that \"we should ignore him\".",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, his blog - Satoshi, with the paragraph headed 'Feb 2023' (the page as the Wayback Machine kept it on February 6, 2023; the capture of January 31, 2023 does not have the paragraph)",
+      "url": "https://web.archive.org/web/20230206033536/http://gavinandresen.ninja/satoshi",
+      "publisher": "his own blog, archived copy"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen, his blog - Either/or : ignore! (November 16, 2016; the page as the Wayback Machine kept it)",
+        "url": "https://web.archive.org/web/20250807072628/http://gavinandresen.ninja/either-or-ignore",
+        "publisher": "his post of November 2016"
+      }
+    ]
+  },
+  {
     "id": "2023-11-02-sam-bankman-fried-is-convicted",
     "date": "2023-11-02",
     "title": "Sam Bankman-Fried is convicted",
@@ -1845,6 +2064,22 @@
         "publisher": "Bitcoin Core 30.0 release notes"
       }
     ]
+  },
+  {
+    "id": "2025-10-16-writes-that-he-is-retired-from-all-things",
+    "date": "2025-10-16",
+    "title": "Writes that he is retired from all things crypto",
+    "line": "Announcing a project that, he says, \"has nothing to do with Bitcoin or cryptocurrencies\", he adds: \"I'm retired from all things crypto\".",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Gavin Andresen, his blog - the announcement of October 16, 2025 (the page as the Wayback Machine kept it on April 20, 2026)",
+      "url": "https://web.archive.org/web/20260420000827/https://riski.wiki/wiki/User:Gavinandresen/Blog/2025-10-16_RiskiPedia_announcement",
+      "publisher": "his own blog, archived copy"
+    }
   },
   {
     "id": "2026-02-13-writes-on-the-limits-of-cryptographic-agility",
