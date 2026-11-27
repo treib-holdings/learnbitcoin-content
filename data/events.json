@@ -250,6 +250,29 @@
     }
   },
   {
+    "id": "2009-04-12-writes-to-satoshi-with-questions-about-the",
+    "date": "2009-04-12",
+    "title": "Writes to Satoshi with questions about the paper",
+    "line": "He begins: \"I read your paper on BitCoin with great interest.\" A reply under Satoshi's name carries the same date. By April 2018 the exchange is on his own site.",
+    "page": "/people/mike-hearn",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn - his correspondence with Satoshi Nakamoto, thread 1, Questions about BitCoin (his first mail is dated April 12, 2009; published by him on his own site)",
+      "url": "https://plan99.net/~mike/satoshi-emails/thread1.html",
+      "publisher": "the email, as he published it"
+    },
+    "support": [
+      {
+        "label": "Mike Hearn - his home page as captured on April 5, 2018, the first capture that shows the mail section",
+        "url": "https://web.archive.org/web/20180405173805/http://plan99.net:80/~mike/",
+        "publisher": "his own site, archived copy"
+      }
+    ]
+  },
+  {
     "id": "2009-10-05-writes-dying-outside-about-his-diagnosis",
     "date": "2009-10-05",
     "title": "Writes \"Dying Outside\" about his diagnosis",
@@ -555,6 +578,29 @@
     }
   },
   {
+    "id": "2011-03-07-announces-bitcoinj-a-java-implementation-of",
+    "date": "2011-03-07",
+    "title": "Announces BitCoinJ, a Java implementation of Bitcoin",
+    "line": "\"Google is pleased to announce the release of BitCoinJ, an implementation of the BitCoin system in Java\", he writes on the forum. It follows the paper's \"simplified payment verification\" design.",
+    "page": "/people/mike-hearn",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, BitcoinTalk - [ANNOUNCE] BitCoinJ v0.1, a client-mode implementation in Java (March 7, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=4236.msg61438#msg61438",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "bitcoinj repository - Initial checkin of BitCoinJ (Mike Hearn, March 7, 2011)",
+        "url": "https://github.com/bitcoinj/bitcoinj/commit/fbb93e4c2",
+        "publisher": "the first commit"
+      }
+    ]
+  },
+  {
     "id": "2011-04-12-first-commit-of-his-own-is-merged",
     "date": "2011-04-12",
     "title": "First commit of his own is merged",
@@ -578,14 +624,15 @@
     ]
   },
   {
-    "id": "2011-04-23-writes-i-ve-moved-on-to-other-things",
+    "id": "2011-04-23-satoshi-writes-i-ve-moved-on-to-other-things",
     "date": "2011-04-23",
-    "title": "Writes \"I've moved on to other things\"",
+    "title": "Satoshi writes \"I've moved on to other things\"",
     "line": "In an email that Mike Hearn later published, Satoshi answers a question about coming back: \"I've moved on to other things. It's in good hands with Gavin and everyone.\"",
     "page": "/people/satoshi-nakamoto",
     "importance": 3,
     "people": [
-      "satoshi-nakamoto"
+      "satoshi-nakamoto",
+      "mike-hearn"
     ],
     "source": {
       "label": "Mike Hearn - his correspondence with Satoshi Nakamoto, thread 5 (the reply is dated April 23, 2011; published by the recipient on his own site)",
@@ -717,6 +764,62 @@
     ]
   },
   {
+    "id": "2012-02-11-merges-his-first-pull-request-into-bitcoin-s",
+    "date": "2012-02-11",
+    "title": "Merges his first pull request into Bitcoin's code",
+    "line": "The oldest merge that carries him as committer is dated February 11, 2012. His own first commit is ten days older, and his last merge is dated December 5, 2015.",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin merge commit 9f3de58d - Merge pull request #817 (committer gmaxwell, February 11, 2012)",
+      "url": "https://github.com/bitcoin/bitcoin/commit/9f3de58d83f54536076be44fe945f56670ef9b60",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit 5d1b8f17 - Avoid advertising the node's address when it is not listening (author Gregory Maxwell, February 1, 2012), the oldest commit in the repository that he authored",
+        "url": "https://github.com/bitcoin/bitcoin/commit/5d1b8f1725f5c65a170feb44d182f9016caa9709",
+        "publisher": "his first commit"
+      },
+      {
+        "label": "bitcoin/bitcoin merge commit 075faaeb - Merge pull request #7174 (committer Gregory Maxwell, December 5, 2015), the newest merge that carries him as committer",
+        "url": "https://github.com/bitcoin/bitcoin/commit/075faaebf2e534265ff8aca015eaf03a8a156f32",
+        "publisher": "his last merge"
+      }
+    ]
+  },
+  {
+    "id": "2012-07-21-opens-the-pull-request-that-starts-the-move-to",
+    "date": "2012-07-21",
+    "title": "Opens the pull request that starts the move to LevelDB",
+    "line": "He closes his pull request \"Use LevelDB by default for the transaction database\" that September, to be \"merged as part of ultraprune\". Version 0.8.0 ships LevelDB and lists him in its thanks.",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 1619 - Use LevelDB by default for the transaction database, by mikehearn (opened July 21, 2012; closed by him September 20, 2012)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/1619",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "Bitcoin project - release notes for version 0.8.0: LevelDB 'is now used to store transaction and block indices'; Mike Hearn is in the list of thanks",
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.8.0.md",
+        "publisher": "the release notes"
+      },
+      {
+        "label": "Mike Hearn, bitcoin-development mailing list - LevelDB benchmarking (June 18, 2012): 'I switched the transaction database to use the Google LevelDB library'",
+        "url": "https://www.learnbitcoin.com/archive/m/CANEZrP2xnsOHyH%2Ba1g6qSNSx_g%2BTW-yvL0Due7PVr421U6kRLw%40mail.gmail.com",
+        "publisher": "his mail of June 2012"
+      }
+    ]
+  },
+  {
     "id": "2012-09-27-announces-the-bitcoin-foundation",
     "date": "2012-09-27",
     "title": "Announces the Bitcoin Foundation",
@@ -764,6 +867,29 @@
         "label": "Bitcoin Core project - release notes for version 0.8.0: 'Pieter Wuille implemented many optimizations to the way transactions are verified'",
         "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.8.0.md",
         "publisher": "0.8.0 release notes"
+      }
+    ]
+  },
+  {
+    "id": "2012-10-24-posts-the-draft-of-bip-37-bloom-filtering",
+    "date": "2012-10-24",
+    "title": "Posts the draft of BIP 37, Bloom filtering",
+    "line": "He sends the developer list \"a draft BIP describing the bloom filtering protocol extension developed by myself and Matt\". BIP 37 lists him and Matt Corallo as authors.",
+    "page": "/glossary/bip-37",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, bitcoin-development mailing list - Draft BIP for Bloom filtering (October 24, 2012)",
+      "url": "https://www.learnbitcoin.com/archive/m/CANEZrP0XALwBFJyZTzYd5xBp4MRrjv0s_y2tOXbO7UgjWF2HzA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Mike Hearn, Matt Corallo - BIP 37, Connection Bloom filtering",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0037.mediawiki",
+        "publisher": "BIP 37"
       }
     ]
   },
@@ -820,6 +946,23 @@
         "publisher": "0.12.0 release notes"
       }
     ]
+  },
+  {
+    "id": "2013-03-06-tells-miners-the-soft-block-size-limit-has-been",
+    "date": "2013-03-06",
+    "title": "Tells miners the soft block size limit has been reached",
+    "line": "Under the title \"Soft block size limit reached, action required by YOU\" he tells miners that blocks have hit the software's 250 kB default: \"you need to take a decision and do one of these things\".",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, BitcoinTalk - Soft block size limit reached, action required by YOU (March 6, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=149668.msg1589626#msg1589626",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2013-03-11-block-225-430-splits-the-chain-between",
@@ -881,6 +1024,46 @@
     ]
   },
   {
+    "id": "2013-03-12-backs-the-old-chain-on-the-night-of-the-fork",
+    "date": "2013-03-12",
+    "title": "Backs the old chain on the night of the fork",
+    "line": "In the developers' chat room he writes: \"We need to get consistency with a chain accepted by the least common denominator.\" The notice he sends says miners \"must move their hashpower back to 0.7.2\".",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "#bitcoin-dev chat log of March 12, 2013 (times in UTC; the evening of March 11 in US time), archived copy of September 21, 2020",
+      "url": "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "publisher": "the developers' chat log"
+    },
+    "support": [
+      {
+        "label": "The notice he linked in the chat room at 01:38 UTC: 'This is the email I sent out on it'",
+        "url": "https://pastebin.com/uUacVNHK",
+        "publisher": "the notice he sent"
+      }
+    ]
+  },
+  {
+    "id": "2013-03-12-says-the-advice-to-raise-block-sizes-was-his",
+    "date": "2013-03-12",
+    "title": "Says the advice to raise block sizes was his",
+    "line": "The morning after the chain fork he writes that the advice to raise block sizes was his, not the lead developer's: \"I am a Bitcoin developer, but Gavin is the lead. So you can blame me if you like.\"",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, BitcoinTalk - post of March 12, 2013, 08:09 UTC",
+      "url": "https://bitcointalk.org/index.php?topic=152030.msg1615085#msg1615085",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
     "id": "2013-03-17-announces-bcflick-to-harden-bitcoin-wallets",
     "date": "2013-03-17",
     "title": "Announces bcflick to harden Bitcoin wallets",
@@ -930,6 +1113,34 @@
     }
   },
   {
+    "id": "2013-07-29-co-authors-bip-70-the-payment-protocol",
+    "date": "2013-07-29",
+    "title": "Co-authors BIP 70, the payment protocol",
+    "line": "BIP 70, Payment Protocol, lists Gavin Andresen and him as its authors; the date in its header is July 29, 2013. Andresen announces it to the developer list on July 31.",
+    "page": "/glossary/bip-70-payment-protocol",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Gavin Andresen, Mike Hearn - BIP 70, Payment Protocol",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0070.mediawiki",
+      "publisher": "BIP 70"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen, bitcoin-development mailing list - mail of July 31, 2013: 'I've turned the preliminary payment protocol spec into three BIPs'",
+        "url": "https://www.learnbitcoin.com/archive/m/CABsx9T0Ly67ZNJhoRQk0L9Q0-ucq3e%3D24b5Tg6GRKspRKKtP-g%40mail.gmail.com",
+        "publisher": "Andresen's announcement"
+      },
+      {
+        "label": "Mike Hearn, bitcoin-development mailing list - mail of October 2, 2012: 'I've been thinking about the requirements for a payment protocol lately.'",
+        "url": "https://www.learnbitcoin.com/archive/m/CANEZrP3aArZV1jCL8OsksGxQO03Cs%3DCKM_4L3NB1%3DqGo%3DGMHdA%40mail.gmail.com",
+        "publisher": "his mail of 2012"
+      }
+    ]
+  },
+  {
     "id": "2013-08-11-bitcoin-org-warns-all-android-wallets-are",
     "date": "2013-08-11",
     "title": "bitcoin.org warns all Android wallets are open to theft",
@@ -941,6 +1152,57 @@
       "url": "http://web.archive.org/web/20130813120401/http://bitcoin.org:80/en/alert/2013-08-11-android",
       "publisher": "bitcoin.org, 2013 archive copy"
     }
+  },
+  {
+    "id": "2013-08-11-warns-that-keys-made-on-android-are-weak",
+    "date": "2013-08-11",
+    "title": "Warns that keys made on Android are weak",
+    "line": "He tells the developer list: \"all private keys generated on Android phones/tablets are weak and some signatures have been observed to have colliding R values, allowing the private key to be solved\".",
+    "page": "/glossary/nonce-reuse",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, bitcoin-development mailing list - Android key rotation (August 11, 2013, 16:28 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/5207BB9D.3090701%40plan99.net",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2013-08-22-names-and-sets-out-coinjoin",
+    "date": "2013-08-22",
+    "title": "Names and sets out CoinJoin",
+    "line": "He describes a transaction style \"which I've been calling CoinJoin\": it \"involves no changes to the Bitcoin protocol and has already seen some very limited use spanning back a couple of years now\".",
+    "page": "/glossary/coinjoin",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Greg Maxwell (gmaxwell), BitcoinTalk - CoinJoin: Bitcoin privacy for the real world (August 22, 2013, 02:32 UTC, which is August 21 in US time; last edited August 31, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2013-10-15-warns-against-brain-wallets-in-capitals",
+    "date": "2013-10-15",
+    "title": "Warns against brain wallets, in capitals",
+    "line": "In a forum thread on hardening brain wallets he writes: \"Practically everyone who knows about or cares about the BIP process loudly yells at people DO NOT USE BRAINWALLETS.\"",
+    "page": "/rabbit-hole/brain-wallets",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Greg Maxwell (gmaxwell), BitcoinTalk - Re: hardening brain-wallets with a useful blind proof of work (October 15, 2013; last edited October 27, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=311000.msg3345309#msg3345309",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2013-10-a-fistful-of-bitcoins-shows-how-coins",
@@ -1008,6 +1270,29 @@
     }
   },
   {
+    "id": "2014-04-02-starts-lighthouse-a-crowdfunding-application",
+    "date": "2014-04-02",
+    "title": "Starts Lighthouse, a crowdfunding application",
+    "line": "The first commit of Lighthouse, \"a decentralised, peer to peer crowdfunding application that uses the smart contracts features of the Bitcoin protocol\". His own page says he left Google in 2014.",
+    "page": "/people/mike-hearn",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Lighthouse repository - Initial commit (Mike Hearn, April 2, 2014) and its README",
+      "url": "https://github.com/vinumeris/lighthouse",
+      "publisher": "the Lighthouse repository"
+    },
+    "support": [
+      {
+        "label": "Mike Hearn - his home page: 'In 2014 I left Google to focus on Bitcoin development full time.' (read November 27, 2026)",
+        "url": "https://plan99.net/~mike/",
+        "publisher": "his own site"
+      }
+    ]
+  },
+  {
     "id": "2014-04-07-hands-the-maintainer-s-role-to-wladimir-van-der",
     "date": "2014-04-07",
     "title": "Hands the maintainer's role to Wladimir van der Laan",
@@ -1060,6 +1345,46 @@
     ]
   },
   {
+    "id": "2014-10-22-co-authors-the-pegged-sidechains-paper",
+    "date": "2014-10-22",
+    "title": "Co-authors the pegged sidechains paper",
+    "line": "The paper has nine authors, him among them, and says it was \"partially supported by Blockstream, a company founded by several of the authors\". In 2018 he writes: \"we founded the company\".",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Adam Back, Matt Corallo, Luke Dashjr, Mark Friedenbach, Gregory Maxwell, Andrew Miller, Andrew Poelstra, Jorge Timon and Pieter Wuille - Enabling Blockchain Innovations with Pegged Sidechains (dated 2014-10-22)",
+      "url": "https://blockstream.com/sidechains.pdf",
+      "publisher": "the paper"
+    },
+    "support": [
+      {
+        "label": "Gregory Maxwell, bitcoin-dev mailing list - Change in contact info (January 19, 2018 UTC): 'Back when we founded the company'",
+        "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgQtYJ%2B9tnYBXBP9xTTw4j-qW1bU3Xp31e1N2f142YMJrA%40mail.gmail.com",
+        "publisher": "his mail of 2018"
+      }
+    ]
+  },
+  {
+    "id": "2014-12-28-announces-bitcoin-xt-a-patch-set-on-bitcoin",
+    "date": "2014-12-28",
+    "title": "Announces Bitcoin XT, a patch set on Bitcoin Core",
+    "line": "\"I'd like to announce Bitcoin XT\", he tells the list: \"a patch set on top of Bitcoin Core 0.10rc1 that focuses on enhancements to the peer to peer protocol.\" The mail does not mention block size.",
+    "page": "/people/mike-hearn",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, bitcoin-development mailing list - Bitcoin XT (December 28, 2014)",
+      "url": "https://www.learnbitcoin.com/archive/m/CANEZrP2zxVgeqLZML0UUQUk8aLEZ%3DoY8pXdunjSq3qfakkdSHA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2015-01-21-proposes-strict-der-signatures-bip-66",
     "date": "2015-01-21",
     "title": "Proposes strict DER signatures, BIP 66",
@@ -1097,6 +1422,29 @@
       "url": "https://gavintech.blogspot.com/2015/04/joining-mit-media-lab-digital-currency.html",
       "publisher": "his own blog"
     }
+  },
+  {
+    "id": "2015-06-09-publishes-confidential-transactions",
+    "date": "2015-06-09",
+    "title": "Publishes Confidential Transactions",
+    "line": "It hides amounts \"while preserving the ability of the public network to verify that the ledger entries still add up\". It is \"being explored in Elements\", a sidechain, not in Bitcoin.",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Greg Maxwell (gmaxwell), BitcoinTalk - Confidential Transactions, Content privacy for Bitcoin transactions (June 9, 2015; last edited August 1, 2024): 'This work was originally proposed by Adam Back'",
+      "url": "https://bitcointalk.org/index.php?topic=1085273.msg11572844#msg11572844",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Greg Maxwell, his own site - the same write-up ('Principal Investigator: Greg Maxwell')",
+        "url": "https://nt4tn.net/tech-notes/201505.confidential_values.txt",
+        "publisher": "his own site"
+      }
+    ]
   },
   {
     "id": "2015-06-22-proposes-bigger-blocks-on-a-fixed-schedule-bip",
@@ -1173,7 +1521,38 @@
       "label": "Mike Hearn, bitcoin-dev mailing list (gnusha.org public-inbox archive) - [bitcoin-dev] Bitcoin XT 0.11A",
       "url": "https://gnusha.org/pi/bitcoindev/CA+w+GKT7t5OahS-+P=QAmOyFzPnOs4J6KSo+mhSrC0YggmMupg@mail.gmail.com/",
       "publisher": "Mike Hearn, bitcoin-dev"
-    }
+    },
+    "people": [
+      "mike-hearn"
+    ]
+  },
+  {
+    "id": "2015-08-15-publishes-why-is-bitcoin-forking",
+    "date": "2015-08-15",
+    "title": "Publishes \"Why is Bitcoin forking?\"",
+    "line": "\"I want to explain things from the perspective of the Bitcoin XT developers\", he writes. He tells the list it \"makes no attempt to be neutral: this explains things from our point of view.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Mike Hearn, Medium - Why is Bitcoin forking? (August 15, 2015; archived copy of August 16, 2015)",
+      "url": "https://web.archive.org/web/20150816013301/https://medium.com/@octskyward/why-is-bitcoin-forking-d647312d22c1",
+      "publisher": "his essay, archived copy"
+    },
+    "support": [
+      {
+        "label": "Mike Hearn, bitcoin-dev mailing list - Bitcoin XT 0.11A (August 15, 2015): 'As promised, we have released Bitcoin XT 0.11A which includes the bigger blocks patch set.'",
+        "url": "https://www.learnbitcoin.com/archive/m/CA%2Bw%2BGKT7t5OahS-%2BP%3DQAmOyFzPnOs4J6KSo%2BmhSrC0YggmMupg%40mail.gmail.com",
+        "publisher": "his mail the same day"
+      },
+      {
+        "label": "Bitcoin XT repository - README at release v0.11A: 'XT has support for BIP 101 by Gavin Andresen'",
+        "url": "https://github.com/bitcoinxt/bitcoinxt/blob/v0.11A/README.md",
+        "publisher": "the release's README"
+      }
+    ]
   },
   {
     "id": "2015-09-17-cftc-holds-that-bitcoin-is-a-commodity",
@@ -1217,6 +1596,62 @@
     ]
   },
   {
+    "id": "2015-12-07-sends-the-list-a-capacity-plan-built-on",
+    "date": "2015-12-07",
+    "title": "Sends the list a capacity plan built on segregated witness",
+    "line": "He writes: \"I propose we work immediately towards the segwit 4MB block soft-fork\". On December 21 a statement on bitcoincore.org supports \"the roadmap\"; his name is among those under it.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - Capacity increases for the Bitcoin system. (December 7, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgQyVs1fAEj%2Bvqp8E2%3DFRnqsgs7VUKqALNBHNxRMDsHdVg%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoincore.org - Capacity increases for the Bitcoin system (statement of December 21, 2015): 'We, the undersigned, support the roadmap'",
+        "url": "https://bitcoincore.org/en/2015/12/21/capacity-increase/",
+        "publisher": "the project's statement"
+      }
+    ]
+  },
+  {
+    "id": "2015-12-16-gives-up-his-commit-access-by-his-own-account",
+    "date": "2015-12-16",
+    "title": "Gives up his commit access, by his own account",
+    "line": "In October 2016 he writes: \"I removed my commit access, of my own accord, having never been asked to resign it by another contributor on December 16th 2015.\" His last merge is dated December 5, 2015.",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Greg Maxwell (nullc), Reddit - comment of October 1, 2016",
+      "url": "https://www.reddit.com/r/btc/comments/558und/_/d89cxm8/",
+      "publisher": "his Reddit comment"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin merge commit 075faaeb - Merge pull request #7174 (committer Gregory Maxwell, December 5, 2015)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/075faaebf2e534265ff8aca015eaf03a8a156f32",
+        "publisher": "his last merge"
+      },
+      {
+        "label": "bitcoin/bitcoin commit 11164ec0 (Peter Todd, May 20, 2016) - Remove keys that are no longer used for merging: 'Also updated trusted git root to be right after gmaxwell's last merge.'",
+        "url": "https://github.com/bitcoin/bitcoin/commit/11164ec0b4c1790059220b09b5827e5618a46c76",
+        "publisher": "the project's record"
+      },
+      {
+        "label": "Greg Maxwell (gmaxwell), BitcoinTalk - post of 2014: 'I'm nullc on reddit'",
+        "url": "https://bitcointalk.org/index.php?topic=765936.msg8634218#msg8634218",
+        "publisher": "his forum post"
+      }
+    ]
+  },
+  {
     "id": "2016-bitfinex-loses-119-754-btc-to-theft",
     "date": "2016",
     "title": "Bitfinex loses 119,754 BTC to theft",
@@ -1240,7 +1675,10 @@
       "label": "Mike Hearn, Medium (Wayback Machine capture of January 16, 2016) - The resolution of the Bitcoin experiment",
       "url": "https://web.archive.org/web/20160116005312/https://medium.com/@octskyward/the-resolution-of-the-bitcoin-experiment-dabb30201f7",
       "publisher": "Mike Hearn, archive copy"
-    }
+    },
+    "people": [
+      "mike-hearn"
+    ]
   },
   {
     "id": "2016-01-23-becomes-a-release-builder-for-bitcoin-core",
@@ -1277,6 +1715,29 @@
       "url": "https://web.archive.org/web/20160220204109/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
       "publisher": "Bitcoin Roundtable statement, archive copy"
     }
+  },
+  {
+    "id": "2016-02-26-carries-out-the-first-zero-knowledge-contingent",
+    "date": "2016-02-26",
+    "title": "Carries out the first zero-knowledge contingent payment",
+    "line": "He announces \"the first successful Zero-Knowledge Contingent Payment (ZKCP) on the Bitcoin network\", an idea he says he proposed in 2011. He credits Sean Bowe with almost all of the engineering.",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - The first successful Zero-Knowledge Contingent Payment (February 26, 2016)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgRtxpg55XaM2qpgevtfdhvtnakdKhY2WgpGXgsZqVm%3DGg%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Gregory Maxwell, bitcoincore.org - the same announcement (February 26, 2016): 'I first proposed the ZKCP protocol in 2011'",
+        "url": "https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/",
+        "publisher": "bitcoincore.org"
+      }
+    ]
   },
   {
     "id": "2016-05-02-writes-that-he-believes-craig-wright-invented",
@@ -1354,6 +1815,40 @@
       "url": "https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki",
       "publisher": "BIP-148"
     }
+  },
+  {
+    "id": "2017-04-05-posts-a-draft-bip-against-covert-asicboost",
+    "date": "2017-04-05",
+    "title": "Posts a draft BIP against covert ASICBOOST",
+    "line": "He writes that reverse engineering of a chip \"has demonstrated conclusively that ASICBOOST has been implemented in hardware\". His draft \"only inhibits covert forms of it\". He names no company.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - BIP proposal: Inhibiting a covert attack on the Bitcoin POW function (April 5, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgR84898xD0nyq7ykJnB7qkdoCJYnFg6z5WZEUu0%2B-%3DmMA%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2017-04-14-i-do-not-support-the-bip-148-uasf",
+    "date": "2017-04-14",
+    "title": "\"I do not support the BIP 148 UASF\"",
+    "line": "He tells the list: \"We should use the least disruptive mechanisms available, and the BIP148 proposal does not meet that test.\" He adds that he does \"not oppose the general concept of a UASF\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - I do not support the BIP 148 UASF (April 14, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgRdSOu8N6L3%2BfBpnye%2BrM%2BW6%2BF%3DcePy%3D9oL4tJuCj%3DJsw%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2017-05-23-the-new-york-agreement-is-signed",
@@ -1465,6 +1960,23 @@
     }
   },
   {
+    "id": "2018-01-19-tells-the-list-he-has-resigned-from-blockstream",
+    "date": "2018-01-19",
+    "title": "Tells the list he has resigned from Blockstream",
+    "line": "He writes: \"I resigned from Blockstream last November. It took until the end of December to wind down my involvement there.\" His reason, in the same mail: more time for \"deep protocol work\".",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - Change in contact info (January 19, 2018, 02:59 UTC, which is January 18 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgQtYJ%2B9tnYBXBP9xTTw4j-qW1bU3Xp31e1N2f142YMJrA%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2018-01-23-gregory-maxwell-s-post-proposes-taproot",
     "date": "2018-01-23",
     "title": "Gregory Maxwell's post proposes Taproot",
@@ -1475,7 +1987,10 @@
       "label": "Gregory Maxwell, bitcoin-dev mailing list (public-inbox archive at gnusha.org) - [bitcoin-dev] Taproot: Privacy preserving switchable scripting",
       "url": "https://gnusha.org/pi/bitcoindev/CAAS2fgTXg5kk6TyUM9dS=tf5N0_Z-GKVmzMLwTW1HxUgrqdo+Q@mail.gmail.com/",
       "publisher": "Gregory Maxwell, bitcoin-dev"
-    }
+    },
+    "people": [
+      "greg-maxwell"
+    ]
   },
   {
     "id": "2018-03-14-gets-a-new-coin-selection-algorithm-into",
@@ -1514,6 +2029,23 @@
     }
   },
   {
+    "id": "2018-04-05-answers-questions-about-his-years-in-bitcoin",
+    "date": "2018-04-05",
+    "title": "Answers questions about his years in Bitcoin",
+    "line": "In a Reddit thread he writes: \"I was a Bitcoin developer for about five years, from 2010-2015\", and: \"I don't plan on returning to Bitcoin\".",
+    "page": "/people/mike-hearn",
+    "importance": 3,
+    "people": [
+      "mike-hearn"
+    ],
+    "source": {
+      "label": "Reddit, r/btc - AMA: Ask Mike Anything, posted by u/mike_hearn (April 5, 2018); the post links his own site, essays and code",
+      "url": "https://www.reddit.com/r/btc/comments/89z483/ama_ask_mike_anything/",
+      "publisher": "his Reddit post"
+    },
+    "support": []
+  },
+  {
     "id": "2018-07-06-posts-the-schnorr-signatures-draft",
     "date": "2018-07-06",
     "title": "Posts the Schnorr signatures draft",
@@ -1535,6 +2067,23 @@
         "publisher": "BIP 340"
       }
     ]
+  },
+  {
+    "id": "2018-08-20-opens-a-thread-on-fixing-the-time-warp-attack",
+    "date": "2018-08-20",
+    "title": "Opens a thread on fixing the time warp attack",
+    "line": "Under the subject \"Getting around to fixing the timewarp attack.\" he writes: \"I put a demonstration of timewarp early in the testnet3 chain to also let people test mitigations against that.\"",
+    "page": "/rabbit-hole/time-warp",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Gregory Maxwell, bitcoin-dev mailing list - Getting around to fixing the timewarp attack. (August 20, 2018)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgRo5k8yBKXub46q7SQutskPKPmv5sXPZcM5%2BE_yzW5_mQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2018-09-17-inflation-bug-cve-2018-17144-is-reported",
@@ -2049,6 +2598,23 @@
       "url": "https://www.federalregister.gov/documents/2025/03/11/2025-03992/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile",
       "publisher": "Federal Register"
     }
+  },
+  {
+    "id": "2025-05-02-writes-to-the-developer-list-again-on-what",
+    "date": "2025-05-02",
+    "title": "Writes to the developer list again, on what nodes relay",
+    "line": "His first list mail since April 2021 proposes a principle: \"Relay rules should admit all transactions which are reliably being mined.\" He adds: \"Admitting the transactions is not endorsing them\".",
+    "page": "/people/greg-maxwell",
+    "importance": 3,
+    "people": [
+      "greg-maxwell"
+    ],
+    "source": {
+      "label": "Greg Maxwell, bitcoin-dev mailing list - Re: Relax OP_RETURN standardness restrictions (May 2, 2025, 06:29 UTC, which is May 1 on the US Pacific coast)",
+      "url": "https://www.learnbitcoin.com/archive/m/9c50244f-0ca0-40a5-8b76-01ba0d67ec1bn%40googlegroups.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2025-05-07-removes-the-old-wallet-type-from-bitcoin-core",
