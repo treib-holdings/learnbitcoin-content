@@ -92,7 +92,10 @@
       "label": "Satoshi Nakamoto, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin P2P e-cash paper (announcement email, October 31, 2008)",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html",
       "publisher": "Cryptography Mailing List"
-    }
+    },
+    "people": [
+      "satoshi-nakamoto"
+    ]
   },
   {
     "id": "2008-11-07-calls-satoshi-s-paper-a-very-promising-idea",
@@ -111,6 +114,22 @@
     }
   },
   {
+    "id": "2008-11-09-tells-the-list-the-code-came-before-the-paper",
+    "date": "2008-11-09",
+    "title": "Tells the list the code came before the paper",
+    "line": "Answering Hal Finney, Satoshi writes: \"I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper.\"",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin P2P e-cash paper (the archive prints November 8, 2008, 20:58:48 EST, which is 01:58 UTC on November 9)",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html",
+      "publisher": "Cryptography Mailing List"
+    }
+  },
+  {
     "id": "2009-01-03-genesis-block-starts-the-chain-at-50",
     "date": "2009-01-03",
     "title": "Genesis block starts the chain at 50 BTC per block",
@@ -121,7 +140,10 @@
       "label": "Bitcoin Core project (GitHub) - bitcoin/bitcoin: src/kernel/chainparams.cpp (main network parameters)",
       "url": "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp",
       "publisher": "Bitcoin Core source code"
-    }
+    },
+    "people": [
+      "satoshi-nakamoto"
+    ]
   },
   {
     "id": "2009-01-08-bitcoin-0-1-0-is-released",
@@ -134,7 +156,10 @@
       "label": "Satoshi Nakamoto, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin v0.1 released",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html",
       "publisher": "Cryptography Mailing List"
-    }
+    },
+    "people": [
+      "satoshi-nakamoto"
+    ]
   },
   {
     "id": "2009-01-11-congratulates-satoshi-on-the-first-release",
@@ -209,6 +234,29 @@
     ]
   },
   {
+    "id": "2009-02-11-introduces-bitcoin-on-the-p2p-foundation-s",
+    "date": "2009-02-11",
+    "title": "Introduces Bitcoin on the P2P Foundation's forum",
+    "line": "The post says: \"The root problem with conventional currency is all the trust that's required to make it work.\" It calls Bitcoin \"completely decentralized, with no central server or trusted parties\".",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, P2P Foundation forum - Bitcoin open source implementation of P2P currency (February 11, 2009; the page as the Wayback Machine kept it on December 25, 2012, because the original no longer opens)",
+      "url": "https://web.archive.org/web/20121225120707/http://p2pfoundation.ning.com/forum/topics/bitcoin-open-source",
+      "publisher": "P2P Foundation forum, archived copy"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto Institute - reading copy of the same post (February 11, 2009)",
+        "url": "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/",
+        "publisher": "a second copy"
+      }
+    ]
+  },
+  {
     "id": "2009-10-05-writes-dying-outside-about-his-diagnosis",
     "date": "2009-10-05",
     "title": "Writes \"Dying Outside\" about his diagnosis",
@@ -238,6 +286,23 @@
     }
   },
   {
+    "id": "2010-06-18-satoshi-welcomes-the-faucet-as-a-first-project",
+    "date": "2010-06-18",
+    "title": "Satoshi welcomes the faucet as a first project",
+    "line": "A week after Gavin Andresen opens the Bitcoin Faucet, Satoshi replies: \"Excellent choice of a first project, nice work. I had planned to do this exact thing if someone else didn't do it\".",
+    "page": "/rabbit-hole/bitcoin-faucet-2010",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto",
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Re: Get 5 free bitcoins from freebitcoins.appspot.com (June 18, 2010, 23:08 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=183.msg1620#msg1620",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
     "id": "2010-07-15-satoshi-adds-the-one-megabyte-block-size",
     "date": "2010-07-15",
     "title": "Satoshi adds the one-megabyte block size limit",
@@ -248,7 +313,10 @@
       "label": "Bitcoin source repository, commit by s_nakamoto (GitHub copy of the original SVN history) - fix openssl linkage problems, disable minimize to tray on Linux because it has too many problems including a CPU peg bug (SVN r103)",
       "url": "https://github.com/bitcoin/bitcoin/commit/a30b56ebe76ffff9f9cc8a6667186179413c6349",
       "publisher": "Bitcoin source code, commit"
-    }
+    },
+    "people": [
+      "satoshi-nakamoto"
+    ]
   },
   {
     "id": "2010-08-15-value-overflow-bug-creates-184-billion-btc",
@@ -264,6 +332,34 @@
     }
   },
   {
+    "id": "2010-08-15-warns-the-network-and-patches-the-overflow-bug",
+    "date": "2010-08-15",
+    "title": "Warns the network and patches the overflow bug",
+    "line": "Satoshi mails the list \"DO NOT TRUST ANY TRANSACTIONS THAT HAPPENED AFTER 15.08.2010 17:05 UTC (block 74638)\", posts a fix on the forum and announces the patched version 0.3.10 at 23:48 UTC.",
+    "page": "/rabbit-hole/inflation-bug-postmortem",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Version 0.3.10 - block 74638 overflow PATCH! (August 15, 2010, 23:48 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=827.msg9590#msg9590",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto, bitcoin-list - ALERT - we are investigating a problem (August 15, 2010, 20:38; SourceForge's page for the message as the Wayback Machine kept it on June 30, 2012)",
+        "url": "https://web.archive.org/web/20120630190752/http://sourceforge.net/mailarchive/forum.php?thread_name=4C685008.2060106%40gmx.com&forum_name=bitcoin-list",
+        "publisher": "the alert to the project's list"
+      },
+      {
+        "label": "BitcoinTalk - overflow bug SERIOUS (the thread of August 15 and 16, 2010, with Satoshi's draft fix at 20:59 UTC)",
+        "url": "https://bitcointalk.org/index.php?topic=823.0",
+        "publisher": "the forum thread"
+      }
+    ]
+  },
+  {
     "id": "2010-08-16-the-patched-chain-overtakes-the-bad-one",
     "date": "2010-08-16",
     "title": "The patched chain overtakes the bad one",
@@ -277,6 +373,29 @@
     }
   },
   {
+    "id": "2010-10-04-says-a-larger-block-size-can-be-phased-in-later",
+    "date": "2010-10-04",
+    "title": "Says a larger block size can be phased in later",
+    "line": "Satoshi tells users not to run a patch raising the limit (\"it'll make you incompatible with the network\"), then writes that a larger one \"can be phased in\" at a block number set well ahead.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Re: [PATCH] increase block size limit (October 4, 2010, 19:48 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=1347.msg15366#msg15366",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto, BitcoinTalk - Re: [PATCH] increase block size limit (October 3, 2010, 21:07 UTC: 'Don't use this patch')",
+        "url": "https://bitcointalk.org/index.php?topic=1347.msg15139#msg15139",
+        "publisher": "the post of the day before"
+      }
+    ]
+  },
+  {
     "id": "2010-11-09-first-bitcoin-is-dead-obituary-is-published",
     "date": "2010-11-09",
     "title": "First 'Bitcoin is dead' obituary is published",
@@ -287,6 +406,83 @@
       "label": "The Underground Economist (blog), Wayback Machine capture of December 15, 2010 - Why Bitcoin can't be a currency",
       "url": "https://web.archive.org/web/20101215103112/http://undergroundeconomist.com/post/1528511369",
       "publisher": "The Underground Economist, archive copy"
+    }
+  },
+  {
+    "id": "2010-12-05-asks-wikileaks-not-to-use-bitcoin",
+    "date": "2010-12-05",
+    "title": "Asks WikiLeaks not to use Bitcoin",
+    "line": "Satoshi writes: \"I make this appeal to WikiLeaks not to try to use Bitcoin. Bitcoin is a small beta community in its infancy.\" The heat, the post says, \"would likely destroy us at this stage\".",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Re: Wikileaks contact info? (December 5, 2010, 09:08 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=1735.msg26999#msg26999",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
+    "id": "2010-12-11-wikileaks-has-kicked-the-hornet-s-nest",
+    "date": "2010-12-11",
+    "title": "\"WikiLeaks has kicked the hornet's nest\"",
+    "line": "In a thread about a PC World article: \"It would have been nice to get this attention in any other context. WikiLeaks has kicked the hornet's nest, and the swarm is headed towards us.\"",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Re: PC World Article on Bitcoin (December 11, 2010, 23:39 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=2216.msg29280#msg29280",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
+    "id": "2010-12-12-makes-a-final-post-on-the-forum",
+    "date": "2010-12-12",
+    "title": "Makes a final post on the forum",
+    "line": "The account's last forum post announces version 0.3.19: \"There's more work to do on DoS\". The next day a mail under the name announces the same release on the project's list.",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Added some DoS limits, removed safe mode (0.3.19) (December 12, 2010, 18:22 UTC; first in the list of the account's latest posts)",
+      "url": "https://bitcointalk.org/index.php?topic=2228.msg29479#msg29479",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "BitcoinTalk - the profile of the account satoshi ('Last Active: December 13, 2010')",
+        "url": "https://bitcointalk.org/index.php?action=profile;u=3",
+        "publisher": "the account's profile"
+      },
+      {
+        "label": "Satoshi Nakamoto, bitcoin-list - the 0.3.19 release mail (December 13, 2010, 16:12; SourceForge's page as the Wayback Machine kept it)",
+        "url": "https://web.archive.org/web/20130422052129/http://sourceforge.net/mailarchive/forum.php?thread_name=4D0645C9.6010109%40gmx.com&forum_name=bitcoin-list",
+        "publisher": "the mail to the project's list"
+      }
+    ]
+  },
+  {
+    "id": "2010-12-19-gavin-andresen-starts-managing-the-project",
+    "date": "2010-12-19",
+    "title": "Gavin Andresen starts managing the project",
+    "line": "Andresen tells the forum: \"With Satoshi's blessing, and with great reluctance, I'm going to start doing more active project management for bitcoin.\"",
+    "page": "/people/gavin-andresen",
+    "importance": 3,
+    "people": [
+      "gavin-andresen",
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Gavin Andresen, BitcoinTalk - Development process straw-man (December 19, 2010, 16:41 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=2367.msg31651#msg31651",
+      "publisher": "BitcoinTalk, Andresen's post"
     }
   },
   {
@@ -361,6 +557,46 @@
       "url": "https://bitcointalk.org/index.php?topic=3441.msg48384#msg48384",
       "publisher": "BitcoinTalk"
     }
+  },
+  {
+    "id": "2011-04-23-writes-i-ve-moved-on-to-other-things",
+    "date": "2011-04-23",
+    "title": "Writes \"I've moved on to other things\"",
+    "line": "In an email that Mike Hearn later published, Satoshi answers a question about coming back: \"I've moved on to other things. It's in good hands with Gavin and everyone.\"",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Mike Hearn - his correspondence with Satoshi Nakamoto, thread 5 (the reply is printed 'Sat, Apr 23, 2011 at 3:40 PM', with no time zone; published by the recipient on his own site)",
+      "url": "https://plan99.net/~mike/satoshi-emails/thread5.html",
+      "publisher": "the email, as Mike Hearn published it"
+    }
+  },
+  {
+    "id": "2011-04-26-satoshi-passes-the-network-s-alert-key-to-gavin",
+    "date": "2011-04-26",
+    "title": "Satoshi passes the network's alert key to Gavin Andresen",
+    "line": "A 2024 High Court judgment's agreed chronology records that Satoshi \"transferred a file containing the network alert key\" to Andresen. Andresen testified in 2020 that he heard nothing after it.",
+    "page": "/people/satoshi-nakamoto",
+    "importance": 3,
+    "people": [
+      "satoshi-nakamoto",
+      "gavin-andresen"
+    ],
+    "source": {
+      "label": "High Court of Justice of England and Wales (The National Archives, Find Case Law) - [2024] EWHC 1198 (Ch), paragraph 23.11, in the court's short agreed chronology",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court judgment, agreed chronology"
+    },
+    "support": [
+      {
+        "label": "US District Court, Southern District of Florida - Kleiman v. Wright, No. 9:18-cv-80176, Document 590-5: deposition of Gavin Andresen taken February 26, 2020 (transcript pages 22 to 26)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.521536/gov.uscourts.flsd.521536.590.5.pdf",
+        "publisher": "Andresen's deposition, 2020"
+      }
+    ]
   },
   {
     "id": "2011-06-14-wikileaks-announces-it-accepts-bitcoin-donations",
@@ -682,6 +918,29 @@
     }
   },
   {
+    "id": "2016-01-23-becomes-a-release-builder-for-bitcoin-core",
+    "date": "2016-01-23",
+    "title": "Becomes a release builder for Bitcoin Core",
+    "line": "She writes on her own site: \"I am now officially a Gitian builder for the Bitcoin Core project.\" Her first change in the project, merged two days later, adds the key she signs her builds with.",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Ava Chow, achow101.com - Now doing Bitcoin Core gitian builds (January 23, 2016)",
+      "url": "https://achow101.com/2016/01/Gitian-builder",
+      "publisher": "her own site"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request #7400 - Add achow101's pgp key (opened January 23, 2016; merged January 25, 2016)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/7400",
+        "publisher": "Bitcoin Core pull request #7400"
+      }
+    ]
+  },
+  {
     "id": "2016-02-21-hong-kong-roundtable-ends-in-a-segwit",
     "date": "2016-02-21",
     "title": "Hong Kong roundtable ends in a SegWit-for-2 MB deal",
@@ -745,6 +1004,34 @@
       "url": "https://bchexplorer.cash/api/v1/block/000000000000000000651ef99cb9fcbe0dadde1d424bd9f15ff20136191a5eec",
       "publisher": "Bitcoin Cash block 478,559"
     }
+  },
+  {
+    "id": "2017-08-18-proposes-the-psbt-format-now-bip-174",
+    "date": "2017-08-18",
+    "title": "Proposes the PSBT format, now BIP 174",
+    "line": "She writes to the developer list: \"I would like to propose a standard format for unsigned and partially signed transactions.\" A month later it is in the BIPs repository as BIP 174.",
+    "page": "/glossary/psbt",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Ava Chow, bitcoin-dev mailing list - [BIP Proposal] Partially Signed Bitcoin Transaction (PSBT) format (August 18, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/t/2017/partially-signed-bitcoin-transaction-psbt-format",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bips pull request #583 - BIP 174: Partially Signed Bitcoin Transaction (PSBT) Format (the document's commit is dated September 18, 2017)",
+        "url": "https://github.com/bitcoin/bips/pull/583",
+        "publisher": "BIPs pull request #583"
+      },
+      {
+        "label": "Ava Chow - BIP 174, Partially Signed Bitcoin Transaction Format (the document)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0174.mediawiki",
+        "publisher": "BIP 174"
+      }
+    ]
   },
   {
     "id": "2017-08-24-segwit-activates-at-block-481-824",
@@ -812,6 +1099,22 @@
     }
   },
   {
+    "id": "2018-03-14-gets-a-new-coin-selection-algorithm-into",
+    "date": "2018-03-14",
+    "title": "Gets a new coin selection algorithm into Bitcoin Core",
+    "line": "Her pull request \"Coin Selection with Murch's algorithm\" joins Bitcoin Core nearly nine months after she opened it. The algorithm is from Mark Erhardt's thesis.",
+    "page": "/rabbit-hole/coin-selection",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request #10637 - Coin Selection with Murch's algorithm (opened June 20, 2017; merged March 14, 2018)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/10637",
+      "publisher": "Bitcoin Core pull request #10637"
+    }
+  },
+  {
     "id": "2018-03-15-first-lightning-mainnet-beta-lnd-0-4",
     "date": "2018-03-15",
     "title": "First Lightning mainnet beta, lnd 0.4, is released",
@@ -838,6 +1141,29 @@
     }
   },
   {
+    "id": "2018-10-03-bitcoin-core-0-17-0-ships-psbt-and-the-new-coin",
+    "date": "2018-10-03",
+    "title": "Bitcoin Core 0.17.0 ships PSBT and the new coin selection",
+    "line": "The release notes list \"BIP 174 Partially Signed Bitcoin Transactions support\", from her pull request merged that July, and \"Coin Selection with Murch's algorithm\".",
+    "page": "/glossary/psbt",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Bitcoin Core project - Bitcoin Core 0.17.0 release notes (the page is dated October 3, 2018)",
+      "url": "https://bitcoincore.org/en/releases/0.17.0/",
+      "publisher": "Bitcoin Core 0.17.0 release notes"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request #13557 - BIP 174 PSBT Serializations and RPCs (merged July 18, 2018)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/13557",
+        "publisher": "Bitcoin Core pull request #13557"
+      }
+    ]
+  },
+  {
     "id": "2018-12-09-quadrigacx-s-chief-dies-the-exchange-fails",
     "date": "2018-12-09",
     "title": "QuadrigaCX's chief dies; the exchange fails two months later",
@@ -849,6 +1175,29 @@
       "url": "https://www.osc.ca/quadrigacxreport/downfall-of-quadriga.html",
       "publisher": "Ontario Securities Commission"
     }
+  },
+  {
+    "id": "2019-03-15-publishes-hwi-1-0-0-for-hardware-wallets",
+    "date": "2019-03-15",
+    "title": "Publishes HWI 1.0.0, for hardware wallets",
+    "line": "The first release of a tool she began in August 2017. Its README calls it \"a standard way for software to work with hardware wallets without needing to implement device specific drivers\".",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "bitcoin-core/HWI - release HWI 1.0.0 (published March 15, 2019, by achow101)",
+      "url": "https://github.com/bitcoin-core/HWI/releases/tag/1.0.0",
+      "publisher": "HWI 1.0.0"
+    },
+    "support": [
+      {
+        "label": "bitcoin-core/HWI - the repository's first commit (August 11, 2017, by achow101)",
+        "url": "https://github.com/bitcoin-core/HWI/commit/81cc2ed74dc70b3e6a1561fef9d8c8595885d945",
+        "publisher": "its first commit"
+      }
+    ]
   },
   {
     "id": "2019-05-06-pieter-wuille-posts-the-taproot-and-tapscript",
@@ -877,6 +1226,34 @@
     }
   },
   {
+    "id": "2021-01-14-bitcoin-core-0-21-0-ships-her-descriptor",
+    "date": "2021-01-14",
+    "title": "Bitcoin Core 0.21.0 ships her descriptor wallets",
+    "line": "The release carries her descriptor wallets and a new wallet file format. She had written on her site that October: \"Unfortunately, to make progress, sometimes compatibility needs to be broken.\"",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Bitcoin Core project - Bitcoin Core 0.21.0 release notes (the page is dated January 14, 2021)",
+      "url": "https://bitcoincore.org/en/releases/0.21.0/",
+      "publisher": "Bitcoin Core 0.21.0 release notes"
+    },
+    "support": [
+      {
+        "label": "Ava Chow, achow101.com - What's Coming To The Bitcoin Core Wallet in 0.21 (October 21, 2020)",
+        "url": "https://achow101.com/2020/10/0.21-wallets",
+        "publisher": "her own site"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request #16528 - Native Descriptor Wallets using DescriptorScriptPubKeyMan (merged April 27, 2020)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/16528",
+        "publisher": "Bitcoin Core pull request #16528"
+      }
+    ]
+  },
+  {
     "id": "2021-05-21-china-calls-for-a-crackdown-on-bitcoin",
     "date": "2021-05-21",
     "title": "China calls for a crackdown on Bitcoin mining",
@@ -901,6 +1278,34 @@
       "url": "https://mempool.space/block/00000000000000000001fed67d51f261ca3ca19fb281e52c6173f1c5f889c84e",
       "publisher": "mempool.space, block 687,284"
     }
+  },
+  {
+    "id": "2021-06-29-writes-down-descriptors-as-seven-bips",
+    "date": "2021-06-29",
+    "title": "Writes down descriptors as seven BIPs",
+    "line": "\"I've decided to split it into 7 BIPs, rather than a single one\", she tells the developer list. The same week she proposes Taproot fields for PSBT and a key derivation scheme for Taproot.",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Ava Chow, bitcoin-dev mailing list - BIP Proposals for Output Script Descriptors (June 29, 2021)",
+      "url": "https://www.learnbitcoin.com/archive/m/1eb7b635-094c-a583-7dc0-21cea58ed1fb%40achow101.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Ava Chow, bitcoin-dev mailing list - Taproot Fields for PSBT (June 22, 2021)",
+        "url": "https://www.learnbitcoin.com/archive/t/2021/taproot-fields-for-psbt",
+        "publisher": "her post of June 22"
+      },
+      {
+        "label": "Ava Chow, bitcoin-dev mailing list - Derivation paths for single key Taproot scripts (June 23, 2021)",
+        "url": "https://www.learnbitcoin.com/archive/t/2021/derivation-paths-for-single-key-taproot-scripts",
+        "publisher": "her post of June 23"
+      }
+    ]
   },
   {
     "id": "2021-07-03-difficulty-falls-27-94-percent-the-largest",
@@ -940,6 +1345,29 @@
       "url": "https://mempool.space/block/0000000000000000000687bca986194dc2c1f949318629b44bb54ec0a94d8244",
       "publisher": "mempool.space, block 709,632"
     }
+  },
+  {
+    "id": "2021-12-16-volunteers-as-bitcoin-core-s-wallet-maintainer",
+    "date": "2021-12-16",
+    "title": "Volunteers as Bitcoin Core's wallet maintainer",
+    "line": "At the developers' weekly meeting she raises the topic \"wallet maintainer\"; asked \"are you volunteering?\", she answers \"yes\". Her key joins the project's trusted keys four days later.",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "#bitcoin-core-dev IRC log, December 16, 2021 (the developers' weekly meeting, from 19:02 UTC)",
+      "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2021-12-16.html#l-367",
+      "publisher": "the meeting's log"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request #23798 - contrib: add achow101 to trusted keys (opened December 16, 2021; merged December 20, 2021)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/23798",
+        "publisher": "Bitcoin Core pull request #23798"
+      }
+    ]
   },
   {
     "id": "2022-02-us-seizes-about-94-000-btc-from",
@@ -1020,6 +1448,29 @@
     }
   },
   {
+    "id": "2024-02-27-opens-the-thread-that-adds-five-bip-editors",
+    "date": "2024-02-27",
+    "title": "Opens the thread that adds five BIP editors",
+    "line": "\"I think it is prudent for us to look at adding more BIPs editors\", she writes to the developer list. On April 20 she reports rough consensus on five people.",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "Ava Chow, bitcoin-dev mailing list - Adding New BIP Editors (February 27, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/t/2024/adding-new-bip-editors",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Ava Chow, bitcoin-dev mailing list - Re: Adding New BIP Editors (April 20, 2024: 'there is rough consensus on adding ...')",
+        "url": "https://www.learnbitcoin.com/archive/m/070755a0-10e9-4903-9524-dd8ef98c1c8b%40achow101.com",
+        "publisher": "her post of April 20"
+      }
+    ]
+  },
+  {
     "id": "2024-03-14-uk-court-rejects-craig-wright-s-claim",
     "date": "2024-03-14",
     "title": "UK court rejects Craig Wright's claim to be Satoshi",
@@ -1059,6 +1510,29 @@
     }
   },
   {
+    "id": "2024-10-01-tags-bitcoin-core-28-0",
+    "date": "2024-10-01",
+    "title": "Tags Bitcoin Core 28.0",
+    "line": "She tags the release on October 1 and announces it on the developer list on October 4: \"Bitcoin Core version 28.0 is now available\".",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - tag v28.0, 'Bitcoin Core 28.0 final' (tagged by Ava Chow on October 1, 2024)",
+      "url": "https://github.com/bitcoin/bitcoin/releases/tag/v28.0",
+      "publisher": "the release tag"
+    },
+    "support": [
+      {
+        "label": "Ava Chow, bitcoin-dev mailing list - Bitcoin Core 28.0 Released (October 4, 2024)",
+        "url": "https://www.learnbitcoin.com/archive/t/2024/bitcoin-core-28-0-released",
+        "publisher": "her announcement"
+      }
+    ]
+  },
+  {
     "id": "2025-03-06-us-executive-order-creates-a-strategic-bitcoin",
     "date": "2025-03-06",
     "title": "US executive order creates a Strategic Bitcoin Reserve",
@@ -1072,6 +1546,34 @@
     }
   },
   {
+    "id": "2025-05-07-removes-the-wallet-her-descriptor-wallets",
+    "date": "2025-05-07",
+    "title": "Removes the wallet her descriptor wallets replaced",
+    "line": "Her pull request \"Remove the legacy wallet and BDB dependency\" is merged, in her words \"The final step\" of a timeline she proposed in October 2020. Bitcoin Core 30.0 ships it that October.",
+    "page": "/people/ava-chow",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request #28710 - Remove the legacy wallet and BDB dependency (merged May 7, 2025)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/28710",
+      "publisher": "Bitcoin Core pull request #28710"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin issue #20160 - Proposed Timeline for Legacy Wallet and BDB removal (opened by achow101 on October 15, 2020; closed May 7, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/issues/20160",
+        "publisher": "her timeline of 2020"
+      },
+      {
+        "label": "Bitcoin Core project - Bitcoin Core 30.0 release notes (the page is dated October 10, 2025)",
+        "url": "https://bitcoincore.org/en/releases/30.0/",
+        "publisher": "Bitcoin Core 30.0 release notes"
+      }
+    ]
+  },
+  {
     "id": "2026-03-09-the-20-millionth-bitcoin-is-issued",
     "date": "2026-03-09",
     "title": "The 20 millionth bitcoin is issued",
@@ -1083,6 +1585,29 @@
       "url": "https://mempool.space/block/000000000000000000007e95c9885d9eb2d67a3b7027d678376bb487323004ca",
       "publisher": "mempool.space, block 939,999"
     }
+  },
+  {
+    "id": "2026-05-05-psbt-version-2-is-merged-after-five-years",
+    "date": "2026-05-05",
+    "title": "PSBT version 2 is merged after five years",
+    "line": "Her pull request \"Implement BIP 370 PSBTv2\", opened in February 2021, joins Bitcoin Core. Version 32.1, that October, says its commands \"will now default to creating version 2 PSBTs\".",
+    "page": "/glossary/psbt",
+    "importance": 3,
+    "people": [
+      "ava-chow"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request #21283 - Implement BIP 370 PSBTv2 (opened February 23, 2021; merged May 5, 2026)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/21283",
+      "publisher": "Bitcoin Core pull request #21283"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Core project - Bitcoin Core 32.1 release notes (the page is dated October 27, 2026)",
+        "url": "https://bitcoincore.org/en/releases/32.1/",
+        "publisher": "Bitcoin Core 32.1 release notes"
+      }
+    ]
   },
   {
     "id": "2026-07-29-weak-coldcard-mk2-and-mk3-seeds-are",
