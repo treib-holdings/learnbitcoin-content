@@ -260,7 +260,7 @@
       "mike-hearn"
     ],
     "source": {
-      "label": "Mike Hearn - his correspondence with Satoshi Nakamoto, thread 1, Questions about BitCoin (his first mail is dated April 12, 2009; published by him on his own site)",
+      "label": "Mike Hearn - his correspondence with Satoshi Nakamoto, thread 1, Questions about BitCoin (the thread's opening mail, his, is dated April 12, 2009; published by him on his own site)",
       "url": "https://plan99.net/~mike/satoshi-emails/thread1.html",
       "publisher": "the email, as he published it"
     },
@@ -596,7 +596,7 @@
       {
         "label": "bitcoinj repository - Initial checkin of BitCoinJ (Mike Hearn, March 7, 2011)",
         "url": "https://github.com/bitcoinj/bitcoinj/commit/fbb93e4c2",
-        "publisher": "the first commit"
+        "publisher": "the first check-in of the code"
       }
     ]
   },
@@ -795,7 +795,7 @@
     "id": "2012-07-21-opens-the-pull-request-that-starts-the-move-to",
     "date": "2012-07-21",
     "title": "Opens the pull request that starts the move to LevelDB",
-    "line": "He closes his pull request \"Use LevelDB by default for the transaction database\" that September, to be \"merged as part of ultraprune\". Version 0.8.0 ships LevelDB and lists him in its thanks.",
+    "line": "He closes the pull request \"Use LevelDB by default for the transaction database\" that September: it \"should be merged as part of ultraprune\". Version 0.8.0 ships LevelDB; he is in its list of thanks.",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
     "people": [
@@ -1050,7 +1050,7 @@
     "id": "2013-03-12-says-the-advice-to-raise-block-sizes-was-his",
     "date": "2013-03-12",
     "title": "Says the advice to raise block sizes was his",
-    "line": "The morning after the chain fork he writes that the advice to raise block sizes was his, not the lead developer's: \"I am a Bitcoin developer, but Gavin is the lead. So you can blame me if you like.\"",
+    "line": "The morning after the chain fork he writes on the forum that the advice to raise block sizes was his, not the lead developer's: \"I am a Bitcoin developer, but Gavin is the lead.\"",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
     "people": [
@@ -1157,7 +1157,7 @@
     "id": "2013-08-11-warns-that-keys-made-on-android-are-weak",
     "date": "2013-08-11",
     "title": "Warns that keys made on Android are weak",
-    "line": "He tells the developer list: \"all private keys generated on Android phones/tablets are weak and some signatures have been observed to have colliding R values, allowing the private key to be solved\".",
+    "line": "He tells the list that on Android \"some signatures have been observed to have colliding R values, allowing the private key to be solved and money to be stolen\", and that every key made there is weak.",
     "page": "/glossary/nonce-reuse",
     "importance": 3,
     "people": [
@@ -1270,9 +1270,9 @@
     }
   },
   {
-    "id": "2014-04-02-starts-lighthouse-a-crowdfunding-application",
+    "id": "2014-04-02-makes-the-first-commit-of-lighthouse-a",
     "date": "2014-04-02",
-    "title": "Starts Lighthouse, a crowdfunding application",
+    "title": "Makes the first commit of Lighthouse, a crowdfunding application",
     "line": "The first commit of Lighthouse, \"a decentralised, peer to peer crowdfunding application that uses the smart contracts features of the Bitcoin protocol\". His own page says he left Google in 2014.",
     "page": "/people/mike-hearn",
     "importance": 3,
@@ -1675,10 +1675,24 @@
       "label": "Mike Hearn, Medium (Wayback Machine capture of January 16, 2016) - The resolution of the Bitcoin experiment",
       "url": "https://web.archive.org/web/20160116005312/https://medium.com/@octskyward/the-resolution-of-the-bitcoin-experiment-dabb30201f7",
       "publisher": "Mike Hearn, archive copy"
-    },
+    }
+  },
+  {
+    "id": "2016-01-14-publishes-the-resolution-of-the-bitcoin",
+    "date": "2016-01-14",
+    "title": "Publishes \"The resolution of the Bitcoin experiment\"",
+    "line": "He writes that Bitcoin \"is an experiment and like all experiments, it can fail\", and that he has concluded \"that it has failed\". He \"will no longer be taking part in Bitcoin development\".",
+    "page": "/people/mike-hearn",
+    "importance": 3,
     "people": [
       "mike-hearn"
-    ]
+    ],
+    "source": {
+      "label": "Mike Hearn, Medium - The resolution of the Bitcoin experiment (January 14, 2016; archived copy of January 16, 2016)",
+      "url": "https://web.archive.org/web/20160116005312/https://medium.com/@octskyward/the-resolution-of-the-bitcoin-experiment-dabb30201f7",
+      "publisher": "his essay, archived copy"
+    },
+    "support": []
   },
   {
     "id": "2016-01-23-becomes-a-release-builder-for-bitcoin-core",
@@ -2041,7 +2055,7 @@
     "source": {
       "label": "Reddit, r/btc - AMA: Ask Mike Anything, posted by u/mike_hearn (April 5, 2018); the post links his own site, essays and code",
       "url": "https://www.reddit.com/r/btc/comments/89z483/ama_ask_mike_anything/",
-      "publisher": "his Reddit post"
+      "publisher": "a Reddit post under the account u/mike_hearn"
     },
     "support": []
   },
