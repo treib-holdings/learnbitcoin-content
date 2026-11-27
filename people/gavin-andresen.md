@@ -42,8 +42,8 @@ sources:
 Gavin Andresen was the lead developer of Bitcoin's software after Satoshi
 Nakamoto stepped back. He joined the forum in May 2010, built the Bitcoin
 Faucet that June, and in December wrote that with Satoshi's blessing he
-would start managing the project; by his own account his last exchange
-with Satoshi was in April 2011. He wrote the proposals that gave Bitcoin
+would start managing the project; by his own account his last
+correspondence with Satoshi was in April 2011. He wrote the proposals that gave Bitcoin
 multisignature payments and pay-to-script-hash addresses, announced the
 Bitcoin Foundation in 2012 and was its chief scientist, and handed the
 maintainer's role to Wladimir van der Laan in April 2014. In 2015 he

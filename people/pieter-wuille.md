@@ -46,6 +46,6 @@ Bitcoin Core signs and verifies with. He presented segregated witness in
 December 2015 and is an author of its specification, of the bech32
 address format, and of the Schnorr signature and Taproot proposals, which
 took effect in November 2021. On his own site he says he does Bitcoin
-research and development at <span>Chaincode Labs</span>; the record he keeps of his
+research and development at [Chaincode Labs](https://chaincode.com/); the record he keeps of his
 career lists Blockstream before that, from 2014 to 2020, as a co-founder.
 On GitHub he is sipa.
