@@ -1,0 +1,260 @@
+---
+title: "The Life of a Bitcoin"
+slug: life-of-a-bitcoin
+draft: true
+published: "2026-12-03"
+status: live
+section: rabbit-hole
+category: how-it-works
+alsoIn: ["history", "custody-privacy"]
+featured: false
+tagline: "In January 2011 somebody asked Hal Finney whether he still had the first bitcoin ever sent: ten of them, paid to him two years before. This is his answer, and where those ten are today, which depends on the rule you follow them by. Three rules, three answers, and why the choice decides what a traced coin means."
+order: 30
+estimatedMinutes: 21
+level: beginner
+ogImage: "/diagrams/og/life-of-a-bitcoin-three-rules.png"
+ogImageAlt: "Three rows answer one question: where is the block 9 reward of 50 BTC today? Each row has a tiny picture of the first payment, a dashed bar above a short bar and a long bar, with orange showing where the rule sends the coin. Follow the biggest piece, long bar orange: 18 BTC. It never left the key it was mined to, and last moved January 12, 2009. First in, first out, short bar orange: the coin is inside a piece of 0.1 BTC, which last moved November 23, 2010. A share of everything, both bars orange: 129 pieces, plus 87,889 tiny specks, and 40 of the 50 BTC never moved after January 2009."
+sources:
+  - { label: "BitcoinTalk, ribuck, January 16, 2011, 09:38:26 UTC - 'What is the earliest block whose generated coins have been spent?' (this and every forum post below was read through the public archive api.ninjastic.space, which gives each post's time in UTC)", url: "https://bitcointalk.org/index.php?topic=2818.msg38558#msg38558" }
+  - { label: "BitcoinTalk, NegativeOne, January 16, 2011, 11:35:21 UTC - the answer, with a link to the blog post", url: "https://bitcointalk.org/index.php?topic=2818.msg38577#msg38577" }
+  - { label: "The Bitcoin Report (blog), January 16, 2011 - 'First bitcoins ever spent': block 170 spent the coins generated in block 9; a comment signed Hal Finney under it", url: "https://bitcoinreport.blogspot.com/2011/01/first-bitcoins-ever-spent.html" }
+  - { label: "Hal Finney (@halfin) on X - 'Running bitcoin' (January 11, 2009, 03:33 UTC)", url: "https://x.com/halfin/status/1110302988" }
+  - { label: "BitcoinTalk, Hal, January 16, 2011, 19:04:21 UTC - 'This was actually a test payment Satoshi sent to me during debugging'", url: "https://bitcointalk.org/index.php?topic=2818.msg38684#msg38684" }
+  - { label: "BitcoinTalk, theymos, January 16, 2011, 19:24:46 UTC - 'Do you still have that coin?'", url: "https://bitcointalk.org/index.php?topic=2818.msg38695#msg38695" }
+  - { label: "BitcoinTalk, Hal, December 10, 2010, 22:00:35 UTC - 'With bitcoins at about $0.20, a block of 50 is worth $10'", url: "https://bitcointalk.org/index.php?topic=2205.msg29010#msg29010" }
+  - { label: "BitcoinTalk, Hal, January 16, 2011, 22:33:32 UTC - 'No, it seems I spent it in November, too bad'; 'I didn't know it was the first transaction until today'", url: "https://bitcointalk.org/index.php?topic=2818.msg38753#msg38753" }
+  - { label: "The Bitcoin Report (blog), January 29, 2011 - 'Life of a Bitcoin': the chart of where block 9's coins had gone by November 22, 2010, and its warning about merged coins", url: "https://bitcoinreport.blogspot.com/2011/01/life-of-bitcoin.html" }
+  - { label: "BitcoinTalk, NegativeOne, January 29, 2011, 13:46:01 UTC - announcing the chart", url: "https://bitcointalk.org/index.php?topic=2818.msg42378#msg42378" }
+  - { label: "BitcoinTalk, ribuck, January 29, 2011, 14:39:08 UTC - 'the splits are probably the change that goes back to the same wallet'", url: "https://bitcointalk.org/index.php?topic=2818.msg42406#msg42406" }
+  - { label: "BitcoinTalk, Hal, March 19, 2013, 20:40:02 UTC - 'Bitcoin and me (Hal Finney)': hearing of Bitcoin again in late 2010 and dusting off the old wallet", url: "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833" }
+  - { label: "Emails between Satoshi Nakamoto and Hal Finney, January 2009, which Finney gave the Wall Street Journal in 2014 - 'I see you sent me a payment, thanks!' (PDF)", url: "https://www.wsj.com/public/resources/documents/finneynakamotoemails.pdf" }
+  - { label: "mempool.space - the first payment: block 170, January 12, 2009, 03:30:25 UTC; the 50 BTC reward of block 9 becomes 10 BTC and 40 BTC", url: "https://mempool.space/tx/f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16" }
+  - { label: "mempool.space - block 248, January 12, 2009: the fifth and last payment on rule one's path; its 18 BTC output is where rule one ends, unspent", url: "https://mempool.space/tx/828ef3b079f9c23829c56fe86e85b4a69d9e06e5b54ea597eef5fb3ffef509fe" }
+  - { label: "mempool.space - block 92,240, November 16, 2010, 20:39:27 UTC: the 10 BTC is spent for the first time", url: "https://mempool.space/tx/ea44e97271691990157559d0bdd9959e02790c34db6c006d779e82fa5aee708e" }
+  - { label: "mempool.space - block 93,347, November 23, 2010, 00:06:31 UTC: the 0.1 BTC output where rule two ends, unspent", url: "https://mempool.space/tx/10966f66302586da5bbce86fa5634ecddcec7b281fc12d54771b690b984f169e" }
+  - { label: "mempool.space - block 496, January 14, 2009: 11 BTC of block 9's reward joins a 50 BTC reward in an output of 61 BTC, unspent", url: "https://mempool.space/tx/a3b0e9e7cddbbe78270fa4182a7675ff00b92872d8df7d14265a2b1e379a9d33" }
+  - { label: "Docklock Ltd v C Christo & Co Ltd [2024] EWCA Civ 45, paragraph 15 - the Court of Appeal quoting Sir William Grant in Clayton's Case (1816): 'one blended fund'; 'it is the sum first paid in, that is first drawn out'", url: "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/45" }
+  - { label: "National Crime Agency v Robb [2014] EWHC 4384 (Ch), paragraph 64 - the rule in Clayton's Case 'is, however, one of convenience and will be displaced'", url: "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2014/4384" }
+  - { label: "Commerzbank AG v IMB Morgan plc [2004] EWHC 2771 (Ch), paragraphs 43 to 50 - first in, first out set aside and the balances shared in proportion", url: "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2004/2771" }
+  - { label: "Malte Moeser, Rainer Boehme and Dominic Breuker - Towards Risk Scoring of Bitcoin Transactions (Workshop on Bitcoin Research, 2014): the 'poison' and 'haircut' policies, and a 'FIFO' policy (PDF)", url: "https://maltemoeser.de/paper/risk-scoring.pdf" }
+  - { label: "Ross Anderson, Ilia Shumailov and Mansoor Ahmed - Making Bitcoin Legal (Security Protocols Workshop, 2018): first in, first out argued from Clayton's Case (PDF)", url: "https://www.cl.cam.ac.uk/~rja14/Papers/making-bitcoin-legal.pdf" }
+  - { label: "Mansoor Ahmed-Rengers, Ilia Shumailov and Ross Anderson - Tendrils of Crime: Visualizing the Diffusion of Stolen Bitcoins (workshop paper, 2018; arXiv, 2019), section 3.1: 'more than 90% of wallets active on the network were tainted'", url: "https://arxiv.org/abs/1901.01769" }
+  - { label: "mempool.space - block 59,964, June 8, 2010: one of the two mining rewards we take to be the faucet wallet's own", url: "https://mempool.space/tx/981b546ebc890b9d7933461f5a5b3d8024ae72fdb20f175ea6ca05bfc56858de" }
+  - { label: "mempool.space - block 68,552, July 16, 2010: the payout of 5 BTC that then lay untouched until October 2, 2015", url: "https://mempool.space/tx/5170996b764092395e50ff2b536e9964cb66e8f1f91029b8b580935eebb96b59" }
+  - { label: "mempool.space - block 807,367, September 12, 2023: one input of 43.24 BTC, 23 outputs, eleven of them tiny", url: "https://mempool.space/tx/45481cc21490d6532f0aa09418b233b2b06308b28a9268fabaaa64ae8b6799bb" }
+  - { label: "mempool.space - block 838,454, April 9, 2024: the 130.66 BTC output where rule one ends for the faucet's reward, unspent", url: "https://mempool.space/tx/81e6f92aaa64e0fbc370c4f15ed86d58a66f981717b3bf7436cebe2fb66b0376" }
+  - { label: "Ordinal Theory Handbook - Overview: satoshis 'numbered in the order in which they're mined, and transferred from transaction inputs to transaction outputs first-in-first-out'; the rarity names; 'does not require a separate token, another blockchain, or any changes to Bitcoin'", url: "https://docs.ordinals.com/overview.html" }
+  - { label: "Ordinal Theory Handbook - FAQ, 'What is ordinal theory good for?': 'as curios and for numismatic value'; 'How does ordinal theory work?': 'transactions destroy outputs and create new ones'; 'Satoshis transfer in first-in-first-out order'", url: "https://docs.ordinals.com/faq.html" }
+  - { label: "ord, the Ordinals software - its first release on GitHub, 0.0.2, June 6, 2022", url: "https://github.com/ordinals/ord/releases/tag/0.0.2" }
+  - { label: "mempool.space - block 830,409, February 14, 2024: eight tiny outputs, one of them headed by the first satoshi of block 3,654's reward; what each begins on is in the chapter", url: "https://mempool.space/tx/85cd76732144dc47dc08de7ca7eec0eeadc500c390b6898941a266a2a0cfd872" }
+  - { label: "D'Aloia v Persons Unknown [2024] EWHC 2342 (Ch), paragraphs 241, 247 and 382 - the expert's method was not first in, first out; 'the largest outgoing transaction next in time'; the tracing fails", url: "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/2342" }
+  - { label: "Smithers v Persons Unknown [2026] EWHC 207 (Comm), paragraphs 3 to 5 - last in, first out on bitcoin and its 'false positives'; a slower method 'regarded as more reliable'", url: "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2026/207" }
+  - { label: "Wilden v Person Unknown [2026] EWHC 1355 (KB), paragraph 25 - investigators followed bitcoin by last in, first out", url: "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2026/1355" }
+  - { label: "Chainalysis - Indirect Exposure (November 25, 2020): 'We call this concept exposure'", url: "https://www.chainalysis.com/blog/cryptocurrency-risk-blockchain-analysis-indirect-exposure/" }
+  - { label: "Elliptic - developer reference, the source_of_funds analysis: a risk score 'based on this exposure'", url: "https://developers.elliptic.co/reference/analysissync" }
+  - { label: "TRM Labs - Key Considerations for Evaluating Indirect Risk on the Blockchain (May 20, 2024): companies 'may each have their own methodology'", url: "https://www.trmlabs.com/resources/blog/key-considerations-for-evaluating-indirect-risk-on-the-blockchain" }
+  - { label: "LearnBitcoin - every step of every path: three rewards by two rules, 1,015 steps (CSV)", url: "https://www.learnbitcoin.com/downloads/life-of-a-bitcoin-paths.csv" }
+  - { label: "LearnBitcoin - the block 9 reward followed by share, at each year's end (CSV)", url: "https://www.learnbitcoin.com/downloads/life-of-a-bitcoin-cloud-by-year.csv" }
+  - { label: "LearnBitcoin - the 129 outputs that hold at least a thousandth of a bitcoin of the block 9 reward today (CSV)", url: "https://www.learnbitcoin.com/downloads/life-of-a-bitcoin-resting.csv" }
+  - { label: "LearnBitcoin - what the three files hold, column by column, with the rules written out (text)", url: "https://www.learnbitcoin.com/downloads/life-of-a-bitcoin-readme.txt" }
+relatedTerms: [block, block-reward, mining, transaction, transaction-fee, satoshi-unit, utxo-unspent-transaction-output, change-output, coin-control, fungibility, chain-analysis, ordinals, hal-finneys-running-bitcoin, satoshi-nakamoto, bitcoin-faucet, block-explorer, address, private-key]
+hasInteractive: []
+---
+
+> **Where you're going:** In January 2011 somebody on the Bitcoin forum asked a programmer named Hal Finney whether he still had the first bitcoin ever sent: ten of them, paid to him two years earlier. This chapter starts with his answer, then asks where that coin is today. The answer depends on what "that coin" means, because Bitcoin's record does not say which coin became which. To follow a bitcoin you have to bring a rule of your own. We follow the same coin by three rules and end up in three places, then follow a second coin to an ending that one forum member half guessed in 2011. You need no background. Every step is in a file you can check.
+
+> **Credit:** The first person we know of to follow this coin was a member of the Bitcoin forum who wrote as NegativeOne. In January 2011 their blog, The Bitcoin Report, worked out which bitcoins were the first ever spent, and thirteen days later charted where they had gone, in a post called "Life of a Bitcoin". This chapter borrows its title and its coin from that post and picks the trail up where the chart stopped. Hal Finney's words are his own, from the forum and from emails he gave the Wall Street Journal in 2014. The tracing is ours: every step was read in November 2026 from a full copy of Bitcoin's record.
+
+## "Do you still have that coin?"
+
+On January 16, 2011, a member of the Bitcoin forum who wrote as ribuck asked a question out of plain curiosity: "What is the earliest block whose generated coins have been spent?"
+
+It helps to know what ribuck was asking. Bitcoin is a program that keeps one record of every payment ever made. Thousands of computers hold a copy, and anyone can read it. The record is a chain of blocks. A block is a page of payments, and a new page is added about every ten minutes (more slowly in the first days) by whichever computer wins a contest to add it. The contest is called [mining](/glossary/mining), and in those years the winner of each block was paid 50 new bitcoin. That prize, the [block reward](/glossary/block-reward), is the only way new bitcoin are made. So every bitcoin has a birthday, the block it was mined in, and ribuck wanted to know which was the oldest that had ever been used to pay for something.
+
+Another member, NegativeOne, had just started a blog of statistics about the record, and had the answer within two hours. The reward of block 9, mined on January 9, 2009, was spent three days later, in block 170. No older reward had been spent. (Dates here are in UTC, the clock the record keeps.)
+
+Then Hal Finney answered. Finney had started running the software within days of its release; his two-word announcement, ["Running bitcoin"](/glossary/hal-finneys-running-bitcoin), is one of the best known posts in Bitcoin's history. He recognized the payment:
+
+> "This was actually a test payment Satoshi sent to me during debugging. I see in my email logs I offered to send it back but it seems I didn't."
+
+Satoshi is Satoshi Nakamoto, the name used by Bitcoin's inventor. The record itself names no people. It shows amounts and keys. A key has two halves: a public half, a long number that the record shows in place of an owner, and a secret half that only the owner holds. Here the record shows one piece of 50 bitcoin spent, 10 to a new key, and 40 back to the key it came from. (Why 40 went back, we come to below.) We know the sender was Satoshi and the receiver Finney only because Finney said so. The emails of that week, which he gave the Wall Street Journal in 2014, have him writing to Satoshi: "I see you sent me a payment, thanks!"
+
+A member called theymos asked the obvious question:
+
+> "Do you still have that coin? It's probably already worth 300+ BTC in collector value, and this will increase."
+
+BTC is short for bitcoin: theymos meant that a collector might already pay three hundred bitcoin for those ten. Five weeks earlier Finney himself had put the price of one bitcoin at "about $0.20".
+
+Finney answered three hours later:
+
+> "No, it seems I spent it in November, too bad. Of course the client doesn't let us pick which coins to pay with."
+
+And then: "I didn't know it was the first transaction until today." A transaction is the record's word for a payment. The client is the Bitcoin program on his computer, the thing we now call a wallet. By his account it had picked the ten bitcoin out when he made a payment, as it would have picked any others, and he did not learn what they were until a stranger went looking two months later. The record agrees with him: the ten bitcoin moved on November 16, 2010.
+
+Thirteen days after that conversation NegativeOne posted a chart of everywhere block 9's fifty bitcoin had gone, under the title "Life of a Bitcoin". It stops on November 22, 2010, because, the post says, after that "the graph becomes too cluttered to read". And it carries a warning:
+
+> "You'll notice that the balances shown sum to much more than the original 50 bitcoins - this is because as bitcoins were moved between addresses they merged with other bitcoins along the way."
+
+An address is a short code for a public key, the thing a person gives out in order to be paid. That warning, that bitcoins merge, is the subject of this chapter. We pick the trail up where the chart stopped.
+
+## There is no coin
+
+"Do you still have that coin?" takes for granted that there is such a thing as that coin. It is natural to picture a bitcoin as a thing, like a banknote with a serial number that passes from hand to hand. If it were, following one would be bookkeeping.
+
+What the record holds is pieces of bitcoin, of any size. Each piece has a size (50 bitcoin, or 10, or a tenth of one) and a lock. The lock is a public key, and only the secret half of that key opens it. Whoever holds the secret half can spend the piece, and a wallet is the program that keeps a person's keys. A payment does not hand a piece over. It destroys the pieces it spends and creates new ones, in whatever sizes the payer chooses, each with a lock of its own. The old pieces are gone for good. The record's word for a piece is an [output](/rabbit-hole/utxos), and a wallet calls the pieces you can still spend "your coins".
+
+Look at the first payment that way. One piece of 50 went in and was destroyed. Two came out: a 10 that Finney's key could open and a 40 that Satoshi's could. Now ask which of the two is the bitcoin that was mined in block 9. The record does not say. Nothing marks the 10 as the first fifth of the 50 and not the last. Nothing marks the 40 as the original with a slice taken off. There are two new pieces, and one fact: together they hold what the old one held.
+
+<figure>
+  <img src="/diagrams/life-of-a-bitcoin-first-payment.svg" alt="A drawing of the first payment, read from top to bottom. At the top, a long bar with a dashed outline is labelled Block 9 reward, 50 BTC, and marked destroyed. An arrow leads down into a dark band labelled Block 170, January 12, 2009, which is the payment. Two arrows lead out of the band to two new bars drawn to scale, side by side under the old one: a short bar of 10 BTC, to Hal Finney, and a long bar of 40 BTC, back to Satoshi. Neither is marked as the coin. Under them the drawing asks: Which one is the coin? The record does not say." />
+  <figcaption>The first payment, block 170, January 12, 2009. The piece of 50 is destroyed. Which new piece is "the" coin? The record does not say.</figcaption>
+</figure>
+
+For twenty-two months Finney's piece of 10 sat untouched, and "that coin" meant something. The day his wallet spent it, the piece was destroyed like any other, and from then on the question had no plain answer.
+
+When a single piece goes in, at least everything that comes out came from it. Most payments are messier. Three pieces from three different places go in, two come out, and a little is left over as a [fee](/glossary/transaction-fee) for the miner, the winner of the block the payment lands in. Which new piece holds whose bitcoin? The record is silent again. That is what NegativeOne's chart ran into.
+
+People answer anyway, every day. [Exchanges](/glossary/exchange), the businesses where people buy and sell bitcoin, pay companies to say whether a customer's coins came from a crime. Courts decide which coins in a mixed pile belong to a victim. Collectors, as theymos foresaw, now single out particular bitcoin. Each of them is applying a rule that somebody chose. None of the rules is the true one, because there is no true one. Here are three, applied to the fifty bitcoin of block 9.
+
+## Rule one: follow the biggest piece
+
+The simplest rule: at every payment, call the largest piece that comes out "the coin", and keep following that one. The thinking is that a small piece cut off is a payment to somebody else, and the big remainder is change, what the owner kept. It is a guess, though often a fair one.
+
+By this rule the coin is the 40. Later that same day the 40 was spent in its turn: 10 to another key and 30 back. Then 1 and 29. Then 1 and 28. Then, late in the day, 10 and 18. Five payments in under seventeen hours, and each time the larger piece went back to the key that block 9's reward had been paid to. Who received the four smaller pieces, the record does not say. (Looking at NegativeOne's chart in 2011, ribuck made the same guess about change: "the splits are probably the change that goes back to the same wallet".)
+
+The 18 has never moved. By rule one, the coin of block 9 never went to Finney at all. What he got was a slice. The coin is still at the key it was mined to, and everything that ever happened to it happened in one day.
+
+## Rule two: first in, first out
+
+A second rule treats a piece as a line of smaller units standing in order. A bitcoin divides into 100 million units called [satoshis](/glossary/satoshi-unit), after the inventor, so the 50 of block 9 is a line of five billion of them. A payment lists the pieces it destroys and the pieces it creates, each in an order. Keep the satoshis in line, in the order the pieces went in, and fill the new pieces in the order they are listed. Say a 3 and a 2 go in and a 4 and a 1 come out: the 4 takes all of the 3 and the first half of the 2, and the 1 takes what is left. The first satoshis in are the first out.
+
+This rule gives every satoshi a path of its own, so to follow one path we had to pick one satoshi. We picked the very first of block 9's reward, the one a collector would pick. The rest of the fifty lies elsewhere by this rule: forty in pieces that have not moved since January 2009, and the remainder of Finney's ten wherever their own paths led. (Pick the last satoshi of the same reward instead and, by the same rule, it never left home.)
+
+The first payment lists Finney's 10 before the 40. So the first billion satoshis in line, ours among them, became Finney's ten bitcoin. By rule two, the first bitcoin ever sent did leave home, and "that coin" is the one theymos asked about.
+
+It sat for a year and ten months. In a post he wrote in 2013, the year before he died, Finney described coming back to his old wallet:
+
+> "The next I heard of Bitcoin was late 2010, when I was surprised to find that it was not only still going, bitcoins actually had monetary value. I dusted off my old wallet, and was relieved to discover that my bitcoins were still there."
+
+He did not say there which bitcoins he meant. Of the ten, the record says this: on November 16, 2010, the piece was spent, whole, into a new piece of 10 at a new key. That is the payment he meant by "I spent it in November". Whose key it was he did not say, and nothing he wrote covers anything after it. From here on there is only the record and the rule.
+
+Twelve minutes later the 10 was split into 1 and 9, and our satoshi was in the 1. Over the next week the 1 was split, rejoined and split again, and our satoshi ended in a piece of a tenth of a bitcoin. A few minutes after midnight on November 23, 2010, that piece moved once more to a new key, two hours after NegativeOne's chart ends.
+
+It has not moved since. By rule two, the first satoshi of the first bitcoin ever sent has been asleep inside a tenth of a bitcoin for sixteen years. Whose it is, nobody has said.
+
+The rule itself is older than computers. In 1816 an English judge had to decide which of the deposits in a customer's bank account had already been paid back. Money paid into an account, he said, forms "one blended fund, the parts of which have no longer any distinct existence". He needed a rule, and took the plainest: "Presumably, it is the sum first paid in, that is first drawn out." Lawyers know it as the rule in Clayton's Case. A 2014 paper on how a blacklist of stolen bitcoin might work (a list of coins that businesses would refuse) sketched it for bitcoin, and in 2018 a group at Cambridge University argued for it from the 1816 case.
+
+## Rule three: a share of everything
+
+The third rule refuses to choose. When a payment spends our coin together with others, every piece that comes out takes a share of ours in proportion to its size. A piece that is 3 percent of the payment holds 3 percent of whatever of our coin went in. The coin spreads.
+
+The blacklist paper called this one the haircut, a banker's word for marking something down by a share.
+
+Under this rule there is no path, only a count of pieces, and the count needs a cut-off, a smallest share worth counting, or it never ends. We set ours at a thousandth of a bitcoin: below that we stopped following a piece and called it a speck.
+
+At the end of 2009 the fifty bitcoin were in 5 pieces. At the end of 2010 they were in 36, and a year later in 394. After that the count fell, fast at first and then hardly at all. The coin was not coming back together: its pieces were thinning below our cut-off faster than new ones formed. Today the count is 129. Those 129 pieces hold about 43 of the 50 bitcoin, and the rest, but for a sliver paid to miners in fees, lies in 87,889 specks.
+
+<figure>
+  <img src="/diagrams/life-of-a-bitcoin-cloud.svg" alt="A bar chart of the block 9 reward followed by share: how many pieces held at least 0.001 BTC of it at the end of each year from 2009 to 2025, and how many do today. The count is 5 at the end of 2009 and 36 at the end of 2010. It jumps to the tallest bar, 394, at the end of 2011, then falls to 296 a year later, 220 by the end of 2015 and 142 by the end of 2020, and is 133 at the end of 2025. The bar for today reads 129. A note under the chart says: 40 of the 50 BTC never moved after January 2009." />
+  <figcaption>The block 9 reward followed by share. Pieces holding at least a thousandth of a bitcoin of it, at the end of each year.</figcaption>
+</figure>
+
+The count hides a plain fact. Forty of the fifty bitcoin have not moved since January 2009. Eighteen are the piece from rule one. Of the four smaller pieces paid out that first day, one 10 was never spent, one 1 moved once that day and stopped, and the other 1 and the other 10 were combined two days later, along with a newly mined 50, into a piece of 61 that has sat ever since. Only the ten that went to Finney ever travelled. Every one of the other pieces and all of the specks descend from those ten, spread thinner and thinner.
+
+Some of it has spread a long way. About 20 million bitcoin exist. A single piece holding 4,137 of them, made in December 2025, holds 0.13 bitcoin of the first payment by this rule. That is three thousandths of one percent of the piece.
+
+The cut-off matters more than it looks. With one a hundred times lower, the count at the end of 2011 is 8,109 pieces, not 394. How far a coin has spread depends on how small a trace you agree to count.
+
+<figure>
+  <img src="/diagrams/life-of-a-bitcoin-three-rules.svg" alt="Three rows answer one question: where is the block 9 reward of 50 BTC today? Each row has a tiny picture of the first payment, a dashed bar above a short bar and a long bar, with orange showing where the rule sends the coin. Follow the biggest piece, long bar orange: 18 BTC. It never left the key it was mined to, and last moved January 12, 2009. First in, first out, short bar orange: the coin is inside a piece of 0.1 BTC, which last moved November 23, 2010. A share of everything, both bars orange: 129 pieces, plus 87,889 tiny specks, and 40 of the 50 BTC never moved after January 2009." />
+  <figcaption>One coin, three rules, three answers.</figcaption>
+</figure>
+
+<figure>
+  <video
+    src="/videos/life-of-a-bitcoin.mp4"
+    poster="/videos/posters/life-of-a-bitcoin.png"
+    autoplay
+    muted
+    loop
+    playsinline
+    controls
+    controlslist="nodownload noplaybackrate noremoteplayback"
+    preload="metadata"
+    aria-label="Fifty-three-second animation titled One coin, three rules. A bar labeled 50 BTC, with the note Block 9. January 9, 2009. A payment destroys the old piece and creates new ones: a 10 and a 40. Caption: The fifty is gone. Which one is the coin? Rule one, Follow the biggest piece: five payments in a row, each one keeping the bigger piece, 40, 30, 29, 28 and 18. Caption: Still at the key it was mined to. Not moved since January 12, 2009. The picture goes back to the fifty. Rule two, First in, first out: an orange dot marks the first satoshi, a bitcoin's smallest unit, at the front of the bar. The first payment puts it in the 10, the piece listed first. A counter runs to 22 months, labeled without moving, then 7 more payments carry the dot through pieces of 10, 1, 0.01, 1.00, 1.01, 0.10 and 0.10. Caption: Asleep inside 0.1 BTC since November 23, 2010. Rule three, A share of everything: in the first payment the 10 is 20% of the coin and the 40 is 80%. Four pieces of 18, 11, 10 and 1, bracketed as 40 BTC, stay where they are while the other ten fans out into thinner and thinner bars. A counter of pieces reads 5 at the end of 2009, 36 at the end of 2010 and 394 at the end of 2011, then falls to 129 in November 2026, while a counter of specks, each under 0.001 BTC, climbs to 87,889. Caption: 40 of the 50 have not moved since 2009. In all: 129 pieces and 87,889 specks. Last, the three rules side by side with their endings: 18 BTC, at home since 2009; inside 0.1 BTC since 2010; 129 pieces, 87,889 specks. Caption: One coin. One public record. Three answers. End card: The Life of a Bitcoin, LearnBitcoin, www.LearnBitcoin.com."
+  ></video>
+  <figcaption>Fifty-three seconds. The same coin, followed by each of the three rules in turn.</figcaption>
+</figure>
+
+Rule three has a harsher cousin, which we do not count among our three. Call a piece marked if any part of it, however small, descends from the coin. The blacklist paper named this one poison, and warned that under it one old theft coming to light "could affect very large numbers of transactions". The Cambridge group ran it, along with the haircut, on a couple of large thefts of 2014 and reported that by 2017 "more than 90% of wallets active on the network were tainted", their word for marked. Under poison our count has no cut-off: every one of the 87,889 specks is the first bitcoin ever sent, and so is every piece any of them has gone into since.
+
+## A coin with a longer life
+
+Block 9's coin has a short story because most of it stopped moving within days. For a longer one we need a coin that was spent early and kept on being spent. The Bitcoin Faucet supplies one.
+
+In June 2010 a programmer named Gavin Andresen put up a web page that gave five bitcoin to anyone who asked. [The Bitcoin Faucet](/rabbit-hole/bitcoin-faucet-2010) tells that story. Among the coins the faucet gave away was, by our count, a mining reward its own wallet had won: the 50 bitcoin of block 59,964, mined on June 8, 2010. We followed the first satoshi of that reward by rule two.
+
+It left the faucet on June 13, 2010, in a payout of five bitcoin. Minutes later it was back: one payment combined five pieces of five, ours among them, into a single 25 at the faucet's address. We do not know why. It left and came back twice more. On July 16, 2010, it went out in another payout of five, and that was the last the faucet saw of it.
+
+That piece of five bitcoin then lay untouched for five years and eleven weeks.
+
+In October 2015 it was broken down over several payments, and within weeks our satoshi was inside pieces of 100 bitcoin, then 2,153, and by January 2016 one of exactly 10,000. The payments that built those pieces combined 500 and 618 smaller ones at a time. That looks like the housekeeping of a large service, the kind that holds bitcoin for many customers. Which services, we do not know and will not guess.
+
+From 2015 to 2021 the satoshi went through 510 of its 555 payments, 187 of them in 2018 alone.
+
+<figure>
+  <img src="/diagrams/life-of-a-bitcoin-strip.svg" alt="A time line from 2010 to 2024 for one satoshi, the first of the block 59,964 reward, with a tick for each of the 555 payments that moved it. The ticks stand in four rows by what the address begins with: 322 payments for 1, 110 for 3, 121 for bc1q and 2 for bc1p. A first cluster is labelled given away by the faucet, June and July 2010. The line is then empty from July 16, 2010 to October 2, 2015, a stretch labelled asleep 5 years. Bursts of ticks follow until December 31, 2021, then a second empty stretch, labelled asleep 620 days. The last ticks are labelled cut out into its own tiny piece, September 12, 2023." />
+  <figcaption>One satoshi, 555 payments, thirteen years. The four rows are the four styles of address Bitcoin has used, oldest at the top. Most of a coin's life is sleep.</figcaption>
+</figure>
+
+It rested again from the last day of 2021, inside a piece of 1.34 bitcoin, for 620 days. Then, on September 12, 2023, it moved eight times in under nine hours, and the last of those payments is an odd one. It destroys a single piece of 43.24 bitcoin and creates 23. Eleven of them are tiny, about a ten-thousandth of a bitcoin each, and each tiny piece sits between two bigger ones. Our satoshi, the first of block 59,964's reward, is the first satoshi of one of the tiny pieces. Not near the front: at the front.
+
+Nobody pays a bill that way. The bigger pieces are spacers: by rule two they use up the line of satoshis until a wanted one comes next. We know of one reason to cut a payment like that: somebody wants one particular satoshi at the head of a small piece of its own.
+
+There is a use for exactly that. A scheme called [Ordinals](/glossary/ordinals), whose software first came out in 2022, gives every satoshi a number in the order it was mined and says where each numbered satoshi goes when it is spent. Its handbook states the problem the way this chapter does. In its words the pieces a transaction destroys are its inputs and the pieces it creates are its outputs: "Satoshis live in outputs, but transactions destroy outputs and create new ones, so ordinal theory uses an algorithm to determine how satoshis hop from the inputs of a transaction to its outputs." The algorithm is rule two: "Satoshis transfer in first-in-first-out order." The handbook also ranks satoshis by where they fall, and the first satoshi of each block it calls "uncommon".
+
+None of this is in Bitcoin's own rules. The handbook says ordinal theory works without "any changes to Bitcoin". It is a way of reading the record that collectors have agreed on, and the handbook says what it is for: satoshis can be "individually tracked and traded, as curios and for numismatic value", which is to say as collectors' coins. The tiny piece has not moved since that day.
+
+By rule one, the faucet's coin was never in that first payout of five. It stayed in the bigger piece and went a different way from there. Once on that way a payment created two pieces of exactly the same size, and the rule needed a tie-break: we took the piece listed first, one more choice the record does not make for us. After 355 payments the coin is inside a piece of 130.66 bitcoin that last moved in April 2024. The same coin, the same record, and the two rules end in different years, at different keys, in pieces more than a million times apart in size.
+
+It was not a one-off. We followed a third reward the same way, that of block 3,654, mined in February 2009. On February 14, 2024, a payment set its first satoshi at the head of a tiny piece too, where it still sits. That payment created eight tiny pieces, and we walked the first satoshi of each one backward to the block it was mined in. Two are the first satoshi of a block. Five are the last satoshi of a block's new coins. One carries a number in the collectors' scheme that reads the same in both directions. Somebody was choosing satoshis by number.
+
+## Who picks the rule
+
+Not Bitcoin. A computer checking a payment asks whether the pieces being spent exist, unspent, whether their locks have been opened, and whether the new pieces add up to no more than the old ones. It asks nothing about where a piece's bitcoin came from before the payment that made it. Every rule in this chapter is something people lay on top of the record.
+
+Courts have had the question longest. English judges start from first in, first out when money has been mixed, describe it as a principle "of convenience", and often share a loss in proportion instead, which is the idea behind rule three. None of it was written for bitcoin, and we found no court that has laid down a rule for bitcoin.
+
+What judges have done is hear from investigators. In a 2024 English case a man who said he had been defrauded sued an exchange, among others. (The money was a dollar token, not bitcoin.) His expert said he had followed it first in, first out. The judge found that the expert had not, the court having been told that the expert looked "for the largest outgoing transaction next in time", which is the idea behind rule one. The judge was not persuaded that the money had reached the exchange at all, and that claim failed. In English hearings in 2026, investigators had followed stolen bitcoin by yet another rule, last in, first out, which counts the newest coins in as the first to leave. One judge recorded that it had produced "false positives": it pointed at people who, it turned out, had never received the coins.
+
+Here is how it can reach an ordinary person. You send bitcoin to an exchange to sell it. The company that checks the exchange's deposits reports that a share of yours came, several payments back, from a pile marked as stolen. The everyday word for such a coin is tainted, and the exchange may hold your deposit and ask you for documents, as our chapter on [privacy](/rabbit-hole/bitcoin-privacy) tells.
+
+The checking companies have to choose a rule too. Their own word for the result is exposure: a deposit is scored by the services its coins came from, directly or several steps back. Three of the best known are Chainalysis, Elliptic and TRM Labs. In the public pages we read, none of them says which rule it uses to follow coins through a payment, and TRM writes that such companies "may each have their own methodology".
+
+Collectors picked rule two, and they collect by it. That, we take it, is why two of our satoshis ended in pieces of their own. In 2011 theymos was guessing at it, more than ten years early.
+
+This matters outside the hobby. When someone says a coin is tainted, or that it came from a theft, or that it can be traced to you, they are reporting what a rule says, and a different rule says something else. Take block 9's coin, the one the first payment was cut from. By rule one it never left the key it was mined to. By rule two its first satoshi is asleep in a tenth of a bitcoin. By rule three about 0.13 bitcoin of it sits inside a piece of 4,137 bitcoin, where it is a few thousandths of one percent of the piece, and by the harsher cousin every piece that descends from the ten Finney was sent is it. Money works best when one unit is as good as another, a property called [fungibility](/glossary/fungibility), and tracing wears it down: once coins can be told apart by their past, one is no longer as good as another. Our chapter on privacy covers the other half of tracing: not which coins, but whose.
+
+> **Pro tip:** Finney's complaint, that the program "doesn't let us pick which coins to pay with", has been answered: many wallets now let you choose, a feature called [coin control](/glossary/coin-control). It matters because your wallet ties histories together every time it spends two of your pieces in one payment, and no rule in this chapter unties them. If you hold two kinds of bitcoin you would rather keep apart, say some bought from a business that knows your name and some not, do not let one payment spend both. [Which Coins Does Your Wallet Spend?](/rabbit-hole/coin-selection) explains how wallets choose.
+
+## Check it yourself
+
+Every step was read in November 2026 from the Bitcoin Core node powering ChainQuery. (Bitcoin Core is the program most of the network runs, and a node is a computer that keeps a full copy of the record.) The paths were then checked twice more: by a second program against the node's own copy of each block, and row by row by a separate audit, which worked each step out again with code of its own. The count by share was checked another way. The audit added up every one of its lines again, and read more than two thousand of them, and all 129 resting pieces, back from the record. That audit caught a fault in our first run, which had dropped a few small shares, and the numbers here are from the corrected one. "Today" means block 977,859, November 27, 2026. Dates are in UTC; in the United States several of them fall on the evening before.
+
+- [Every step of every path](/downloads/life-of-a-bitcoin-paths.csv): the block 9 reward, the faucet's reward and the block 3,654 reward, by rules one and two. One row per payment, after a first row for the reward itself, with its block, its time and the piece followed.
+- [The spread, year by year](/downloads/life-of-a-bitcoin-cloud-by-year.csv): the block 9 reward by rule three at each year's end. Counting it meant following the coin through 53,424 transactions.
+- [The 129 pieces](/downloads/life-of-a-bitcoin-resting.csv) that hold at least a thousandth of a bitcoin of the block 9 reward today by rule three.
+- [What the files hold](/downloads/life-of-a-bitcoin-readme.txt), column by column, with the rules written out exactly.
+
+You can walk rule one yourself in five clicks. Open [the first payment](https://mempool.space/tx/f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16) in a [block explorer](/glossary/block-explorer), a site that displays the record. One piece of 50 goes in; a 10 and a 40 come out. Follow the 40 to the payment that spent it, and keep following the bigger piece. On the fifth click you reach an 18 marked unspent.
+
+The files name payments and pieces. They name no owners, because the record does not.
+
+## What this buys us
+
+- **You know what a coin is on the record.** A piece with a size and a lock, made by one payment and destroyed by the next. There is no serial number.
+- **You know why "where did this coin go?" has no single answer.** A payment destroys what it spends and creates new pieces. Which new piece holds the old coin is a rule somebody brings.
+- **You know three of the rules and where each one leads.** The biggest piece: block 9's coin never left the key it was mined to. First in, first out: its first satoshi has slept in a tenth of a bitcoin since November 2010. A share of everything: forty of the fifty have not moved since January 2009, and the rest is everywhere.
+- **You know most of an old coin's life is sleep.** Years of nothing, then a burst of payments in a week or a day.
+- **You know what to ask when someone says a coin is tainted.** By which rule?
+- **You can check all of it.** The paths are in the files, and the record is open to anyone.
