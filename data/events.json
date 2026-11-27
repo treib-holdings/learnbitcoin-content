@@ -559,6 +559,22 @@
     }
   },
   {
+    "id": "2011-04-12-first-change-in-bitcoin-s-code-is-merged",
+    "date": "2011-04-12",
+    "title": "First change in Bitcoin's code is merged",
+    "line": "Gavin Andresen merges \"Spent per txout\", the oldest commit in the repository that carries Wuille's name as author. Its author date is March 17, 2011.",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin commit 335e878b - Spent per txout (author Pieter Wuille, author date March 17, 2011; merged April 12, 2011 in the branch 'spentpertxout')",
+      "url": "https://github.com/bitcoin/bitcoin/commit/335e878be8f30ae1f7a23fbd3686fdd80c600282",
+      "publisher": "Bitcoin source code, commit"
+    }
+  },
+  {
     "id": "2011-04-23-writes-i-ve-moved-on-to-other-things",
     "date": "2011-04-23",
     "title": "Writes \"I've moved on to other things\"",
@@ -648,7 +664,33 @@
       "label": "bitcoin/bips repository (GitHub) - BIP 32: Hierarchical Deterministic Wallets",
       "url": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki",
       "publisher": "BIP-32"
-    }
+    },
+    "people": [
+      "pieter-wuille"
+    ]
+  },
+  {
+    "id": "2012-10-20-merges-ultraprune-the-engine-of-version-0-8",
+    "date": "2012-10-20",
+    "title": "Merges ultraprune, the engine of version 0.8",
+    "line": "His branch makes a node check transactions against a compact set of unspent outputs. \"This is a very significant change, and all testing is certainly welcome\", he tells the developer list.",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-development mailing list - Ultraprune merged in mainline (sent October 20, 2012, 22:33 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjh0CTYHTZovg%3Dwzy%3DYJTRwoci3QDJO%3DqO2kV8wQnndnA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Core project - release notes for version 0.8.0: 'Pieter Wuille implemented many optimizations to the way transactions are verified'",
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.8.0.md",
+        "publisher": "0.8.0 release notes"
+      }
+    ]
   },
   {
     "id": "2012-11-28-first-halving-cuts-the-subsidy-to-25",
@@ -677,6 +719,34 @@
     }
   },
   {
+    "id": "2013-03-05-starts-libsecp256k1",
+    "date": "2013-03-05",
+    "title": "Starts libsecp256k1",
+    "line": "The first commit of the library Bitcoin Core signs and verifies with today. The notes of version 0.10.0, which moved signing to it, say it \"was created by Bitcoin Core developer Pieter Wuille\".",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "bitcoin-core/secp256k1 commit 2e4ca460 - First commit (Pieter Wuille; March 5, 2013, 00:29 UTC)",
+      "url": "https://github.com/bitcoin-core/secp256k1/commit/2e4ca460721c96a560be70f86a0f9bd9f71cf699",
+      "publisher": "libsecp256k1, first commit"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Core project - release notes for version 0.10.0 (February 2015): signing switched to libsecp256k1",
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.10.0.md",
+        "publisher": "0.10.0 release notes"
+      },
+      {
+        "label": "Bitcoin Core project - release notes for version 0.12.0 (February 2016): 'Switch to libsecp256k1-based ECDSA validation (Pieter Wuille)'",
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.12.0.md",
+        "publisher": "0.12.0 release notes"
+      }
+    ]
+  },
+  {
     "id": "2013-03-11-block-225-430-splits-the-chain-between",
     "date": "2013-03-11",
     "title": "Block 225,430 splits the chain between 0.7 and 0.8 nodes",
@@ -688,6 +758,29 @@
       "url": "http://web.archive.org/web/20130313221825/http://bitcoin.org/chainfork.html",
       "publisher": "bitcoin.org, 2013 archive copy"
     }
+  },
+  {
+    "id": "2013-03-12-sends-the-first-warning-on-the-night-of-the",
+    "date": "2013-03-12",
+    "title": "Sends the first warning on the night of the chain fork",
+    "line": "At 00:18 UTC he writes to the developer list: \"If this is a widespread problem, it is an emergency.\" Within the hour he asks miners to go back to the chain that version 0.7 accepts.",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-development mailing list - the first mail of the fork night (March 12, 2013, 00:18 UTC; the evening of March 11 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBip_4Jtxhq%2Brm-na2%3DRSJ_PuoZt%2BakGgJyo0b_Bwbr1Dw%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, bitcoin-development mailing list - the second mail (March 12, 2013, 01:01 UTC): get the majority of mining power back on the chain 0.7 accepts",
+        "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjm%2Be%3DA%2BedSRHXU7JSqyfSc4hou_SRdQHF48xhKQGA4zA%40mail.gmail.com",
+        "publisher": "his second mail"
+      }
+    ]
   },
   {
     "id": "2013-03-17-announces-bcflick-to-harden-bitcoin-wallets",
@@ -853,6 +946,29 @@
     ]
   },
   {
+    "id": "2015-01-21-proposes-strict-der-signatures-bip-66",
+    "date": "2015-01-21",
+    "title": "Proposes strict DER signatures, BIP 66",
+    "line": "He proposes \"a softfork to make non-DER signatures illegal\". That July, with the rule in force, he discloses the bug behind it: a crafted transaction \"could have forked the blockchain between nodes\".",
+    "page": "/glossary/bip-66",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-development mailing list - the proposal for strict DER signatures (January 21, 2015, 00:35 UTC; January 20 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBhk7F2OHT64i2LNSjv8DR5tD3RJkLJGzPGZW8OPQTCjQw%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, bitcoin-dev mailing list - Disclosure: consensus bug indirectly solved by BIP66 (July 28, 2015)",
+        "url": "https://www.learnbitcoin.com/archive/m/55B79146.70309%40gmail.com",
+        "publisher": "his disclosure of July 28, 2015"
+      }
+    ]
+  },
+  {
     "id": "2015-07-04-miners-build-on-an-invalid-block-during",
     "date": "2015-07-04",
     "title": "Miners build on an invalid block during BIP-66 soft fork",
@@ -864,6 +980,29 @@
       "url": "https://gnusha.org/pi/bitcoindev/COL402-EAS128602FDFB9DA83AC6C1BD2CD950@phx.gbl/t/",
       "publisher": "Gregory Maxwell, bitcoin-dev"
     }
+  },
+  {
+    "id": "2015-07-22-says-bitcoin-core-s-developers-do-not-set",
+    "date": "2015-07-22",
+    "title": "Says Bitcoin Core's developers do not set Bitcoin's rules",
+    "line": "In the block size debate he writes: \"Bitcoin Core is not running the Bitcoin economy, and its developers have no authority to set its rules.\" Eight days later he posts a proposal of his own, BIP 103.",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - Bitcoin Core and hard forks (July 22, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/t/2015/bitcoin-core-and-hard-forks",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, bitcoin-dev mailing list - Block size following technological growth (July 30, 2015), the proposal that is BIP 103",
+        "url": "https://www.learnbitcoin.com/archive/t/2015/block-size-following-technological-growth",
+        "publisher": "his proposal of July 30"
+      }
+    ]
   },
   {
     "id": "2015-08-15-bitcoin-xt-is-released-with-its-bigger",
@@ -890,6 +1029,34 @@
       "url": "https://www.cftc.gov/PressRoom/PressReleases/7231-15",
       "publisher": "CFTC"
     }
+  },
+  {
+    "id": "2015-12-07-presents-segregated-witness-in-hong-kong",
+    "date": "2015-12-07",
+    "title": "Presents segregated witness in Hong Kong",
+    "line": "At the Scaling Bitcoin workshop he presents segregated witness. In a listener's transcript he says he thought it not viable \"until Luke-Jr discovered that it's possible to do this as a soft-fork\".",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Scaling Bitcoin Hong Kong, December 6 and 7, 2015 - the workshop's own page: 'Segregated witness and its impact on scalability', December 7th, 09:05",
+      "url": "https://hongkong2015.scalingbitcoin.org/",
+      "publisher": "Scaling Bitcoin Hong Kong, programme"
+    },
+    "support": [
+      {
+        "label": "Bryan Bishop's transcripts - Segregated witness and its impact on scalability (typed by a listener during the talk; not Wuille's own text)",
+        "url": "https://btctranscripts.com/scalingbitcoin/hong-kong-2015/segregated-witness-and-its-impact-on-scalability",
+        "publisher": "a listener's transcript"
+      },
+      {
+        "label": "Eric Lombrozo, Johnson Lau, Pieter Wuille - BIP 141, Segregated Witness (Consensus layer)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+        "publisher": "BIP 141"
+      }
+    ]
   },
   {
     "id": "2016-bitfinex-loses-119-754-btc-to-theft",
@@ -965,6 +1132,29 @@
       "url": "https://mempool.space/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1",
       "publisher": "mempool.space, block 420,000"
     }
+  },
+  {
+    "id": "2017-03-20-proposes-bech32-addresses-bip-173",
+    "date": "2017-03-20",
+    "title": "Proposes bech32 addresses, BIP 173",
+    "line": "He proposes \"a new BIP for native segwit addresses\": \"The format is base 32 and uses a simple checksum algorithm with strong error detection properties.\" The BIP lists him and Greg Maxwell as authors.",
+    "page": "/glossary/bip-173-bech32",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - the proposal for native segwit addresses (March 20, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBh0sFA7b6a%2B48Oojwy655GB9W6Th8JiCpd%2B2ruQjPev8Q%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, Greg Maxwell - BIP 173, Base32 address format for native v0-16 witness outputs",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki",
+        "publisher": "BIP 173"
+      }
+    ]
   },
   {
     "id": "2017-03-bip-148-sets-a-user-activated-flag",
@@ -1044,7 +1234,10 @@
       "label": "mempool.space (block explorer API; data from the Bitcoin blockchain) - Block 481,824 (block data, JSON)",
       "url": "https://mempool.space/block/0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893",
       "publisher": "mempool.space, block 481,824"
-    }
+    },
+    "people": [
+      "pieter-wuille"
+    ]
   },
   {
     "id": "2017-09-04-china-bans-token-sales-and-bars-token",
@@ -1126,6 +1319,29 @@
       "url": "https://blog.lightning.engineering/announcement/2018/03/15/lnd-beta.html",
       "publisher": "Lightning Labs"
     }
+  },
+  {
+    "id": "2018-07-06-posts-the-schnorr-signatures-draft",
+    "date": "2018-07-06",
+    "title": "Posts the Schnorr signatures draft",
+    "line": "He posts \"a proposed BIP for 64-byte elliptic curve Schnorr signatures\" and calls it \"joint work with several people listed in the document\". In 2020 it is numbered BIP 340.",
+    "page": "/glossary/bip-340",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - Schnorr signatures BIP (July 6, 2018)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBj7f%2B%3DOYXuOMdNeJk3NBG67FSQSF8Xv3seFCvwxCWq69A%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1 (header: Assigned 2020-01-19)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+        "publisher": "BIP 340"
+      }
+    ]
   },
   {
     "id": "2018-09-17-inflation-bug-cve-2018-17144-is-reported",
@@ -1210,7 +1426,61 @@
       "label": "Pieter Wuille, bitcoin-dev mailing list (public-inbox archive at gnusha.org) - [bitcoin-dev] Taproot proposal",
       "url": "https://gnusha.org/pi/bitcoindev/CAPg+sBg6Gg8b7hPogC==fehY3ZTHHpQReqym2fb4XXWFpMM-pQ@mail.gmail.com/",
       "publisher": "Pieter Wuille, bitcoin-dev"
-    }
+    },
+    "people": [
+      "pieter-wuille"
+    ]
+  },
+  {
+    "id": "2019-08-19-announces-miniscript",
+    "date": "2019-08-19",
+    "title": "Announces Miniscript",
+    "line": "He describes \"a language for writing (a subset of) Bitcoin Scripts in a structured way, enabling analysis, composition, generic signing and more\", built with Andrew Poelstra and Sanket Kanjalkar.",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - Miniscript (August 19, 2019)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBiknRwBc8RV62wtuRVYi6wE1HNw6_ePquYVMWvjwp46bg%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, Andrew Poelstra, Sanket Kanjalkar, Antoine Poinsot, Ava Chow - BIP 379, Miniscript",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0379.md",
+        "publisher": "BIP 379"
+      }
+    ]
+  },
+  {
+    "id": "2019-11-07-reports-a-flaw-in-his-own-bech32-checksum",
+    "date": "2019-11-07",
+    "title": "Reports a flaw in his own bech32 checksum",
+    "line": "He tells the developer list that bech32 \"has a mutation weakness\", found by someone else: \"I'm sorry it wasn't caught earlier.\" The repaired format, bech32m, is his BIP 350.",
+    "page": "/glossary/bech32m",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - the mail on the bech32 weakness (November 7, 2019)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjC-D2iWYywj_X-evQoWx56nb0YnASLVwCSCzWT6Guu3A%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille - BIP 350, Bech32m format for v1+ witness addresses",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki",
+        "publisher": "BIP 350"
+      },
+      {
+        "label": "sipa/bech32 issue 51 - the report of the weakness (May 2019)",
+        "url": "https://github.com/sipa/bech32/issues/51",
+        "publisher": "the report, by another developer"
+      }
+    ]
   },
   {
     "id": "2020-05-11-third-halving-cuts-the-subsidy-to-6",
@@ -1344,7 +1614,10 @@
       "label": "mempool.space (The Mempool Open Source Project) - Block 709,632 (mempool.space API block record)",
       "url": "https://mempool.space/block/0000000000000000000687bca986194dc2c1f949318629b44bb54ec0a94d8244",
       "publisher": "mempool.space, block 709,632"
-    }
+    },
+    "people": [
+      "pieter-wuille"
+    ]
   },
   {
     "id": "2021-12-16-volunteers-as-bitcoin-core-s-wallet-maintainer",
@@ -1572,6 +1845,22 @@
         "publisher": "Bitcoin Core 30.0 release notes"
       }
     ]
+  },
+  {
+    "id": "2026-02-13-writes-on-the-limits-of-cryptographic-agility",
+    "date": "2026-02-13",
+    "title": "Writes on the limits of cryptographic agility",
+    "line": "He writes that choosing your own cryptography does not free you from others': \"Bitcoin essentially requires users to share trust assumptions in the cryptography, and its technology in general\".",
+    "page": "/people/pieter-wuille",
+    "importance": 3,
+    "people": [
+      "pieter-wuille"
+    ],
+    "source": {
+      "label": "Pieter Wuille, bitcoin-dev mailing list - The limitations of cryptographic agility in Bitcoin (February 13, 2026)",
+      "url": "https://www.learnbitcoin.com/archive/t/2026/the-limitations-of-cryptographic-agility-in-bitcoin",
+      "publisher": "bitcoin-dev mailing list"
+    }
   },
   {
     "id": "2026-03-09-the-20-millionth-bitcoin-is-issued",
