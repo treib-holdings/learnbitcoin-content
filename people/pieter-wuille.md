@@ -8,8 +8,8 @@ handles:
 match: ["Pieter Wuille"]
 living: true
 eras: ["2011-2012", "2013-2017", "2018-today"]
-roles: ["developer", "maintainer", "cryptographer"]
-summary: "Developer of Bitcoin's code since 2011: BIP 32, libsecp256k1, segregated witness, bech32 addresses, Schnorr signatures and Taproot."
+roles: ["developer", "maintainer"]
+summary: "Developer of Bitcoin's code since 2011, and author or co-author of BIP 32, libsecp256k1, segregated witness, bech32, Schnorr signatures and Taproot."
 ownWords:
   - { title: "BIP 32: Hierarchical Deterministic Wallets", date: "2012-02-11", where: "BIPs repository", url: "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki" }
   - { title: "Ultraprune merged in mainline", date: "2012-10-20", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjh0CTYHTZovg%3Dwzy%3DYJTRwoci3QDJO%3DqO2kV8wQnndnA%40mail.gmail.com" }
@@ -27,7 +27,8 @@ reviewedAt: "2026-11-27"
 sources:
   - { label: "Pieter Wuille - wuille.net, About me: 'My name is Pieter Wuille and I do Bitcoin research and development at Chaincode Labs' (read November 27, 2026)", url: "https://wuille.net/about/" }
   - { label: "ORCID record 0000-0002-5530-4541, entered by Pieter Wuille himself: Chaincode Labs, Engineer, from 2020; Blockstream, 'Co-founder and core tech engineer', 2014 to 2020", url: "https://orcid.org/0000-0002-5530-4541" }
-  - { label: "bitcoin/bitcoin commit 335e878b - Spent per txout (author Pieter Wuille; merged April 12, 2011), the oldest commit in the repository under his name", url: "https://github.com/bitcoin/bitcoin/commit/335e878be8f30ae1f7a23fbd3686fdd80c600282" }
+  - { label: "bitcoin/bitcoin commit 335e878b - Spent per txout (author Pieter Wuille; merged April 12, 2011), the oldest commit in the repository that he authored", url: "https://github.com/bitcoin/bitcoin/commit/335e878be8f30ae1f7a23fbd3686fdd80c600282" }
+  - { label: "Pieter Wuille - wuille.net, Work: his own list of his papers, proposals and software", url: "https://wuille.net/work/" }
   - { label: "Pieter Wuille - BIP 32, Hierarchical Deterministic Wallets (he is its only author)", url: "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki" }
   - { label: "Bitcoin Core project - release notes for version 0.8.0: 'Pieter Wuille implemented many optimizations to the way transactions are verified'", url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.8.0.md" }
   - { label: "Bitcoin Core project - release notes for version 0.10.0: libsecp256k1 'was created by Bitcoin Core developer Pieter Wuille'", url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.10.0.md" }
@@ -39,7 +40,7 @@ sources:
 ---
 
 Pieter Wuille has written Bitcoin's code since 2011; the oldest commit
-under his name was merged that April. He wrote BIP 32, the standard
+he authored was merged that April. He wrote BIP 32, the standard
 behind wallets that grow from one seed, rebuilt the way a node checks
 transactions for version 0.8, and started libsecp256k1, the library
 Bitcoin Core signs and verifies with. He presented segregated witness in
