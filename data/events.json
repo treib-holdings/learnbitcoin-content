@@ -764,9 +764,9 @@
     ]
   },
   {
-    "id": "2012-02-11-merges-his-first-pull-request-into-bitcoin-s",
+    "id": "2012-02-11-makes-his-first-merge-into-bitcoin-s-code",
     "date": "2012-02-11",
-    "title": "Merges his first pull request into Bitcoin's code",
+    "title": "Makes his first merge into Bitcoin's code",
     "line": "The oldest merge that carries him as committer is dated February 11, 2012. His own first commit is ten days older, and his last merge is dated December 5, 2015.",
     "page": "/people/greg-maxwell",
     "importance": 3,
@@ -1427,7 +1427,7 @@
     "id": "2015-06-09-publishes-confidential-transactions",
     "date": "2015-06-09",
     "title": "Publishes Confidential Transactions",
-    "line": "It hides amounts \"while preserving the ability of the public network to verify that the ledger entries still add up\". It is \"being explored in Elements\", a sidechain, not in Bitcoin.",
+    "line": "It hides amounts \"while preserving the ability of the public network to verify that the ledger entries still add up\". He writes that it is \"being explored in the Elements sidechain\".",
     "page": "/people/greg-maxwell",
     "importance": 3,
     "people": [
@@ -1599,7 +1599,7 @@
     "id": "2015-12-07-sends-the-list-a-capacity-plan-built-on",
     "date": "2015-12-07",
     "title": "Sends the list a capacity plan built on segregated witness",
-    "line": "He writes: \"I propose we work immediately towards the segwit 4MB block soft-fork\". On December 21 a statement on bitcoincore.org supports \"the roadmap\"; his name is among those under it.",
+    "line": "He puts segregated witness first, \"a 2x capacity increase\" if widely used, and other block size changes later. On December 21 his name is under a bitcoincore.org statement backing the plan.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -1622,7 +1622,7 @@
     "id": "2015-12-16-gives-up-his-commit-access-by-his-own-account",
     "date": "2015-12-16",
     "title": "Gives up his commit access, by his own account",
-    "line": "In October 2016 he writes: \"I removed my commit access, of my own accord, having never been asked to resign it by another contributor on December 16th 2015.\" His last merge is dated December 5, 2015.",
+    "line": "In October 2016 he writes that he removed his commit access \"of my own accord\" on \"December 16th 2015\". The repository's last merge by him is dated December 5, 2015.",
     "page": "/people/greg-maxwell",
     "importance": 3,
     "people": [
@@ -1717,9 +1717,9 @@
     }
   },
   {
-    "id": "2016-02-26-carries-out-the-first-zero-knowledge-contingent",
+    "id": "2016-02-26-announces-the-first-zero-knowledge-contingent",
     "date": "2016-02-26",
-    "title": "Carries out the first zero-knowledge contingent payment",
+    "title": "Announces the first zero-knowledge contingent payment",
     "line": "He announces \"the first successful Zero-Knowledge Contingent Payment (ZKCP) on the Bitcoin network\", an idea he says he proposed in 2011. He credits Sean Bowe with almost all of the engineering.",
     "page": "/people/greg-maxwell",
     "importance": 3,
@@ -1733,7 +1733,7 @@
     },
     "support": [
       {
-        "label": "Gregory Maxwell, bitcoincore.org - the same announcement (February 26, 2016): 'I first proposed the ZKCP protocol in 2011'",
+        "label": "Gregory Maxwell, bitcoincore.org - the longer text his mail links (February 26, 2016): 'I first proposed the ZKCP protocol in 2011'",
         "url": "https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/",
         "publisher": "bitcoincore.org"
       }
@@ -1963,7 +1963,7 @@
     "id": "2018-01-19-tells-the-list-he-has-resigned-from-blockstream",
     "date": "2018-01-19",
     "title": "Tells the list he has resigned from Blockstream",
-    "line": "He writes: \"I resigned from Blockstream last November. It took until the end of December to wind down my involvement there.\" His reason, in the same mail: more time for \"deep protocol work\".",
+    "line": "He writes: \"I resigned from Blockstream last November. It took until the end of December to wind down my involvement there.\" The reason he gives in the same mail: more time for \"deep protocol work\".",
     "page": "/people/greg-maxwell",
     "importance": 3,
     "people": [
@@ -2603,14 +2603,14 @@
     "id": "2025-05-02-writes-to-the-developer-list-again-on-what",
     "date": "2025-05-02",
     "title": "Writes to the developer list again, on what nodes relay",
-    "line": "His first list mail since April 2021 proposes a principle: \"Relay rules should admit all transactions which are reliably being mined.\" He adds: \"Admitting the transactions is not endorsing them\".",
+    "line": "Replying in a thread on relaxing the relay limits for OP_RETURN, his first list mail since April 2021, he proposes: \"Relay rules should admit all transactions which are reliably being mined.\"",
     "page": "/people/greg-maxwell",
     "importance": 3,
     "people": [
       "greg-maxwell"
     ],
     "source": {
-      "label": "Greg Maxwell, bitcoin-dev mailing list - Re: Relax OP_RETURN standardness restrictions (May 2, 2025, 06:29 UTC, which is May 1 on the US Pacific coast)",
+      "label": "Greg Maxwell, bitcoin-dev mailing list - Re: Relax OP_RETURN standardness restrictions (May 2, 2025, 06:29 UTC; the mail's own header reads May 1, 23:29 -0700)",
       "url": "https://www.learnbitcoin.com/archive/m/9c50244f-0ca0-40a5-8b76-01ba0d67ec1bn%40googlegroups.com",
       "publisher": "bitcoin-dev mailing list"
     },
