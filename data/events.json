@@ -13,17 +13,73 @@
     }
   },
   {
-    "id": "1982-08-david-chaum-proposes-blind-signatures-for-untraceable",
-    "date": "1982-08",
-    "title": "David Chaum proposes blind signatures for untraceable payments",
-    "line": "His paper describes a bank that signs a digital note without seeing it, so it cannot tell who paid whom. The bank still keeps the list of spent notes. Bitcoin replaced that bank with a public record.",
-    "page": "/glossary/blind-signatures",
-    "importance": 2,
+    "id": "1992-09-pgp-2-0-names-finney-among-its-programmers",
+    "date": "1992-09",
+    "title": "PGP 2.0 names Finney among its programmers",
+    "line": "The user's guide for PGP 2.0, dated September 1, 1992, credits the software to Philip Zimmermann \"with Hal Finney, Branko Lankester, and Peter Gutmann\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
     "source": {
-      "label": "David Chaum - Blind Signatures for Untraceable Payments, in Advances in Cryptology: Proceedings of Crypto 82, pages 199-203 (the copy on David Chaum's own site); the book's front matter says the workshop was held August 23-25, 1982, at the University of California, Santa Barbara, and that Plenum Press published it in 1983",
-      "url": "https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf",
-      "publisher": "Advances in Cryptology: Proceedings of Crypto 82"
-    }
+      "label": "Philip Zimmermann - PGP User's Guide, Volume I: Essential Topics, revised September 1, 1992, for PGP Version 2.0 (title page and Acknowledgments; the copy inside pgp20os2.zip, kept by textfiles.com)",
+      "url": "https://discmaster.textfiles.com/file/556/Experimental%20BBS%20Explossion%20III.iso/os2/pgp20os2.zip/PGPDOC1.DOC",
+      "publisher": "PGP 2.0 User's Guide"
+    },
+    "support": [
+      {
+        "label": "Philip Zimmermann - PGP User's Guide, Volume I, revised March 6, 1993, for PGP Version 2.2 (Acknowledgments: 'Hal and Branko made Herculean efforts in implementing my new key management protocols'; copy kept at MIT)",
+        "url": "https://stuff.mit.edu/afs/sipb/user/warlord/afscell/C/pgp/doc/pgpdoc1.txt",
+        "publisher": "PGP 2.2 User's Guide"
+      }
+    ]
+  },
+  {
+    "id": "1992-10-13-sets-up-a-remailer-and-adds-pgp-decryption",
+    "date": "1992-10-13",
+    "title": "Sets up a remailer and adds PGP decryption",
+    "line": "He tells the cypherpunks list his remailer works and that he has added \"automatic message decryption using PGP\". In 2013 he called it \"the first cryptographically based anonymous remailer\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, cypherpunks mailing list - New remailer... (October 13, 1992, 13:37 PDT; Cypherpunks Mailing List Archive, built from the raw list files)",
+      "url": "https://mailing-list-archive.cryptoanarchy.wiki/archive/1992/10/027aedd907cd2259e85e2d6a68d28423eb507129b907c2ae6cff84c4d4d1fe90/",
+      "publisher": "Cypherpunks list archive"
+    },
+    "support": [
+      {
+        "label": "Hal Finney, BitcoinTalk - Bitcoin and me (Hal Finney), March 19, 2013",
+        "url": "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833",
+        "publisher": "Bitcoin and me"
+      }
+    ]
+  },
+  {
+    "id": "2004-08-15-announces-rpow-reusable-proofs-of-work",
+    "date": "2004-08-15",
+    "title": "Announces RPOW, reusable proofs of work",
+    "line": "He invites the cypherpunks list to try rpow.net, a server that swaps hashcash for signed tokens that \"can then be transferred from person to person\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, cypherpunks mailing list - RPOW - Reusable Proofs of Work (August 15, 2004; MARC archive)",
+      "url": "https://marc.info/?l=cypherpunks&m=109259877510186&w=2",
+      "publisher": "Cypherpunks list, MARC archive"
+    },
+    "support": [
+      {
+        "label": "R. A. Hettinga, The Cryptography Mailing List (metzdowd.com archive) - RPOW - Reusable Proofs of Work (Finney's message forwarded the same day, with its original date line)",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2004-August/007362.html",
+        "publisher": "Cryptography Mailing List"
+      }
+    ]
   },
   {
     "id": "2008-10-31-satoshi-announces-the-bitcoin-whitepaper",
@@ -35,6 +91,22 @@
     "source": {
       "label": "Satoshi Nakamoto, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin P2P e-cash paper (announcement email, October 31, 2008)",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html",
+      "publisher": "Cryptography Mailing List"
+    }
+  },
+  {
+    "id": "2008-11-07-calls-satoshi-s-paper-a-very-promising-idea",
+    "date": "2008-11-07",
+    "title": "Calls Satoshi's paper \"a very promising idea\"",
+    "line": "A week after the paper is announced, he replies that it \"does not clearly specify the various rules and verifications\" and asks what a node checks when a block arrives.",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin P2P e-cash paper (November 7, 2008)",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014827.html",
       "publisher": "Cryptography Mailing List"
     }
   },
@@ -65,6 +137,38 @@
     }
   },
   {
+    "id": "2009-01-11-congratulates-satoshi-on-the-first-release",
+    "date": "2009-01-11",
+    "title": "Congratulates Satoshi on the first release",
+    "line": "At 02:22 UTC he writes \"I am looking forward to trying it out\", then imagines Bitcoin as the world's payment system, which \"gives each coin a value of about $10 million\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, The Cryptography Mailing List (metzdowd.com archive) - Bitcoin v0.1 released (the archive prints January 10, 2009, 21:22:01 EST, which is 02:22 UTC on January 11)",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html",
+      "publisher": "Cryptography Mailing List"
+    }
+  },
+  {
+    "id": "2009-01-11-posts-running-bitcoin",
+    "date": "2009-01-11",
+    "title": "Posts \"Running bitcoin\"",
+    "line": "Two words from his account @halfin, stamped 03:33 UTC.",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney (@halfin) on X - 'Running bitcoin' (post 1110302988; X's own record of the post gives 03:33:52 UTC on January 11, 2009)",
+      "url": "https://x.com/halfin/status/1110302988",
+      "publisher": "X, @halfin"
+    }
+  },
+  {
     "id": "2009-01-12-satoshi-sends-the-first-bitcoin-transaction-to",
     "date": "2009-01-12",
     "title": "Satoshi sends the first Bitcoin transaction to Hal Finney",
@@ -75,6 +179,49 @@
       "label": "mempool.space (block explorer API; data from the Bitcoin blockchain) - Block 170 (block data, JSON); Hal Finney, 'Bitcoin and me', BitcoinTalk, March 19, 2013",
       "url": "https://mempool.space/block/00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
       "publisher": "mempool.space, block 170"
+    },
+    "people": [
+      "satoshi-nakamoto",
+      "hal-finney"
+    ]
+  },
+  {
+    "id": "2009-01-27-asks-what-proof-of-work-will-cost-in-energy",
+    "date": "2009-01-27",
+    "title": "Asks what proof of work will cost in energy",
+    "line": "\"Will a global-scale proof-of-work based system inherently consume substantial amounts of energy?\" he asks the list. The same day he posts about \"how to reduce CO2 emissions\" from Bitcoin.",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, The Cryptography Mailing List (metzdowd.com archive) - Proof of Work -> atmospheric carbon (January 27, 2009)",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/015056.html",
+      "publisher": "Cryptography Mailing List"
+    },
+    "support": [
+      {
+        "label": "Hal Finney (@halfin) on X - 'Thinking about how to reduce CO2 emissions from a widespread Bitcoin implementation' (post 1153096538, January 27, 2009, 20:14 UTC)",
+        "url": "https://x.com/halfin/status/1153096538",
+        "publisher": "X, @halfin"
+      }
+    ]
+  },
+  {
+    "id": "2009-10-05-writes-dying-outside-about-his-diagnosis",
+    "date": "2009-10-05",
+    "title": "Writes \"Dying Outside\" about his diagnosis",
+    "line": "He tells readers of LessWrong that he has ALS and hopes to keep working: \"my dream is to contribute to open source software projects even from within an immobile body.\"",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, LessWrong - Dying Outside (posted October 5, 2009, 02:45 UTC)",
+      "url": "https://www.lesswrong.com/posts/bshZiaLefDejvPKuS/dying-outside",
+      "publisher": "LessWrong"
     }
   },
   {
@@ -143,6 +290,22 @@
     }
   },
   {
+    "id": "2010-12-30-predicts-banks-that-hold-bitcoin-in-reserve",
+    "date": "2010-12-30",
+    "title": "Predicts banks that hold Bitcoin in reserve",
+    "line": "Bitcoin \"cannot scale to have every single financial transaction in the world be broadcast to everyone\", he writes on the forum; he expects it to settle accounts between banks.",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, BitcoinTalk - Re: Bitcoin Bank (December 30, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=2500.msg34211#msg34211",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
     "id": "2011-01-silk-road-opens-accepting-only-bitcoin",
     "date": "2011-01",
     "title": "Silk Road opens, accepting only bitcoin",
@@ -153,6 +316,50 @@
       "label": "U.S. Attorney's Office, Southern District of New York (Department of Justice), press release of May 29, 2015; Wayback Machine capture of January 5, 2021 - Ross Ulbricht, A/K/A \"Dread Pirate Roberts,\" Sentenced In Manhattan Federal Court To Life In Prison",
       "url": "https://web.archive.org/web/20210105173631/https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison",
       "publisher": "US Department of Justice, archive copy"
+    }
+  },
+  {
+    "id": "2011-02-08-writes-a-faster-signature-check-for-bitcoin-s",
+    "date": "2011-02-08",
+    "title": "Writes a faster signature check for Bitcoin's curve",
+    "line": "On his own branch he implements a shortcut the secp256k1 curve allows, measures \"about a 25% speedup on raw signature verifications\" and posts the code: \"I'm a C programmer more than C++; it shows.\"",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, BitcoinTalk - Re: Speeding up signature verification (February 8, 2011, 07:11 UTC: the method and the measured result)",
+      "url": "https://bitcointalk.org/index.php?topic=3238.msg45565#msg45565",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Hal Finney, BitcoinTalk - Re: Speeding up signature verification (February 8, 2011, 21:08 UTC: 'I've put the code up at github', with the address of his branch)",
+        "url": "https://bitcointalk.org/index.php?topic=3238.msg45795#msg45795",
+        "publisher": "his post with the code"
+      },
+      {
+        "label": "Hal Finney, BitcoinTalk - Speeding up signature verification (February 7, 2011: where he starts)",
+        "url": "https://bitcointalk.org/index.php?topic=3238.msg45461#msg45461",
+        "publisher": "the thread's first post"
+      }
+    ]
+  },
+  {
+    "id": "2011-02-13-describes-a-double-spend-by-a-miner-who-holds",
+    "date": "2011-02-13",
+    "title": "Describes a double spend by a miner who holds back a block",
+    "line": "A miner who finds a block can hold it back, he writes: \"he runs down to your store and makes a payment\", takes the goods, then broadcasts the block, which pays himself instead.",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, BitcoinTalk - Re: Best practice for fast transaction acceptance - how high is the risk? (February 13, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=3441.msg48384#msg48384",
+      "publisher": "BitcoinTalk"
     }
   },
   {
@@ -244,6 +451,38 @@
       "label": "bitcoin.org (Bitcoin Project) notice, Wayback Machine capture of March 13, 2013 - 11/12 March 2013 Chain Fork Information",
       "url": "http://web.archive.org/web/20130313221825/http://bitcoin.org/chainfork.html",
       "publisher": "bitcoin.org, 2013 archive copy"
+    }
+  },
+  {
+    "id": "2013-03-17-announces-bcflick-to-harden-bitcoin-wallets",
+    "date": "2013-03-17",
+    "title": "Announces bcflick to harden Bitcoin wallets",
+    "line": "A patched bitcoind that uses trusted computing to enforce \"limits on your daily spending\", so that malware could only \"drain your wallet a little bit at a time\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, BitcoinTalk - [ANN] bcflick - using TPM's and Trusted Computing to strengthen Bitcoin wallets (March 17, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=154290.msg1635481#msg1635481",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
+    "id": "2013-03-19-tells-the-story-himself-in-bitcoin-and-me",
+    "date": "2013-03-19",
+    "title": "Tells the story himself in \"Bitcoin and me\"",
+    "line": "He writes \"I think I was the first person besides Satoshi to run bitcoin\", by then \"essentially paralyzed\" and working by eye tracker, and ends: \"I'm comfortable with my legacy.\"",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Hal Finney, BitcoinTalk - Bitcoin and me (Hal Finney) (March 19, 2013; last edited by him March 25, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833",
+      "publisher": "BitcoinTalk"
     }
   },
   {
@@ -353,6 +592,29 @@
       "url": "https://www.theguardian.com/technology/2014/jun/16/bitcoin-currency-destroyed-51-attack-ghash-io",
       "publisher": "The Guardian"
     }
+  },
+  {
+    "id": "2014-08-28-dies-at-58-and-is-cryopreserved-as-he-had-asked",
+    "date": "2014-08-28",
+    "title": "Dies at 58 and is cryopreserved, as he had asked",
+    "line": "Max More, president of Alcor, tells the Extropy list that Finney \"was declared clinically dead this morning and is now being cryopreserved\".",
+    "page": "/people/hal-finney",
+    "importance": 3,
+    "people": [
+      "hal-finney"
+    ],
+    "source": {
+      "label": "Max More, President and CEO of the Alcor Life Extension Foundation, extropy-chat mailing list - Hal Finney being cryopreserved now (August 28, 2014, 18:41 UTC)",
+      "url": "http://lists.extropy.org/pipermail/extropy-chat/2014-August/082585.html",
+      "publisher": "Extropy list, Max More of Alcor"
+    },
+    "support": [
+      {
+        "label": "Hal Finney - Hal Finney Home Page ('Born May 4, 1956'; finney.org as the Wayback Machine kept it on June 24, 2013)",
+        "url": "https://web.archive.org/web/20130624115154/http://finney.org/~hal/home.html",
+        "publisher": "his home page, for the birth date"
+      }
+    ]
   },
   {
     "id": "2015-07-04-miners-build-on-an-invalid-block-during",
