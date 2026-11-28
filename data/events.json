@@ -1439,7 +1439,7 @@
     "id": "2013-07-17-records-a-video-at-mt-gox-s-office",
     "date": "2013-07-17",
     "title": "Records a video at Mt. Gox's office",
-    "line": "By the transcript he published with it, he says the exchange's withdrawal problems are caused by \"the traditional banking system, not because of a lack of liquidity at MTGOX\".",
+    "line": "By his transcript in its description, he says the exchange's withdrawal problems are caused by \"the traditional banking system, not because of a lack of liquidity at MTGOX\".",
     "page": "/rabbit-hole/mt-gox-ftx-graveyard",
     "importance": 3,
     "people": [
@@ -1617,7 +1617,7 @@
     "id": "2014-02-26-writes-i-m-sorry-i-led-people-to-trust-mtgox",
     "date": "2014-02-26",
     "title": "Writes \"I'm sorry I led people to trust Mtgox.\"",
-    "line": "He adds: \"Liquidity != Solvency\". On February 9, answering a claim that he had called the exchange solvent, he wrote \"I never said this.\" and \"If I had to guess, I do think they are solvent\".",
+    "line": "He adds: \"Liquidity != Solvency\". On February 9, told he had called the exchange solvent, he wrote \"I never said this.\" and \"If I had to guess, I do think they are solvent, just horribly mismanaged.\"",
     "page": "/rabbit-hole/mt-gox-ftx-graveyard",
     "importance": 3,
     "people": [
@@ -2105,9 +2105,9 @@
     ]
   },
   {
-    "id": "2015-08-16-tells-node-operators-to-install-xt-today",
+    "id": "2015-08-16-tells-nodes-that-back-bigger-blocks-to-install",
     "date": "2015-08-16",
-    "title": "Tells node operators to \"install XT today\"",
+    "title": "Tells nodes that back bigger blocks to \"install XT today\"",
     "line": "His post on X: \"If you run a full node, and support bigger blocks so more people around the world can use Bitcoin, install XT today\". It is still August 15 in the United States.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
@@ -2880,17 +2880,17 @@
     "support": []
   },
   {
-    "id": "2017-07-28-asks-that-his-company-s-pool-be-listed-as",
+    "id": "2017-07-28-asks-that-his-company-s-pool-be-listed-among",
     "date": "2017-07-28",
-    "title": "Asks that his company's pool be listed as mining Bitcoin Cash",
-    "line": "In the thread announcing Bitcoin Cash: \"Please add Pool.Bitcoin.com to the list of pools.\" He adds: \"Bitcoin.com as an entity intends to follow through with the Segwit2X agreement.\"",
+    "title": "Asks that his company's pool be listed among Bitcoin Cash pools",
+    "line": "\"Please add Pool.Bitcoin.com to the list of pools.\" Of its customers: \"That hash rate belongs to them, not us.\" And: \"Bitcoin.com as an entity intends to follow through with the Segwit2X agreement.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
       "roger-ver"
     ],
     "source": {
-      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of July 28, 2017, in '[ANN] Bitcoin Cash - Fork 1:1 of Bitcoin - Pro on-chain scaling'",
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of July 28, 2017, in a thread announcing Bitcoin Cash, '[ANN] Bitcoin Cash - Fork 1:1 of Bitcoin - Pro on-chain scaling'",
       "url": "https://bitcointalk.org/index.php?topic=2040221.msg20442629#msg20442629",
       "publisher": "BitcoinTalk"
     },
@@ -3022,21 +3022,26 @@
         "label": "Mike Belshe, SegWit2x mailing list - Segwit2x Final Steps (November 8, 2017)",
         "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com",
         "publisher": "SegWit2x mailing list"
+      },
+      {
+        "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of September 18, 2019: 'I openly stated that if Segwit 2x was blocked, I would devote all of my time and resources to promoting Bitcoin Cash.'",
+        "url": "https://bitcointalk.org/index.php?topic=5184848.msg52486318#msg52486318",
+        "publisher": "BitcoinTalk"
       }
     ]
   },
   {
-    "id": "2017-12-20-predicts-on-cnbc-that-bitcoin-may-come-to-a",
+    "id": "2017-12-20-says-on-cnbc-that-bitcoin-may-halt-if-mining",
     "date": "2017-12-20",
-    "title": "Predicts on CNBC that Bitcoin may come to a halt",
-    "line": "By the broadcaster's transcript he says the chain he calls Bitcoin Core may stop if Bitcoin Cash draws off enough mining power quickly. Two days earlier he held a Reddit AMA as \"CEO of Bitcoin.com\".",
+    "title": "Says on CNBC that Bitcoin may halt if mining moves to Bitcoin Cash",
+    "line": "By CNBC's unofficial transcript he says the chain he calls Bitcoin Core may stop if Bitcoin Cash draws off enough mining power quickly. Two days earlier he held a Reddit AMA as \"CEO of Bitcoin.com\".",
     "page": "/rabbit-hole/bitcoin-is-dead",
     "importance": 3,
     "people": [
       "roger-ver"
     ],
     "source": {
-      "label": "CNBC - transcript of the Fast Money interview of December 20, 2017",
+      "label": "CNBC - its unofficial transcript of the Fast Money interview of December 20, 2017",
       "url": "https://www.cnbc.com/2017/12/20/cnbc-transcript-bitcoin-com-ceo-roger-ver--bitcoin-jesus--talks-bitcoin-cash-with-cnbcs-fast-money-today.html",
       "publisher": "CNBC"
     },
@@ -3224,9 +3229,9 @@
     ]
   },
   {
-    "id": "2018-11-18-sides-with-bitcoin-abc-as-bitcoin-cash-splits",
+    "id": "2018-11-18-says-sv-lost-the-hash-war-as-bitcoin-cash",
     "date": "2018-11-18",
-    "title": "Sides with Bitcoin ABC as Bitcoin Cash splits in two",
+    "title": "Says \"SV lost the hash war\" as Bitcoin Cash splits in two",
     "line": "On November 17 his Reddit title says that with Bitcoin ABC's new version \"we now have a permanent split between BCH and BSV\". The next day: \"SV lost the hash war because they have less hash than ABC.\"",
     "page": "/glossary/bitcoin-sv-bsv",
     "importance": 3,
@@ -3234,7 +3239,7 @@
       "roger-ver"
     ],
     "source": {
-      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - PSA: SV lost the hash war (November 18, 2018)",
+      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - PSA: SV lost the hash war (November 18, 2018), and his comment under it",
       "url": "https://www.reddit.com/r/btc/comments/9y4uqb/",
       "publisher": "Reddit"
     },
@@ -3968,9 +3973,9 @@
     }
   },
   {
-    "id": "2024-03-17-announces-his-book-hijacking-bitcoin",
+    "id": "2024-03-17-posts-about-his-new-book-hijacking-bitcoin",
     "date": "2024-03-17",
-    "title": "Announces his book, Hijacking Bitcoin",
+    "title": "Posts about his new book, Hijacking Bitcoin",
     "line": "\"Hijacking Bitcoin: The Hidden History of BTC\" tells, its site says, \"the untold story of Bitcoin's deviation from its original design\". He gives April 5 as the release date.",
     "page": "/people/roger-ver",
     "importance": 3,
@@ -4071,7 +4076,7 @@
     "id": "2024-04-30-the-justice-department-announces-tax-charges",
     "date": "2024-04-30",
     "title": "The Justice Department announces tax charges against Roger Ver",
-    "line": "An indictment of February 15, 2024 charges mail fraud, tax evasion and filing false tax returns. He was arrested in Spain on April 26. The release ends: \"An indictment is merely an allegation.\"",
+    "line": "An indictment of February 15, 2024 charges mail fraud, tax evasion and filing false tax returns. He was arrested in Spain on April 26. The release says: \"An indictment is merely an allegation.\"",
     "page": "/people/roger-ver",
     "importance": 3,
     "people": [
@@ -4094,7 +4099,7 @@
         "publisher": "court document"
       },
       {
-        "label": "CourtListener - docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (read November 28, 2026)",
+        "label": "CourtListener's copy of the docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (newest entry August 12, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/68485421/united-states-v-ver/",
         "publisher": "court docket"
       }
@@ -4378,7 +4383,7 @@
     "id": "2025-09-23-roger-ver-signs-a-deferred-prosecution",
     "date": "2025-09-23",
     "title": "Roger Ver signs a deferred prosecution agreement",
-    "line": "In it he admits his 2014 tax returns did not report all his bitcoins and that this \"was willful\". The Justice Department says he has paid \"nearly $50 million in back taxes, penalties, and interest\".",
+    "line": "He admits the understatement of tax on his 2014 return from not reporting all his bitcoins \"was willful\". For three years the government may charge him again only if he breaches the agreement.",
     "page": "/people/roger-ver",
     "importance": 3,
     "people": [
@@ -4391,9 +4396,9 @@
     },
     "support": [
       {
-        "label": "US Department of Justice - Roger Ver Admits to Misconduct and Enters into Deferred Prosecution Agreement (October 14, 2025)",
-        "url": "https://www.justice.gov/opa/pr/roger-ver-admits-misconduct-and-enters-deferred-prosecution-agreement",
-        "publisher": "US Department of Justice"
+        "label": "United States v. Ver - the government's unopposed motion to dismiss, Document 63 (October 14, 2025): 'the government's ability to do so is limited to instances where defendant has breached the Agreement'",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.63.0_1.pdf",
+        "publisher": "court document"
       }
     ]
   },
@@ -4424,7 +4429,7 @@
     "id": "2025-10-14-the-court-dismisses-roger-ver-s-indictment",
     "date": "2025-10-14",
     "title": "The court dismisses Roger Ver's indictment without prejudice",
-    "line": "On the government's unopposed motion: \"The indictment is hereby DISMISSED without prejudice\". No trial, no conviction. For three years the government may charge him again if he breaches the agreement.",
+    "line": "The government's unopposed motion says he \"has paid the IRS nearly $50 million in tax, interest, and penalties\". The court orders the indictment \"DISMISSED without prejudice\". No trial, no conviction.",
     "page": "/people/roger-ver",
     "importance": 3,
     "people": [
@@ -4437,12 +4442,17 @@
     },
     "support": [
       {
-        "label": "United States v. Ver - the government's unopposed motion to dismiss, Document 63 (October 14, 2025)",
+        "label": "United States v. Ver - the government's unopposed motion to dismiss, Document 63 (October 14, 2025): 'has paid the IRS nearly $50 million in tax, interest, and penalties'",
         "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.63.0_1.pdf",
         "publisher": "court document"
       },
       {
-        "label": "CourtListener - docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (read November 28, 2026)",
+        "label": "US Department of Justice - Roger Ver Admits to Misconduct and Enters into Deferred Prosecution Agreement (October 14, 2025)",
+        "url": "https://www.justice.gov/opa/pr/roger-ver-admits-misconduct-and-enters-deferred-prosecution-agreement",
+        "publisher": "US Department of Justice"
+      },
+      {
+        "label": "CourtListener's copy of the docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (newest entry August 12, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/68485421/united-states-v-ver/",
         "publisher": "court docket"
       }
