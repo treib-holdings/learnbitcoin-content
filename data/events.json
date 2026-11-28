@@ -1341,7 +1341,7 @@
     "id": "2014-03-04-is-appointed-a-moderator-of-bitcoin-stack",
     "date": "2014-03-04",
     "title": "Is appointed a moderator of Bitcoin Stack Exchange",
-    "line": "He answers the site's call for moderators; its update of March 4 reads: \"Murch has graciously accepted his nomination, and has been appointed.\" In October 2017 he is elected to the post.",
+    "line": "The site's call for moderators is updated on March 4: \"Murch has graciously accepted his nomination, and has been appointed.\" Its first moderator election, in October 2017, keeps him in the post.",
     "page": "/people/mark-erhardt",
     "importance": 3,
     "people": [
@@ -1359,7 +1359,7 @@
         "publisher": "the site's election page"
       },
       {
-        "label": "Bitcoin Stack Exchange - profile of Murch (member since June 3, 2013)",
+        "label": "Bitcoin Stack Exchange - profile of Murch (member since June 3, 2013; the site marks him as a moderator; badge: 'Served as an elected moderator for at least 1 year')",
         "url": "https://bitcoin.stackexchange.com/users/5406/murch",
         "publisher": "his profile"
       }
@@ -1444,14 +1444,14 @@
     "id": "2014-09-13-opens-his-oldest-change-to-bitcoin-core-s-coin",
     "date": "2014-09-13",
     "title": "Opens his oldest change to Bitcoin Core's coin selection",
-    "line": "It makes the wallet \"prune any extraneous inputs in the selected subset\". Merged in December 2015 and shipped in 0.12.0, it is reverted in July 2016: the old way \"was useful in cleaning up UTXOs\".",
+    "line": "It makes the wallet \"prune any extraneous inputs in the selected subset\". Merged in 2015 and shipped in 0.12.0, it is reverted in July 2016: the old way, apparently, \"was useful in cleaning up UTXOs\".",
     "page": "/people/mark-erhardt",
     "importance": 3,
     "people": [
       "mark-erhardt"
     ],
     "source": {
-      "label": "bitcoin/bitcoin pull request 4906 - Coinselection prunes extraneous inputs from ApproximateBestSubset, by murchandamus (opened September 13, 2014, 00:48 UTC, which is September 12 in US time)",
+      "label": "bitcoin/bitcoin pull request 4906 - Issue#1643: Coinselection prunes extraneous inputs from ApproximateBestSubset, by murchandamus (opened September 13, 2014, 00:48 UTC, which is September 12 in US time)",
       "url": "https://github.com/bitcoin/bitcoin/pull/4906",
       "publisher": "Bitcoin's code repository"
     },
@@ -2009,7 +2009,7 @@
     },
     "support": [
       {
-        "label": "Scaling Bitcoin, Milan, October 8 and 9, 2016 - the program: 'Simulation-based Evaluation of Coin Selection Strategies', Mark Erhardt (murch)",
+        "label": "Scaling Bitcoin, Milan, October 8 and 9, 2016 - the program: 'Simulation-based Evaluation of Coin Selection Strategies', presenter Mark Erhardt",
         "url": "https://milan2016.scalingbitcoin.org/",
         "publisher": "the workshop's program"
       }
@@ -2019,7 +2019,7 @@
     "id": "2016-10-31-his-thesis-on-coin-selection-proposes-branch",
     "date": "2016-10-31",
     "title": "His thesis on coin selection proposes Branch and Bound",
-    "line": "His master's thesis, \"An Evaluation of Coin Selection Strategies\", tests nine selection policies and proposes a new one, which finds \"exact matches for up to 30% of the outgoing payments\".",
+    "line": "His master's thesis, \"An Evaluation of Coin Selection Strategies\", tests nine selection policies, one of them new: it finds \"exact matches for up to 30% of the outgoing payments\".",
     "page": "/rabbit-hole/coin-selection",
     "importance": 3,
     "people": [
@@ -2170,7 +2170,7 @@
     "id": "2017-06-20-reviews-the-pull-request-that-brings-his",
     "date": "2017-06-20",
     "title": "Reviews the pull request that brings his algorithm to Bitcoin Core",
-    "line": "Ava Chow opens \"Coin Selection with Murch's algorithm\". He reviews it that day: \"Concept ACK, looks good to me.\" It is merged on March 14, 2018 and ships in version 0.17.0.",
+    "line": "Ava Chow opens \"Coin Selection with Murch's algorithm\". He reviews it that day: \"Concept ACK, looks good to me\", with one issue still open. It is merged on March 14, 2018 and ships in version 0.17.0.",
     "page": "/rabbit-hole/coin-selection",
     "importance": 3,
     "people": [
@@ -2659,10 +2659,10 @@
     }
   },
   {
-    "id": "2021-07-08-puts-his-name-on-bitcoin-optech-s-list-of",
+    "id": "2021-07-08-adds-himself-to-bitcoin-optech-s-site",
     "date": "2021-07-08",
-    "title": "Puts his name on Bitcoin Optech's list of contributors",
-    "line": "His own commit adds him as \"Engineer, Optech\". The oldest recap on Optech's podcast page, dated July 27, 2022, names him, and in Optech's transcripts the host calls him \"my co-host, Murch\".",
+    "title": "Adds himself to Bitcoin Optech's site",
+    "line": "His own commit, \"Add Murch to associates\", lists him as \"Engineer, Optech\". The oldest recap on Optech's podcast page, of July 27, 2022, names him; the host calls him \"my co-host, Murch\".",
     "page": "/people/mark-erhardt",
     "importance": 3,
     "people": [
@@ -2768,7 +2768,7 @@
     },
     "support": [
       {
-        "label": "Bitcoin Stack Exchange - What is the Waste Metric?, asked and answered by Murch (May 6, 2022)",
+        "label": "Bitcoin Stack Exchange - What does 'Waste Metric' mean in the context of Coin Selection?, asked and answered by Murch (May 6, 2022)",
         "url": "https://bitcoin.stackexchange.com/q/113622",
         "publisher": "Bitcoin Stack Exchange"
       }
@@ -2869,7 +2869,7 @@
     },
     "support": [
       {
-        "label": "Bitcoin Core - release notes for version 27.0 (April 2, 2024): 'The CoinGrinder coin selection algorithm has been introduced'",
+        "label": "Bitcoin Core - release notes for version 27.0 (April 2024): 'The CoinGrinder coin selection algorithm has been introduced'",
         "url": "https://bitcoincore.org/en/releases/27.0/",
         "publisher": "the release notes"
       }
@@ -3005,7 +3005,7 @@
     "id": "2024-04-22-becomes-a-bip-editor",
     "date": "2024-04-22",
     "title": "Becomes a BIP editor",
-    "line": "On April 1 he writes: \"I have decided to accept the nomination and announce my candidacy for the BIP Editor role\". On April 22 he makes his first merge in the BIPs repository.",
+    "line": "On April 1 he accepts a nomination, assuming \"all editors will share the same privileges\" and \"at least three active editors\". On April 22 he makes his first merge in the BIPs repository.",
     "page": "/rabbit-hole/bip-process",
     "importance": 3,
     "people": [
@@ -3046,7 +3046,7 @@
     "id": "2024-08-09-writes-up-zawy-s-alternating-timestamp-attack",
     "date": "2024-08-09",
     "title": "Writes up Zawy's alternating timestamp attack",
-    "line": "He sets out an attack on the difficulty adjustment that \"@zawy described yesterday\" and proposes a timestamp rule. A Bitcoin Core change merged in September 2026 is titled \"Enforce Murch-Zawy rule\".",
+    "line": "He sets out an attack on the difficulty adjustment that \"@zawy described yesterday\" and proposes a timestamp rule. Two days later Antoine Poinsot's reply calls it \"The Murch-Zawy attack\".",
     "page": "/glossary/great-consensus-cleanup",
     "importance": 3,
     "people": [
@@ -3059,7 +3059,7 @@
     },
     "support": [
       {
-        "label": "bitcoin/bitcoin pull request 35949 - miner: Enforce Murch-Zawy rule (BIP54), by another developer (merged September 7, 2026)",
+        "label": "bitcoin/bitcoin pull request 35949 - miner: Enforce Murch-Zawy rule (BIP54), by another developer; a change to block building (merged September 7, 2026)",
         "url": "https://github.com/bitcoin/bitcoin/pull/35949",
         "publisher": "Bitcoin's code repository"
       }
@@ -3230,7 +3230,7 @@
         "publisher": "BIP 3"
       },
       {
-        "label": "Murch, bitcoin-dev mailing list - Time for an update to BIP2? (May 13, 2024)",
+        "label": "Murch, bitcoin-dev mailing list - Time for an update to BIP2? (May 13, 2024; our archive files it under the thread Adding New BIP Editors)",
         "url": "https://www.learnbitcoin.com/archive/m/0bc47189-f9a6-400b-823c-442974c848d5%40murch.one",
         "publisher": "his mail of May 2024"
       },
