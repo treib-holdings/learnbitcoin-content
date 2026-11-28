@@ -3992,7 +3992,7 @@
     "id": "2022-11-10-posts-i-m-sorry-the-day-before-ftx-files-for",
     "date": "2022-11-10",
     "title": "Posts \"I'm sorry.\" the day before FTX files for bankruptcy",
-    "line": "The first words of a thread on his X account. Two days earlier he had announced \"an agreement on a strategic transaction\" with a rival exchange.",
+    "line": "The first words of a thread on his X account. Two days earlier he had announced \"an agreement on a strategic transaction\" with another exchange.",
     "page": "/rabbit-hole/mt-gox-ftx-graveyard",
     "importance": 3,
     "people": [
@@ -4053,9 +4053,9 @@
     ]
   },
   {
-    "id": "2022-12-12-arrested-in-the-bahamas-on-a-united-states",
+    "id": "2022-12-12-arrested-in-the-bahamas-on-united-states",
     "date": "2022-12-12",
-    "title": "Arrested in the Bahamas on a United States indictment",
+    "title": "Arrested in the Bahamas on United States charges",
     "line": "An indictment of December 9 charges eight counts of fraud and conspiracy and is unsealed on December 13. The prosecutors' release: \"the defendant is presumed innocent unless and until proven guilty.\"",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
@@ -4127,7 +4127,7 @@
       "sam-bankman-fried"
     ],
     "source": {
-      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (the copy last refreshed October 20, 2026; read November 28, 2026)",
       "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
       "publisher": "court docket"
     },
@@ -4136,6 +4136,11 @@
         "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - memorandum opinion of June 27, 2023, Document 167",
         "url": "https://archive.org/download/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.167.0.pdf",
         "publisher": "court document"
+      },
+      {
+        "label": "US Attorney's Office, Southern District of New York - release of December 22, 2022 announcing the extradition 'yesterday from the Bahamas'",
+        "url": "https://www.justice.gov/usao-sdny/pr/united-states-attorney-announces-extradition-ftx-founder-samuel-bankman-fried-united",
+        "publisher": "US Department of Justice"
       },
       {
         "label": "Sam Bankman-Fried, his Substack - FTX Pre-Mortem Overview (January 12, 2023)",
@@ -4227,7 +4232,7 @@
     "id": "2023-08-11-the-court-revokes-his-bail",
     "date": "2023-08-11",
     "title": "The court revokes his bail",
-    "line": "The court revokes his release, finding \"probable cause to believe\" he had attempted to tamper with witnesses: a finding made to decide bail, not a charge or a verdict. He is held from then on.",
+    "line": "The court revokes his release, finding \"probable cause to believe\" he had committed \"attempted witness tampering\": a finding made to decide bail, not a charge or a verdict. He is held from then on.",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
     "people": [
@@ -4240,7 +4245,7 @@
     },
     "support": [
       {
-        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (the copy last refreshed October 20, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
         "publisher": "court docket"
       }
@@ -4263,14 +4268,14 @@
     "id": "2023-11-02-a-jury-finds-him-guilty-on-all-seven-counts-he",
     "date": "2023-11-02",
     "title": "A jury finds him guilty on all seven counts he was tried on",
-    "line": "Two counts of wire fraud, two of conspiracy to commit wire fraud, and conspiracy to commit securities fraud, commodities fraud and money laundering. The trial began on October 3; he testified.",
+    "line": "Two counts of wire fraud, two of conspiracy to commit wire fraud, and conspiracy to commit securities fraud, commodities fraud and money laundering. Jury selection began on October 3; he testified.",
     "page": "/rabbit-hole/bitcoin-is-dead",
     "importance": 3,
     "people": [
       "sam-bankman-fried"
     ],
     "source": {
-      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (the copy last refreshed October 20, 2026; read November 28, 2026)",
       "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
       "publisher": "court docket"
     },
@@ -4498,7 +4503,7 @@
     "id": "2024-03-28-sentenced-to-25-years-in-prison",
     "date": "2024-03-28",
     "title": "Sentenced to 25 years in prison",
-    "line": "The judgment: \"an aggregate term of imprisonment of 300 months\" and forfeiture of $11,020,000,000, with no restitution order. The court finds a loss to FTX customers of \"approximately $8 billion\".",
+    "line": "The judgment: \"an aggregate term of imprisonment of 300 months\" and forfeiture of $11,020,000,000, which may go to compensate victims. The court finds FTX customers lost \"approximately $8 billion\".",
     "page": "/rabbit-hole/mt-gox-ftx-graveyard",
     "importance": 3,
     "people": [
@@ -4516,7 +4521,7 @@
         "publisher": "court document"
       },
       {
-        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (the copy last refreshed October 20, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
         "publisher": "court docket"
       }
@@ -5118,7 +5123,7 @@
     "id": "2026-04-28-his-motion-for-a-new-trial-is-denied",
     "date": "2026-04-28",
     "title": "His motion for a new trial is denied",
-    "line": "Filed without a lawyer in February 2026, while his appeal was pending, the motion relied on what he called newly discovered evidence. The district court's order: \"DENIED in all respects.\"",
+    "line": "Filed in his own name in February 2026, during his appeal, it relied on what he called newly discovered evidence. He asked to withdraw it; the court declined and ruled: \"DENIED in all respects.\"",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
     "people": [
@@ -5131,7 +5136,7 @@
     },
     "support": [
       {
-        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (the copy last refreshed October 20, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
         "publisher": "court docket"
       }
@@ -5211,10 +5216,10 @@
     ]
   },
   {
-    "id": "2026-06-12-a-federal-appeals-court-affirms-the-conviction",
+    "id": "2026-06-12-a-federal-appeals-court-affirms-the-judgment",
     "date": "2026-06-12",
-    "title": "A federal appeals court affirms the conviction and sentence",
-    "line": "The Second Circuit, after argument on November 4, 2025: \"We AFFIRM the judgment of the district court.\" He had argued that rulings at his trial were unfair and the forfeiture unlawful.",
+    "title": "A federal appeals court affirms the judgment",
+    "line": "The Second Circuit, after argument on November 4, 2025: \"We AFFIRM the judgment of the district court.\" He had argued that the trial court wrongly kept out evidence and the forfeiture was unlawful.",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
     "people": [
@@ -5232,7 +5237,7 @@
         "publisher": "court document"
       },
       {
-        "label": "CourtListener's copy of the docket of No. 24-961 (2d Cir.), newest entry August 4, 2026 (read November 28, 2026)",
+        "label": "CourtListener's copy of the docket of No. 24-961 (2d Cir.), newest entry August 4, 2026 (the copy last refreshed September 10, 2026; read November 28, 2026)",
         "url": "https://www.courtlistener.com/docket/69143697/united-states-of-america-v-bankman-fried/",
         "publisher": "court docket"
       }
@@ -5376,14 +5381,14 @@
     "id": "2026-09-10-asks-the-supreme-court-to-review-the-case",
     "date": "2026-09-10",
     "title": "Asks the Supreme Court to review the case",
-    "line": "A petition for a writ of certiorari is filed (No. 26-349). As of November 28, 2026 the court has not ruled on it; the government's response is due on December 16, 2026.",
+    "line": "A petition for a writ of certiorari is filed (No. 26-349). As of November 27, 2026 the court has not ruled on it; the government's response is due on December 16, 2026.",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
     "people": [
       "sam-bankman-fried"
     ],
     "source": {
-      "label": "Supreme Court of the United States - docket of No. 26-349, Samuel Bankman-Fried, Petitioner v. United States (read November 28, 2026)",
+      "label": "Supreme Court of the United States - docket of No. 26-349, Samuel Bankman-Fried, Petitioner v. United States (read November 27, 2026, Washington time)",
       "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-349.html",
       "publisher": "the court's own docket"
     },
