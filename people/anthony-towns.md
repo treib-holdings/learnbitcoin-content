@@ -52,7 +52,7 @@ oldest mail under the name in our archive of the developer list is of
 August 2015. In January 2018 Towns answered Gregory Maxwell's Taproot
 proposal on the day it was posted. In May 2019 Towns posted a draft
 that, revised, replaced the text of BIP 118, Christian Decker's
-SIGHASH_NOINPUT proposal, in July 2021; Decker is still its first
+NOINPUT proposal, in July 2021; Decker is still its first
 author and Towns its second. Towns is also second author of the Signet
 BIP, first of three authors of BIP 332, and sole author of BIPs 333 and
 434. In March and April 2021 Towns wrote the code for Speedy Trial, the
