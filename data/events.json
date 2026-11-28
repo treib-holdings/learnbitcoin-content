@@ -967,6 +967,29 @@
     ]
   },
   {
+    "id": "2012-04-26-sends-the-developer-list-a-first-idea-trusted",
+    "date": "2012-04-26",
+    "title": "Sends the developer list a first idea, trusted identities",
+    "line": "The oldest mail under Todd's name in our archive proposes using the block chain \"to create trusted identities\". The oldest commit under the name in Bitcoin's code was written two days later.",
+    "page": "/people/peter-todd",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-development mailing list - Trusted identities (April 26, 2012)",
+      "url": "https://www.learnbitcoin.com/archive/m/20120426154928.GA13737%40savin.lan",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit 86c47a56 - Fixed non-sensical error message (author Peter Todd, April 28, 2012)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/86c47a563611ac14461dca3774bf1e5fe9eca546",
+        "publisher": "the oldest commit under the name"
+      }
+    ]
+  },
+  {
     "id": "2012-07-21-opens-the-pull-request-that-starts-the-move-to",
     "date": "2012-07-21",
     "title": "Opens the pull request that starts the move to LevelDB",
@@ -1273,6 +1296,23 @@
     "support": []
   },
   {
+    "id": "2013-03-12-reports-a-0-7-node-on-the-wrong-chain-on-the",
+    "date": "2013-03-12",
+    "title": "Reports a 0.7 node on the wrong chain on the fork night",
+    "line": "Todd tells the developers' chat room that a 0.7 node \"seems to have followed the chain that was supposed to fail, but with copious error messages, and it's in safe mode\".",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "#bitcoin-dev chat log of March 12, 2013 (times in UTC; the evening of March 11 in US time), archived copy of September 21, 2020",
+      "url": "https://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "publisher": "the developers' chat log"
+    },
+    "support": []
+  },
+  {
     "id": "2013-03-17-announces-bcflick-to-harden-bitcoin-wallets",
     "date": "2013-03-17",
     "title": "Announces bcflick to harden Bitcoin wallets",
@@ -1303,6 +1343,29 @@
       "url": "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833",
       "publisher": "BitcoinTalk"
     }
+  },
+  {
+    "id": "2013-04-16-proposes-replace-by-fee",
+    "date": "2013-04-16",
+    "title": "Proposes replace-by-fee",
+    "line": "Todd proposes to \"change the relay rules so that transactions are replaced based on fees regardless of how that changes transaction outputs\", and notes it makes unconfirmed double-spends \"trivial\".",
+    "page": "/glossary/replace-fee-rbf",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-development mailing list - reply of April 16, 2013 in a thread on transaction replacement",
+      "url": "https://www.learnbitcoin.com/archive/m/20130416112814.GA22859%40savin",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Peter Todd, BitcoinTalk - post of April 18, 2013: 'That's an idea I posted on the email list two days ago'",
+        "url": "https://bitcointalk.org/index.php?topic=179612.msg1873593#msg1873593",
+        "publisher": "the forum post two days later"
+      }
+    ]
   },
   {
     "id": "2013-07-01-the-winklevoss-twins-file-for-a-bitcoin",
@@ -1451,6 +1514,23 @@
       "url": "https://www.pbc.gov.cn/chubanwu/114566/114579/114616/2808348/index.html",
       "publisher": "People's Bank of China"
     }
+  },
+  {
+    "id": "2014-01-06-posts-a-design-for-stealth-addresses",
+    "date": "2014-01-06",
+    "title": "Posts a design for stealth addresses",
+    "line": "The design lets a payee publish \"a single, fixed, address\" from which each payer derives a fresh one. The mail says: \"Credit goes to ByteCoin for the original idea.\"",
+    "page": "/glossary/stealth-address",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-development mailing list - Stealth Addresses (January 6, 2014)",
+      "url": "https://www.learnbitcoin.com/archive/m/20140106120338.GA14918%40savin",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
   },
   {
     "id": "2014-02-07-mt-gox-halts-withdrawals",
@@ -1610,6 +1690,29 @@
     ]
   },
   {
+    "id": "2014-10-01-proposes-checklocktimeverify",
+    "date": "2014-10-01",
+    "title": "Proposes CHECKLOCKTIMEVERIFY",
+    "line": "Todd posts \"a reference implementation and BIP draft for a new opcode, CHECKLOCKTIMEVERIFY\". BIP 65 lets an output \"be made unspendable until some point in the future\"; it thanks Gregory Maxwell.",
+    "page": "/glossary/bip-65-opchecklocktimeverify",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-development mailing list - mail of October 1, 2014 with the BIP draft",
+      "url": "https://www.learnbitcoin.com/archive/m/20141001130826.GM28710%40savin.petertodd.org",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Peter Todd - BIP 65, OP_CHECKLOCKTIMEVERIFY (only author; its Credits section thanks Gregory Maxwell)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0065.mediawiki",
+        "publisher": "BIP 65"
+      }
+    ]
+  },
+  {
     "id": "2014-10-22-co-authors-the-pegged-sidechains-paper",
     "date": "2014-10-22",
     "title": "Co-authors the pegged sidechains paper",
@@ -1753,6 +1856,29 @@
         "label": "Jeff Garzik, Tom Harding, Dagur Valberg Johannsson - BIP 100 as it stands in the BIPs repository (added by him March 8, 2017; status Closed)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0100.mediawiki",
         "publisher": "BIP 100"
+      }
+    ]
+  },
+  {
+    "id": "2015-06-19-tells-the-list-a-large-pool-has-turned-on-full",
+    "date": "2015-06-19",
+    "title": "Tells the list a large pool has turned on full replace-by-fee",
+    "line": "Todd writes that F2Pool \"enabled full replace-by-fee (RBF) support after discussions with me\". The pool's operator answers the same day: \"We will switch to FSS RBF soon.\"",
+    "page": "/people/peter-todd",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-dev mailing list - mail of June 19, 2015 on F2Pool and full replace-by-fee",
+      "url": "https://www.learnbitcoin.com/archive/m/20150619103959.GA32315%40savin.petertodd.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "The pool operator's reply on the list the same day",
+        "url": "https://www.learnbitcoin.com/archive/m/CAFzgq-zbcARe4ePj_3wA9mEzKE3PsGQ3Kb0-ALyTk054uzrrTA%40mail.gmail.com",
+        "publisher": "the pool operator's reply"
       }
     ]
   },
@@ -1924,6 +2050,34 @@
     ]
   },
   {
+    "id": "2015-11-17-describes-opt-in-replace-by-fee-to-the-list",
+    "date": "2015-11-17",
+    "title": "Describes opt-in replace-by-fee to the list",
+    "line": "Opt-in replacement \"allows senders to opt-into full-RBF semantics for their transactions\", Todd writes. The pull request is merged on November 27; BIP 125 lists David A. Harding and Todd as authors.",
+    "page": "/glossary/bip-125-replace-fee",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-dev mailing list - Opt-in Full Replace-By-Fee (Full-RBF) (November 17, 2015, 00:42 UTC, which is November 16 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/20151117004218.GB6302%40savin.petertodd.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request 6871 - nSequence-based Full-RBF opt-in, by petertodd (merged November 27, 2015)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/6871",
+        "publisher": "Bitcoin's code repository"
+      },
+      {
+        "label": "David A. Harding, Peter Todd - BIP 125, Opt-in Full Replace-by-Fee Signaling",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0125.mediawiki",
+        "publisher": "BIP 125"
+      }
+    ]
+  },
+  {
     "id": "2015-12-07-presents-segregated-witness-in-hong-kong",
     "date": "2015-12-07",
     "title": "Presents segregated witness in Hong Kong",
@@ -1971,6 +2125,44 @@
         "label": "bitcoincore.org - Capacity increases for the Bitcoin system (statement of December 21, 2015): 'We, the undersigned, support the roadmap'",
         "url": "https://bitcoincore.org/en/2015/12/21/capacity-increase/",
         "publisher": "the project's statement"
+      }
+    ]
+  },
+  {
+    "id": "2015-12-14-checklocktimeverify-takes-effect-at-block-388",
+    "date": "2015-12-14",
+    "title": "CHECKLOCKTIMEVERIFY takes effect at block 388,381",
+    "line": "Todd's two pull requests for it had been merged in June and October, after a mail headed \"It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.\" Bitcoin Core 0.11.2 shipped the change in November.",
+    "page": "/glossary/bip-65-opchecklocktimeverify",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "BIP 90, Buried Deployments: 'The BIP 34, 66, and 65 activation heights are set to 227931, 363725, and 388381, respectively.'",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0090.mediawiki",
+      "publisher": "BIP 90"
+    },
+    "support": [
+      {
+        "label": "Block 388,381 (December 14, 2015, 17:24 UTC)",
+        "url": "https://mempool.space/block/000000000000000004c2b624ed5d7756c508d90fd0da2c7c679febfa6c4735f0",
+        "publisher": "the block"
+      },
+      {
+        "label": "Peter Todd, bitcoin-dev mailing list - mail of September 27, 2015: 'It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.'",
+        "url": "https://www.learnbitcoin.com/archive/m/20150927185031.GA20599%40savin.petertodd.org",
+        "publisher": "the mail of September 2015"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 6351 - CHECKLOCKTIMEVERIFY (BIP65) IsSuperMajority() soft-fork, by petertodd (merged October 23, 2015)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/6351",
+        "publisher": "Bitcoin's code repository"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 0.11.2 (November 13, 2015)",
+        "url": "https://bitcoincore.org/en/releases/0.11.2/",
+        "publisher": "the release notes"
       }
     ]
   },
@@ -2223,6 +2415,29 @@
       "url": "https://mempool.space/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1",
       "publisher": "mempool.space, block 420,000"
     }
+  },
+  {
+    "id": "2016-09-15-announces-a-public-alpha-of-opentimestamps",
+    "date": "2016-09-15",
+    "title": "Announces a public alpha of OpenTimestamps",
+    "line": "It \"scales indefinitely, allowing timestamps to be created for free by combining an unlimited number of timestamps into one Bitcoin transaction\". The project's oldest commits date from June 8, 2012.",
+    "page": "/people/peter-todd",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, petertodd.org - the OpenTimestamps announcement (September 15, 2016)",
+      "url": "https://petertodd.org/2016/opentimestamps-announcement",
+      "publisher": "Todd's own site"
+    },
+    "support": [
+      {
+        "label": "OpenTimestamps server repository - its history (oldest commits June 8, 2012)",
+        "url": "https://github.com/opentimestamps/opentimestamps-server",
+        "publisher": "the project's repository"
+      }
+    ]
   },
   {
     "id": "2016-09-21-tells-the-developer-list-about-his-thesis-on",
@@ -3087,6 +3302,29 @@
     }
   },
   {
+    "id": "2022-07-09-argues-that-a-tail-emission-would-not-be",
+    "date": "2022-07-09",
+    "title": "Argues that a tail emission would not be inflationary",
+    "line": "Because coins are lost, \"a fixed reward converges to a stable monetary supply that is neither inflationary nor deflationary\". The essay adds: \"Adding tail emission to Bitcoin would be a hard fork\".",
+    "page": "/rabbit-hole/supply",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, petertodd.org - Surprisingly, Tail Emission Is Not Inflationary (July 9, 2022)",
+      "url": "https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary",
+      "publisher": "Todd's own site"
+    },
+    "support": [
+      {
+        "label": "Peter Todd, bitcoin-dev mailing list - the same essay, sent the same day",
+        "url": "https://www.learnbitcoin.com/archive/m/Ysl4t9K8lfxRSsNM%40petertodd.org",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
     "id": "2022-11-11-ftx-files-for-bankruptcy",
     "date": "2022-11-11",
     "title": "FTX files for bankruptcy",
@@ -3154,6 +3392,39 @@
       {
         "label": "Bitcoin Core - release notes for version 27.0 (April 2024): 'The CoinGrinder coin selection algorithm has been introduced'",
         "url": "https://bitcoincore.org/en/releases/27.0/",
+        "publisher": "the release notes"
+      }
+    ]
+  },
+  {
+    "id": "2023-07-23-opens-a-pull-request-to-make-full-replace-by",
+    "date": "2023-07-23",
+    "title": "Opens a pull request to make full replace-by-fee the default",
+    "line": "Todd's pull request to \"enable full-rbf by default\" is closed in July 2024. Another, carrying Todd's two commits, is merged that August, and Bitcoin Core 28.0 ships the new default in October.",
+    "page": "/glossary/full-rbf",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 28132 - policy: Enable full-rbf by default, by petertodd (opened July 23, 2023; closed July 12, 2024)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/28132",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "Peter Todd, bitcoin-dev mailing list - mail of July 30, 2023",
+        "url": "https://www.learnbitcoin.com/archive/m/ZMaFZLW7%2BHdPVtYW%40petertodd.org",
+        "publisher": "the mail to the list"
+      },
+      {
+        "label": "bitcoin/bitcoin merge commit 902dd143 - Merge #30493: policy: enable full-rbf by default (August 5, 2024)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/902dd14382256c9d33bce667795a64079f3bee6b",
+        "publisher": "the merge of August 2024"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 28.0 (October 2, 2024)",
+        "url": "https://bitcoincore.org/en/releases/28.0/",
         "publisher": "the release notes"
       }
     ]
@@ -3234,6 +3505,29 @@
       "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
       "publisher": "SEC"
     }
+  },
+  {
+    "id": "2024-01-24-mentions-my-libre-relay-fork-on-the-list",
+    "date": "2024-01-24",
+    "title": "Mentions \"my Libre Relay fork\" on the list",
+    "line": "In a reply Todd writes of changes made \"in my Libre Relay fork\", a branch of Bitcoin Core kept in Todd's own repository, and adds that it \"also removes the restrictions on OP_Return\".",
+    "page": "/people/peter-todd",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, bitcoin-dev mailing list - reply of January 24, 2024 (04:44 UTC, which is January 23 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/ZbCVnl8HbREQV5su%40petertodd.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "github.com/petertodd/bitcoin - branch libre-relay-v26.0",
+        "url": "https://github.com/petertodd/bitcoin/tree/libre-relay-v26.0",
+        "publisher": "the branch"
+      }
+    ]
   },
   {
     "id": "2024-02-27-opens-the-thread-that-leads-to-five-new-bip",
@@ -3402,6 +3696,34 @@
     "support": [
       {
         "label": "Bitcoin Core - release notes for version 30.0 (October 10, 2025): '-datacarriersize is increased to 100,000 by default'",
+        "url": "https://bitcoincore.org/en/releases/30.0/",
+        "publisher": "the release notes"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-27-opens-a-pull-request-to-remove-the-op-return",
+    "date": "2025-04-27",
+    "title": "Opens a pull request to remove the OP_RETURN limits",
+    "line": "It says the limits \"are easily bypassed\" and is closed on May 12. A later one by another developer, keeping the settings and holding one commit of Todd's, is merged in June and ships in version 30.0.",
+    "page": "/glossary/opreturn",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 32359 - Remove arbitrary limits on OP_Return (datacarrier) outputs, by petertodd (opened April 27, 2025; closed May 12, 2025)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/32359",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin merge commit f3bbc746 - Merge #32406: policy: uncap datacarrier by default (June 9, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/f3bbc746647d1fd23bf5cfe357e32f38c5f6319c",
+        "publisher": "the merge of June 2025"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 30.0 (October 10, 2025)",
         "url": "https://bitcoincore.org/en/releases/30.0/",
         "publisher": "the release notes"
       }
@@ -3622,6 +3944,23 @@
       "url": "https://bitcoinops.org/en/newsletters/2026/07/31/",
       "publisher": "Bitcoin Optech"
     }
+  },
+  {
+    "id": "2026-08-07-publishes-a-review-of-the-bip-110-code-in",
+    "date": "2026-08-07",
+    "title": "Publishes a review of the BIP 110 code in Bitcoin Knots",
+    "line": "Todd's summary: \"I do not believe that the BIP-110 implementation does anything particularly interesting from the point of view of someone running a non-BIP-110 node.\"",
+    "page": "/people/peter-todd",
+    "importance": 3,
+    "people": [
+      "peter-todd"
+    ],
+    "source": {
+      "label": "Peter Todd, petertodd.org - BIP-110 Code Review (August 7, 2026)",
+      "url": "https://petertodd.org/2026/bip-110-code-review",
+      "publisher": "Todd's own site"
+    },
+    "support": []
   },
   {
     "id": "2026-08-08-newer-bitcoin-knots-nodes-stop-following-the",
