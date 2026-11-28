@@ -3817,6 +3817,29 @@
     ]
   },
   {
+    "id": "2021-12-08-listed-as-a-witness-before-a-house-committee",
+    "date": "2021-12-08",
+    "title": "Listed as a witness before a House committee",
+    "line": "The committee's page lists him as \"Founder and CEO, FTX\". An appeals court later wrote that he \"served as CEO of FTX from its founding in 2019 until just before it entered bankruptcy proceedings\".",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "US House Committee on Financial Services - hearing of December 8, 2021, witness list",
+      "url": "https://financialservices.house.gov/calendar/eventsingle.aspx?EventID=408206",
+      "publisher": "the committee's own page"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 24-961 (2d Cir.) - opinion of June 12, 2026",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.601.1.pdf",
+        "publisher": "court document"
+      }
+    ]
+  },
+  {
     "id": "2021-12-16-volunteers-as-bitcoin-core-s-wallet-maintainer",
     "date": "2021-12-16",
     "title": "Volunteers as Bitcoin Core's wallet maintainer",
@@ -3966,6 +3989,29 @@
     ]
   },
   {
+    "id": "2022-11-10-posts-i-m-sorry-the-day-before-ftx-files-for",
+    "date": "2022-11-10",
+    "title": "Posts \"I'm sorry.\" the day before FTX files for bankruptcy",
+    "line": "The first words of a thread on his X account. Two days earlier he had announced \"an agreement on a strategic transaction\" with a rival exchange.",
+    "page": "/rabbit-hole/mt-gox-ftx-graveyard",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "Sam Bankman-Fried (@SBF_FTX), X - post of November 10, 2022, 14:13 UTC",
+      "url": "https://x.com/SBF_FTX/status/1590709166515310593",
+      "publisher": "his post on X"
+    },
+    "support": [
+      {
+        "label": "Sam Bankman-Fried (@SBF_FTX), X - post of November 8, 2022, 16:03 UTC",
+        "url": "https://x.com/SBF_FTX/status/1590012124864348160",
+        "publisher": "his post on X"
+      }
+    ]
+  },
+  {
     "id": "2022-11-11-ftx-files-for-bankruptcy",
     "date": "2022-11-11",
     "title": "FTX files for bankruptcy",
@@ -3977,6 +4023,62 @@
       "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-219.pdf",
       "publisher": "SEC complaint"
     }
+  },
+  {
+    "id": "2022-11-11-is-replaced-as-chief-executive-ftx-files-for",
+    "date": "2022-11-11",
+    "title": "Is replaced as chief executive; FTX files for bankruptcy",
+    "line": "A paper in his name, dated the day before, authorizes a new chief executive, who files the petition. His post: \"Today, I filed FTX, FTX US, and Alameda for voluntary Chapter 11 proceedings in the US.\"",
+    "page": "/rabbit-hole/mt-gox-ftx-graveyard",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "In re FTX Trading Ltd., No. 22-11068 (Bankr. D. Del.) - voluntary petition, Document 1 (November 11, 2022), with the Omnibus Corporate Authority of November 10, 2022",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.1.0.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "Sam Bankman-Fried (@SBF_FTX), X - post of November 11, 2022, 15:23 UTC",
+        "url": "https://x.com/SBF_FTX/status/1591089317300293636",
+        "publisher": "his post on X"
+      },
+      {
+        "label": "United States v. Bankman-Fried, No. 24-961 (2d Cir.) - opinion of June 12, 2026",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.601.1.pdf",
+        "publisher": "court document"
+      }
+    ]
+  },
+  {
+    "id": "2022-12-12-arrested-in-the-bahamas-on-a-united-states",
+    "date": "2022-12-12",
+    "title": "Arrested in the Bahamas on a United States indictment",
+    "line": "An indictment of December 9 charges eight counts of fraud and conspiracy and is unsealed on December 13. The prosecutors' release: \"the defendant is presumed innocent unless and until proven guilty.\"",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - memorandum opinion of June 27, 2023, Document 167: 'On December 12, 2022, the Royal Bahamas Police Force arrested the defendant'",
+      "url": "https://archive.org/download/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.167.0.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - the indictment, Document 1 (December 9, 2022)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.1.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "US Attorney's Office, Southern District of New York - United States Attorney Announces Charges Against FTX Founder Samuel Bankman-Fried (December 13, 2022)",
+        "url": "https://www.justice.gov/usao-sdny/pr/united-states-attorney-announces-charges-against-ftx-founder-samuel-bankman-fried",
+        "publisher": "US Department of Justice"
+      }
+    ]
   },
   {
     "id": "2022-12-14-the-first-inscription-stores-data-in-a",
@@ -4011,6 +4113,34 @@
         "label": "Antoine Poinsot, the company's blog - the Liana announcement (December 21, 2022)",
         "url": "https://wizardsardine.com/blog/liana-announcement/",
         "publisher": "the announcement"
+      }
+    ]
+  },
+  {
+    "id": "2023-01-03-pleads-not-guilty",
+    "date": "2023-01-03",
+    "title": "Pleads not guilty",
+    "line": "Extradited on December 21, 2022 and released on bail the next day, he pleads not guilty to all eight counts. On January 12: \"I didn't steal funds, and I certainly didn't stash billions away.\"",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+      "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
+      "publisher": "court docket"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - memorandum opinion of June 27, 2023, Document 167",
+        "url": "https://archive.org/download/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.167.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "Sam Bankman-Fried, his Substack - FTX Pre-Mortem Overview (January 12, 2023)",
+        "url": "https://sambf.substack.com/p/ftx-pre-mortem-overview",
+        "publisher": "his own post"
       }
     ]
   },
@@ -4094,6 +4224,29 @@
     ]
   },
   {
+    "id": "2023-08-11-the-court-revokes-his-bail",
+    "date": "2023-08-11",
+    "title": "The court revokes his bail",
+    "line": "The court revokes his release, finding \"probable cause to believe\" he had attempted to tamper with witnesses: a finding made to decide bail, not a charge or a verdict. He is held from then on.",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - order revoking release, Document 200 (August 11, 2023)",
+      "url": "https://archive.org/download/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.200.0.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
+        "publisher": "court docket"
+      }
+    ]
+  },
+  {
     "id": "2023-11-02-sam-bankman-fried-is-convicted",
     "date": "2023-11-02",
     "title": "Sam Bankman-Fried is convicted",
@@ -4105,6 +4258,39 @@
       "url": "https://web.archive.org/web/20260715143906/https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-conviction-samuel-bankman-fried",
       "publisher": "US Attorney, SDNY, archive copy"
     }
+  },
+  {
+    "id": "2023-11-02-a-jury-finds-him-guilty-on-all-seven-counts-he",
+    "date": "2023-11-02",
+    "title": "A jury finds him guilty on all seven counts he was tried on",
+    "line": "Two counts of wire fraud, two of conspiracy to commit wire fraud, and conspiracy to commit securities fraud, commodities fraud and money laundering. The trial began on October 3; he testified.",
+    "page": "/rabbit-hole/bitcoin-is-dead",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+      "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
+      "publisher": "court docket"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - the superseding indictment he was tried on, Document 202 (August 14, 2023)",
+        "url": "https://archive.org/download/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.202.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - the judgment, Document 424: 'was found guilty on count(s) (S6)1 through (S6)7 after a plea of not guilty'",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.424.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - order of April 28, 2026, Document 595: 'After a long jury trial at which he testified at length'",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.595.0.pdf",
+        "publisher": "court document"
+      }
+    ]
   },
   {
     "id": "2023-11-28-relaunches-eligius-as-the-ocean-mining-pool",
@@ -4300,6 +4486,34 @@
         "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of March 24, 2024: 'i believe it's more important to fix the timewarp bug than people usually think'",
         "url": "https://www.learnbitcoin.com/archive/m/gnM89sIQ7MhDgI62JciQEGy63DassEv7YZAMhj0IEuIo0EdnafykF6RH4OqjTTHIHsIoZvC2MnTUzJI7EfET4o-UQoD-XAQRDcct994VarE%3D%40protonmail.com",
         "publisher": "the mail to the list"
+      }
+    ]
+  },
+  {
+    "id": "2024-03-28-sentenced-to-25-years-in-prison",
+    "date": "2024-03-28",
+    "title": "Sentenced to 25 years in prison",
+    "line": "The judgment: \"an aggregate term of imprisonment of 300 months\" and forfeiture of $11,020,000,000, with no restitution order. The court finds a loss to FTX customers of \"approximately $8 billion\".",
+    "page": "/rabbit-hole/mt-gox-ftx-graveyard",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - the judgment, Document 424 (sentence imposed March 28, 2024)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.424.0.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - transcript of the sentencing, Document 426 (March 28, 2024)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.426.0_1.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
+        "publisher": "court docket"
       }
     ]
   },
@@ -4896,6 +5110,29 @@
     "support": []
   },
   {
+    "id": "2026-04-28-his-motion-for-a-new-trial-is-denied",
+    "date": "2026-04-28",
+    "title": "His motion for a new trial is denied",
+    "line": "Filed without a lawyer in February 2026, while his appeal was pending, the motion relied on what he called newly discovered evidence. The district court's order: \"DENIED in all respects.\"",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) - memorandum and order denying the motion for a new trial, Document 595 (April 28, 2026)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.595.0.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "CourtListener's copy of the docket of United States v. Bankman-Fried, No. 22-cr-673 (S.D.N.Y.) (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/66631291/united-states-v-bankman-fried/",
+        "publisher": "court docket"
+      }
+    ]
+  },
+  {
     "id": "2026-05-05-psbt-version-2-is-merged-after-five-years",
     "date": "2026-05-05",
     "title": "PSBT version 2 is merged after five years",
@@ -4965,6 +5202,34 @@
         "label": "bitcoin/bitcoin pull request 35793 - Implement BIP 54 (Consensus Cleanup) without mainnet activation, by darosior (open on November 28, 2026): 'Mainnet activation, if any, is to be considered separately.'",
         "url": "https://github.com/bitcoin/bitcoin/pull/35793",
         "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-12-a-federal-appeals-court-affirms-the-conviction",
+    "date": "2026-06-12",
+    "title": "A federal appeals court affirms the conviction and sentence",
+    "line": "The Second Circuit, after argument on November 4, 2025: \"We AFFIRM the judgment of the district court.\" He had argued that rulings at his trial were unfair and the forfeiture unlawful.",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "United States v. Bankman-Fried, No. 24-961 (2d Cir.) - opinion of June 12, 2026",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.601.1.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "United States v. Bankman-Fried, No. 24-961 (2d Cir.) - judgment of June 12, 2026",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.9d455c17-4ee8-40a0-bafd-1eeeb19acafb/gov.uscourts.ca2.9d455c17-4ee8-40a0-bafd-1eeeb19acafb.74.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "CourtListener's copy of the docket of No. 24-961 (2d Cir.), newest entry August 4, 2026 (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/69143697/united-states-of-america-v-bankman-fried/",
+        "publisher": "court docket"
       }
     ]
   },
@@ -5099,6 +5364,23 @@
       "label": "Bitcoin Knots 29.4.1.knots20260508 - release page (tagged and published September 2, 2026)",
       "url": "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.4.1.knots20260508",
       "publisher": "the Bitcoin Knots repository"
+    },
+    "support": []
+  },
+  {
+    "id": "2026-09-10-asks-the-supreme-court-to-review-the-case",
+    "date": "2026-09-10",
+    "title": "Asks the Supreme Court to review the case",
+    "line": "A petition for a writ of certiorari is filed (No. 26-349). As of November 28, 2026 the court has not ruled on it; the government's response is due on December 16, 2026.",
+    "page": "/people/sam-bankman-fried",
+    "importance": 3,
+    "people": [
+      "sam-bankman-fried"
+    ],
+    "source": {
+      "label": "Supreme Court of the United States - docket of No. 26-349, Samuel Bankman-Fried, Petitioner v. United States (read November 28, 2026)",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-349.html",
+      "publisher": "the court's own docket"
     },
     "support": []
   },
