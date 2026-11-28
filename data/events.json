@@ -3120,7 +3120,7 @@
     "id": "2017-03-12-posts-the-draft-that-becomes-bip-148",
     "date": "2017-03-12",
     "title": "Posts the draft that becomes BIP 148",
-    "line": "\"Flag day activation of segwit\": nodes would reject blocks not signaling for SegWit from October 1, 2017. It \"would need to have buy-in from major economic organs\", a reply adds. Merged on March 20.",
+    "line": "\"Flag day activation of segwit\": nodes would reject blocks not signaling for SegWit from October 1, 2017. It \"would need to have buy-in from major economic organs\", a later mail adds. Merged March 20.",
     "page": "/glossary/bip-148-uasf",
     "importance": 3,
     "people": [
@@ -3133,7 +3133,7 @@
     },
     "support": [
       {
-        "label": "shaolinfry, bitcoin-dev mailing list - reply in the same thread (March 12, 2017)",
+        "label": "shaolinfry, bitcoin-dev mailing list - reply in the same thread (March 12, 2017); our archive page shows the mail it answers after it, unmarked",
         "url": "https://www.learnbitcoin.com/archive/m/5Rk8BbFuXS3TJ_fFvB8AmCLj41UZYEUz4CwxSJGc_sn52KwX20ri6MOEqq4sp7PImiaFdiFtWRGgUEHtoGuKEi3RIWI7j-wTXm0-ztTeH0k%3D%40protonmail.ch",
         "publisher": "bitcoin-dev mailing list"
       },
@@ -3171,7 +3171,7 @@
     "id": "2017-03-28-bip-148-s-start-date-becomes-august-1-2017",
     "date": "2017-03-28",
     "title": "BIP 148's start date becomes August 1, 2017",
-    "line": "A commit under the name, \"Update BIP148\", moves the start of the rule from October 1 to August 1, 2017 and is merged the same day. No mail under the name says why.",
+    "line": "A commit under the name, \"Update BIP148\", moves the start of the rule from October 1 to August 1, 2017 and is merged the same day. Neither the commit nor any mail under the name says why.",
     "page": "/glossary/bip-148-uasf",
     "importance": 3,
     "people": [
@@ -3250,7 +3250,7 @@
     "id": "2017-04-06-posts-the-draft-that-becomes-bip-8",
     "date": "2017-04-06",
     "title": "Posts the draft that becomes BIP 8",
-    "line": "\"I managed to simplify the original uaversionbits proposal introducing a simple boolean flag to guarantee lock-in of a BIP9 deployment by the timeout.\" It is merged as BIP 8 on April 20.",
+    "line": "\"I managed to simplify the original uaversionbits proposal introducing a simple boolean flag to guarantee lock-in of a BIP9 deployment by the timeout.\" The draft is merged as BIP 8 on April 20.",
     "page": "/glossary/bip-8",
     "importance": 3,
     "people": [
@@ -3287,17 +3287,17 @@
     "support": []
   },
   {
-    "id": "2017-04-20-answers-gregory-maxwell-s-objection-to-bip-148",
+    "id": "2017-04-20-replies-to-greg-maxwell-s-objection-to-bip-148",
     "date": "2017-04-20",
-    "title": "Answers Gregory Maxwell's objection to BIP 148",
-    "line": "\"BIP148 is certainly not what a normal UASF would or should look like.\" It \"requires a very high amount of consensus\", the reply says, and BIP 8 with a new SegWit deployment would be more measured.",
+    "title": "Replies to Greg Maxwell's objection to BIP 148",
+    "line": "\"BIP148 is certainly not what a normal UASF would or should look like.\" The reply says it \"requires a very high amount of consensus\" and that BIP 8 with a new SegWit deployment would be more measured.",
     "page": "/glossary/bip-148-uasf",
     "importance": 3,
     "people": [
       "shaolin-fry"
     ],
     "source": {
-      "label": "shaolinfry, bitcoin-dev mailing list - reply of April 20, 2017 in the thread 'I do not support the BIP 148 UASF'",
+      "label": "shaolinfry, bitcoin-dev mailing list - reply of April 20, 2017 in the thread 'I do not support the BIP 148 UASF'; our archive page shows the mail it answers after it, unmarked",
       "url": "https://www.learnbitcoin.com/archive/m/X8k9ENqIddjVtibis1I8dLjHNxIUao0rLwZzpyoCNuWlc6Umgu7huGsbBWGhVY6Jd2XEUOVO8MxkgYKTyaNJ23nJbrE8dz7b8JKTBoE5Ljo%3D%40protonmail.ch",
       "publisher": "bitcoin-dev mailing list"
     },
@@ -3346,13 +3346,18 @@
         "label": "Shaolin Fry - BIP 149, Segregated Witness (second deployment)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0149.mediawiki",
         "publisher": "BIP 149"
+      },
+      {
+        "label": "bitcoin/bips pull request 526 - BIP 149 (merged May 1, 2017)",
+        "url": "https://github.com/bitcoin/bips/pull/526",
+        "publisher": "the BIPs repository"
       }
     ]
   },
   {
-    "id": "2017-05-22-comments-on-what-became-the-new-york-agreement",
+    "id": "2017-05-22-comments-on-a-copy-of-the-barry-silbert",
     "date": "2017-05-22",
-    "title": "Comments on what became the New York Agreement",
+    "title": "Comments on a copy of \"the Barry Silbert agreement\"",
     "line": "The mail lists four ways to activate SegWit and says: \"closed door agreements between selected participants is not how to garner consensus to change a $30bn decentralized system.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
@@ -3536,7 +3541,7 @@
     "id": "2017-07-07-amends-bip-8-to-count-block-heights",
     "date": "2017-07-07",
     "title": "Amends BIP 8 to count block heights",
-    "line": "\"I have written a height based reference implementation as well as updated the BIP text\". It is the last of the sixteen mails. A pull request to Bitcoin Core for BIP 8 is closed unmerged in November.",
+    "line": "\"I have written a height based reference implementation as well as updated the BIP text\". The mail is the last of the sixteen. A pull request to Bitcoin Core for BIP 8 is closed unmerged in November.",
     "page": "/glossary/bip-8",
     "importance": 3,
     "people": [
@@ -3556,7 +3561,7 @@
       {
         "label": "bitcoin/bitcoin pull request 10772 - Implementation of BIP8, by shaolinfry (opened July 8, 2017; closed November 16, 2017)",
         "url": "https://github.com/bitcoin/bitcoin/pull/10772",
-        "publisher": "Bitcoin's code repository"
+        "publisher": "the Bitcoin Core repository"
       }
     ]
   },
@@ -3611,7 +3616,7 @@
     "id": "2017-08-11-marks-bip-148-final-and-bip-149-withdrawn",
     "date": "2017-08-11",
     "title": "Marks BIP 148 Final and BIP 149 Withdrawn",
-    "line": "A commit under the name, \"Update BIP status\", changes both status lines and is merged that day. It gives no reason. These are status words in files, not a finding about what BIP 148 did.",
+    "line": "A commit under the name, \"Update BIP status\", changes both status lines and marks BIP 91, by another author, Final. It is merged that day. The commit message gives no reason.",
     "page": "/glossary/bip-148-uasf",
     "importance": 3,
     "people": [
