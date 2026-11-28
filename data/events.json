@@ -1237,14 +1237,14 @@
       "andreas-antonopoulos"
     ],
     "source": {
-      "label": "aantonop, BitcoinTalk - Security starts with a good password/passphrase (March 11, 2013)",
-      "url": "https://bitcointalk.org/index.php?topic=151946.msg1612463#msg1612463",
+      "label": "aantonop, BitcoinTalk - his second post in the thread 'Security starts with a good password/passphrase', on brain wallets (March 11, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=151946.msg1612503#msg1612503",
       "publisher": "BitcoinTalk"
     },
     "support": [
       {
-        "label": "aantonop, BitcoinTalk - his second post in the thread, on brain wallets (March 11, 2013)",
-        "url": "https://bitcointalk.org/index.php?topic=151946.msg1612503#msg1612503",
+        "label": "aantonop, BitcoinTalk - the post that opens the thread (March 11, 2013)",
+        "url": "https://bitcointalk.org/index.php?topic=151946.msg1612463#msg1612463",
         "publisher": "BitcoinTalk"
       }
     ]
@@ -1403,10 +1403,10 @@
     }
   },
   {
-    "id": "2013-03-17-defends-the-developers-handling-of-the-chain",
+    "id": "2013-03-17-defends-how-developers-and-miners-handled-the",
     "date": "2013-03-17",
-    "title": "Defends the developers' handling of the chain fork",
-    "line": "Six days after the fork he writes of the return to version 0.7: \"The decision was 100% correct.\" And: \"This was not about purity of vision or block size, but about undiscovered bugs in BDB.\"",
+    "title": "Defends how developers and miners handled the chain fork",
+    "line": "In the week after the fork he writes of the return to version 0.7: \"The decision was 100% correct.\" And: \"This was not about purity of vision or block size, but about undiscovered bugs in BDB.\"",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
     "people": [
@@ -1462,7 +1462,7 @@
     "id": "2013-04-22-floats-a-bitcoin-book-on-the-forum",
     "date": "2013-04-22",
     "title": "Floats a Bitcoin book on the forum",
-    "line": "\"I am seeking co-authors, co-editors and general proposal-writing assistance\", he writes. On May 6 he adds that the proposal is now for \"a technical book, for developers and integrators\".",
+    "line": "In a post dated April 22 and edited May 6: \"I am seeking co-authors, co-editors and general proposal-writing assistance\". On May 6 he adds: \"a technical book, for developers and integrators\".",
     "page": "/rabbit-hole/crash-course-2013",
     "importance": 3,
     "people": [
@@ -1499,9 +1499,9 @@
     "support": []
   },
   {
-    "id": "2013-06-06-tells-the-developer-list-the-protocol-should-be",
+    "id": "2013-06-06-asks-the-developer-list-to-keep-bitcoin-neutral",
     "date": "2013-06-06",
-    "title": "Tells the developer list the protocol should be \"neutral to payload\"",
+    "title": "Asks the developer list to keep Bitcoin \"neutral to payload\"",
     "line": "His oldest mails in our archive of the list. \"I think it is a major mistake to make decisions that discriminate on the content of the transaction, saying that some uses are not appropriate.\"",
     "page": "/people/andreas-antonopoulos",
     "importance": 3,
@@ -1657,7 +1657,7 @@
     "id": "2013-08-26-gives-the-dinner-talk-that-the-crash-course",
     "date": "2013-08-26",
     "title": "Gives the dinner talk that The Crash Course retells",
-    "line": "He speaks to the Jefferson Club's Silicon Valley chapter at a dinner listed as \"Bitcoin: The Internet of Money\". The club publishes its film of the evening on September 25, 2013.",
+    "line": "He speaks at a dinner of the Jefferson Club Silicon Valley, listed as \"Bitcoin: The Internet of Money\". The club publishes its film of the evening on September 25, 2013.",
     "page": "/rabbit-hole/crash-course-2013",
     "importance": 3,
     "people": [
@@ -2013,7 +2013,7 @@
     "id": "2014-12-mastering-bitcoin-is-published",
     "date": "2014-12",
     "title": "Mastering Bitcoin is published",
-    "line": "The first edition comes out from O'Reilly Media under his name. On March 2, 2015 his commit sets its license to CC BY-SA 4.0, \"as negotiated with the publisher\".",
+    "line": "The first edition comes out from O'Reilly Media with him as its only author. On March 2, 2015 his commit changes its license from CC BY-NC-ND to CC BY-SA 4.0, \"as negotiated with the publisher\".",
     "page": "/rabbit-hole/crash-course-2013",
     "importance": 3,
     "people": [
@@ -2367,7 +2367,7 @@
     "id": "2015-11-03-posts-not-your-keys-not-your-bitcoin",
     "date": "2015-11-03",
     "title": "Posts \"Not your keys, not your bitcoin.\"",
-    "line": "A reply to a reader. The form \"Not your keys, not your coins.\" is in his post of April 15, 2016 (UTC). His site says he coined the phrase in 2013; this is the earliest post of his with it we found.",
+    "line": "Addressed to another account. \"Not your keys, not your coins.\" is in his post of April 15, 2016 (UTC). His site says he coined the phrase in 2013; we could not search his earlier posts or talks.",
     "page": "/glossary/not-your-keys-not-your-coins",
     "importance": 3,
     "people": [
@@ -2385,7 +2385,7 @@
         "publisher": "his post on X"
       },
       {
-        "label": "Andreas M. Antonopoulos, aantonop.com - About: 'In 2013, he coined the phrase' (read November 28, 2026)",
+        "label": "aantonop.com - About: 'In 2013, he coined the phrase' (read November 28, 2026)",
         "url": "https://aantonop.com/about/",
         "publisher": "his own site"
       }
@@ -3050,7 +3050,7 @@
     "id": "2017-05-26-objects-to-tying-an-asicboost-fix-to-segwit-s",
     "date": "2017-05-26",
     "title": "Objects to tying an ASICBoost fix to SegWit's activation",
-    "line": "Named in a proposal, he replies that he prefers a fix \"which does not obligate miners to signal Segwit or implement Segwit\", and: \"Politicising CVE is damaging to the long term bitcoin development\".",
+    "line": "Named in a proposal, he prefers a fix \"which does not obligate miners to signal Segwit or implement Segwit\". \"Politicising CVE is damaging\", he adds, \"Not claiming that is the intent here\".",
     "page": "/glossary/asicboost",
     "importance": 3,
     "people": [
@@ -4340,6 +4340,11 @@
         "label": "bitcoinbook/bitcoinbook - README: 'third edition, first print', 'published in December 2023'",
         "url": "https://github.com/bitcoinbook/bitcoinbook/blob/develop/README.md",
         "publisher": "the book's repository"
+      },
+      {
+        "label": "bitcoinbook/bitcoinbook - preface of the third edition, with David A. Harding's acknowledgments",
+        "url": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/third_edition_print1/preface.adoc",
+        "publisher": "the book's repository"
       }
     ]
   },
@@ -4700,7 +4705,7 @@
     "id": "2024-12-26-the-third-edition-is-released-under-cc-by-sa",
     "date": "2024-12-26",
     "title": "The third edition is released under CC BY-SA",
-    "line": "David A. Harding's commit, \"Third edition: relicense to CC-BY-SA 4.0 International\", is merged under Antonopoulos's name the same day. In November 2026 that merge is the repository's newest commit.",
+    "line": "David A. Harding's commit, \"Third edition: relicense to CC-BY-SA 4.0 International\", is merged by Antonopoulos the same day. In November 2026 that merge is the repository's newest commit.",
     "page": "/people/andreas-antonopoulos",
     "importance": 3,
     "people": [
@@ -4723,14 +4728,14 @@
     "id": "2025-his-site-says-he-retired-from-public-life-in-2025",
     "date": "2025",
     "title": "His site says he retired from public life in 2025",
-    "line": "On a page last changed in September 2026: \"In 2025, Andreas retired from public life\". His books, videos and talks, it adds, \"remain available as a resource for anyone learning about Bitcoin\".",
+    "line": "On a page changed in September 2026: \"In 2025, Andreas retired from public life\". His books, videos and talks \"remain available as a resource for anyone learning about Bitcoin and open blockchains\".",
     "page": "/people/andreas-antonopoulos",
     "importance": 3,
     "people": [
       "andreas-antonopoulos"
     ],
     "source": {
-      "label": "Andreas M. Antonopoulos, aantonop.com - About (the site's record gives the page as last changed on September 26, 2026; read November 28, 2026)",
+      "label": "aantonop.com - About (the site's record gives the page as last changed on September 26, 2026; read November 28, 2026)",
       "url": "https://aantonop.com/about/",
       "publisher": "his own site"
     },
@@ -5050,14 +5055,14 @@
     "id": "2026-01-is-awarded-the-finney-freedom-prize",
     "date": "2026-01",
     "title": "Is awarded the Finney Freedom Prize",
-    "line": "His own page says that in January 2026 he \"was awarded the\" Finney Freedom Prize \"in recognition of his work\". The Crash Course tells the award in full.",
+    "line": "His own page says: \"In January 2026, Andreas was awarded the Finney Freedom Prize in recognition of his work.\" The Crash Course tells of the award.",
     "page": "/rabbit-hole/crash-course-2013",
     "importance": 3,
     "people": [
       "andreas-antonopoulos"
     ],
     "source": {
-      "label": "Andreas M. Antonopoulos, aantonop.com - About (read November 28, 2026)",
+      "label": "aantonop.com - About (read November 28, 2026)",
       "url": "https://aantonop.com/about/",
       "publisher": "his own site"
     },
