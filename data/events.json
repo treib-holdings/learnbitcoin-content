@@ -3049,6 +3049,29 @@
     ]
   },
   {
+    "id": "2020-04-24-tells-the-developer-list-about-revault",
+    "date": "2020-04-24",
+    "title": "Tells the developer list about Revault",
+    "line": "Writing as darosior: \"Kevin Loaec and I have been working on a new multiparty vault architecture\". The mail credits the first draft to Loaec. Poinsot's first commit to the daemon is of August 7, 2020.",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "darosior (Antoine Poinsot), bitcoin-dev mailing list - Revault: a multi-party vault architecture (April 24, 2020)",
+      "url": "https://www.learnbitcoin.com/archive/m/Dc8XgZU3_W8pUwgCBfL4uo9wLWlZOWBG9Q8iBUTcq9V4DRzItDzlEB5nNq8a6U64k2wVD4gPWrsYmnv3I2DEB7pXydGToN32UHUnrL5faa0%3D%40protonmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "revaultd repository - First commit (Antoine Poinsot, August 7, 2020)",
+        "url": "https://github.com/revault/revaultd/commit/989602f",
+        "publisher": "the daemon's repository"
+      }
+    ]
+  },
+  {
     "id": "2020-05-11-third-halving-cuts-the-subsidy-to-6",
     "date": "2020-05-11",
     "title": "Third halving cuts the subsidy to 6.25 BTC",
@@ -3237,6 +3260,39 @@
     ]
   },
   {
+    "id": "2022-01-25-opens-the-pull-requests-that-bring-miniscript",
+    "date": "2022-01-25",
+    "title": "Opens the pull requests that bring Miniscript to Bitcoin Core",
+    "line": "Three pull requests, the first titled \"Miniscript integration\". Version 24.0.1 can watch coins under a Miniscript descriptor; 25.0 can spend them. Poinsot's page says \"I contributed to\" Miniscript.",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 24147 - Miniscript integration, by darosior (opened January 25, 2022; merged April 5, 2022)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/24147",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request 24148 - Miniscript support in Output Descriptors, by darosior",
+        "url": "https://github.com/bitcoin/bitcoin/pull/24148",
+        "publisher": "the second pull request"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 24149 - Signing support for Miniscript Descriptors, by darosior",
+        "url": "https://github.com/bitcoin/bitcoin/pull/24149",
+        "publisher": "the third pull request"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 25.0 (May 26, 2023): 'Descriptor wallets can now spend coins sent to P2WSH Miniscript descriptors.'",
+        "url": "https://bitcoincore.org/en/releases/25.0/",
+        "publisher": "the release notes"
+      }
+    ]
+  },
+  {
     "id": "2022-02-us-seizes-about-94-000-btc-from",
     "date": "2022-02",
     "title": "US seizes about 94,000 BTC from the Bitfinex hack",
@@ -3349,6 +3405,29 @@
       "url": "https://web.archive.org/web/20230301124204/https://ordinals.com/inscription/6fb976ab49dcec017f1e201e84395983204ae1a7c2abf7ced0a85d692e442799i0",
       "publisher": "ordinals.com, archive copy"
     }
+  },
+  {
+    "id": "2022-12-21-tags-the-first-release-of-the-liana-wallet",
+    "date": "2022-12-21",
+    "title": "Tags the first release of the Liana wallet",
+    "line": "Version 0.1 is tagged \"first beta release of Liana\". The wallet adds a recovery key that \"is disabled until a configurable amount of time has passed\". The first commit, Poinsot's, is of July 20, 2022.",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Liana repository - tag 0.1, first beta release of Liana (Antoine Poinsot, December 21, 2022)",
+      "url": "https://github.com/wizardsardine/liana/releases/tag/0.1",
+      "publisher": "the Liana repository"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, the company's blog - the Liana announcement (December 21, 2022)",
+        "url": "https://wizardsardine.com/blog/liana-announcement/",
+        "publisher": "the announcement"
+      }
+    ]
   },
   {
     "id": "2023-02-adds-a-note-above-the-2016-post",
@@ -3566,6 +3645,29 @@
     }
   },
   {
+    "id": "2024-03-24-reopens-the-great-consensus-cleanup",
+    "date": "2024-03-24",
+    "title": "Reopens the Great Consensus Cleanup",
+    "line": "\"Great Consensus Cleanup Revival\" takes a second look at Matt Corallo's 2019 proposal. The worst block Poinsot could build \"takes around 3 minutes to validate\" on a modern laptop.",
+    "page": "/rabbit-hole/time-warp",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, Delving Bitcoin - Great Consensus Cleanup Revival (March 24, 2024)",
+      "url": "https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710",
+      "publisher": "Delving Bitcoin"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of March 24, 2024: 'i believe it's more important to fix the timewarp bug than people usually think'",
+        "url": "https://www.learnbitcoin.com/archive/m/gnM89sIQ7MhDgI62JciQEGy63DassEv7YZAMhj0IEuIo0EdnafykF6RH4OqjTTHIHsIoZvC2MnTUzJI7EfET4o-UQoD-XAQRDcct994VarE%3D%40protonmail.com",
+        "publisher": "the mail to the list"
+      }
+    ]
+  },
+  {
     "id": "2024-04-20-fourth-halving-cuts-the-subsidy-to-3",
     "date": "2024-04-20",
     "title": "Fourth halving cuts the subsidy to 3.125 BTC",
@@ -3620,6 +3722,29 @@
     }
   },
   {
+    "id": "2024-07-03-sends-the-list-bitcoin-core-s-policy-for",
+    "date": "2024-07-03",
+    "title": "Sends the list Bitcoin Core's policy for disclosing security bugs",
+    "line": "Signed by six, it says: \"The project has historically done a poor job at publicly disclosing security-critical bugs\". A second mail that day announces ten advisories for old bugs.",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, bitcoin-dev mailing list - Bitcoin Core Security Disclosure Policy (July 3, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/m/rALfxJ5b5hyubGwdVW3F4jtugxnXRvc-tjD_qwW7z73rd5j7lXGNdEHWikmSdmNG3vkSOIwEryZzOZr_DgmVDDmt9qsX0gpRAcpY9CfwSk4%3D%40protonmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, bitcoin-dev mailing list - Public disclosure of 10 vulnerabilities affecting Bitcoin Core < 0.21.0 (July 3, 2024)",
+        "url": "https://www.learnbitcoin.com/archive/m/xsylfaVvODFtrvkaPyXh0mIc64DWMCchxiVdTApFqJ_0Q5v0bOoDpS_36HwDKmzdDO9U2RKMzESEiVaq47FTamegi2kCNtVZeDAjSR4G7Ic%3D%40protonmail.com",
+        "publisher": "the second mail"
+      }
+    ]
+  },
+  {
     "id": "2024-08-09-writes-up-zawy-s-alternating-timestamp-attack",
     "date": "2024-08-09",
     "title": "Writes up Zawy's alternating timestamp attack",
@@ -3666,6 +3791,29 @@
     ]
   },
   {
+    "id": "2024-11-26-opens-a-change-so-bitcoin-core-never-builds-a",
+    "date": "2024-11-26",
+    "title": "Opens a change so Bitcoin Core never builds a time warp block",
+    "line": "The pull request \"Miner: never create a template which exploits the timewarp bug\" is merged in January 2025 and ships in version 29.0, so that miners using it keep the rule before any soft fork.",
+    "page": "/glossary/time-warp-attack",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 31376 - Miner: never create a template which exploits the timewarp bug, by darosior (opened November 26, 2024; merged January 23, 2025)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/31376",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Core - release notes for version 29.0 (April 14, 2025)",
+        "url": "https://bitcoincore.org/en/releases/29.0/",
+        "publisher": "the release notes"
+      }
+    ]
+  },
+  {
     "id": "2025-03-06-us-executive-order-creates-a-strategic-bitcoin",
     "date": "2025-03-06",
     "title": "US executive order creates a Strategic Bitcoin Reserve",
@@ -3677,6 +3825,57 @@
       "url": "https://www.federalregister.gov/documents/2025/03/11/2025-03992/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile",
       "publisher": "Federal Register"
     }
+  },
+  {
+    "id": "2025-03-26-shares-the-bip-draft-that-becomes-bip-54",
+    "date": "2025-03-26",
+    "title": "Shares the BIP draft that becomes BIP 54",
+    "line": "\"I am now ready to share a BIP draft for a Consensus Cleanup soft fork.\" Numbered 54, it is merged as a draft on April 29 with Matt Corallo as second author; it \"builds upon\" Corallo's 2019 proposal.",
+    "page": "/glossary/great-consensus-cleanup",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, bitcoin-dev mailing list - Consensus Cleanup BIP draft (March 26, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/uDAujRxk4oWnEGYX9lBD3e0V7a4V4Pd-c4-2QVybSZNcfJj5a6IbO6fCM_xEQEpBvQeOT8eIi1r91iKFIveeLIxfNMzDys77HUcbl7Zne4g%3D%40protonmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, Matt Corallo - BIP 54, Consensus Cleanup",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0054.md",
+        "publisher": "BIP 54"
+      },
+      {
+        "label": "bitcoin/bips pull request 1800 - BIP 54: Consensus Cleanup, by darosior (merged April 29, 2025)",
+        "url": "https://github.com/bitcoin/bips/pull/1800",
+        "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-17-proposes-dropping-bitcoin-core-s-default-limits",
+    "date": "2025-04-17",
+    "title": "Proposes dropping Bitcoin Core's default limits on OP_RETURN",
+    "line": "The limits, Poinsot writes, \"encourage harmful practices while being ineffective in deterring unwanted usage\". On May 14: \"A better communication from my part could have avoided unnecessary worries\".",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, bitcoin-dev mailing list - Relax OP_RETURN standardness restrictions (April 17, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/rhfyCHr4RfaEalbfGejVdolYCVWIyf84PT2062DQbs5-eU8BPYty5sGyvI3hKeRZQtVC7rn_ugjUWFnWCymz9e9Chbn7FjWJePllFhZRKYk%3D%40protonmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of May 14, 2025 answering objections",
+        "url": "https://www.learnbitcoin.com/archive/m/qps_M7VTLROH7U1v1n_5snfjf-H-Gl-BX-V9qc1JSzzyqfsRoPrbaCzQAQFa1pU4w0cfXZHVnUta6Z7UryG1hUhtpcGXw1ZHiHOfl3HR2jo%3D%40protonmail.com",
+        "publisher": "the mail of May 14"
+      }
+    ]
   },
   {
     "id": "2025-04-26-opposes-lifting-the-limit-on-op-return-data",
@@ -3933,6 +4132,51 @@
     "support": []
   },
   {
+    "id": "2026-05-22-marks-the-text-of-bip-54-complete",
+    "date": "2026-05-22",
+    "title": "Marks the text of BIP 54 complete",
+    "line": "The commit \"bip-0054: move to complete\" changes the BIP's status and is merged that day. Since February the rules had been \"active on Inquisition\", a test network. They are not activated on Bitcoin.",
+    "page": "/glossary/great-consensus-cleanup",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "bitcoin/bips commit c476556 - bip-0054: move to complete (Antoine Poinsot, May 22, 2026)",
+      "url": "https://github.com/bitcoin/bips/commit/c476556",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of February 13, 2026: 'BIP 54 is now active on Inquisition since block 291168'",
+        "url": "https://www.learnbitcoin.com/archive/m/wJZkcSEOQD5Z8rsel8TJCSkUJiwn7YepjyOfSDHKt3P_4Fvh9MFu_oiva3G6C-Q_1CmRTCj6lqmVm6ZeZG8WbdVrCo4IZUFg3VazRdJ48AQ%3D%40protonmail.com",
+        "publisher": "the mail of February 2026"
+      },
+      {
+        "label": "Antoine Poinsot, Matt Corallo - BIP 54, Consensus Cleanup (status Complete)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0054.md",
+        "publisher": "BIP 54"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-24-opens-the-bip-54-code-for-bitcoin-core-without",
+    "date": "2026-07-24",
+    "title": "Opens the BIP 54 code for Bitcoin Core, without activation",
+    "line": "\"Implement BIP 54 (Consensus Cleanup) without mainnet activation\", the pull request, says: \"These rules are only enabled on regtest. Mainnet activation, if any, is to be considered separately.\"",
+    "page": "/glossary/great-consensus-cleanup",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 35793 - Implement BIP 54 (Consensus Cleanup) without mainnet activation, by darosior (opened July 24, 2026; open on November 28, 2026)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/35793",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": []
+  },
+  {
     "id": "2026-07-29-weak-coldcard-mk2-and-mk3-seeds-are",
     "date": "2026-07-29",
     "title": "Weak COLDCARD Mk2 and Mk3 seeds are drained",
@@ -4050,6 +4294,23 @@
     "support": []
   },
   {
+    "id": "2026-10-22-announces-a-change-to-bitcoin-core-s-security",
+    "date": "2026-10-22",
+    "title": "Announces a change to Bitcoin Core's security policy",
+    "line": "Poinsot tells the list that reports of bugs easy to find again have risen, \"largely due to LLMs\". Such bugs will now be fixed in all maintained releases at once and published with them.",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, bitcoin-dev mailing list - Bitcoin Core security policy update (October 22, 2026)",
+      "url": "https://www.learnbitcoin.com/archive/m/1ehBdwhbU-1cUjU5SjRxn75XNUBvIfNbkfqPCJRFPlOfsBu5gHWotmNRNxcMirTl1baT2H-zBfJMeWM6rl-XJG8zV6gHf8vQ9b_TRB9vnIk%3D%40antoinep.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2026-10-29-binance-loses-more-than-6-billion-to",
     "date": "2026-10-29",
     "title": "Binance loses more than $6 billion to theft, 18,270 BTC of it",
@@ -4061,5 +4322,22 @@
       "url": "https://web.archive.org/web/20261031222116/https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
       "publisher": "FBI, archive copy"
     }
+  },
+  {
+    "id": "2026-11-06-checks-this-site-s-table-of-time-warp-seams",
+    "date": "2026-11-06",
+    "title": "Checks this site's table of time warp seams",
+    "line": "Answering a post of ours on Delving Bitcoin, Poinsot patches the BIP 54 code to test every block in history and writes: \"i was able to reproduce the worst seam figure from the CSV file.\"",
+    "page": "/rabbit-hole/time-warp",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, Delving Bitcoin - post 96 in Great Consensus Cleanup Revival (November 6, 2026)",
+      "url": "https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710/96",
+      "publisher": "Delving Bitcoin"
+    },
+    "support": []
   }
 ]
