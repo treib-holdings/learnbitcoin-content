@@ -1771,9 +1771,9 @@
     "support": []
   },
   {
-    "id": "2013-12-19-gives-the-developer-list-two-rules-for-multisig",
+    "id": "2013-12-19-gives-the-developer-list-two-points-on-multisig",
     "date": "2013-12-19",
-    "title": "Gives the developer list two rules for multisig wallets",
+    "title": "Gives the developer list two points on multisig wallets",
     "line": "Commenting on a draft of wallet practices: \"Wallets SHOULD NOT create two keys on a single host or device\". The oldest of his five mails in our archive of that list is of November 15, 2013.",
     "page": "/people/mike-belshe",
     "importance": 3,
@@ -1904,7 +1904,7 @@
     "id": "2014-03-27-argues-that-a-multisig-wallet-s-keys-should-not",
     "date": "2014-03-27",
     "title": "Argues that a multisig wallet's keys should not share a root",
-    "line": "\"The reason is because if you have the single, root private key, you can sign them all.\" He describes a wallet of three keys, two of them made by the user. It is still March 26 in the United States.",
+    "line": "\"The reason is because if you have the single, root private key, you can sign them all.\" He describes a wallet of three keys, two of them made by the user. The mail's header reads March 26.",
     "page": "/people/mike-belshe",
     "importance": 3,
     "people": [
@@ -3455,7 +3455,7 @@
     "id": "2017-05-31-a-welcome-mail-from-mike-opens-the-segwit2x",
     "date": "2017-05-31",
     "title": "A welcome mail \"from Mike\" opens the SegWit2x list",
-    "line": "Jeff Garzik posts it as \"(pasting email from Mike)\". Signed \"Segwit2x Team\", it says: \"safety will trump schedule at all times.\" The list's page names Belshe's address among four that ran it.",
+    "line": "Jeff Garzik posts it as \"(pasting email from Mike)\". Signed \"Segwit2x Team\", it says: \"safety will trump schedule at all times.\" A 2018 copy of the list's page: run by four addresses, his among them.",
     "page": "/glossary/segwit2x",
     "importance": 3,
     "people": [
@@ -3478,7 +3478,7 @@
     "id": "2017-06-14-sends-the-list-his-first-status-update",
     "date": "2017-06-14",
     "title": "Sends the list his first status update",
-    "line": "\"Segwit2x development has been moving quickly according to plan\". Asked that day about replay protection, he answers that a change every wallet and exchange must make \"exacerbates the split\".",
+    "line": "\"Segwit2x development has been moving quickly according to plan\". On replay protection that day: the team \"is open to specific proposals\"; a change every wallet must make \"exacerbates the split\".",
     "page": "/glossary/segwit2x",
     "importance": 3,
     "people": [
@@ -3490,6 +3490,11 @@
       "publisher": "SegWit2x mailing list"
     },
     "support": [
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - his first reply of the same day on replay protection",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9n1QKhbFLic5%3DXAF-9xWwYXbibTJ1i4%2BCG9e4Mc3jW-Q%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      },
       {
         "label": "Mike Belshe, SegWit2x mailing list - reply of the same day on replay protection",
         "url": "https://www.learnbitcoin.com/archive/m/CANxODZ_s8mV1ZbQ-CwpVcgu1v-p_%2BgmnAN8NkkDJ4_FyCgFKAw%40mail.gmail.com",
@@ -3521,9 +3526,9 @@
     ]
   },
   {
-    "id": "2017-06-22-writes-that-91-percent-of-miners-support",
+    "id": "2017-06-22-posts-that-segwit2x-has-91-miner-support",
     "date": "2017-06-22",
-    "title": "Writes that 91 percent of miners support SegWit2x",
+    "title": "Posts that SegWit2x has \"91% miner support\"",
     "line": "His post on X: \"Segwit2x's 91% miner support is strongest consensus signal ever for blocksz growth. Hard work is just beginning.\" The figure is his.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
@@ -3667,7 +3672,7 @@
     "id": "2017-08-23-sends-the-august-status-report-peter-todd",
     "date": "2017-08-23",
     "title": "Sends the August status report; Peter Todd disputes a figure",
-    "line": "\"Hashpower continues to signal 90+% support for SegWit2x\". Peter Todd replies that this is \"a dishonest statement\". Belshe: \"What I said was verifiably true\". SegWit activates hours later.",
+    "line": "\"Hashpower continues to signal 90+% support for SegWit2x\". Peter Todd: \"a dishonest statement\", as \"almost 50% of hashing power switched to mining BCH\". Belshe: \"What I said was verifiably true\".",
     "page": "/glossary/segwit2x",
     "importance": 3,
     "people": [
@@ -3747,7 +3752,7 @@
     "id": "2017-10-14-writes-of-the-btc1-software-i-don-t-control-it",
     "date": "2017-10-14",
     "title": "Writes of the btc1 software: \"I don't control it\"",
-    "line": "\"It's an open source project, so I don't control it, but general sentiment is that it is done for now.\" That day he warns that the list \"will ban those that insist on spamming\", and bans one poster.",
+    "line": "\"It's an open source project, so I don't control it, but general sentiment is that it is done for now.\" That day he warns of a ban for \"those that insist on spamming\", and bans one poster.",
     "page": "/glossary/segwit2x",
     "importance": 3,
     "people": [
@@ -3763,6 +3768,11 @@
         "label": "Mike Belshe, SegWit2x mailing list - the warning of the same day",
         "url": "https://www.learnbitcoin.com/archive/m/CANxODZ_qS_xTTsiTwf9dm_eAL_R%3Dr6-SMgDN7LUguKvS4o9Vzg%40mail.gmail.com",
         "publisher": "SegWit2x mailing list"
+      },
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - his mail of the same day saying he has banned a poster",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ8OUu1XqEa%3D3nm0Juv0EqzZQomgqC2bzdUK%2BLduJMqHOQ%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
       }
     ]
   },
@@ -3770,7 +3780,7 @@
     "id": "2017-10-18-publishes-keeping-the-community-together",
     "date": "2017-10-18",
     "title": "Publishes \"Keeping the Community Together\"",
-    "line": "\"From the beginning, Segwit2x was designed to keep the community together.\" It calls replay protection \"a misnomer\". In an essay of October 14: \"2MB is still not close to enough.\"",
+    "line": "\"From the beginning, Segwit2x was designed to keep the community together.\" Replay protection, it says, \"is a misnomer when it comes to Segwit2x\". On October 14: \"2MB is still not close to enough.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -3803,10 +3813,10 @@
     }
   },
   {
-    "id": "2017-11-08-mike-belshe-s-mail-suspends-the-segwit2x-fork",
+    "id": "2017-11-08-belshe-s-mail-suspends-the-segwit2x-fork-over",
     "date": "2017-11-08",
-    "title": "Mike Belshe's mail suspends the SegWit2x fork; six names close it",
-    "line": "\"Until then, we are suspending our plans for the upcoming 2MB upgrade.\" The reason given: no \"sufficient consensus\", and \"keeping the community together\" matters more. Six names; Belshe sent it.",
+    "title": "Belshe's mail suspends the SegWit2x fork over six names, Garzik's one",
+    "line": "\"Until then, we are suspending our plans for the upcoming 2MB upgrade.\" Reasons given: no \"sufficient consensus\"; \"keeping the community together\" outweighs larger blocks. Six names; Belshe sent it.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -3880,7 +3890,13 @@
       "url": "https://x.com/mikebelshe/status/929521697362919424",
       "publisher": "his post on X"
     },
-    "support": []
+    "support": [
+      {
+        "label": "This site's archive of the SegWit2x list: 722 messages, May to December 2017",
+        "url": "https://www.learnbitcoin.com/archive/lists/segwit2x",
+        "publisher": "this site's archive"
+      }
+    ]
   },
   {
     "id": "2017-12-20-says-on-cnbc-that-bitcoin-may-halt-if-mining",

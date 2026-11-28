@@ -14,11 +14,11 @@ summary: "Sent the mail of November 8, 2017 that suspended the SegWit2x fork, ov
 ownWords:
   - { title: "Reply in the thread 'DarkWallet Best Practices'", date: "2013-12-19", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCtWXURDiKHvXfbAu2z-TzZQWA1Z42a0EhP3hKHyEv9ZyA%40mail.gmail.com" }
   - { title: "Reply in the thread 'New BIP32 structure'", date: "2014-03-27", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCs0JzNaik8abLu-qeDgRZDu75_oeUGG3SgrQs02U%3DxvxA%40mail.gmail.com" }
-  - { title: "Status update before the alpha milestone", date: "2017-06-14", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ8dDZ49mWhXbOC_GQ8%2BbYZJ%3DXOB%2B_Tc6MYP2shiPF%2BSOw%40mail.gmail.com" }
+  - { title: "Alpha Milestone", date: "2017-06-14", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ8dDZ49mWhXbOC_GQ8%2BbYZJ%3DXOB%2B_Tc6MYP2shiPF%2BSOw%40mail.gmail.com" }
   - { title: "August Status Report for SegWit2x", date: "2017-08-23", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ8wp7jSxgPZkbqMk5%2BQZB%3DoNNO4x43VZ%3DSECs92h2n1HA%40mail.gmail.com" }
   - { title: "Carpe Diem for Bitcoin", date: "2017-10-14", where: "Medium, archived copy", url: "https://web.archive.org/web/20171016041401/https://medium.com/@mikebelshe/carpe-diem-for-bitcoin-9f02e8263126" }
   - { title: "Keeping the Community Together", date: "2017-10-18", where: "Medium", url: "https://medium.com/@mikebelshe/keeping-the-community-together-5c4dcda7aeb4" }
-  - { title: "Segwit2x Final Steps", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
+  - { title: "Segwit2x Final Steps (sent over six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
   - { title: "Written statement to a subcommittee of the US House Committee on Financial Services", date: "2023-03-09", where: "US House of Representatives", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 photo: null
 archive: "mike-belshe"
@@ -37,15 +37,17 @@ sources:
   - { label: "US House Committee on Financial Services - written statement of Mike Belshe (March 9, 2023)", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 ---
 
-Mike Belshe sent the mail that suspended the SegWit2x fork on November
-8, 2017. His oldest mails in our archive of the developer list are of
-2013 and 2014, on how wallets that need several keys should be built. In
-2017 the SegWit2x list opened with a welcome mail that Jeff Garzik
-posted as coming "from Mike". The list's own page names Belshe's address
-among four that ran it, and from June to November he sent its status
-reports, signing most of them "CEO, BitGo, Inc". He argued for a larger
-block size and against building replay protection into the fork. Of the
-project's software, btc1, he wrote: "I don't control it". The mail of
+Mike Belshe sent the mail, closed by six names, that suspended the
+SegWit2x fork on November 8, 2017. His five mails in our archive of the
+developer list are of 2013 and 2014; two are on how wallets that need
+several keys should be built. In 2017 the SegWit2x list opened with a
+welcome mail that Jeff Garzik posted as coming "from Mike". A 2018 copy
+of the list's own page names Belshe's address among the four it was run
+by. He sent the list its status reports of June 14 and August 23, and
+signed most of his 23 mails to it, from June to November, "CEO, BitGo,
+Inc". He argued for a larger block size and against building replay
+protection into the fork. Of the project's software, btc1, he wrote:
+"It's an open source project, so I don't control it". The mail of
 November 8 speaks as "we" and closes with six names, his first: "we are
 suspending our plans for the upcoming 2MB upgrade." It was his last to
 the list. In March 2023 he testified to a subcommittee of the US House
