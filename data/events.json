@@ -1655,14 +1655,24 @@
         "label": "The second transaction, in block 227,727, which pays 250.001 BTC back to the first address",
         "url": "https://mempool.space/tx/48452bb4371e42ed526e7bcfd72d9c98fa0105f856d52e9a9a50073c5a3ee982",
         "publisher": "mempool.space"
+      },
+      {
+        "label": "ryanc, BitcoinTalk - post of August 10, 2015 (UTC): 'other than by accident (and those coins were returned within minutes)'",
+        "url": "https://bitcointalk.org/index.php?topic=1148611.msg12099401#msg12099401",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "The draft of the same slides, filed with the conference on July 20, 2015, which pictures both transactions",
+        "url": "https://media.defcon.org/DEF%20CON%2023/DEF%20CON%2023%20presentations/DEF%20CON%2023%20-%20Ryan-Castellucci-Cracking-Cryptocurrency-Brainwallets.pdf",
+        "publisher": "the conference's media server"
       }
     ]
   },
   {
-    "id": "2013-03-24-makes-an-account-on-the-bitcoin-forum",
+    "id": "2013-03-24-first-posts-on-the-bitcoin-forum",
     "date": "2013-03-24",
-    "title": "Makes an account on the Bitcoin forum",
-    "line": "The account ryanc's earliest post in the forum's archive, later the same day: \"I've been involved in bitcoin for about two years, but have historically just lurked here without an account.\"",
+    "title": "First posts on the Bitcoin forum",
+    "line": "The account ryanc's earliest post in the forum's archive (17:53 UTC): \"I've been involved in bitcoin for about two years, but have historically just lurked here without an account.\"",
     "page": "/people/ryan-castellucci",
     "importance": 3,
     "people": [
@@ -3158,7 +3168,7 @@
     "id": "2015-07-08-says-why-they-will-release-a-brain-wallet",
     "date": "2015-07-08",
     "title": "Says why they will release a brain wallet cracker",
-    "line": "\"Releasing a cracker will give concrete, indisputable evidence of what's actually possible, and mine probably isn't faster than what bad guys are already using.\" To users: \"move your coins - NOW!\"",
+    "line": "\"Releasing a cracker will give concrete, indisputable evidence of what's actually possible\". Other crackers, it says, were \"at least an order of magnitude slower than what I'll be releasing\".",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -3227,7 +3237,7 @@
     "id": "2015-08-07-gives-the-def-con-23-talk-cracking",
     "date": "2015-08-07",
     "title": "Gives the DEF CON 23 talk \"Cracking Cryptocurrency Brainwallets\"",
-    "line": "From their slides: \"Brainwallets make the Blockchain a public password hash database\". Of the wallets they had cracked, the peak balances add \"up to 733 BTC\", and: \"I didn't take any of it\".",
+    "line": "From their slides: \"Brainwallets make the Blockchain a public password hash database\". Of the peak balances of the wallets they had cracked: \"it adds up to 733 BTC\", and: \"I didn't take any of it\".",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -3250,7 +3260,7 @@
     "id": "2015-08-08-brainflayer-s-code-becomes-public",
     "date": "2015-08-08",
     "title": "Brainflayer's code becomes public",
-    "line": "The push reaches GitHub at 00:07 UTC, the evening of the talk in Las Vegas. Its first README: \"Just because you can steal someone's money doesn't mean you should. Don't be a jerk.\"",
+    "line": "The push reaches GitHub at 00:07 UTC, three hours after the talk's slot in Las Vegas. Its first README: \"Just because you can steal someone's money doesn't mean you should. Don't be a jerk.\"",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -3266,6 +3276,11 @@
         "label": "ryanc, BitcoinTalk - post of August 28, 2015: 'The initial release of brainflayer deliberately has very limited documentation to keep unskilled people from using it.'",
         "url": "https://bitcointalk.org/index.php?topic=1148611.msg12269044#msg12269044",
         "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "GitHub's public event archive for the hour from 00:00 UTC on August 8, 2015: the push at 00:07:05",
+        "url": "https://data.gharchive.org/2015-08-08-0.json.gz",
+        "publisher": "GH Archive"
       }
     ]
   },
@@ -3280,7 +3295,7 @@
       "ryan-castellucci"
     ],
     "source": {
-      "label": "ryanc, BitcoinTalk - post of August 10, 2015 in the thread on the talk",
+      "label": "ryanc, BitcoinTalk - post of August 10, 2015 (UTC) in the thread on the talk",
       "url": "https://bitcointalk.org/index.php?topic=1148611.msg12099401#msg12099401",
       "publisher": "BitcoinTalk"
     },
@@ -3837,7 +3852,7 @@
     "id": "2016-02-08-is-third-author-of-a-paper-on-the-speed-of-key",
     "date": "2016-02-08",
     "title": "Is third author of a paper on the speed of key cracking",
-    "line": "\"Speed Optimizations in Bitcoin Key Recovery Attacks\", by Nicolas Courtois, Guangyan Song and Ryan Castellucci, prices the attack on rented servers: \"55.86 dollars to check a trillion passwords\".",
+    "line": "By Nicolas Courtois, Guangyan Song and Ryan Castellucci: \"Speed Optimizations in Bitcoin Key Recovery Attacks\". Its journal version prices the attack: \"55.86 dollars to check a trillion passwords\".",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -3873,7 +3888,7 @@
     "id": "2016-02-25-a-paper-they-co-wrote-measures-brain-wallet-use",
     "date": "2016-02-25",
     "title": "A paper they co-wrote measures brain wallet use",
-    "line": "\"The Bitcoin Brain Drain\", with Marie Vasek, Joseph Bonneau, Cameron Keith and Tyler Moore, finds 884 such wallets: \"all but 21 wallets were drained, usually within 24 hours but often within minutes\".",
+    "line": "\"The Bitcoin Brain Drain\", by Marie Vasek, Joseph Bonneau, Ryan Castellucci, Cameron Keith and Tyler Moore: \"all but 21 wallets were drained, usually within 24 hours but often within minutes\".",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -4162,9 +4177,9 @@
     ]
   },
   {
-    "id": "2016-09-17-writes-up-a-transaction-built-as-a-puzzle",
+    "id": "2016-09-17-writes-up-a-transaction-the-forum-calls-a",
     "date": "2016-09-17",
-    "title": "Writes up a transaction built as a puzzle",
+    "title": "Writes up a transaction the forum calls a puzzle",
     "line": "Brainflayer turned up a transaction of 256 outputs: \"This appears to be deliberate\". Of randomly made keys: \"there is no cause for concern\". A forum thread on the transaction began in December 2015.",
     "page": "/rabbit-hole/quindecillions",
     "importance": 3,
@@ -4808,7 +4823,7 @@
       "ryan-castellucci"
     ],
     "source": {
-      "label": "Ryan Castellucci, Marie Vasek - Measuring the Use and Abuse of Brain Wallets, the slides (July 25, 2017)",
+      "label": "Marie Vasek, Ryan Castellucci - Measuring the Use and Abuse of Brain Wallets, the slides (July 25, 2017)",
       "url": "https://rya.nc/files/measuring_the_use_and_abuse_of_brain_wallets.pdf",
       "publisher": "Ryan Castellucci's site"
     },
@@ -4817,6 +4832,11 @@
         "label": "Ryan Castellucci - Optimizations for Bitcoin key cracking, the slides",
         "url": "https://rya.nc/files/optimizations_for_bitcoin_key_cracking.pdf",
         "publisher": "Ryan Castellucci's site"
+      },
+      {
+        "label": "BSides Las Vegas 2017 - the event's schedule: both talks on Tuesday, July 25",
+        "url": "https://bsideslv2017.sched.com/",
+        "publisher": "the event's own schedule"
       }
     ]
   },
@@ -5456,7 +5476,7 @@
     "id": "2018-07-27-examines-a-hardware-wallet-that-makes-keys-from",
     "date": "2018-07-27",
     "title": "Examines a hardware wallet that makes keys from a passphrase",
-    "line": "From the maker's published material, with no device in hand, they conclude that its addresses \"can be cracked without any access to the device\". \"I strongly advise against using one of these devices.\"",
+    "line": "From the maker's published material, with no device in hand, they conclude that thieves \"can rob users who choose weak passphrases without needing to steal the hardware wallet first\".",
     "page": "/glossary/brain-wallet",
     "importance": 3,
     "people": [
@@ -5469,8 +5489,8 @@
     },
     "support": [
       {
-        "label": "ryanc, BitcoinTalk - posts of July 31, 2018: 'These addresses can be cracked without any access to the device.'",
-        "url": "https://bitcointalk.org/index.php?action=profile;u=92305;sa=showPosts",
+        "label": "ryanc, BitcoinTalk - post of July 31, 2018 (UTC) on the same finding",
+        "url": "https://bitcointalk.org/index.php?topic=4728864.msg43238874#msg43238874",
         "publisher": "BitcoinTalk"
       }
     ]
@@ -6757,6 +6777,29 @@
     ]
   },
   {
+    "id": "2023-02-09-the-readme-says-they-are-not-currently",
+    "date": "2023-02-09",
+    "title": "The README says they are \"not currently maintaining\" Brainflayer",
+    "line": "\"I am not currently maintaining Brainflayer.\" And: \"I have moved on to other things.\" The note's commit was made on GitHub on February 9, 2023; the repository's newest commits are of May 16, 2024.",
+    "page": "/people/ryan-castellucci",
+    "importance": 3,
+    "people": [
+      "ryan-castellucci"
+    ],
+    "source": {
+      "label": "ryancdotorg/brainflayer - the README and the commit record (read November 28, 2026)",
+      "url": "https://github.com/ryancdotorg/brainflayer",
+      "publisher": "the program's repository"
+    },
+    "support": [
+      {
+        "label": "ryancdotorg/brainflayer commit f7a766e - Update README.md (Ryan Castellucci, February 9, 2023)",
+        "url": "https://github.com/ryancdotorg/brainflayer/commit/f7a766e921abd3948bfc0529e38c9a315d3cc462",
+        "publisher": "the program's repository"
+      }
+    ]
+  },
+  {
     "id": "2023-02-adds-a-note-above-the-2016-post",
     "date": "2023-02",
     "title": "Adds a note above the 2016 post",
@@ -7313,23 +7356,6 @@
         "publisher": "court docket"
       }
     ]
-  },
-  {
-    "id": "2024-05-16-the-readme-says-they-no-longer-maintain",
-    "date": "2024-05-16",
-    "title": "The README says they no longer maintain Brainflayer",
-    "line": "\"I am not currently maintaining Brainflayer.\" And: \"I have moved on to other things.\" The note is dated February 9, 2023 and on the main branch since May 16, 2024, the day of the newest commits.",
-    "page": "/people/ryan-castellucci",
-    "importance": 3,
-    "people": [
-      "ryan-castellucci"
-    ],
-    "source": {
-      "label": "ryancdotorg/brainflayer - the README and the commit record (read November 28, 2026)",
-      "url": "https://github.com/ryancdotorg/brainflayer",
-      "publisher": "the program's repository"
-    },
-    "support": []
   },
   {
     "id": "2024-07-03-sends-the-list-bitcoin-core-s-policy-for",
