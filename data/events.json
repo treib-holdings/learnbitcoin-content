@@ -917,9 +917,9 @@
     ]
   },
   {
-    "id": "2011-06-13-proposes-finding-first-peers-through-bittorrent",
+    "id": "2011-06-13-asks-why-bitcoin-does-not-find-first-peers",
     "date": "2011-06-13",
-    "title": "Proposes finding first peers through BitTorrent trackers",
+    "title": "Asks why Bitcoin does not find first peers through BitTorrent trackers",
     "line": "His oldest mail in our archive: \"I was wondering why we didn't adopt BitTorrent tracker bootstrapping until now?\" In December 2010 his blog calls it \"an amazing time to be part of the Bitcoin family\".",
     "page": "/glossary/peer-discovery",
     "importance": 3,
@@ -1958,7 +1958,7 @@
     "id": "2013-09-publishes-a-measurement-of-how-blocks-spread",
     "date": "2013-09",
     "title": "Publishes a measurement of how blocks spread through the network",
-    "line": "With Roger Wattenhofer: \"The median time until a node receives a block is 6.5 seconds whereas the mean is at 12.6 seconds.\" It counts 169 forks in 10,000 blocks mined in 2012, a fork rate of 1.69%.",
+    "line": "With Roger Wattenhofer: \"The median time until a node receives a block is 6.5 seconds whereas the mean is at 12.6 seconds.\" It counts 169 forks in 10,000 blocks from height 180,000, a rate of 1.69%.",
     "page": "/glossary/block-propagation",
     "importance": 3,
     "people": [
@@ -2055,9 +2055,9 @@
     "support": []
   },
   {
-    "id": "2013-11-24-puts-daily-propagation-measurements-on-his-site",
+    "id": "2013-11-24-puts-daily-propagation-measurements-on",
     "date": "2013-11-24",
-    "title": "Puts daily propagation measurements on his site",
+    "title": "Puts daily propagation measurements on bitcoinstats.com",
     "line": "\"I thought I'd dig up my measurement code from the Information Propagation paper and automate it as much as possible.\" He ends: \"Hope this helps getting the blockchain fork rate down :-)\"",
     "page": "/glossary/block-propagation",
     "importance": 3,
@@ -2111,7 +2111,7 @@
     "id": "2014-01-03-his-dns-seed-is-merged-into-bitcoin-s-code",
     "date": "2014-01-03",
     "title": "His DNS seed is merged into Bitcoin's code",
-    "line": "The oldest of eight commits under his name there adds seed.bitcoinstats.com to the addresses a new node asks for its first peers. In August 2024 a commit by Ava Chow removes it.",
+    "line": "His oldest commit there adds seed.bitcoinstats.com to the addresses a new node asks for its first peers. In August 2024 a commit by Ava Chow removes it.",
     "page": "/glossary/peer-discovery",
     "importance": 3,
     "people": [
@@ -2363,7 +2363,7 @@
     "id": "2014-03-26-posts-a-paper-testing-mt-gox-s-malleability",
     "date": "2014-03-26",
     "title": "Posts a paper testing Mt. Gox's malleability claim",
-    "line": "With Roger Wattenhofer: \"there was no widespread use of malleability attacks before the closure of MtGox\"; by such attacks \"barely 386 bitcoins could have been stolen\". Its data start in January 2013.",
+    "line": "With Roger Wattenhofer: \"there was no widespread use of malleability attacks before the closure of MtGox\". From January 2013 until withdrawals stopped, \"barely 386 bitcoins could have been stolen\".",
     "page": "/glossary/mt-gox",
     "importance": 3,
     "people": [
@@ -3018,7 +3018,7 @@
     "id": "2015-06-05-begins-to-sign-his-own-builds-of-bitcoin-core",
     "date": "2015-06-05",
     "title": "Begins to sign his own builds of Bitcoin Core releases",
-    "line": "The first of 39 commits of signatures, running to December 2018, for release files he built himself. Such signatures let anyone check that the published files match the source code.",
+    "line": "The first of 39 commits of signatures, running to December 2018, for release files he built himself. When several builders' signatures match, the published files are shown to come from the source.",
     "page": "/people/christian-decker",
     "importance": 3,
     "people": [
@@ -3416,6 +3416,11 @@
         "label": "Christian Decker - On the Scalability and Security of Bitcoin, doctoral thesis, ETH Zurich, 2016 (Diss. ETH No. 23233)",
         "url": "https://doi.org/10.3929/ethz-a-010619000",
         "publisher": "ETH Zurich's research collection"
+      },
+      {
+        "label": "Christian Decker, snyke.net - his list of publications",
+        "url": "https://snyke.net/publications/",
+        "publisher": "his own site"
       }
     ]
   },
@@ -4228,10 +4233,10 @@
     ]
   },
   {
-    "id": "2016-10-05-buys-a-picture-of-a-cat-over-lightning-on-the",
+    "id": "2016-10-05-reports-buying-a-picture-of-a-cat-over",
     "date": "2016-10-05",
-    "title": "Buys a picture of a cat over Lightning, on the test network",
-    "line": "The mail he sends carries Rusty Russell's post: Decker \"purchased the feline picture\" in \"the first end-to-end test of a lightning micropayment network\".",
+    "title": "Reports buying a picture of a cat over Lightning, on the test network",
+    "line": "The mail he sends carries Rusty Russell's post: Decker \"purchased the feline picture\" in \"the first end-to-end test of a lightning micropayment network\". The mail gives no day for the test.",
     "page": "/glossary/lightning-network",
     "importance": 3,
     "people": [
@@ -4876,9 +4881,9 @@
     }
   },
   {
-    "id": "2017-08-10-tests-the-three-lightning-implementations",
+    "id": "2017-08-10-tests-three-lightning-implementations-against",
     "date": "2017-08-10",
-    "title": "Tests the three Lightning implementations against each other",
+    "title": "Tests three Lightning implementations against each other",
     "line": "\"I've been testing the three implementations that are most active in the spec against each other.\" On December 6, a post by him and Rusty Russell reports the specification's first release candidate.",
     "page": "/glossary/lightning-network",
     "importance": 3,
@@ -5379,7 +5384,7 @@
     "id": "2018-04-30-announces-the-eltoo-paper-and-proposes-sighash",
     "date": "2018-04-30",
     "title": "Announces the eltoo paper and proposes SIGHASH_NOINPUT",
-    "line": "For eltoo, \"we need a minor change to Bitcoin: the introduction of the SIGHASH_NOINPUT flag\". The flag \"was previously mentioned on the list by Joseph Poon\". It is merged as BIP 118 on May 21.",
+    "line": "For eltoo, \"we need a minor change to Bitcoin: the introduction of the SIGHASH_NOINPUT flag\". Filed as BIP 118 on May 21, the proposal names Joseph Poon and Thaddeus Dryja \"the original inventors\".",
     "page": "/glossary/eltoo",
     "importance": 3,
     "people": [
@@ -5797,7 +5802,7 @@
     "id": "2019-09-30-calls-his-bip-118-and-towns-s-draft",
     "date": "2019-09-30",
     "title": "Calls his BIP 118 and Towns's draft \"complementary and not competing\"",
-    "line": "\"I'd like to stress that both proposals are complementary and not competing\". On July 8, 2021 a revision by Anthony Towns replaces BIP 118's text; its header still lists Decker first.",
+    "line": "\"I'd like to stress that both proposals are complementary and not competing\". On July 8, 2021 a revision by Anthony Towns replaces BIP 118's text; its header lists Decker first and Towns second.",
     "page": "/glossary/anyprevout",
     "importance": 3,
     "people": [
@@ -8083,10 +8088,10 @@
     }
   },
   {
-    "id": "2026-04-13-writes-i-had-mostly-given-up-on-apo",
+    "id": "2026-04-13-thanks-the-author-of-an-eltoo-demonstration-on",
     "date": "2026-04-13",
-    "title": "Writes: \"I had mostly given up on APO\"",
-    "line": "To a developer who ran an eltoo-style chain on signet with BIP 118's signatures: \"I had mostly given up on APO or any other combination of opcodes landing, so seeing this moving again is amazing.\"",
+    "title": "Thanks the author of an eltoo demonstration on signet",
+    "line": "To a poster who ran an eltoo-style chain on signet with BIP 118's signatures: \"I had mostly given up on APO or any other combination of opcodes landing, so seeing this moving again is amazing.\"",
     "page": "/glossary/anyprevout",
     "importance": 3,
     "people": [
