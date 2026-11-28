@@ -35,7 +35,7 @@ sources:
   - { label: "TimRuffing, BitcoinTalk - CoinShuffle: Practical Decentralized Coin Mixing for Bitcoin (April 12, 2014; last edited April 24, 2014): 'it does not require a mixing server'", url: "https://bitcointalk.org/index.php?topic=567625.msg6183921#msg6183921" }
   - { label: "Tim Ruffing, bitcoin-development mailing list - mail of August 6, 2014 (UTC) on CoinShuffle, signed by the three authors: 'our only goal was to demonstrate feasibility and estimate the performance of our approach'", url: "https://www.learnbitcoin.com/archive/m/8137823.B0x87S28xY%40calzone" }
   - { label: "Tim Ruffing, bitcoin-dev mailing list - first of three replies of January 24, 2018 in the Taproot thread", url: "https://www.learnbitcoin.com/archive/m/1516786100.2567.18.camel%40mmci.uni-saarland.de" }
-  - { label: "bitcoin/bips commit 6e77233 - the Schnorr draft's first text (Pieter Wuille, July 2018): it 'had input from' seven people, Tim Ruffing among them", url: "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2" }
+  - { label: "bitcoin/bips commit 6e77233 - Add draft for Schnorr BIP (Pieter Wuille; author date July 2018, later contributions squashed in): it 'had input from' seven people, Tim Ruffing among them", url: "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2" }
   - { label: "bitcoin/bips commit f429750 - Update authors (Pieter Wuille; authored December 18, 2019 UTC)", url: "https://github.com/bitcoin/bips/commit/f4297500367073c2b44dca1313cba1ca2794a37c" }
   - { label: "Jonas Nick, Tim Ruffing, Yannick Seurin - MuSig2: Simple Two-Round Schnorr Multi-Signatures (Cryptology ePrint Archive 2020/1261; the record gives 'Tim Ruffing, Blockstream')", url: "https://eprint.iacr.org/2020/1261" }
   - { label: "Jonas Nick, Tim Ruffing, Yannick Seurin - DahLIAS: Discrete Logarithm-Based Interactive Aggregate Signatures (Cryptology ePrint Archive 2025/692)", url: "https://eprint.iacr.org/2025/692" }
@@ -55,7 +55,7 @@ coins that "does not require a mixing server", and told the developer
 list that the prototype's only goal was "to demonstrate feasibility and
 estimate the performance of our approach". In January 2018, in the
 thread on the Taproot proposal, Ruffing sketched a way to move old coins
-if signatures were broken. The 2018 Schnorr draft names Ruffing among
+if signatures were broken. The Schnorr draft named Ruffing among
 seven people it had input from, and a commit of Pieter Wuille's in
 December 2019 added the name to its author line. The Taproot and
 Tapscript BIPs have other authors. With Jonas Nick and Yannick Seurin,

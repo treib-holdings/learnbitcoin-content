@@ -11,7 +11,7 @@ match: ["Jonas Nick"]
 living: true
 eras: ["2013-2017", "2018-today"]
 roles: ["cryptographer", "developer"]
-summary: "Second author of BIP 340, Schnorr signatures, and of the Taproot and Tapscript BIPs; first author of the MuSig2 BIP; co-author of the MuSig2 and DahLIAS papers."
+summary: "Second listed author of BIP 340, Schnorr signatures, and of the Taproot and Tapscript BIPs; first listed author of the MuSig2 BIP; co-author of the MuSig2 and DahLIAS papers."
 ownWords:
   - { title: "Privacy in BitcoinJ", date: "2015-02-12", where: "Jonas Nick's blog", url: "https://nickler.ninja/blog/2015/02/12/privacy-in-bitcoinj/" }
   - { title: "A Validation-cost Metric for Bitcoin", date: "2015-12-13", where: "Jonas Nick's blog", url: "https://nickler.ninja/blog/2015/12/13/validation-cost-metric/" }
@@ -36,7 +36,7 @@ sources:
   - { label: "Jonas Nick, nickler.ninja - Privacy in BitcoinJ (February 12, 2015)", url: "https://nickler.ninja/blog/2015/02/12/privacy-in-bitcoinj/" }
   - { label: "Jonas Nick, nickler.ninja - Guessing Bitcoin's P2P Connections (March 6, 2015)", url: "https://nickler.ninja/blog/2015/03/06/guessing-bitcoins-p2p-connections/" }
   - { label: "bitcoin/bitcoin commit 9c27379 - Reduce fingerprinting through timestamps in 'addr' messages (Pieter Wuille; merged March 17, 2015): 'Suggested by Jonas Nick.'", url: "https://github.com/bitcoin/bitcoin/commit/9c2737901b5203f267d21d728019d64b46f1d9f3" }
-  - { label: "bitcoin/bips commit 6e77233 - the Schnorr draft's first text (Pieter Wuille, July 2018): it 'had input from' seven people, Jonas Nick among them", url: "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2" }
+  - { label: "bitcoin/bips commit 6e77233 - Add draft for Schnorr BIP (Pieter Wuille; author date July 2018, later contributions squashed in): it 'had input from' seven people, Jonas Nick among them", url: "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2" }
   - { label: "bitcoin/bips commit f429750 - Update authors (Pieter Wuille; authored December 18, 2019 UTC)", url: "https://github.com/bitcoin/bips/commit/f4297500367073c2b44dca1313cba1ca2794a37c" }
   - { label: "bitcoin/bips commit ed01c1a - Switch to 32 byte public keys in bip-schnorr (Jonas Nick, July 6, 2019)", url: "https://github.com/bitcoin/bips/commit/ed01c1a7761570db6dd788a3d012d10fe7dbf93a" }
   - { label: "bitcoin-core/secp256k1 pull request 558 - Add schnorrsig module which implements BIP-340 compliant signatures (merged September 11, 2020): 'Based on apoelstra's work.'", url: "https://github.com/bitcoin-core/secp256k1/pull/558" }
@@ -48,21 +48,23 @@ sources:
   - { label: "Bitcoin Core developers' IRC meeting of June 25, 2026, the meeting's log: 'I'm stepping down as a libsecp256k1 maintainer.'", url: "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-06-25_16_00.log.html" }
 ---
 
-Jonas Nick is the second listed author of BIP 340, Schnorr signatures,
-and of the Taproot and Tapscript BIPs, 341 and 342, and the first of BIP
-327, MuSig2. Nick's own page says: "I work on cryptography for Bitcoin
-at Blockstream Research". In 2015 Nick's blog showed that wallets built
-on BitcoinJ gave away their addresses, and how a node's outbound peers
-could be guessed; Bitcoin Core merged a fix for the second whose commit
-reads "Suggested by Jonas Nick." The 2018 Schnorr draft thanked Nick for
-input, and a commit of Pieter Wuille's in December 2019 put Nick on the
-author lines of all three drafts. Nick wrote the change that gave the
-Schnorr draft 32-byte keys, and the Schnorr module of libsecp256k1,
-whose pull request says it is "Based on apoelstra's work". With Tim
-Ruffing and Yannick Seurin, Nick published the MuSig2 paper in 2020 and
-DahLIAS in 2025. In 2022 the authors of the MuSig2 draft found an attack
-on it and fixed it before it became BIP 327. Since December 2025 Nick
-has published on hash-based signatures, which a report with Mikhail
-Kudinov calls "a promising post-quantum alternative for Bitcoin", and is
-one of six authors of the SHRINCS draft, which has no BIP number. In
-June 2026 Nick stepped down as a maintainer of libsecp256k1.
+Jonas Nick is the second listed author, after Pieter Wuille, of BIP 340,
+Schnorr signatures, and of the Taproot and Tapscript BIPs, 341 and 342,
+and the first of BIP 327, MuSig2. Nick's own page says: "I work on
+cryptography for Bitcoin at Blockstream Research". In 2015 Nick's blog
+showed that wallets built on BitcoinJ gave away their addresses, and how
+a node's outbound peers could be guessed; a fix for the second in
+Bitcoin Core carries the line "Suggested by Jonas Nick." The Schnorr
+draft had named Nick for input, and a commit of Pieter Wuille's in
+December 2019 put Nick on the author lines of all three drafts. After
+others suggested dropping a byte, Nick wrote the change that gave the
+Schnorr draft 32-byte keys. Nick also wrote the Schnorr module of
+libsecp256k1, whose pull request says it is "Based on apoelstra's work".
+With Tim Ruffing and Yannick Seurin, Nick posted the MuSig2 paper in
+2020 and DahLIAS in 2025. In 2022 Yannick Seurin and the MuSig2 draft's
+three authors found an attack on it; the draft was fixed before it
+became BIP 327. In June 2026 Nick stepped down as a maintainer of
+libsecp256k1. Since December 2025 Nick has published on hash-based
+signatures, which a report with Mikhail Kudinov calls "a promising
+post-quantum alternative for Bitcoin", and is one of six authors of the
+SHRINCS draft, which has no BIP number.

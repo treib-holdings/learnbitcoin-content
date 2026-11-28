@@ -2874,7 +2874,7 @@
     "id": "2015-03-06-shows-how-a-node-s-outbound-peers-can-be",
     "date": "2015-03-06",
     "title": "Shows how a node's outbound peers can be guessed",
-    "line": "\"The attacker can reliably guess all of the outbound connections of a victim\", from the timestamps on addresses. On March 17 Bitcoin Core merges a fix by Pieter Wuille: \"Suggested by Jonas Nick.\"",
+    "line": "\"The attacker can reliably guess all of the outbound connections of a victim\", from the timestamps on addresses. Pieter Wuille's fix, written March 5, is merged March 17: \"Suggested by Jonas Nick.\"",
     "page": "/people/jonas-nick",
     "importance": 3,
     "people": [
@@ -3071,7 +3071,7 @@
     "id": "2015-06-14-re-runs-a-mining-scenario-for-the-developer",
     "date": "2015-06-14",
     "title": "Re-runs a mining scenario for the developer list",
-    "line": "Nick's oldest mail in our archive, to Pieter Wuille: \"I've recreated the scenario with Gavin's simulation and got similar results.\" Can miners exploit bigger blocks? Nick's blog: \"We don't know yet.\"",
+    "line": "Nick's oldest mail in our archive answers Pieter Wuille: \"I've recreated the scenario with Gavin's simulation and got similar results.\" Can miners exploit bigger blocks? The blog: \"We don't know yet.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -5681,7 +5681,7 @@
     "id": "2019-07-06-writes-the-change-that-gives-the-schnorr-draft",
     "date": "2019-07-06",
     "title": "Writes the change that gives the Schnorr draft 32-byte keys",
-    "line": "Nick's commit \"Switch to 32 byte public keys in bip-schnorr\" is of July 6. On August 9 Pieter Wuille writes that dropping a byte \"has been suggested\" and that \"Jonas Nick found\" the cleanest way.",
+    "line": "Dropping a byte \"has been suggested\", Pieter Wuille writes on August 9; \"Jonas Nick found\" a 32-byte key type \"seems cleanest\". Nick's commit \"Switch to 32 byte public keys in bip-schnorr\": July 6.",
     "page": "/glossary/x-only-public-key",
     "importance": 3,
     "people": [
@@ -5823,7 +5823,7 @@
     "id": "2019-12-18-jonas-nick-and-tim-ruffing-join-the-schnorr",
     "date": "2019-12-18",
     "title": "Jonas Nick and Tim Ruffing join the Schnorr draft's author line",
-    "line": "Pieter Wuille's commit \"Update authors\" adds both; the 2018 draft had thanked both for \"input\". It adds Nick and Anthony Towns to the Taproot drafts. BIPs 340 to 342 are merged on January 24, 2020.",
+    "line": "Pieter Wuille's commit \"Update authors\" adds both; the draft had thanked the two for \"input\". It adds Nick and Anthony Towns to the Taproot drafts. BIPs 340 to 342 are merged on January 24, 2020.",
     "page": "/glossary/bip-340",
     "importance": 3,
     "people": [
@@ -5847,7 +5847,7 @@
         "publisher": "BIP 341"
       },
       {
-        "label": "bitcoin/bips commit 6e77233 - the Schnorr draft's first text (Pieter Wuille, July 2018): it 'had input from' seven people, Nick and Ruffing among them",
+        "label": "bitcoin/bips commit 6e77233 - Add draft for Schnorr BIP (Pieter Wuille; author date July 2018, later contributions squashed in): it 'had input from' seven people, Nick and Ruffing among them",
         "url": "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2",
         "publisher": "the BIPs repository"
       }
@@ -6529,7 +6529,7 @@
     "id": "2022-10-11-jonas-nick-tells-the-list-of-an-attack-on-the",
     "date": "2022-10-11",
     "title": "Jonas Nick tells the list of an attack on the MuSig2 draft",
-    "line": "\"Yannick Seurin, Tim Ruffing, Elliott Jin, and I discovered an attack against the latest version of BIP MuSig2\" for tweaked keys. The paper's proof stands, Nick writes. The fix: November 3.",
+    "line": "\"Yannick Seurin, Tim Ruffing, Elliott Jin, and I discovered an attack against the latest version of BIP MuSig2\" for tweaked keys. The paper's proof stands, the mail says. The fix: November 3.",
     "page": "/glossary/musig2",
     "importance": 3,
     "people": [
@@ -7433,7 +7433,7 @@
     "id": "2024-11-04-tags-the-libsecp256k1-release-that-adds-musig2",
     "date": "2024-11-04",
     "title": "Tags the libsecp256k1 release that adds MuSig2",
-    "line": "Release 0.6.0: \"This release adds a MuSig2 module\". The module's pull request, merged on October 7 with five commits of Nick's, says: \"Most of the code is a copy from\" a fork of the library.",
+    "line": "Release 0.6.0: \"This release adds a MuSig2 module\". The module's pull request, merged on October 7 with five commits of Nick's, says: \"Most of the code is a copy from\" libsecp256k1-zkp.",
     "page": "/glossary/musig2",
     "importance": 3,
     "people": [
@@ -7589,7 +7589,7 @@
     "id": "2025-04-16-nick-ruffing-and-seurin-post-the-dahlias-paper",
     "date": "2025-04-16",
     "title": "Nick, Ruffing and Seurin post the DahLIAS paper",
-    "line": "Next day Nick tells the list each signer signs \"their own message\", and calls it \"an attractive building block for a potential CISA proposal\". BIP 459, a draft by Fabian Jahr, specifies it.",
+    "line": "Next day the three tell the list each signer signs \"their own message\", and call it \"an attractive building block for a potential CISA proposal\". BIP 459, a draft by Fabian Jahr, specifies it.",
     "page": "/glossary/signature-aggregation",
     "importance": 3,
     "people": [
@@ -7907,10 +7907,10 @@
     }
   },
   {
-    "id": "2025-12-05-posts-a-report-on-hash-based-signatures-with",
+    "id": "2025-12-05-mikhail-kudinov-and-jonas-nick-post-a-report-on",
     "date": "2025-12-05",
-    "title": "Posts a report on hash-based signatures with Mikhail Kudinov",
-    "line": "The report calls such schemes \"a promising post-quantum alternative for Bitcoin\". Nick tells the list that for HD wallets and multi-signatures \"the paper is also a negative result\".",
+    "title": "Mikhail Kudinov and Jonas Nick post a report on hash-based signatures",
+    "line": "The report calls such schemes \"a promising post-quantum alternative for Bitcoin\". Nick tells the list that on fitting them to HD wallets and multi-signatures \"the paper is also a negative result\".",
     "page": "/rabbit-hole/quantum-and-bitcoin",
     "importance": 3,
     "people": [
@@ -8230,7 +8230,7 @@
     "id": "2026-06-25-steps-down-as-a-maintainer-of-libsecp256k1",
     "date": "2026-06-25",
     "title": "Steps down as a maintainer of libsecp256k1",
-    "line": "At the developers' meeting: \"I'm stepping down as a libsecp256k1 maintainer.\" Nick says the role needs more time than Nick can give. Nick's key leaves the project's security contacts on June 30.",
+    "line": "At the developers' meeting: \"I'm stepping down as a libsecp256k1 maintainer.\" Nick cites a lack of \"the time and attention that the role deserves\". The key leaves the security contacts on June 30.",
     "page": "/people/jonas-nick",
     "importance": 3,
     "people": [
@@ -8383,9 +8383,14 @@
     },
     "support": [
       {
-        "label": "The SHRINCS draft - its header ('BIP: ?', six authors, 'Status: Draft') and the mail that announced it, by conduition (August 26, 2026)",
-        "url": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158",
-        "publisher": "Delving Bitcoin"
+        "label": "The SHRINCS draft - its header: 'BIP: ?', six authors, 'Status: Draft' (read November 28, 2026)",
+        "url": "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md",
+        "publisher": "the draft's repository"
+      },
+      {
+        "label": "conduition, bitcoin-dev mailing list - the mail of August 26, 2026 that announced the draft",
+        "url": "https://www.learnbitcoin.com/archive/m/-w8D4WbD7zY2bfYQIES40iBZQWbZx6ab-S6EW8tWsMEFaHO9NEOLUkte_MZZgNQDd0pljCM2wD1Ccnk3BfjwLPgCiVz-NfTwjHJ4aZHUqUw%3D%40proton.me",
+        "publisher": "bitcoin-dev mailing list"
       }
     ]
   },
@@ -8457,7 +8462,7 @@
     "id": "2026-11-02-bip-458-half-aggregation-enters-the-bips",
     "date": "2026-11-02",
     "title": "BIP 458, half-aggregation, enters the BIPs repository",
-    "line": "Authors: Tim Ruffing, Jonas Nick, Fabian Jahr; status Draft. Nick posted the first draft on July 8, 2022, thanking Elliott Jin and Ruffing for review. The BIP credits the idea to Tadge Dryja, 2017.",
+    "line": "Authors: Tim Ruffing, Jonas Nick, Fabian Jahr; status Draft. Nick posted a draft on July 8, 2022, thanking Elliott Jin and Ruffing for review. The BIP credits the idea to Tadge Dryja, 2017.",
     "page": "/glossary/signature-aggregation",
     "importance": 3,
     "people": [
