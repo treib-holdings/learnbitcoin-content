@@ -698,7 +698,7 @@
     "support": [
       {
         "label": "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023 (archived copy of December 1, 2023)",
-        "url": "http://web.archive.org/web/20231201213118/https://ocean.xyz/about",
+        "url": "https://web.archive.org/web/20231201213118/https://ocean.xyz/about",
         "publisher": "his message of 2023"
       }
     ]
@@ -1115,9 +1115,9 @@
     "support": []
   },
   {
-    "id": "2013-03-12-finds-the-lock-error-on-the-night-of-the-chain",
+    "id": "2013-03-12-pastes-the-lock-error-from-his-node-s-log-on",
     "date": "2013-03-12",
-    "title": "Finds the lock error on the night of the chain fork",
+    "title": "Pastes the lock error from his node's log on the fork night",
     "line": "In the developers' chat room he pastes the error from his own node's log, \"Lock table is out of available lock entries\", and tells Gavin Andresen: \"if we go with 0.8, we are hardforking\".",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
@@ -1126,7 +1126,7 @@
     ],
     "source": {
       "label": "#bitcoin-dev chat log of March 12, 2013 (times in UTC; the evening of March 11 in US time), archived copy of September 21, 2020",
-      "url": "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "url": "https://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
       "publisher": "the developers' chat log"
     },
     "support": []
@@ -1924,9 +1924,9 @@
     ]
   },
   {
-    "id": "2016-02-27-tags-the-oldest-release-named-bitcoin-knots",
+    "id": "2016-02-27-tags-the-oldest-release-candidate-named-bitcoin",
     "date": "2016-02-27",
-    "title": "Tags the oldest release named Bitcoin Knots",
+    "title": "Tags the oldest release candidate named Bitcoin Knots",
     "line": "He tags \"Bitcoin Knots 0.12.0.knots20160226.rc1\" and announces it on March 1. He is the tagger of every Knots release tag since; the project's site calls him \"lead maintainer of Bitcoin Knots\".",
     "page": "/glossary/bitcoin-knots",
     "importance": 3,
@@ -2900,7 +2900,7 @@
     ],
     "source": {
       "label": "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023 (archived copy of December 1, 2023)",
-      "url": "http://web.archive.org/web/20231201213118/https://ocean.xyz/about",
+      "url": "https://web.archive.org/web/20231201213118/https://ocean.xyz/about",
       "publisher": "his message, archived copy"
     },
     "support": [
@@ -2915,7 +2915,7 @@
     "id": "2023-12-06-calls-inscriptions-an-exploit-of-a-bitcoin-core",
     "date": "2023-12-06",
     "title": "Calls inscriptions an exploit of a Bitcoin Core vulnerability",
-    "line": "He posts on X that inscriptions \"are exploiting a vulnerability in #Bitcoin Core to spam the blockchain\". The CVE record published on December 9 notes that \"some others consider it\" not a bug.",
+    "line": "He posts that inscriptions \"are exploiting a vulnerability in #Bitcoin Core\". The CVE record calls it one \"from the perspective of the Bitcoin Knots project\"; \"some others consider it\" not a bug.",
     "page": "/people/luke-dashjr",
     "importance": 3,
     "people": [
@@ -2928,7 +2928,7 @@
     },
     "support": [
       {
-        "label": "CVE Program - CVE-2023-50428 (published December 9, 2023): 'although this is a vulnerability from the perspective of the Bitcoin Knots project, some others consider it not a bug'",
+        "label": "CVE Program - CVE-2023-50428 (published December 9, 2023): 'NOTE: although this is a vulnerability from the perspective of the Bitcoin Knots project, some others consider it \"not a bug.\"'",
         "url": "https://www.cve.org/CVERecord?id=CVE-2023-50428",
         "publisher": "the CVE record"
       },
@@ -3173,7 +3173,7 @@
     "id": "2025-10-03-sets-out-a-temporary-soft-fork-to-limit-data-in",
     "date": "2025-10-03",
     "title": "Sets out a temporary soft fork to limit data in transactions",
-    "line": "He lists five limits and writes: \"We can do these all together in a temporary softfork that self-expires after a year or two.\" BIP 110, by Dathon Ohm, enters the BIPs repository in February 2026.",
+    "line": "He lists five limits to do \"all together in a temporary softfork that self-expires after a year or two\". BIP 110, by Dathon Ohm, merged in February 2026, credits \"Original draft and advice: Luke-Jr\".",
     "page": "/people/luke-dashjr",
     "importance": 3,
     "people": [
@@ -3186,7 +3186,7 @@
     },
     "support": [
       {
-        "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork (merged February 7, 2026 UTC; status Closed since August 2026)",
+        "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork (merged February 7, 2026 UTC; status Closed since August 2026). Its Credits section reads: 'Original draft and advice: Luke-Jr'",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
         "publisher": "BIP 110"
       }
@@ -3351,20 +3351,46 @@
       "label": "bitcoin/bips repository on GitHub (pull request opened by jonatack) - BIP 110: update status to Closed (bitcoin/bips pull request #2245)",
       "url": "https://github.com/bitcoin/bips/pull/2245",
       "publisher": "bitcoin/bips pull request 2245"
-    },
+    }
+  },
+  {
+    "id": "2026-08-08-knots-nodes-that-applied-bip-110-reject-block",
+    "date": "2026-08-08",
+    "title": "Knots nodes that applied BIP 110 reject block 961,632",
+    "line": "Block 961,632 does not signal for BIP 110, so nodes that applied it reject it. This site calls the chain they left the main chain; the Knots notes say miners \"abandoned Bitcoin en masse\".",
+    "page": "/glossary/bitcoin-knots",
+    "importance": 3,
     "people": [
       "luke-dashjr"
+    ],
+    "source": {
+      "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork: 'During this window, blocks that do not signal bit 4 are rejected as invalid.'",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
+      "publisher": "BIP 110"
+    },
+    "support": [
+      {
+        "label": "Block 961,632 (August 8, 2026, 19:35 UTC): its version field does not signal bit 4",
+        "url": "https://mempool.space/block/00000000000000000000d1e01392faa65ceeaed307f0a3159144b84146ff24ba",
+        "publisher": "the block"
+      },
+      {
+        "label": "Bitcoin Knots 29.4.1.knots20260508 - release notes (September 2, 2026): 'On August 8th, most former miners abandoned Bitcoin en masse'",
+        "url": "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.4.1.knots20260508",
+        "publisher": "the Knots release notes"
+      }
     ]
   },
   {
     "id": "2026-08-10-luke-dashjr-is-removed-as-a-bip-editor-on-mark",
     "date": "2026-08-10",
     "title": "Luke Dashjr is removed as a BIP editor on Mark Erhardt's motion",
-    "line": "On August 9 Erhardt moves that Dashjr be removed. Dashjr replies: \"These are false accusations. I have followed the BIP process consistently for years.\" The list of editors is changed on August 10.",
+    "line": "On August 9 Erhardt moves that Dashjr be removed. Dashjr replies: \"These are false accusations. I have followed the BIP process consistently for years.\" Jon Atack merges the change the next day.",
     "page": "/rabbit-hole/bip-process",
     "importance": 3,
     "people": [
-      "luke-dashjr"
+      "luke-dashjr",
+      "mark-erhardt"
     ],
     "source": {
       "label": "Luke Dashjr, bitcoin-dev mailing list - his reply of August 9, 2026 in the thread Motion to remove Luke Dashjr from BIP Editors",
@@ -3388,7 +3414,7 @@
     "id": "2026-09-02-tags-a-bitcoin-knots-release-that-changes-the",
     "date": "2026-09-02",
     "title": "Tags a Bitcoin Knots release that changes the proof of work",
-    "line": "The release notes of Bitcoin Knots 29.4.1 say that \"Mitigating this attack unfortunately requires a backward-incompatible protocol\" change, and list a \"BLAKE2b proof-of-work algorithm\".",
+    "line": "Its notes call what began on August 8 \"the biggest attack on the Bitcoin network to date\" and say mitigating it \"requires a backward-incompatible protocol\" change: a \"BLAKE2b proof-of-work algorithm\".",
     "page": "/glossary/bitcoin-knots",
     "importance": 3,
     "people": [

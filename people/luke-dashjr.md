@@ -10,15 +10,15 @@ match: ["Luke Dashjr", "Luke-Jr"]
 living: true
 eras: ["2011-2012", "2013-2017", "2018-today"]
 roles: ["developer", "maintainer", "miner"]
-summary: "Lead maintainer of Bitcoin Knots and a BIP editor from 2016 to 2026; wrote getblocktemplate and BIP 2, and started the Eligius and OCEAN mining pools."
+summary: "Lead maintainer of Bitcoin Knots and a BIP editor from 2016 to 2026; wrote the getblocktemplate BIPs and BIP 2, started the Eligius pool and relaunched it as OCEAN."
 ownWords:
-  - { title: "Please test: New Experimental Pool 'Eligius'", date: "2011-04-27", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=6648.msg97122#msg97122" }
+  - { title: 'Please test: New Experimental Pool "Eligius"', date: "2011-04-27", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=6648.msg97122#msg97122" }
   - { title: "getmemorypool BIP process", date: "2012-02-28", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/201202281706.22650.luke%40dashjr.org" }
   - { title: "New BIP editor, and request for information", date: "2016-01-07", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/201601071710.57868.luke%40dashjr.org" }
-  - { title: "BIP 2: BIP process, revised", date: "2016-12-15", where: "BIPs repository", url: "https://github.com/bitcoin/bips/blob/master/bip-0002.mediawiki" }
+  - { title: "BIP 2: BIP process, revised", date: "2016-02-03", where: "BIPs repository", url: "https://github.com/bitcoin/bips/blob/master/bip-0002.mediawiki" }
   - { title: "Re: I do not support the BIP 148 UASF", date: "2017-04-25", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/201704251846.10793.luke%40dashjr.org" }
   - { title: "LOT=False is dangerous and shouldn't be used", date: "2021-02-28", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/202102281933.30691.luke%40dashjr.org" }
-  - { title: "Message from OCEAN founder Luke Dashjr", date: "2023-10-31", where: "the pool's site, archived copy", url: "http://web.archive.org/web/20231201213118/https://ocean.xyz/about" }
+  - { title: "Message from OCEAN founder Luke Dashjr", date: "2023-10-31", where: "the pool's site, archived copy", url: "https://web.archive.org/web/20231201213118/https://ocean.xyz/about" }
   - { title: "Re: Relax OP_RETURN standardness restrictions", date: "2025-04-26", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/03be4934-f0ff-4b58-880d-861d63a4f970%40dashjr.org" }
   - { title: "Re: [BIP Proposal] Limit ScriptPubkey Size >= 520 Bytes Consensus.", date: "2025-10-03", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/001afe1d-0282-4c68-8b1c-ebcc778f57b0%40dashjr.org" }
   - { title: "Re: Motion to remove Luke Dashjr from BIP Editors", date: "2026-08-09", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/7f146572-8b49-4a73-9e03-3d9131226126%40dashjr.org" }
@@ -37,22 +37,25 @@ sources:
   - { label: "Luke Dashjr - BIP 2, BIP process, revised (in force from December 2016; status Closed, replaced by BIP 3 in January 2026)", url: "https://github.com/bitcoin/bips/blob/master/bip-0002.mediawiki" }
   - { label: "bitcoinknots.org: 'Only Luke Dashjr (lead maintainer of Bitcoin Knots) may send messages to the announce mailing list.' (read November 27, 2026)", url: "https://bitcoinknots.org/" }
   - { label: "Bitcoin Knots repository - its release tags, each with Luke Dashjr as tagger, from February 27, 2016", url: "https://github.com/bitcoinknots/bitcoin/tags" }
-  - { label: "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023: 'I am relaunching Eligius as OCEAN' (archived copy of December 1, 2023)", url: "http://web.archive.org/web/20231201213118/https://ocean.xyz/about" }
+  - { label: "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023: 'I am relaunching Eligius as OCEAN' (archived copy of December 1, 2023)", url: "https://web.archive.org/web/20231201213118/https://ocean.xyz/about" }
   - { label: "Luke Dashjr, bitcoin-dev mailing list - mail of May 8, 2023: 'Spam filtration has been a standard part of Bitcoin Core since day 1.'", url: "https://www.learnbitcoin.com/archive/m/0aea4ec5-7d6a-f358-3c20-854001588031%40dashjr.org" }
   - { label: "Bitcoin Knots 29.3.knots20260508 - release page (tagged May 8, 2026): it applies BIP 110 and asks the user to confirm", url: "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.3.knots20260508" }
-  - { label: "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork: 'During this window, blocks that do not signal bit 4 are rejected as invalid.'", url: "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki" }
+  - { label: "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork: 'During this window, blocks that do not signal bit 4 are rejected as invalid.' Its Credits section reads: 'Original draft and advice: Luke-Jr'", url: "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki" }
   - { label: "Block 961,632 (August 8, 2026), the first block of that window: its version does not signal bit 4", url: "https://mempool.space/block/00000000000000000000d1e01392faa65ceeaed307f0a3159144b84146ff24ba" }
+  - { label: "Bitcoin Knots 29.4.1.knots20260508 - release notes (September 2, 2026): 'On August 8th, most former miners abandoned Bitcoin en masse'", url: "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.4.1.knots20260508" }
 ---
 
 Luke Dashjr registered on the Bitcoin forum as Luke-Jr in January 2011
 and opened the Eligius mining pool for testing that April. His 2012 draft
-became getblocktemplate, BIP 22 and BIP 23, and BIP 141 thanks him for
+became the getblocktemplate BIPs, 22 and 23, and BIP 141 thanks him for
 working out how to deploy segregated witness as a soft fork. He was a BIP
 editor from January 2016 to August 2026 and wrote BIP 2, the process
 document in force from December 2016 to January 2026. The Bitcoin Knots
 site calls him the project's lead maintainer, and every release tag under
 that name since February 2016 is his. In 2023 he relaunched Eligius as
-the OCEAN pool. From 2023 he argued, on the developer list and in Knots,
-for limits on data in transactions. The Knots release he tagged on May 8,
-2026 applies BIP 110; nodes running it and its successors left Bitcoin's
-main chain that August.
+the OCEAN pool. On the developer list and through Knots he has argued for
+limits on data in transactions. The Knots release he tagged on May 8,
+2026 applies BIP 110, which credits him with its original draft. Nodes
+that applied it rejected block 961,632 on August 8, 2026 and every block
+built on it. This site calls the chain they rejected Bitcoin's main
+chain; his release notes say that miners "abandoned Bitcoin".
