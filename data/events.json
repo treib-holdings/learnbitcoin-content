@@ -1957,6 +1957,29 @@
     }
   },
   {
+    "id": "2014-04-12-posts-coinshuffle-to-the-bitcoin-forum-for",
+    "date": "2014-04-12",
+    "title": "Posts CoinShuffle to the Bitcoin forum, for three authors",
+    "line": "\"The key innovation is that it is decentralized and it does not require a mixing server.\" The paper, with Pedro Moreno-Sanchez and Aniket Kate, says it is \"inspired by CoinJoin\" and by Dissent.",
+    "page": "/glossary/coinjoin",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "TimRuffing, BitcoinTalk - CoinShuffle: Practical Decentralized Coin Mixing for Bitcoin (April 12, 2014; last edited April 24, 2014)",
+      "url": "https://bitcointalk.org/index.php?topic=567625.msg6183921#msg6183921",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Tim Ruffing, Pedro Moreno-Sanchez, Aniket Kate - CoinShuffle: Practical Decentralized Coin Mixing for Bitcoin (the paper, 2014)",
+        "url": "https://petsymposium.org/2014/papers/Ruffing.pdf",
+        "publisher": "the paper"
+      }
+    ]
+  },
+  {
     "id": "2014-06-13-ghash-io-briefly-holds-51-percent-of",
     "date": "2014-06-13",
     "title": "GHash.io briefly holds 51 percent of mining power",
@@ -1968,6 +1991,23 @@
       "url": "https://www.theguardian.com/technology/2014/jun/16/bitcoin-currency-destroyed-51-attack-ghash-io",
       "publisher": "The Guardian"
     }
+  },
+  {
+    "id": "2014-08-06-brings-coinshuffle-to-the-developer-list",
+    "date": "2014-08-06",
+    "title": "Brings CoinShuffle to the developer list",
+    "line": "Ruffing's oldest mail in our archive: \"The paper has been accepted at a major European academic conference on security (ESORICS).\" The prototype: \"the code is CERTAINLY INSECURE and not well-written\".",
+    "page": "/glossary/coinjoin",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-development mailing list - CoinShuffle: decentralized CoinJoin without trusted third parties (August 6, 2014 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/8137823.B0x87S28xY%40calzone",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
   },
   {
     "id": "2014-08-28-dies-at-58-and-is-cryopreserved-as-he-had-asked",
@@ -2147,6 +2187,52 @@
     ]
   },
   {
+    "id": "2015-02-12-shows-that-bitcoinj-wallets-give-away-their",
+    "date": "2015-02-12",
+    "title": "Shows that BitcoinJ wallets give away their addresses",
+    "line": "\"An attacker who manages to connect to your wallet is easily able to figure out all addresses you control.\" The post notes Mike Hearn's reply. BIP 157 later cites it beside a 2014 paper by others.",
+    "page": "/glossary/bip-37",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, nickler.ninja - Privacy in BitcoinJ (February 12, 2015)",
+      "url": "https://nickler.ninja/blog/2015/02/12/privacy-in-bitcoinj/",
+      "publisher": "Jonas Nick's blog"
+    },
+    "support": [
+      {
+        "label": "BIP 157, Client Side Block Filtering: its motivation cites the post, at its old address, after a 2014 paper",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0157.mediawiki",
+        "publisher": "BIP 157"
+      }
+    ]
+  },
+  {
+    "id": "2015-03-06-shows-how-a-node-s-outbound-peers-can-be",
+    "date": "2015-03-06",
+    "title": "Shows how a node's outbound peers can be guessed",
+    "line": "\"The attacker can reliably guess all of the outbound connections of a victim\", from the timestamps on addresses. On March 17 Bitcoin Core merges a fix by Pieter Wuille: \"Suggested by Jonas Nick.\"",
+    "page": "/people/jonas-nick",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, nickler.ninja - Guessing Bitcoin's P2P Connections (March 6, 2015)",
+      "url": "https://nickler.ninja/blog/2015/03/06/guessing-bitcoins-p2p-connections/",
+      "publisher": "Jonas Nick's blog"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit 9c27379 - Reduce fingerprinting through timestamps in 'addr' messages (Pieter Wuille; merged March 17, 2015): 'Suggested by Jonas Nick.'",
+        "url": "https://github.com/bitcoin/bitcoin/commit/9c2737901b5203f267d21d728019d64b46f1d9f3",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
     "id": "2015-04-22-joins-the-mit-media-lab-s-digital-currency",
     "date": "2015-04-22",
     "title": "Joins the MIT Media Lab's Digital Currency Initiative",
@@ -2244,6 +2330,29 @@
         "label": "Jeff Garzik, Tom Harding, Dagur Valberg Johannsson - BIP 100 as it stands in the BIPs repository (added by him March 8, 2017; status Closed)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0100.mediawiki",
         "publisher": "BIP 100"
+      }
+    ]
+  },
+  {
+    "id": "2015-06-14-re-runs-a-mining-scenario-for-the-developer",
+    "date": "2015-06-14",
+    "title": "Re-runs a mining scenario for the developer list",
+    "line": "Nick's oldest mail in our archive, to Pieter Wuille: \"I've recreated the scenario with Gavin's simulation and got similar results.\" Can miners exploit bigger blocks? Nick's blog: \"We don't know yet.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, bitcoin-development mailing list - reply of June 14, 2015 in the thread on mining and block propagation",
+      "url": "https://www.learnbitcoin.com/archive/m/557DBDCC.5040106%40student.ethz.ch",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, nickler.ninja - Can Miners Exploit a Block Size Increase? (June 23, 2015)",
+        "url": "https://nickler.ninja/blog/2015/06/23/can-miners-exploit-a-block-size-increase/",
+        "publisher": "Jonas Nick's blog"
       }
     ]
   },
@@ -2598,6 +2707,29 @@
         "label": "bitcoincore.org - Capacity increases for the Bitcoin system (statement of December 21, 2015): 'We, the undersigned, support the roadmap'",
         "url": "https://bitcoincore.org/en/2015/12/21/capacity-increase/",
         "publisher": "the project's statement"
+      }
+    ]
+  },
+  {
+    "id": "2015-12-07-speaks-at-scaling-bitcoin-on-what-a-block-costs",
+    "date": "2015-12-07",
+    "title": "Speaks at Scaling Bitcoin on what a block costs to validate",
+    "line": "From the transcript Nick posted: \"Assuming 1MB blocks, it is possible to create a block that takes more than 10 minutes to validate on my 2014 laptop.\" The talk's title: \"Validation-cost metric\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, nickler.ninja - A Validation-cost Metric for Bitcoin, the talk's transcript (December 13, 2015)",
+      "url": "https://nickler.ninja/blog/2015/12/13/validation-cost-metric/",
+      "publisher": "Jonas Nick's blog"
+    },
+    "support": [
+      {
+        "label": "Scaling Bitcoin, Hong Kong - the workshop's programme for December 7, 2015",
+        "url": "https://hongkong2015.scalingbitcoin.org/",
+        "publisher": "the workshop's own page"
       }
     ]
   },
@@ -2984,6 +3116,29 @@
       "url": "https://mempool.space/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1",
       "publisher": "mempool.space, block 420,000"
     }
+  },
+  {
+    "id": "2016-08-30-posts-the-dicemix-paper-with-the-same-two-co",
+    "date": "2016-08-30",
+    "title": "Posts the DiceMix paper with the same two co-authors",
+    "line": "\"P2P Mixing and Unlinkable Bitcoin Transactions\" presents \"a novel P2P mixing protocol, DiceMix, that only requires constant (i.e., four) communication rounds in the best case\". NDSS 2017 prints it.",
+    "page": "/rabbit-hole/bitcoin-privacy",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, Pedro Moreno-Sanchez, Aniket Kate - P2P Mixing and Unlinkable Bitcoin Transactions (Cryptology ePrint Archive 2016/824, received August 30, 2016)",
+      "url": "https://eprint.iacr.org/2016/824",
+      "publisher": "Cryptology ePrint Archive"
+    },
+    "support": [
+      {
+        "label": "The same paper as printed for NDSS 2017 (February 26 to March 1, 2017)",
+        "url": "https://www.ndss-symposium.org/wp-content/uploads/2017/09/ndss201701-4RuffingPaper.pdf",
+        "publisher": "NDSS"
+      }
+    ]
   },
   {
     "id": "2016-09-15-announces-a-public-alpha-of-opentimestamps",
@@ -3991,6 +4146,34 @@
     ]
   },
   {
+    "id": "2018-01-24-sketches-a-way-to-move-old-coins-if-signatures",
+    "date": "2018-01-24",
+    "title": "Sketches a way to move old coins if signatures break",
+    "line": "In the Taproot thread Ruffing credits the idea to Joseph Bonneau and Andrew Miller and corrects a first version the same day (\"I think my proposal was wrong\"). The full scheme follows on January 26.",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-dev mailing list - first of three replies of January 24, 2018 in the Taproot thread",
+      "url": "https://www.learnbitcoin.com/archive/m/1516786100.2567.18.camel%40mmci.uni-saarland.de",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Tim Ruffing, bitcoin-dev mailing list - second reply of January 24, 2018: 'Okay, I think my proposal was wrong...'",
+        "url": "https://www.learnbitcoin.com/archive/m/1516808291.4277.25.camel%40mmci.uni-saarland.de",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "Tim Ruffing, bitcoin-dev mailing list - Recovery of old UTXOs in a post-quantum world (January 26, 2018)",
+        "url": "https://www.learnbitcoin.com/archive/m/1516972454.3107.67.camel%40mmci.uni-saarland.de",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
     "id": "2018-02-16-the-history-of-rust-lightning-begins-with-his",
     "date": "2018-02-16",
     "title": "The history of rust-lightning begins with his commit",
@@ -4125,6 +4308,23 @@
     "source": {
       "label": "Gregory Maxwell, bitcoin-dev mailing list - Getting around to fixing the timewarp attack. (August 20, 2018)",
       "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgRo5k8yBKXub46q7SQutskPKPmv5sXPZcM5%2BE_yzW5_mQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2018-09-06-asks-that-node-to-node-encryption-look-like",
+    "date": "2018-09-06",
+    "title": "Asks that node-to-node encryption look like random bytes",
+    "line": "On a new draft of BIP 151: \"I would rather love to see a simple ECDH key exchange as currently used but with an encoding of public key that provides indistinguishability from random bitstrings.\"",
+    "page": "/people/tim-ruffing",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-dev mailing list - reply of September 6, 2018 (UTC) in the thread Overhauled BIP151",
+      "url": "https://www.learnbitcoin.com/archive/m/061aa38d8ceeb6caaae19d7c86e435a5f86b293b.camel%40timruffing.de",
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
@@ -4292,6 +4492,34 @@
     ]
   },
   {
+    "id": "2019-07-06-writes-the-change-that-gives-the-schnorr-draft",
+    "date": "2019-07-06",
+    "title": "Writes the change that gives the Schnorr draft 32-byte keys",
+    "line": "Nick's commit \"Switch to 32 byte public keys in bip-schnorr\" is of July 6. On August 9 Pieter Wuille writes that dropping a byte \"has been suggested\" and that \"Jonas Nick found\" the cleanest way.",
+    "page": "/glossary/x-only-public-key",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "bitcoin/bips commit ed01c1a - Switch to 32 byte public keys in bip-schnorr (Jonas Nick, July 6, 2019)",
+      "url": "https://github.com/bitcoin/bips/commit/ed01c1a7761570db6dd788a3d012d10fe7dbf93a",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, bitcoin-dev mailing list - mail of August 9, 2019 on 32-byte public keys: 'It has been suggested'; 'Jonas Nick found that it seems cleanest'",
+        "url": "https://www.learnbitcoin.com/archive/m/CAPg%2BsBhDQ5yS-BemRWqSxV7TJaWNFs7d-zD6p5HtquFwUjDdsg%40mail.gmail.com",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "Jonas Nick, Blockstream's blog - Reducing Bitcoin Transaction Sizes with x-only Pubkeys (November 6, 2019)",
+        "url": "https://blog.blockstream.com/reducing-bitcoin-transaction-sizes-with-x-only-pubkeys/",
+        "publisher": "Blockstream's blog"
+      }
+    ]
+  },
+  {
     "id": "2019-08-19-announces-miniscript",
     "date": "2019-08-19",
     "title": "Announces Miniscript",
@@ -4356,6 +4584,40 @@
         "label": "sipa/bech32 issue 51 - the report of the weakness (May 2019)",
         "url": "https://github.com/sipa/bech32/issues/51",
         "publisher": "the report, by another developer"
+      }
+    ]
+  },
+  {
+    "id": "2019-12-18-jonas-nick-and-tim-ruffing-join-the-schnorr",
+    "date": "2019-12-18",
+    "title": "Jonas Nick and Tim Ruffing join the Schnorr draft's author line",
+    "line": "Pieter Wuille's commit \"Update authors\" adds both; the 2018 draft had thanked them for \"input\". It adds Nick and Anthony Towns to the Taproot drafts. BIPs 340 to 342 are merged on January 24, 2020.",
+    "page": "/glossary/bip-340",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "bitcoin/bips commit f429750 - Update authors (Pieter Wuille; authored December 18, 2019 UTC)",
+      "url": "https://github.com/bitcoin/bips/commit/f4297500367073c2b44dca1313cba1ca2794a37c",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1 (merged January 24, 2020 UTC)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+        "publisher": "BIP 340"
+      },
+      {
+        "label": "Pieter Wuille, Jonas Nick, Anthony Towns - BIP 341, Taproot: SegWit version 1 spending rules",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki",
+        "publisher": "BIP 341"
+      },
+      {
+        "label": "bitcoin/bips commit 6e77233 - the Schnorr draft's first text (Pieter Wuille, July 2018): it 'had input from' seven people, Nick and Ruffing among them",
+        "url": "https://github.com/bitcoin/bips/commit/6e77233b571e137aff6916025e39fd959a6dcdc2",
+        "publisher": "the BIPs repository"
       }
     ]
   },
@@ -4470,6 +4732,34 @@
     ]
   },
   {
+    "id": "2020-09-11-libsecp256k1-merges-nick-s-schnorr-signature",
+    "date": "2020-09-11",
+    "title": "libsecp256k1 merges Nick's Schnorr signature module",
+    "line": "Pull request 558, opened in September 2018, adds signing and verification for BIP 340. Its description ends: \"Based on apoelstra's work.\" Bitcoin Core merges its Taproot rules on October 15, 2020.",
+    "page": "/glossary/schnorr-signature",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "bitcoin-core/secp256k1 pull request 558 - Add schnorrsig module which implements BIP-340 compliant signatures (merged September 11, 2020)",
+      "url": "https://github.com/bitcoin-core/secp256k1/pull/558",
+      "publisher": "the libsecp256k1 repository"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, nickler.ninja - the post's own list of dates for the Schnorr and Taproot work (dated November 29, 2020, added to later)",
+        "url": "https://nickler.ninja/blog/2020/11/29/bip-%7Bschnorr/",
+        "publisher": "Jonas Nick's blog"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 19953 - Implement BIP 340-342 validation (merged October 15, 2020)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/19953",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
     "id": "2020-10-14-is-added-as-an-author-of-the-signet-bip",
     "date": "2020-10-14",
     "title": "Is added as an author of the Signet BIP",
@@ -4494,6 +4784,30 @@
         "label": "bitcoin/bitcoin merge commit 7b975639 - Merge #19937: signet mining utility (January 12, 2021)",
         "url": "https://github.com/bitcoin/bitcoin/commit/7b975639ef93b50537a3ec6326b54d7218afc8da",
         "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
+    "id": "2020-10-14-nick-ruffing-and-seurin-post-the-musig2-paper",
+    "date": "2020-10-14",
+    "title": "Nick, Ruffing and Seurin post the MuSig2 paper",
+    "line": "The abstract proposes \"a simple and highly practical two-round multi-signature scheme\". CRYPTO 2021 publishes it. BIP 327 notes that others independently proved a very similar scheme secure.",
+    "page": "/glossary/musig2",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Jonas Nick, Tim Ruffing, Yannick Seurin - MuSig2: Simple Two-Round Schnorr Multi-Signatures (Cryptology ePrint Archive 2020/1261, received October 14, 2020)",
+      "url": "https://eprint.iacr.org/2020/1261",
+      "publisher": "Cryptology ePrint Archive"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, Tim Ruffing, Elliott Jin - BIP 327: 'A scheme very similar to MuSig2 and with two-point nonces was independently proven secure' by Alper and Burdges",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki",
+        "publisher": "BIP 327"
       }
     ]
   },
@@ -4698,7 +5012,9 @@
     },
     "people": [
       "pieter-wuille",
-      "anthony-towns"
+      "anthony-towns",
+      "jonas-nick",
+      "tim-ruffing"
     ]
   },
   {
@@ -4799,6 +5115,30 @@
     }
   },
   {
+    "id": "2022-04-05-jonas-nick-posts-the-musig2-bip-draft",
+    "date": "2022-04-05",
+    "title": "Jonas Nick posts the MuSig2 BIP draft",
+    "line": "\"Tim Ruffing, Elliott Jin, and I are working on a MuSig2 BIP that we would like to propose to the community for discussion.\" It enters the BIPs repository as BIP 327 on March 27, 2023.",
+    "page": "/glossary/musig2",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Jonas Nick, bitcoin-dev mailing list - MuSig2 BIP (April 5, 2022)",
+      "url": "https://www.learnbitcoin.com/archive/m/46175970-d2ab-a58e-7010-f29820849604%40gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, Tim Ruffing, Elliott Jin - BIP 327, MuSig2 for BIP340-compatible Multi-Signatures (merged March 27, 2023)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki",
+        "publisher": "BIP 327"
+      }
+    ]
+  },
+  {
     "id": "2022-05-06-explains-the-waste-metric",
     "date": "2022-05-06",
     "title": "Explains the waste metric",
@@ -4820,6 +5160,23 @@
         "publisher": "Bitcoin Stack Exchange"
       }
     ]
+  },
+  {
+    "id": "2022-05-10-posts-the-roast-paper-on-threshold-signing",
+    "date": "2022-05-10",
+    "title": "Posts the ROAST paper on threshold signing",
+    "line": "With four co-authors. The abstract: \"a simple wrapper that turns a given threshold signature scheme into a scheme with a robust and asynchronous signing protocol\". ACM CCS 2022 publishes it.",
+    "page": "/people/tim-ruffing",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing and four co-authors - ROAST: Robust Asynchronous Schnorr Threshold Signatures (Cryptology ePrint Archive 2022/550, received May 10, 2022)",
+      "url": "https://eprint.iacr.org/2022/550",
+      "publisher": "Cryptology ePrint Archive"
+    },
+    "support": []
   },
   {
     "id": "2022-06-12-celsius-freezes-all-customer-withdrawals",
@@ -4916,6 +5273,30 @@
         "label": "bitcoin-inquisition/bitcoin - release inq-v23.0, tagged by Anthony Towns on December 8, 2022",
         "url": "https://github.com/bitcoin-inquisition/bitcoin/releases/tag/inq-v23.0",
         "publisher": "the project's repository"
+      }
+    ]
+  },
+  {
+    "id": "2022-10-11-jonas-nick-tells-the-list-of-an-attack-on-the",
+    "date": "2022-10-11",
+    "title": "Jonas Nick tells the list of an attack on the MuSig2 draft",
+    "line": "\"Yannick Seurin, Tim Ruffing, Elliott Jin, and I discovered an attack against the latest version of BIP MuSig2\" for tweaked keys. The paper's proof stands, Nick writes. The fix: November 3.",
+    "page": "/glossary/musig2",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Jonas Nick, bitcoin-dev mailing list - mail of October 11, 2022 in the thread MuSig2 BIP",
+      "url": "https://www.learnbitcoin.com/archive/m/576db60c-b05b-5b9a-75e5-9610f3e04eda%40gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, bitcoin-dev mailing list - mail of November 3, 2022: 'We updated the MuSig2 BIP draft to fix the vulnerability'",
+        "url": "https://www.learnbitcoin.com/archive/m/0d4bb432-771d-8b8e-f2f8-f86dca9f41c5%40gmail.com",
+        "publisher": "bitcoin-dev mailing list"
       }
     ]
   },
@@ -5081,6 +5462,29 @@
     ]
   },
   {
+    "id": "2023-01-04-bip-324-encrypted-transport-enters-the-bips",
+    "date": "2023-01-04",
+    "title": "BIP 324, encrypted transport, enters the BIPs repository",
+    "line": "Authors: Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille. It replaces Schnelli's BIP 151. In October 2023 Ruffing tells the list: \"we don't expect any further backwards-incompatible changes.\"",
+    "page": "/people/tim-ruffing",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille - BIP 324, Version 2 P2P Encrypted Transport Protocol (merged January 4, 2023 UTC)",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0324.mediawiki",
+      "publisher": "BIP 324"
+    },
+    "support": [
+      {
+        "label": "Tim Ruffing, bitcoin-dev mailing list - mail of October 11, 2023 on two updates to BIP 324, signed 'Dhruv, Tim, and Pieter'",
+        "url": "https://www.learnbitcoin.com/archive/m/1c32b9c17a7a3ad6646994335c69155b65ac4f8f.camel%40timruffing.de",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
     "id": "2023-02-adds-a-note-above-the-2016-post",
     "date": "2023-02",
     "title": "Adds a note above the 2016 post",
@@ -5123,6 +5527,29 @@
         "label": "US House of Representatives - printed record of the hearing of March 9, 2023, Serial No. 118-9",
         "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg52364/html/CHRG-118hhrg52364.htm",
         "publisher": "US Government Publishing Office"
+      }
+    ]
+  },
+  {
+    "id": "2023-05-13-tags-and-signs-libsecp256k1-release-0-3-2",
+    "date": "2023-05-13",
+    "title": "Tags and signs libsecp256k1 release 0.3.2",
+    "line": "The reason, from the announcement: \"GCC 13 became smart enough to optimize out a specific timing side-channel protection mechanism in the ECDH code\". It adds: \"Bitcoin Core is not affected\".",
+    "page": "/people/tim-ruffing",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "bitcoin-core/secp256k1 - release tag v0.3.2, tagged by Tim Ruffing on May 13, 2023",
+      "url": "https://github.com/bitcoin-core/secp256k1/releases/tag/v0.3.2",
+      "publisher": "the libsecp256k1 repository"
+    },
+    "support": [
+      {
+        "label": "Tim Ruffing, bitcoin-dev mailing list - libsecp256k1 0.3.2 released (May 14, 2023)",
+        "url": "https://www.learnbitcoin.com/archive/m/cf010a83bf60a16e66e40f78494fc7b7b17a336a.camel%40timruffing.de",
+        "publisher": "bitcoin-dev mailing list"
       }
     ]
   },
@@ -5506,6 +5933,29 @@
     ]
   },
   {
+    "id": "2024-04-02-asks-whether-it-is-time-to-update-bip-2",
+    "date": "2024-04-02",
+    "title": "Asks whether it is time to update BIP 2",
+    "line": "\"we should work on a new process BIP that merely describes a simple process of publishing BIPs, in which the editors focus on purely formal and editorial issues\". BIP 3, by Murch, cites the mail.",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-dev mailing list - Time for an update to BIP2? (April 2, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/m/59fa94cea6f70e02b1ce0da07ae230670730171c.camel%40timruffing.de",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Murch - BIP 3, Updated BIP Process: its header lists the mail under Discussion, and it thanks Tim Ruffing among its reviewers",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0003.md",
+        "publisher": "BIP 3"
+      }
+    ]
+  },
+  {
     "id": "2024-04-20-fourth-halving-cuts-the-subsidy-to-3",
     "date": "2024-04-20",
     "title": "Fourth halving cuts the subsidy to 3.125 BTC",
@@ -5616,6 +6066,35 @@
     ]
   },
   {
+    "id": "2024-07-08-tim-ruffing-posts-the-chilldkg-draft-written",
+    "date": "2024-07-08",
+    "title": "Tim Ruffing posts the ChillDKG draft, written with Jonas Nick",
+    "line": "\"Jonas Nick and I have been working on a BIP draft for Distributed Key Generation for FROST Threshold Signatures\". As of November 2026 it has no number and its pull request is still open.",
+    "page": "/glossary/key-generation-ceremony",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-dev mailing list - BIP Draft: ChillDKG: Distributed Key Generation for FROST (July 8, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/m/8768422323203aa3a8b280940abd776526fab12e.camel%40timruffing.de",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "BlockstreamResearch/bip-frost-dkg - the draft itself: 'BIP: ?', 'Status: Draft' (read November 28, 2026)",
+        "url": "https://github.com/BlockstreamResearch/bip-frost-dkg",
+        "publisher": "the draft's repository"
+      },
+      {
+        "label": "bitcoin/bips pull request 2227 - BIP Draft: ChillDKG (opened July 30, 2026; open on November 28, 2026)",
+        "url": "https://github.com/bitcoin/bips/pull/2227",
+        "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
     "id": "2024-08-09-writes-up-zawy-s-alternating-timestamp-attack",
     "date": "2024-08-09",
     "title": "Writes up Zawy's alternating timestamp attack",
@@ -5658,6 +6137,34 @@
         "label": "Ava Chow, bitcoin-dev mailing list - Bitcoin Core 28.0 Released (October 4, 2024)",
         "url": "https://www.learnbitcoin.com/archive/t/2024/bitcoin-core-28-0-released",
         "publisher": "her announcement"
+      }
+    ]
+  },
+  {
+    "id": "2024-11-04-tags-the-libsecp256k1-release-that-adds-musig2",
+    "date": "2024-11-04",
+    "title": "Tags the libsecp256k1 release that adds MuSig2",
+    "line": "Release 0.6.0: \"This release adds a MuSig2 module\". The module's pull request, merged on October 7 with five commits of Nick's, says: \"Most of the code is a copy from\" a fork of the library.",
+    "page": "/glossary/musig2",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, bitcoin-dev mailing list - libsecp256k1 v0.6.0 released (November 4, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/m/f96dfed1-4185-42c2-ae71-738255da005e%40gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin-core/secp256k1 pull request 1479 - Add module \"musig\" that implements MuSig2 multi-signatures (BIP 327) (merged October 7, 2024)",
+        "url": "https://github.com/bitcoin-core/secp256k1/pull/1479",
+        "publisher": "the libsecp256k1 repository"
+      },
+      {
+        "label": "bitcoin-core/secp256k1 - release tag v0.6.0, tagged by Jonas Nick on November 4, 2024",
+        "url": "https://github.com/bitcoin-core/secp256k1/releases/tag/v0.6.0",
+        "publisher": "the libsecp256k1 repository"
       }
     ]
   },
@@ -5786,6 +6293,35 @@
         "label": "bitcoin/bips pull request 1800 - BIP 54: Consensus Cleanup, by darosior (merged April 29, 2025)",
         "url": "https://github.com/bitcoin/bips/pull/1800",
         "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-16-nick-ruffing-and-seurin-post-the-dahlias-paper",
+    "date": "2025-04-16",
+    "title": "Nick, Ruffing and Seurin post the DahLIAS paper",
+    "line": "Next day Nick tells the list each signer signs \"their own message\", and calls it \"an attractive building block for a potential CISA proposal\". BIP 459, a draft by Fabian Jahr, specifies it.",
+    "page": "/glossary/signature-aggregation",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Jonas Nick, Tim Ruffing, Yannick Seurin - DahLIAS: Discrete Logarithm-Based Interactive Aggregate Signatures (Cryptology ePrint Archive 2025/692, received April 16, 2025)",
+      "url": "https://eprint.iacr.org/2025/692",
+      "publisher": "Cryptology ePrint Archive"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, bitcoin-dev mailing list - DahLIAS (April 17, 2025)",
+        "url": "https://www.learnbitcoin.com/archive/m/be3813bf-467d-4880-9383-2a0b0223e7e5%40gmail.com",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "Fabian Jahr - BIP 459: 'The scheme specified in this document is DahLIAS ... by Jonas Nick, Tim Ruffing, and Yannick Seurin.'",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0459.mediawiki",
+        "publisher": "BIP 459"
       }
     ]
   },
@@ -5964,6 +6500,29 @@
     "support": []
   },
   {
+    "id": "2025-07-23-posts-that-taproot-s-script-path-is-post",
+    "date": "2025-07-23",
+    "title": "Posts that Taproot's script path \"is post-quantum secure\"",
+    "line": "\"Taproot, when restricted to script-path spends, is post-quantum secure.\" The paper of July 17 treats SHA256 as a black box and says a quantum attacker \"would be able to forge Schnorr signatures\".",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "importance": 3,
+    "people": [
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, bitcoin-dev mailing list - Taproot is post-quantum secure when restricted to script-path spends (July 23, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/bee6b897379b9ae0c3d48f53d40a6d70fe7915f0.camel%40real-or-random.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Tim Ruffing - The Post-Quantum Security of Bitcoin's Taproot as a Commitment Scheme (Cryptology ePrint Archive 2025/1307, received July 17, 2025; a preprint)",
+        "url": "https://eprint.iacr.org/2025/1307",
+        "publisher": "Cryptology ePrint Archive"
+      }
+    ]
+  },
+  {
     "id": "2025-09-23-roger-ver-signs-a-deferred-prosecution",
     "date": "2025-09-23",
     "title": "Roger Ver signs a deferred prosecution agreement",
@@ -6057,6 +6616,34 @@
       "url": "https://web.archive.org/web/20260420000827/https://riski.wiki/wiki/User:Gavinandresen/Blog/2025-10-16_RiskiPedia_announcement",
       "publisher": "his own blog, archived copy"
     }
+  },
+  {
+    "id": "2025-12-05-posts-a-report-on-hash-based-signatures-with",
+    "date": "2025-12-05",
+    "title": "Posts a report on hash-based signatures with Mikhail Kudinov",
+    "line": "The report calls such schemes \"a promising post-quantum alternative for Bitcoin\". Nick tells the list that for HD wallets and multi-signatures \"the paper is also a negative result\".",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Mikhail Kudinov, Jonas Nick - Hash-based Signature Schemes for Bitcoin (Cryptology ePrint Archive 2025/2203, received December 5, 2025)",
+      "url": "https://eprint.iacr.org/2025/2203",
+      "publisher": "Cryptology ePrint Archive"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, bitcoin-dev mailing list - reply of December 10, 2025 on the report",
+        "url": "https://www.learnbitcoin.com/archive/m/27070789-50f0-4d2d-a107-c90be445db14%40gmail.com",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "Jonas Nick, Delving Bitcoin - SHRINCS: 324-byte stateful post-quantum signatures with static backups (December 11, 2025)",
+        "url": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158",
+        "publisher": "Delving Bitcoin"
+      }
+    ]
   },
   {
     "id": "2026-01-14-bip-3-his-update-of-the-bip-process-takes",
@@ -6334,6 +6921,29 @@
     ]
   },
   {
+    "id": "2026-06-25-steps-down-as-a-maintainer-of-libsecp256k1",
+    "date": "2026-06-25",
+    "title": "Steps down as a maintainer of libsecp256k1",
+    "line": "At the developers' meeting: \"I'm stepping down as a libsecp256k1 maintainer.\" Nick says the role needs more time than Nick can give. Nick's key leaves the project's security contacts on June 30.",
+    "page": "/people/jonas-nick",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Bitcoin Core developers' IRC meeting of June 25, 2026 - the meeting's log",
+      "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-06-25_16_00.log.html",
+      "publisher": "the project's meeting log"
+    },
+    "support": [
+      {
+        "label": "bitcoin-core/secp256k1 pull request 1884 - SECURITY.md: remove Jonas Nick from trusted keys (merged June 30, 2026)",
+        "url": "https://github.com/bitcoin-core/secp256k1/pull/1884",
+        "publisher": "the libsecp256k1 repository"
+      }
+    ]
+  },
+  {
     "id": "2026-07-24-opens-the-bip-54-code-for-bitcoin-core-without",
     "date": "2026-07-24",
     "title": "Opens the BIP 54 code for Bitcoin Core, without activation",
@@ -6451,6 +7061,29 @@
     ]
   },
   {
+    "id": "2026-08-26-is-one-of-six-authors-of-the-shrincs-draft",
+    "date": "2026-08-26",
+    "title": "Is one of six authors of the SHRINCS draft",
+    "line": "The draft builds on ideas its announcement credits to Nick and Mikhail Kudinov. Nick's blog: \"The draft BIP specifies only the cryptography.\" It has no number, and says: \"A security proof is TODO.\"",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "importance": 3,
+    "people": [
+      "jonas-nick"
+    ],
+    "source": {
+      "label": "Jonas Nick, nickler.ninja - BIP SHRINCS (August 26, 2026)",
+      "url": "https://nickler.ninja/blog/2026/08/26/bip-shrincs/",
+      "publisher": "Jonas Nick's blog"
+    },
+    "support": [
+      {
+        "label": "The SHRINCS draft - its header ('BIP: ?', six authors, 'Status: Draft') and the mail that announced it, by conduition (August 26, 2026)",
+        "url": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158",
+        "publisher": "Delving Bitcoin"
+      }
+    ]
+  },
+  {
     "id": "2026-09-02-tags-a-bitcoin-knots-release-that-changes-the",
     "date": "2026-09-02",
     "title": "Tags a Bitcoin Knots release that changes the proof of work",
@@ -6513,6 +7146,30 @@
       "url": "https://web.archive.org/web/20261031222116/https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
       "publisher": "FBI, archive copy"
     }
+  },
+  {
+    "id": "2026-11-02-bip-458-half-aggregation-enters-the-bips",
+    "date": "2026-11-02",
+    "title": "BIP 458, half-aggregation, enters the BIPs repository",
+    "line": "Authors: Tim Ruffing, Jonas Nick, Fabian Jahr; status Draft. Nick posted the first draft on July 8, 2022, thanking Ruffing and Elliott Jin for review. The BIP credits the idea to Tadge Dryja, 2017.",
+    "page": "/glossary/signature-aggregation",
+    "importance": 3,
+    "people": [
+      "jonas-nick",
+      "tim-ruffing"
+    ],
+    "source": {
+      "label": "Tim Ruffing, Jonas Nick, Fabian Jahr - BIP 458, Half-Aggregation of BIP 340 Signatures (status Draft; merged November 2, 2026)",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0458.mediawiki",
+      "publisher": "BIP 458"
+    },
+    "support": [
+      {
+        "label": "Jonas Nick, bitcoin-dev mailing list - BIP draft: Half-Aggregation of BIP-340 Signatures (July 8, 2022)",
+        "url": "https://www.learnbitcoin.com/archive/m/33f275c2-06b1-4b4a-2a75-cafe36836503%40gmail.com",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
   },
   {
     "id": "2026-11-06-reproduces-the-worst-figure-in-this-site-s",
