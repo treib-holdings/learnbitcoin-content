@@ -1,7 +1,7 @@
 ---
-name: "Mark Erhardt"
+name: "Murch"
 slug: "mark-erhardt"
-aliases: ["Murch"]
+aliases: ["Mark Erhardt"]
 handles:
   - { where: "his site", name: "murch.one", url: "https://murch.one/" }
   - { where: "GitHub", name: "murchandamus", url: "https://github.com/murchandamus" }
@@ -44,8 +44,8 @@ sources:
   - { label: "Murch, bitcoin-dev mailing list - mail of January 14, 2026: 'BIP 3 was deployed this morning. This sunset BIP 2'", url: "https://www.learnbitcoin.com/archive/m/97db0b83-e271-47ee-acd3-1c1fb92ec05c%40murch.one" }
 ---
 
-Mark Erhardt, who writes as Murch, has been on [Bitcoin Stack Exchange](https://bitcoin.stackexchange.com/)
-since 2013 and a moderator there since March 2014. His 2016 master's
+Murch, whose thesis and BIP editor's line carry the name Mark Erhardt,
+has been on [Bitcoin Stack Exchange](https://bitcoin.stackexchange.com/) since 2013 and a moderator there since March 2014. His 2016 master's
 thesis, "An Evaluation of Coin Selection Strategies", proposed the Branch
 and Bound search; Ava Chow implemented it for Bitcoin Core, where it
 shipped in version 0.17.0 in 2018. His own pull request added CoinGrinder,
