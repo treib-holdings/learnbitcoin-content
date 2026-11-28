@@ -882,6 +882,39 @@
     }
   },
   {
+    "id": "2011-06-27-opens-the-pull-request-for-wallet-encryption",
+    "date": "2011-06-27",
+    "title": "Opens the pull request for wallet encryption",
+    "line": "His oldest mail in our archive announces it. Jeff Garzik merges it on July 13; the 0.4.0 notes call it the \"main feature in this release\". His oldest commit in Bitcoin's code is of March 5, 2011.",
+    "page": "/people/matt-corallo",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 352 - Wallet Private Key Encryption (on CWallet), by TheBlueMatt (opened June 27, 2011 UTC; merged July 13, 2011)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/352",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "Matt Corallo, bitcoin-development mailing list - mail of June 27, 2011 (01:20 UTC)",
+        "url": "https://www.learnbitcoin.com/archive/m/1309137623.3689.4.camel%40Desktop666",
+        "publisher": "bitcoin-development mailing list"
+      },
+      {
+        "label": "Bitcoin 0.4.0 release notes (September 23, 2011)",
+        "url": "https://bitcoin.org/en/release/v0.4.0",
+        "publisher": "bitcoin.org"
+      },
+      {
+        "label": "bitcoin/bitcoin commit 279ab5e6 (Matt Corallo, March 5, 2011), the oldest under his name",
+        "url": "https://github.com/bitcoin/bitcoin/commit/279ab5e62",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
     "id": "2011-09-19-amir-taaki-writes-bip-1",
     "date": "2011-09-19",
     "title": "Amir Taaki writes BIP-1",
@@ -1097,14 +1130,15 @@
     ]
   },
   {
-    "id": "2012-10-24-posts-the-draft-of-bip-37-bloom-filtering",
+    "id": "2012-10-24-mike-hearn-posts-the-draft-of-bip-37-bloom",
     "date": "2012-10-24",
-    "title": "Posts the draft of BIP 37, Bloom filtering",
+    "title": "Mike Hearn posts the draft of BIP 37, Bloom filtering",
     "line": "He sends the developer list \"a draft BIP describing the bloom filtering protocol extension developed by myself and Matt\". BIP 37 lists him and Matt Corallo as authors.",
     "page": "/glossary/bip-37",
     "importance": 3,
     "people": [
-      "mike-hearn"
+      "mike-hearn",
+      "matt-corallo"
     ],
     "source": {
       "label": "Mike Hearn, bitcoin-development mailing list - Draft BIP for Bloom filtering (October 24, 2012)",
@@ -1720,6 +1754,23 @@
     }
   },
   {
+    "id": "2013-11-06-announces-a-relay-network-for-miners",
+    "date": "2013-11-06",
+    "title": "Announces a relay network for miners",
+    "line": "\"I'm organizing a system of peering between nodes in the network by creating a system of high-speed relay nodes for miners and merchants/exchanges.\" It starts with one node.",
+    "page": "/glossary/block-propagation",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-development mailing list - mail of November 6, 2013 on a high-speed relay network",
+      "url": "https://www.learnbitcoin.com/archive/m/5279D89D.5000609%40bluematt.me",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2013-12-19-gives-the-developer-list-two-rules-for-multisig",
     "date": "2013-12-19",
     "title": "Gives the developer list two rules for multisig wallets",
@@ -2112,6 +2163,23 @@
     }
   },
   {
+    "id": "2015-05-06-opens-the-block-size-thread-on-the-developer",
+    "date": "2015-05-06",
+    "title": "Opens the block size thread on the developer list",
+    "line": "\"Personally, I'm rather strongly against any commitment to a block size increase in the near future.\" His reason: \"Long-term incentive compatibility requires that there be some fee pressure\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-development mailing list - Block Size Increase (May 6, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/554A91BE.6060105%40bluematt.me",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2015-05-07-says-the-1-mb-limit-must-go-but-not-at-a-whim",
     "date": "2015-05-07",
     "title": "Says the 1 MB limit must go, but not at a whim",
@@ -2349,6 +2417,29 @@
       "publisher": "his post on X"
     },
     "support": []
+  },
+  {
+    "id": "2015-08-21-writes-that-bip-37-s-filtering-gives-little-to",
+    "date": "2015-08-21",
+    "title": "Writes that BIP 37's filtering gives \"little to no privacy\"",
+    "line": "Proposing a service bit for nodes that serve Bloom filters, he writes that BIP 37's filtering \"has been shown to provide little to no privacy\". He is one of BIP 37's two authors. It becomes BIP 111.",
+    "page": "/glossary/bip-37",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - mail of August 21, 2015 (04:46 UTC) proposing a NODE_BLOOM service bit",
+      "url": "https://www.learnbitcoin.com/archive/m/55D6AD19.10305%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Matt Corallo, Peter Todd - BIP 111, NODE_BLOOM service bit",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0111.mediawiki",
+        "publisher": "BIP 111"
+      }
+    ]
   },
   {
     "id": "2015-09-17-cftc-holds-that-bitcoin-is-a-commodity",
@@ -2722,6 +2813,29 @@
     ]
   },
   {
+    "id": "2016-02-08-asks-the-list-to-reset-the-scaling-debate",
+    "date": "2016-02-08",
+    "title": "Asks the list to reset the scaling debate",
+    "line": "\"I believe we, today, have a unique opportunity to begin to close the book on the short-term scaling debate.\" On February 21 the Hong Kong roundtable statement lists him as \"Bitcoin Core Contributor\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - On Hardforks in the Context of SegWit (February 8, 2016)",
+      "url": "https://www.learnbitcoin.com/archive/m/56B8EBF8.4050602%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Roundtable Consensus (dated February 21, 2016 in Hong Kong), archived copy of February 20, 2016 UTC",
+        "url": "https://web.archive.org/web/20160220233442/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
+        "publisher": "the statement, archive copy"
+      }
+    ]
+  },
+  {
     "id": "2016-02-21-hong-kong-roundtable-ends-in-a-segwit",
     "date": "2016-02-21",
     "title": "Hong Kong roundtable ends in a SegWit-for-2 MB deal",
@@ -2810,6 +2924,34 @@
         "label": "Wladimir J. van der Laan, his own blog - Dazed and confused, but trying to continue (written May 6, 2016; it says of itself that it is a personal reflection and not an official statement for Bitcoin Core)",
         "url": "https://laanwj.github.io/2016/05/06/hostility-scams-and-moving-forward.html",
         "publisher": "the lead maintainer's own account"
+      }
+    ]
+  },
+  {
+    "id": "2016-05-02-sends-the-list-the-design-that-becomes-bip-152",
+    "date": "2016-05-02",
+    "title": "Sends the list the design that becomes BIP 152, compact blocks",
+    "line": "His mail carries \"a BIP-formatted design spec for compact block relay\". BIP 152 names him alone as author and thanks Gregory Maxwell \"for the initial suggestion\". Version 0.13.0 ships it in August.",
+    "page": "/glossary/bip-152-compact-blocks",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - mail of May 2, 2016 with the compact block relay design",
+      "url": "https://www.learnbitcoin.com/archive/m/5727D102.1020807%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Matt Corallo - BIP 152, Compact Block Relay",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0152.mediawiki",
+        "publisher": "BIP 152"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 0.13.0 (August 23, 2016)",
+        "url": "https://bitcoincore.org/en/releases/0.13.0/",
+        "publisher": "the release notes"
       }
     ]
   },
@@ -3250,6 +3392,23 @@
     "source": {
       "label": "Andreas M. Antonopoulos, bitcoin-dev mailing list - reply of May 26, 2017 (06:52 UTC) in 'Emergency Deployment of SegWit as a partial mitigation of CVE-2017-9230'",
       "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8zNkPj3my3CLzkXdpJ1xkD0GQk8ODg09qYnnj_ONGUtsQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2017-05-26-calls-the-new-york-agreement-s-timetable-a-joke",
+    "date": "2017-05-26",
+    "title": "Calls the New York agreement's timetable \"a joke\"",
+    "line": "He writes that \"attempting to design, code, and test a new hard fork in six months, let alone deploy it, let alone simultaneously with segwit, is a joke\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - second reply of May 26, 2017 in the thread on the agreement",
+      "url": "https://www.learnbitcoin.com/archive/m/18D47015-A4F0-438C-8D46-812E3F20EE2B%40mattcorallo.com",
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
@@ -3788,6 +3947,29 @@
     ]
   },
   {
+    "id": "2018-02-16-the-history-of-rust-lightning-begins-with-his",
+    "date": "2018-02-16",
+    "title": "The history of rust-lightning begins with his commit",
+    "line": "The commit \"initial checkin\" carries an author date of December 25, 2017 and a commit date of February 16, 2018. The repository is the Lightning Dev Kit's code; he tags version 0.1 in January 2025.",
+    "page": "/people/matt-corallo",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "lightningdevkit/rust-lightning commit 6185a281 - initial checkin (Matt Corallo)",
+      "url": "https://github.com/lightningdevkit/rust-lightning/commit/6185a2819",
+      "publisher": "the repository"
+    },
+    "support": [
+      {
+        "label": "lightningdevkit/rust-lightning - the repository, its README and release tags",
+        "url": "https://github.com/lightningdevkit/rust-lightning",
+        "publisher": "the repository"
+      }
+    ]
+  },
+  {
     "id": "2018-03-14-gets-a-new-coin-selection-algorithm-into",
     "date": "2018-03-14",
     "title": "Gets a new coin selection algorithm into Bitcoin Core",
@@ -3839,6 +4021,29 @@
       "publisher": "a Reddit post under the account u/mike_hearn"
     },
     "support": []
+  },
+  {
+    "id": "2018-06-05-proposes-betterhash-a-mining-protocol",
+    "date": "2018-06-05",
+    "title": "Proposes BetterHash, a mining protocol",
+    "line": "It would let a pool \"accept work which the users of the pool selected the transactions for\". It does not become a numbered BIP. The Stratum V2 specification later lists him as one of three authors.",
+    "page": "/people/matt-corallo",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - [BIP Proposal] BetterHash Mining Protocol Replacements (June 5, 2018)",
+      "url": "https://www.learnbitcoin.com/archive/m/92215b88-75a4-6be7-dec6-89c567a74a9a%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Stratum V2 specification - its list of authors",
+        "url": "https://github.com/stratum-mining/sv2-spec",
+        "publisher": "the specification's repository"
+      }
+    ]
   },
   {
     "id": "2018-07-06-posts-the-schnorr-signatures-draft",
@@ -3951,6 +4156,29 @@
       "url": "https://www.osc.ca/quadrigacxreport/downfall-of-quadriga.html",
       "publisher": "Ontario Securities Commission"
     }
+  },
+  {
+    "id": "2019-03-06-proposes-the-great-consensus-cleanup",
+    "date": "2019-03-06",
+    "title": "Proposes the Great Consensus Cleanup",
+    "line": "\"The following is a proposed BIP to soft-fork out some oddities in the current Bitcoin consensus rules\", the time warp bug among them. No number is assigned; he closes his pull request that November.",
+    "page": "/glossary/great-consensus-cleanup",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - The Great Consensus Cleanup (March 6, 2019)",
+      "url": "https://www.learnbitcoin.com/archive/m/bf96c2fb-2e2e-a47f-e59f-87e56d83eca3%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request 15482 - The Great Consensus Cleanup, by TheBlueMatt (opened February 25, 2019; closed by him November 12, 2019)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/15482",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
   },
   {
     "id": "2019-03-15-publishes-hwi-1-0-0-for-hardware-wallets",
@@ -4145,6 +4373,23 @@
         "publisher": "Bitcoin Core pull request #16528"
       }
     ]
+  },
+  {
+    "id": "2021-02-28-proposes-a-plain-flag-day-to-activate-taproot",
+    "date": "2021-02-28",
+    "title": "Proposes a plain flag day to activate Taproot",
+    "line": "He suggests \"a traditional, no-frills, flag-day (or -height) activation with a flag day of roughly August, 2022\". Taproot is activated by another method, which this site's Taproot chapter tells.",
+    "page": "/rabbit-hole/how-taproot-works",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - mail of February 28, 2021 on a flag day for Taproot",
+      "url": "https://www.learnbitcoin.com/archive/m/c35e1761-43ca-e157-6a5c-72d27f2c6c6e%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2021-05-21-china-calls-for-a-crackdown-on-bitcoin",
@@ -4895,6 +5140,29 @@
     ]
   },
   {
+    "id": "2024-02-13-proposes-payment-names-resolved-through-dns",
+    "date": "2024-02-13",
+    "title": "Proposes payment names resolved through DNS",
+    "line": "\"I'd like to propose a BIP defining a mechanism to resolve human-readable names to Bitcoin payment instructions\". It is merged as BIP 353 on June 10, 2024, with Bastien Teinturier as second author.",
+    "page": "/people/matt-corallo",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - mail of February 13, 2024 on human-readable names",
+      "url": "https://www.learnbitcoin.com/archive/m/34eaef2a-b53f-4622-a620-a3bc5161cbf7%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Matt Corallo, Bastien Teinturier - BIP 353, DNS Payment Instructions",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0353.mediawiki",
+        "publisher": "BIP 353"
+      }
+    ]
+  },
+  {
     "id": "2024-02-27-opens-the-thread-that-leads-to-five-new-bip",
     "date": "2024-02-27",
     "title": "Opens the thread that leads to five new BIP editors",
@@ -4954,14 +5222,15 @@
     ]
   },
   {
-    "id": "2024-03-24-reopens-the-great-consensus-cleanup",
+    "id": "2024-03-24-antoine-poinsot-reopens-the-great-consensus",
     "date": "2024-03-24",
-    "title": "Reopens the Great Consensus Cleanup",
+    "title": "Antoine Poinsot reopens the Great Consensus Cleanup",
     "line": "\"Great Consensus Cleanup Revival\" takes a second look at Matt Corallo's 2019 proposal. The worst block Poinsot could build \"takes around 3 minutes to validate\" on a modern laptop.",
     "page": "/rabbit-hole/time-warp",
     "importance": 3,
     "people": [
-      "antoine-poinsot"
+      "antoine-poinsot",
+      "matt-corallo"
     ],
     "source": {
       "label": "Antoine Poinsot, Delving Bitcoin - Great Consensus Cleanup Revival (March 24, 2024)",
@@ -5237,14 +5506,15 @@
     }
   },
   {
-    "id": "2025-03-26-shares-the-bip-draft-that-becomes-bip-54",
+    "id": "2025-03-26-antoine-poinsot-shares-the-bip-draft-that",
     "date": "2025-03-26",
-    "title": "Shares the BIP draft that becomes BIP 54",
+    "title": "Antoine Poinsot shares the BIP draft that becomes BIP 54",
     "line": "\"I am now ready to share a BIP draft for a Consensus Cleanup soft fork.\" Numbered 54, it is merged as a draft on April 29 with Matt Corallo as second author; it \"builds upon\" Corallo's 2019 proposal.",
     "page": "/glossary/great-consensus-cleanup",
     "importance": 3,
     "people": [
-      "antoine-poinsot"
+      "antoine-poinsot",
+      "matt-corallo"
     ],
     "source": {
       "label": "Antoine Poinsot, bitcoin-dev mailing list - Consensus Cleanup BIP draft (March 26, 2025)",
@@ -5578,6 +5848,23 @@
       "url": "https://mempool.space/block/000000000000000000007e95c9885d9eb2d67a3b7027d678376bb487323004ca",
       "publisher": "mempool.space, block 939,999"
     }
+  },
+  {
+    "id": "2026-04-15-asks-what-the-goal-of-quantum-resistance-should",
+    "date": "2026-04-15",
+    "title": "Asks what the goal of quantum resistance should be",
+    "line": "Opening the thread \"PQC - What is our Goal, Even?\", he writes that it should be \"to increase the number of coins which are reasonably likely to be secured by the time a CRQC exists\".",
+    "page": "/rabbit-hole/address-reuse",
+    "importance": 3,
+    "people": [
+      "matt-corallo"
+    ],
+    "source": {
+      "label": "Matt Corallo, bitcoin-dev mailing list - PQC - What is our Goal, Even? (April 15, 2026)",
+      "url": "https://www.learnbitcoin.com/archive/m/05E6D06B-1F72-48F6-B4F3-0225675BCC1F%40mattcorallo.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2026-04-22-proposes-new-faces-for-the-bip-editors-after",
