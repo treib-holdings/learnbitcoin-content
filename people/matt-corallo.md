@@ -50,11 +50,10 @@ request. With Mike Hearn he is an author of BIP 37, Bloom filtering; in
 2015 he wrote that it "has been shown to provide little to no privacy,
 as well as being a large DoS risk on some nodes", and in 2019 his change
 turned it off by default in Bitcoin Core. In 2013 he set up a relay
-network to pass blocks between miners, and in 2016 he wrote BIP 152,
+network to pass blocks quickly among miners and merchants, and in 2016 he wrote BIP 152,
 compact blocks, which thanks Gregory Maxwell for the initial suggestion
-and for design and testing. In the block size fight he started the 2015
-thread on the developer list, against any commitment to a near-term
-increase; in February 2016 he outlined a hard fork to follow SegWit, and
+and for design and testing. In the block size fight he started a thread on the developer list in
+May 2015, against any commitment to a near-term increase; in February 2016 he outlined a hard fork to follow SegWit, and
 the Hong Kong roundtable statement, which planned one, lists him among
 its signers. In 2019 he proposed the Great Consensus Cleanup; BIP 54,
 which builds on it, lists Antoine Poinsot and him as its authors. The

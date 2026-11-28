@@ -4526,9 +4526,9 @@
     ]
   },
   {
-    "id": "2021-02-28-proposes-a-plain-flag-day-to-activate-taproot",
+    "id": "2021-02-28-suggests-a-plain-flag-day-to-activate-taproot",
     "date": "2021-02-28",
-    "title": "Proposes a plain flag day to activate Taproot",
+    "title": "Suggests a plain flag day to activate Taproot",
     "line": "He suggests \"a traditional, no-frills, flag-day (or -height) activation with a flag day of roughly August, 2022\". Taproot is activated by another method, which this site's Taproot chapter tells.",
     "page": "/rabbit-hole/how-taproot-works",
     "importance": 3,
@@ -6176,9 +6176,9 @@
     }
   },
   {
-    "id": "2026-04-15-asks-what-the-goal-of-quantum-resistance-should",
+    "id": "2026-04-15-says-what-the-goal-of-quantum-resistance-should",
     "date": "2026-04-15",
-    "title": "Asks what the goal of quantum resistance should be",
+    "title": "Says what the goal of quantum resistance should be",
     "line": "Opening the thread \"PQC - What is our Goal, Even?\", he writes that it should be \"to increase the number of coins which are reasonably likely to be secured by the time a CRQC exists\".",
     "page": "/rabbit-hole/address-reuse",
     "importance": 3,
