@@ -59,6 +59,46 @@
     ]
   },
   {
+    "id": "1997-03-28-announces-hashcash-to-the-cypherpunks-list",
+    "date": "1997-03-28",
+    "title": "Announces Hashcash to the cypherpunks list",
+    "line": "\"Hashcash is free, all you've got to do is burn some cycles on your PC.\" The post offers \"a partial hash collision based postage scheme\" against spam: costly to make, instant to check.",
+    "page": "/glossary/proof-work-pow",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, cypherpunks mailing list - [ANNOUNCE] hash cash postage implementation (March 28, 1997), the copy on his own site",
+      "url": "http://www.hashcash.org/papers/announce.txt",
+      "publisher": "his own site"
+    },
+    "support": [
+      {
+        "label": "The same post in an archive of the cypherpunks list",
+        "url": "https://mailing-list-archive.cryptoanarchy.wiki/archive/1997/03/1fea96e9a08fb74d7f1fdeca362f943dcb2ca70017b092359eb8f931e11004cf",
+        "publisher": "cypherpunks list archive"
+      }
+    ]
+  },
+  {
+    "id": "2002-08-01-writes-the-hashcash-paper",
+    "date": "2002-08-01",
+    "title": "Writes the Hashcash paper",
+    "line": "The paper, \"Hashcash - A Denial of Service Counter-Measure\", calls its token a \"proof-of-work\". In 1997, it says, its author \"was not aware of the prior work by Dwork and Naor\" on pricing junk mail.",
+    "page": "/glossary/proof-work-pow",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back - Hashcash - A Denial of Service Counter-Measure (August 1, 2002)",
+      "url": "http://www.hashcash.org/papers/hashcash.pdf",
+      "publisher": "his own site"
+    },
+    "support": []
+  },
+  {
     "id": "2004-08-15-announces-rpow-reusable-proofs-of-work",
     "date": "2004-08-15",
     "title": "Announces RPOW, reusable proofs of work",
@@ -78,6 +118,34 @@
         "label": "R. A. Hettinga, The Cryptography Mailing List (metzdowd.com archive) - RPOW - Reusable Proofs of Work (Finney's message forwarded the same day, with its original date line)",
         "url": "https://www.metzdowd.com/pipermail/cryptography/2004-August/007362.html",
         "publisher": "Cryptography Mailing List"
+      }
+    ]
+  },
+  {
+    "id": "2008-08-20-satoshi-nakamoto-asks-him-to-check-the-hashcash",
+    "date": "2008-08-20",
+    "title": "Satoshi Nakamoto asks him to check the Hashcash citation",
+    "line": "As a 2024 court judgment prints the mails: \"I'm getting ready to release a paper that references your Hashcash paper\". He replies: \"Yes citation looks fine\", and points to Wei Dai's b-money.",
+    "page": "/glossary/whitepaper",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 23.2 and 661 to 667, which print the mails of August 2008",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "The National Archives, case law"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto - Bitcoin: A Peer-to-Peer Electronic Cash System: 'similar to Adam Back's Hashcash [6]'",
+        "url": "https://bitcoin.org/bitcoin.pdf",
+        "publisher": "bitcoin.org"
+      },
+      {
+        "label": "adam3us, BitcoinTalk - post of April 18, 2013: 'he emailed me about hashcash back in 2008'",
+        "url": "https://bitcointalk.org/index.php?topic=15672.msg1873483#msg1873483",
+        "publisher": "BitcoinTalk"
       }
     ]
   },
@@ -1724,6 +1792,29 @@
     ]
   },
   {
+    "id": "2013-04-18-introduces-himself-on-the-bitcoin-forum",
+    "date": "2013-04-18",
+    "title": "Introduces himself on the Bitcoin forum",
+    "line": "\"hi I am Adam Back, inventor of hashcash\". The account adam3us had been registered the day before. He adds: \"I have some concerns about centralization trends and how to avoid them on bitcoin.\"",
+    "page": "/people/adam-back",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "adam3us, BitcoinTalk - post of April 18, 2013 in the thread Introduce yourself",
+      "url": "https://bitcointalk.org/index.php?topic=15672.msg1873483#msg1873483",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "adam3us, BitcoinTalk - the account's profile: registered April 17, 2013",
+        "url": "https://bitcointalk.org/index.php?action=profile;u=101601",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2013-04-22-floats-a-bitcoin-book-on-the-forum",
     "date": "2013-04-22",
     "title": "Floats a Bitcoin book on the forum",
@@ -1743,6 +1834,34 @@
         "label": "aantonop, BitcoinTalk - reply of May 6, 2013 in the same thread",
         "url": "https://bitcointalk.org/index.php?topic=183728.msg2051910#msg2051910",
         "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2013-05-19-asks-the-list-for-a-second-chain-to-try-new",
+    "date": "2013-05-19",
+    "title": "Asks the list for a second chain to try new features on",
+    "line": "He calls it \"bitcoin-staging\": coins moved there could not return. In March 2014 he credits a two-way version: \"Greg Maxwell proposed in Dec last year a practically compact way to do 2-way pegging\".",
+    "page": "/glossary/sidechain",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-development mailing list - mail of May 19, 2013",
+      "url": "https://www.learnbitcoin.com/archive/m/20130519132359.GA12366%40netbook.cypherspace.org",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Adam Back, bitcoin-development mailing list - mail of October 14, 2013: 'It cant be reanimated, its dead.'",
+        "url": "https://www.learnbitcoin.com/archive/m/20131014180807.GA32082%40netbook.cypherspace.org",
+        "publisher": "bitcoin-development mailing list"
+      },
+      {
+        "label": "Adam Back, bitcoin-development mailing list - mail of March 16, 2014 on two-way pegging",
+        "url": "https://www.learnbitcoin.com/archive/m/20140316225819.GA19846%40netbook.cypherspace.org",
+        "publisher": "bitcoin-development mailing list"
       }
     ]
   },
@@ -1989,6 +2108,29 @@
         "label": "Christian Decker, snyke.net - his list of publications",
         "url": "https://snyke.net/publications/",
         "publisher": "his own site"
+      }
+    ]
+  },
+  {
+    "id": "2013-10-01-opens-the-thread-bitcoins-with-homomorphic",
+    "date": "2013-10-01",
+    "title": "Opens the thread \"bitcoins with homomorphic value\"",
+    "line": "A way to keep amounts encrypted while the network checks that they add up. In 2015 Greg Maxwell writes that Confidential Transactions \"was originally proposed by Adam Back\" in that thread.",
+    "page": "/people/adam-back",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "adam3us, BitcoinTalk - bitcoins with homomorphic value (validatable but encrypted) (October 1, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=305791.msg3277431#msg3277431",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "gmaxwell, BitcoinTalk - Confidential Transactions (June 9, 2015): 'To build CT I had to implement several new cryptosystems'",
+        "url": "https://bitcointalk.org/index.php?topic=1085273.msg11572844#msg11572844",
+        "publisher": "BitcoinTalk"
       }
     ]
   },
@@ -2803,6 +2945,57 @@
     ]
   },
   {
+    "id": "2014-10-22-tells-the-list-the-sidechains-paper-is-written",
+    "date": "2014-10-22",
+    "title": "Tells the list the sidechains paper is written",
+    "line": "\"Enabling Blockchain Innovations with Pegged Sidechains\" lists nine authors by the alphabet, Back first. It says it was partly supported by Blockstream, \"a company founded by several of the authors\".",
+    "page": "/glossary/sidechain",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-development mailing list - mail of October 22, 2014",
+      "url": "https://www.learnbitcoin.com/archive/m/CALqxMTHeipZZrJ_NSXK9vxiO83gSDgM6TA7T7XNBS3LtmuK2KA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Adam Back and eight co-authors - Enabling Blockchain Innovations with Pegged Sidechains (October 22, 2014)",
+        "url": "https://blockstream.com/sidechains.pdf",
+        "publisher": "the paper"
+      }
+    ]
+  },
+  {
+    "id": "2014-10-23-is-one-of-six-names-under-blockstream-s",
+    "date": "2014-10-23",
+    "title": "Is one of six names under Blockstream's founding post",
+    "line": "\"Why we co-founded Blockstream\" is signed with six first names, his among them. Its team page of February 2015 calls him \"Co-Founder & President\"; his own page, from 2017, \"co-founder and CEO\".",
+    "page": "/people/adam-back",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Blockstream - Why we co-founded Blockstream (October 23, 2014), as captured on October 29, 2014",
+      "url": "https://web.archive.org/web/20141029153320/http://www.blockstream.com/2014/10/23/why-we-are-co-founders-of-blockstream/",
+      "publisher": "Internet Archive"
+    },
+    "support": [
+      {
+        "label": "Blockstream - its team page as captured on February 28, 2015",
+        "url": "https://web.archive.org/web/20150228003347/http://www.blockstream.com/team/",
+        "publisher": "Internet Archive"
+      },
+      {
+        "label": "Adam Back, adam3.us - About: 'I am co-founder and CEO of blockstream.' (on the page since July 29, 2017)",
+        "url": "http://adam3.us/about/",
+        "publisher": "his own site"
+      }
+    ]
+  },
+  {
     "id": "2014-12-28-announces-bitcoin-xt-a-patch-set-on-bitcoin",
     "date": "2014-12-28",
     "title": "Announces Bitcoin XT, a patch set on Bitcoin Core",
@@ -3042,6 +3235,34 @@
         "label": "Christian Decker - BIP 140, Normalized TXID (status Closed)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0140.mediawiki",
         "publisher": "BIP 140"
+      }
+    ]
+  },
+  {
+    "id": "2015-05-30-sets-out-extension-blocks-an-opt-in-block-size",
+    "date": "2015-05-30",
+    "title": "Sets out extension blocks, an opt-in block size increase",
+    "line": "\"this makes block sizes changes opt-in and gives users choice.\" Gavin Andresen asks why pick \"the complex one\". Back, June 1: \"the more complex one is safer, more flexible, more future proof\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-development mailing list - mail of May 30, 2015 (UTC) on extension blocks",
+      "url": "https://www.learnbitcoin.com/archive/m/CALqxMTFoMkAmwpMmB9mbAi8rx4B_iH14t%3DU4XGtpzhjVYLUR%2Bg%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Gavin Andresen, bitcoin-development mailing list - reply of May 30, 2015 (UTC)",
+        "url": "https://www.learnbitcoin.com/archive/m/CABsx9T309r6rT%2BsVtOb0Qmi%3DPLr%2BCUGApmLjuXs-_NcMS4K%3Dgg%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      },
+      {
+        "label": "Adam Back, bitcoin-development mailing list - mail of June 1, 2015",
+        "url": "https://www.learnbitcoin.com/archive/m/CALqxMTHfU5%2B1ezP-Jnn5obpd621EHwpstseFzTjAvOdhDkfj%3Dg%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
       }
     ]
   },
@@ -3428,6 +3649,34 @@
     ]
   },
   {
+    "id": "2015-08-26-suggests-2mb-now-then-4mb-in-2-years-and-8mb-in",
+    "date": "2015-08-26",
+    "title": "Suggests \"2MB now, then 4MB in 2 years and 8MB in 4years\"",
+    "line": "\"My suggestion 2MB now, then 4MB in 2 years and 8MB in 4years then re-asses.\" He repeats it on the list on September 11. BIP 107, by another author, cites it as \"Adam Back's proposal\"; it is closed.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, X - post of August 26, 2015 (UTC)",
+      "url": "https://x.com/adam3us/status/636410827969421312",
+      "publisher": "X"
+    },
+    "support": [
+      {
+        "label": "Adam Back, bitcoin-dev mailing list - mail of September 11, 2015",
+        "url": "https://www.learnbitcoin.com/archive/m/CALqxMTF5BxdeWm1PBBNwWm41o8Y3bMvgSyDm2_CE73ibXnnwiw%40mail.gmail.com",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "Washington Y. Sanchez - BIP 107, Dynamic limit on the block size (status Closed)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0107.mediawiki",
+        "publisher": "BIP 107"
+      }
+    ]
+  },
+  {
     "id": "2015-08-publishes-a-design-for-two-way-payment-channels",
     "date": "2015-08",
     "title": "Publishes a design for two-way payment channels",
@@ -3699,6 +3948,29 @@
     ]
   },
   {
+    "id": "2015-12-14-writes-soft-fork-seg-witness-first",
+    "date": "2015-12-14",
+    "title": "Writes: \"soft-fork seg-witness first\"",
+    "line": "\"So I think personally soft-fork seg-witness first, but hey I'm not writing code at present\". On December 21 his name is first, by the alphabet, among those backing the Bitcoin Core capacity roadmap.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-dev mailing list - mail of December 14, 2015",
+      "url": "https://www.learnbitcoin.com/archive/m/CALqxMTFY4oAAO4mXVJigEunjPw%2Bq6y3x%3DzATLEw9ErDcS1RDuw%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoincore.org - the statement of December 21, 2015 in support of the capacity roadmap, with its list of names",
+        "url": "https://bitcoincore.org/en/2015/12/21/capacity-increase/",
+        "publisher": "bitcoincore.org"
+      }
+    ]
+  },
+  {
     "id": "2015-12-16-gives-up-his-commit-access-by-his-own-account",
     "date": "2015-12-16",
     "title": "Gives up his commit access, by his own account",
@@ -3909,6 +4181,29 @@
         "label": "The same paper in Tatra Mountains Mathematical Publications 67 (2016), pages 55 to 68",
         "url": "https://doi.org/10.1515/tmmp-2016-0030",
         "publisher": "the journal"
+      }
+    ]
+  },
+  {
+    "id": "2016-02-20-his-name-is-under-the-hong-kong-roundtable",
+    "date": "2016-02-20",
+    "title": "His name is under the Hong Kong roundtable statement",
+    "line": "The statement plans SegWit first and a hard fork after. Its first capture lists him as \"Individual\"; one of April 2 as \"President\" of Blockstream. It lists five others as Bitcoin Core contributors.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Bitcoin Roundtable Consensus (dated February 21, 2016 in Hong Kong), as captured on February 20, 2016 (UTC)",
+      "url": "https://web.archive.org/web/20160220233442/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
+      "publisher": "Internet Archive"
+    },
+    "support": [
+      {
+        "label": "The same page as captured on April 2, 2016",
+        "url": "https://web.archive.org/web/20160402120259/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
+        "publisher": "Internet Archive"
       }
     ]
   },
@@ -4493,6 +4788,29 @@
     },
     "people": [
       "shaolin-fry"
+    ]
+  },
+  {
+    "id": "2017-04-01-calls-segwit-paired-with-a-hard-fork-not-a-new",
+    "date": "2017-04-01",
+    "title": "Calls SegWit paired with a hard fork \"not a new proposal\"",
+    "line": "Such a pairing \"is not a new proposal and has been hashed over multiple times in the past\". On the SegWit2x list on June 14: \"Rushing a hard-fork seems highly likely to lead to a major problems.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-dev mailing list - mail of April 1, 2017",
+      "url": "https://www.learnbitcoin.com/archive/m/CALqxMTHjsCeyy%2By-ViouHP7DBNrBGp4QxgpP2nq0uStBC10BfQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Dr Adam Back, SegWit2x mailing list - mail of June 14, 2017 (UTC)",
+        "url": "https://www.learnbitcoin.com/archive/lists/segwit2x/t/2017/alpha-milestone#m-ffb7f53c",
+        "publisher": "SegWit2x mailing list"
+      }
     ]
   },
   {
@@ -6150,6 +6468,23 @@
     ]
   },
   {
+    "id": "2021-02-19-weighs-in-on-how-taproot-should-activate",
+    "date": "2021-02-19",
+    "title": "Weighs in on how Taproot should activate",
+    "line": "\"I think it's a very good idea for safety, if there is a tested and reviewed code with an option to force LOT=true, even if the bitcoin-core implementation ends up defaulting to LOT=false.\"",
+    "page": "/rabbit-hole/how-taproot-works",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, bitcoin-dev mailing list - mail of February 19, 2021",
+      "url": "https://www.learnbitcoin.com/archive/m/CALqxMTFKbjg3yDPnrmL8TgtypirB_fDMMJD%3DAJxjYav51hmEAw%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2021-02-28-suggests-a-plain-flag-day-to-activate-taproot",
     "date": "2021-02-28",
     "title": "Suggests a plain flag day to activate Taproot",
@@ -7548,6 +7883,23 @@
     ]
   },
   {
+    "id": "2024-12-14-writes-that-large-quantum-computers-are-not",
+    "date": "2024-12-14",
+    "title": "Writes that large quantum computers are \"not remotely close\"",
+    "line": "Replying to a post about a new quantum chip: \"We are not remotely close to 1m qbit computers this decade or likely next either.\" A forecast of his own, of that date.",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, X - reply of December 14, 2024",
+      "url": "https://x.com/adam3us/status/1867887386945876256",
+      "publisher": "X"
+    },
+    "support": []
+  },
+  {
     "id": "2024-12-26-the-third-edition-is-released-under-cc-by-sa",
     "date": "2024-12-26",
     "title": "The third edition is released under CC BY-SA",
@@ -7875,6 +8227,29 @@
         "label": "Tim Ruffing - The Post-Quantum Security of Bitcoin's Taproot as a Commitment Scheme (Cryptology ePrint Archive 2025/1307, received July 17, 2025; a preprint)",
         "url": "https://eprint.iacr.org/2025/1307",
         "publisher": "Cryptology ePrint Archive"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-05-writes-that-the-protocol-developers-are",
+    "date": "2025-09-05",
+    "title": "Writes that \"the protocol developers are stewards\"",
+    "line": "\"the protocol developers are stewards, and need consensus from users to change it materially.\" And: \"spam has no place in the timechain\". In 2023: \"you can't stop JPEGs on bitcoin.\"",
+    "page": "/people/adam-back",
+    "importance": 3,
+    "people": [
+      "adam-back"
+    ],
+    "source": {
+      "label": "Adam Back, X - post of September 5, 2025 (UTC)",
+      "url": "https://x.com/adam3us/status/1963830548012372324",
+      "publisher": "X"
+    },
+    "support": [
+      {
+        "label": "Adam Back, X - post of December 16, 2023",
+        "url": "https://x.com/adam3us/status/1736148203001553125",
+        "publisher": "X"
       }
     ]
   },
