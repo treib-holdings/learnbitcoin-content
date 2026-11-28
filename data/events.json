@@ -3947,6 +3947,29 @@
     ]
   },
   {
+    "id": "2018-01-23-replies-to-the-taproot-proposal-the-day-it-is",
+    "date": "2018-01-23",
+    "title": "Replies to the Taproot proposal the day it is posted",
+    "line": "Six hours after Gregory Maxwell posts the idea, Towns answers with questions and ends: \"Those nits aside, this seems great.\" On December 14 Towns lists what a first Taproot soft fork should hold.",
+    "page": "/rabbit-hole/how-taproot-works",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - reply of January 23, 2018 (06:44 UTC) in the Taproot thread",
+      "url": "https://www.learnbitcoin.com/archive/m/20180123064419.GA1296%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns, bitcoin-dev mailing list - Schnorr and taproot (etc) upgrade (December 14, 2018)",
+        "url": "https://www.learnbitcoin.com/archive/m/20181214104839.ur4lde3dzncadmr4%40erisian.com.au",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
     "id": "2018-02-16-the-history-of-rust-lightning-begins-with-his",
     "date": "2018-02-16",
     "title": "The history of rust-lightning begins with his commit",
@@ -4220,6 +4243,29 @@
     ]
   },
   {
+    "id": "2019-05-10-posts-the-sighash-anyprevout-draft",
+    "date": "2019-05-10",
+    "title": "Posts the SIGHASH_ANYPREVOUT draft",
+    "line": "\"Here is a followup BIP draft that enables SIGHASH_ANYPREVOUT and SIGHASH_ANYPREVOUTANYSCRIPT on top of taproot/tapscript.\" In July 2021 it becomes BIP 118's text; Christian Decker is first author.",
+    "page": "/glossary/anyprevout",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - mail of May 10, 2019 (20:38 UTC) with the ANYPREVOUT draft",
+      "url": "https://www.learnbitcoin.com/archive/m/20190510203804.554q333lw3l7qql4%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Christian Decker, Anthony Towns - BIP 118, SIGHASH_ANYPREVOUT for Taproot Scripts (status Draft)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0118.mediawiki",
+        "publisher": "BIP 118"
+      }
+    ]
+  },
+  {
     "id": "2019-08-19-announces-miniscript",
     "date": "2019-08-19",
     "title": "Announces Miniscript",
@@ -4288,6 +4334,29 @@
     ]
   },
   {
+    "id": "2020-01-24-bips-341-and-342-are-merged-with-towns-as-third",
+    "date": "2020-01-24",
+    "title": "BIPs 341 and 342 are merged, with Towns as third author",
+    "line": "Taproot (BIP 341) and Tapscript (BIP 342) list Pieter Wuille, Jonas Nick and Anthony Towns as authors. The structured review of the drafts was kept in a repository of Towns's, begun October 22, 2019.",
+    "page": "/rabbit-hole/how-taproot-works",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Pieter Wuille, Jonas Nick, Anthony Towns - BIP 341, Taproot: SegWit version 1 spending rules (merged January 24, 2020 UTC)",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki",
+      "publisher": "BIP 341"
+    },
+    "support": [
+      {
+        "label": "ajtowns/taproot-review - the repository of the structured review (first commit October 22, 2019)",
+        "url": "https://github.com/ajtowns/taproot-review",
+        "publisher": "the review's repository"
+      }
+    ]
+  },
+  {
     "id": "2020-04-24-tells-the-developer-list-about-revault",
     "date": "2020-04-24",
     "title": "Tells the developer list about Revault",
@@ -4347,6 +4416,51 @@
     ]
   },
   {
+    "id": "2020-07-14-posts-a-draft-on-how-soft-forks-should-activate",
+    "date": "2020-07-14",
+    "title": "Posts a draft on how soft forks should activate",
+    "line": "\"I've been trying to figure out a good way to activate soft forks in future.\" The draft's threshold \"starts at 95%, gradually decreases until 50%, then mandatorily activates\". It is not adopted.",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - Thoughts on soft-fork activation (July 14, 2020)",
+      "url": "https://www.learnbitcoin.com/archive/m/20200714093730.myvls2jfpwyi3ap3%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2020-10-14-is-added-as-an-author-of-the-signet-bip",
+    "date": "2020-10-14",
+    "title": "Is added as an author of the Signet BIP",
+    "line": "Karl-Johan Alm's commit \"bip-325: add Anthony Towns to authors\" adds Towns, who had changed the BIP's signing scheme that July. Towns's program for mining signet blocks is merged in January 2021.",
+    "page": "/glossary/signet",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "bitcoin/bips commit acacbaa - bip-325: add Anthony Towns to authors (Karl-Johan Alm, October 14, 2020)",
+      "url": "https://github.com/bitcoin/bips/commit/acacbaa",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Karl-Johan Alm, Anthony Towns - BIP 325, Signet",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0325.mediawiki",
+        "publisher": "BIP 325"
+      },
+      {
+        "label": "bitcoin/bitcoin merge commit 7b975639 - Merge #19937: signet mining utility (January 12, 2021)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/7b975639ef93b50537a3ec6326b54d7218afc8da",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
     "id": "2021-01-14-bitcoin-core-0-21-0-introduces-her-descriptor",
     "date": "2021-01-14",
     "title": "Bitcoin Core 0.21.0 introduces her descriptor wallets",
@@ -4390,6 +4504,34 @@
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2021-03-06-writes-the-code-for-speedy-trial",
+    "date": "2021-03-06",
+    "title": "Writes the code for Speedy Trial",
+    "line": "Under six hours after David A. Harding writes up the idea, which Harding credits to Russell O'Connor, Towns replies with a pull request that implements it. It is merged on April 15, 2021.",
+    "page": "/glossary/speedy-trial",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - reply of March 6, 2021 in the Speedy Trial thread",
+      "url": "https://www.learnbitcoin.com/archive/m/20210306092931.6jmw6o2u7a2gewwb%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "David A. Harding, bitcoin-dev mailing list - Taproot activation proposal Speedy Trial (March 6, 2021 UTC)",
+        "url": "https://www.learnbitcoin.com/archive/m/20210306034343.fhwrxmq6gbb2os5m%40ganymede",
+        "publisher": "bitcoin-dev mailing list"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 21377 - Speedy trial support for versionbits (merged April 15, 2021 UTC)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/21377",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
   },
   {
     "id": "2021-05-21-china-calls-for-a-crackdown-on-bitcoin",
@@ -4512,7 +4654,8 @@
       "publisher": "mempool.space, block 709,632"
     },
     "people": [
-      "pieter-wuille"
+      "pieter-wuille",
+      "anthony-towns"
     ]
   },
   {
@@ -4684,6 +4827,52 @@
         "label": "Peter Todd, bitcoin-dev mailing list - the same essay, sent the same day",
         "url": "https://www.learnbitcoin.com/archive/m/Ysl4t9K8lfxRSsNM%40petertodd.org",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2022-08-24-sets-up-the-delving-bitcoin-forum",
+    "date": "2022-08-24",
+    "title": "Sets up the Delving Bitcoin forum",
+    "line": "The forum's own record gives this day as its creation. In November 2023 Towns tells the developer list: \"delvingbitcoin.org is something I setup; it's a self-hosted discourse instance.\"",
+    "page": "/people/anthony-towns",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Delving Bitcoin - the forum's own record of its creation day, and the account ajtowns (read November 28, 2026)",
+      "url": "https://delvingbitcoin.org/about",
+      "publisher": "the forum's own page"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns, bitcoin-dev mailing list - reply of November 8, 2023 on the future of the list",
+        "url": "https://www.learnbitcoin.com/archive/m/ZUsG4fxgrdCIulef%40erisian.com.au",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2022-09-16-proposes-bitcoin-inquisition",
+    "date": "2022-09-16",
+    "title": "Proposes Bitcoin Inquisition",
+    "line": "A fork of Bitcoin Core that switches proposed consensus changes on for signet. Towns writes that getting soft fork ideas \"from concept to deployment\" has no good answer. First release: December 2022.",
+    "page": "/rabbit-hole/time-warp",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - bitcoin-inquistion: evaluating soft forks on signet (September 16, 2022)",
+      "url": "https://www.learnbitcoin.com/archive/m/YyQioS3F942wu1HW%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin-inquisition/bitcoin - release inq-v23.0, tagged by Anthony Towns on December 8, 2022",
+        "url": "https://github.com/bitcoin-inquisition/bitcoin/releases/tag/inq-v23.0",
+        "publisher": "the project's repository"
       }
     ]
   },
@@ -5493,6 +5682,29 @@
     "support": []
   },
   {
+    "id": "2025-02-14-publishes-the-bitcoin-forking-guide",
+    "date": "2025-02-14",
+    "title": "Publishes the Bitcoin Forking Guide",
+    "line": "The guide \"advocates the approach of consensus before consensus\": agreement among people first, then the code. The post that announces it says \"it's a guide, not a cop\".",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, Delving Bitcoin - Bitcoin Forking Guide (February 14, 2025)",
+      "url": "https://delvingbitcoin.org/t/bitcoin-forking-guide/1451/1",
+      "publisher": "Delving Bitcoin"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns - Bitcoin Forking Guide",
+        "url": "https://ajtowns.github.io/bfg/",
+        "publisher": "the guide's own pages"
+      }
+    ]
+  },
+  {
     "id": "2025-03-06-us-executive-order-creates-a-strategic-bitcoin",
     "date": "2025-03-06",
     "title": "US executive order creates a Strategic Bitcoin Reserve",
@@ -5610,6 +5822,34 @@
         "label": "Bitcoin Core - release notes for version 30.0 (October 10, 2025)",
         "url": "https://bitcoincore.org/en/releases/30.0/",
         "publisher": "the release notes"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-30-argues-that-filtering-data-out-of-transactions",
+    "date": "2025-04-30",
+    "title": "Argues that filtering data out of transactions cannot work",
+    "line": "\"In a permissionless system, attempting to filter encoded data is a losing proposition.\" On May 12 Towns is \"-0 on deprecating\" the node's setting for the limit; a later commit of Towns's keeps it.",
+    "page": "/glossary/opreturn",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - reply of April 30, 2025 (16:37 UTC) in the thread on OP_RETURN limits",
+      "url": "https://www.learnbitcoin.com/archive/m/aBJR3YHgHrycPfAp%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns - review comment on bitcoin/bitcoin pull request 32406 (May 12, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/32406#discussion_r2084024874",
+        "publisher": "Bitcoin's code repository"
+      },
+      {
+        "label": "bitcoin/bitcoin commit 451ba9ad - datacarrier: Undeprecate configuration option (author Anthony Towns; merged September 30, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/451ba9ada41f687c0e4bb34d5925374a68a8f8a3",
+        "publisher": "Bitcoin's code repository"
       }
     ]
   },
@@ -5819,6 +6059,29 @@
       "publisher": "his own site"
     },
     "support": []
+  },
+  {
+    "id": "2026-02-06-tags-the-inquisition-release-that-carries-bip",
+    "date": "2026-02-06",
+    "title": "Tags the Inquisition release that carries BIP 54",
+    "line": "Towns's post says BIP 54, the Consensus Cleanup, \"should be active as of block 291168\" on signet. In April 2026 Towns mines the demonstration of slow blocks there. BIP 54 is not active on Bitcoin.",
+    "page": "/glossary/great-consensus-cleanup",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, Delving Bitcoin - Bitcoin Inquisition 29.2 (February 7, 2026; the release was tagged February 6 UTC)",
+      "url": "https://delvingbitcoin.org/t/bitcoin-inqusition-29-2/2236/1",
+      "publisher": "Delving Bitcoin"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns, Delving Bitcoin - post of April 9, 2026 on how the demonstration blocks were mined",
+        "url": "https://delvingbitcoin.org/t/consensus-cleanup-demo-of-slow-blocks-on-signet/2367/38",
+        "publisher": "Delving Bitcoin"
+      }
+    ]
   },
   {
     "id": "2026-02-13-writes-on-the-limits-of-cryptographic-agility",
@@ -6204,5 +6467,33 @@
       "publisher": "Delving Bitcoin"
     },
     "support": []
+  },
+  {
+    "id": "2026-11-09-proposes-the-day-for-testnet-5-s-first-block",
+    "date": "2026-11-09",
+    "title": "Proposes the day for testnet 5's first block",
+    "line": "\"I propose mining testnet 5's genesis block at the end of the week, aligned with the next mainnet retarget at block 975,744.\" BIP 95, by two others, takes its genesis parameters from Towns's commit.",
+    "page": "/people/anthony-towns",
+    "importance": 3,
+    "people": [
+      "anthony-towns"
+    ],
+    "source": {
+      "label": "Anthony Towns, bitcoin-dev mailing list - mail of November 9, 2026 (18:14 UTC) on testnet 5",
+      "url": "https://www.learnbitcoin.com/archive/m/avINnoG-1r242rAw%40erisian.com.au",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Pol Espinasa, Fabian Jahr - BIP 95, Testnet 5 (status Deployed)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0095.md",
+        "publisher": "BIP 95"
+      },
+      {
+        "label": "bitcoin/bips commit a53289f - BIP95: Add testnet5 genesis parameters (Anthony Towns; merged November 17, 2026)",
+        "url": "https://github.com/bitcoin/bips/commit/a53289f",
+        "publisher": "the BIPs repository"
+      }
+    ]
   }
 ]
