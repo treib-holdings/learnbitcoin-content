@@ -11,7 +11,7 @@ match: ["Antoine Poinsot"]
 living: true
 eras: ["2018-today"]
 roles: ["developer", "researcher", "company"]
-summary: "Author, with Matt Corallo, of BIP 54, the Consensus Cleanup; opened the pull requests that brought Miniscript to Bitcoin Core's wallet; proposed dropping Bitcoin Core's default OP_RETURN limits in 2025."
+summary: "Author, with Matt Corallo, of BIP 54, the Consensus Cleanup; opened the pull requests that brought Miniscript to Bitcoin Core's wallet; proposed dropping its default OP_RETURN limits in 2025."
 ownWords:
   - { title: "Revault: a multi-party vault architecture", date: "2020-04-24", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/Dc8XgZU3_W8pUwgCBfL4uo9wLWlZOWBG9Q8iBUTcq9V4DRzItDzlEB5nNq8a6U64k2wVD4gPWrsYmnv3I2DEB7pXydGToN32UHUnrL5faa0%3D%40protonmail.com" }
   - { title: "Great Consensus Cleanup Revival", date: "2024-03-24", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/great-consensus-cleanup-revival/710" }
