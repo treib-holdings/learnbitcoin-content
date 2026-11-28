@@ -1720,6 +1720,29 @@
     }
   },
   {
+    "id": "2013-12-19-gives-the-developer-list-two-rules-for-multisig",
+    "date": "2013-12-19",
+    "title": "Gives the developer list two rules for multisig wallets",
+    "line": "Commenting on a draft of wallet practices: \"Wallets SHOULD NOT create two keys on a single host or device\". The oldest of his five mails in our archive of that list is of November 15, 2013.",
+    "page": "/people/mike-belshe",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, bitcoin-development mailing list - reply in the thread 'DarkWallet Best Practices' (December 19, 2013)",
+      "url": "https://www.learnbitcoin.com/archive/m/CABaLYCtWXURDiKHvXfbAu2z-TzZQWA1Z42a0EhP3hKHyEv9ZyA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Mike Belshe, bitcoin-development mailing list - Testnet under attack? (November 15, 2013)",
+        "url": "https://www.learnbitcoin.com/archive/m/CABaLYCufS4pW644S9q63YfZNECtRW5jhJRw3-vozNz1%3DN50oHQ%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      }
+    ]
+  },
+  {
     "id": "2013-12-china-s-central-bank-bars-banks-from",
     "date": "2013-12",
     "title": "China's central bank bars banks from handling bitcoin",
@@ -1825,6 +1848,23 @@
         "publisher": "his profile"
       }
     ]
+  },
+  {
+    "id": "2014-03-27-argues-that-a-multisig-wallet-s-keys-should-not",
+    "date": "2014-03-27",
+    "title": "Argues that a multisig wallet's keys should not share a root",
+    "line": "\"The reason is because if you have the single, root private key, you can sign them all.\" He describes a wallet of three keys, two of them made by the user. It is still March 26 in the United States.",
+    "page": "/people/mike-belshe",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, bitcoin-development mailing list - reply in the thread 'New BIP32 structure' (March 27, 2014, 06:15 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/CABaLYCs0JzNaik8abLu-qeDgRZDu75_oeUGG3SgrQs02U%3DxvxA%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
   },
   {
     "id": "2014-04-02-makes-the-first-commit-of-lighthouse-a",
@@ -3248,6 +3288,52 @@
     ]
   },
   {
+    "id": "2017-05-31-a-welcome-mail-from-mike-opens-the-segwit2x",
+    "date": "2017-05-31",
+    "title": "A welcome mail \"from Mike\" opens the SegWit2x list",
+    "line": "Jeff Garzik posts it as \"(pasting email from Mike)\". Signed \"Segwit2x Team\", it says: \"safety will trump schedule at all times.\" The list's page names Belshe's address among four that ran it.",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Jeff Garzik, SegWit2x mailing list - the list's first message (May 31, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAHy7%3DM2mj%2B5C9BXFZZng4bcL%2B3WzbucwC0%2BMXREm%3DWUpY-z1ew%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Linux Foundation - the SegWit2x list's information page, archived copy of September 7, 2018",
+        "url": "https://web.archive.org/web/20180907093624/https://lists.linuxfoundation.org/mailman/listinfo/bitcoin-segwit2x",
+        "publisher": "the list's own page, archive copy"
+      }
+    ]
+  },
+  {
+    "id": "2017-06-14-sends-the-list-his-first-status-update",
+    "date": "2017-06-14",
+    "title": "Sends the list his first status update",
+    "line": "\"Segwit2x development has been moving quickly according to plan\". Asked that day about replay protection, he answers that a change every wallet and exchange must make \"exacerbates the split\".",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, SegWit2x mailing list - status update before the alpha milestone (June 14, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CANxODZ8dDZ49mWhXbOC_GQ8%2BbYZJ%3DXOB%2B_Tc6MYP2shiPF%2BSOw%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - reply of the same day on replay protection",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ_s8mV1ZbQ-CwpVcgu1v-p_%2BgmnAN8NkkDJ4_FyCgFKAw%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      }
+    ]
+  },
+  {
     "id": "2017-06-20-reviews-the-pull-request-that-brings-his",
     "date": "2017-06-20",
     "title": "Reviews the pull request that brings his algorithm to Bitcoin Core",
@@ -3269,6 +3355,23 @@
         "publisher": "the release notes"
       }
     ]
+  },
+  {
+    "id": "2017-06-22-writes-that-91-percent-of-miners-support",
+    "date": "2017-06-22",
+    "title": "Writes that 91 percent of miners support SegWit2x",
+    "line": "His post on X: \"Segwit2x's 91% miner support is strongest consensus signal ever for blocksz growth. Hard work is just beginning.\" The figure is his.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe (@mikebelshe), X - post of June 22, 2017",
+      "url": "https://x.com/mikebelshe/status/877918988616966145",
+      "publisher": "his post on X"
+    },
+    "support": []
   },
   {
     "id": "2017-07-07-amends-bip-8-to-count-block-heights",
@@ -3397,6 +3500,34 @@
     ]
   },
   {
+    "id": "2017-08-23-sends-the-august-status-report-peter-todd",
+    "date": "2017-08-23",
+    "title": "Sends the August status report; Peter Todd disputes a figure",
+    "line": "\"Hashpower continues to signal 90+% support for SegWit2x\". Peter Todd replies that this is \"a dishonest statement\". Belshe: \"What I said was verifiably true\". SegWit activates hours later.",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, SegWit2x mailing list - August Status Report for SegWit2x (August 23, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CANxODZ8wp7jSxgPZkbqMk5%2BQZB%3DoNNO4x43VZ%3DSECs92h2n1HA%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Peter Todd, SegWit2x mailing list - reply of August 23, 2017",
+        "url": "https://www.learnbitcoin.com/archive/m/20170823153651.GA3232%40savin.petertodd.org",
+        "publisher": "SegWit2x mailing list"
+      },
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - his second reply that day",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9VcQbFznU5yTj-EhGNSaQ7HXK1B%2BszKi0f0tbn8nbXmw%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      }
+    ]
+  },
+  {
     "id": "2017-08-24-segwit-activates-at-block-481-824",
     "date": "2017-08-24",
     "title": "SegWit activates at block 481,824",
@@ -3426,6 +3557,75 @@
     }
   },
   {
+    "id": "2017-10-09-answers-whether-there-will-be-a-chain-split",
+    "date": "2017-10-09",
+    "title": "Answers whether there will be a chain split",
+    "line": "Asked whether \"Segwit2x believes there will be no chain split?\", he replies: \"No.\" And: \"Although the design goal was to not create a split, that doesn't mean that there won't be one.\"",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, SegWit2x mailing list - reply of October 9, 2017 (03:38 UTC; October 8 in the United States) in the thread on replay protection",
+      "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9BM_hHwq6nuBU-o%2BJS96RuGfVT_K%2B3a7vREEj%3DFQ-1mA%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Chris Stewart, SegWit2x mailing list - the question he answers",
+        "url": "https://www.learnbitcoin.com/archive/m/CAGL6%2BmGCcD5hJBTFma4z0X1cVbCDm8vJHZaasi96dpzJMZJVpQ%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2017-10-14-writes-of-the-btc1-software-i-don-t-control-it",
+    "date": "2017-10-14",
+    "title": "Writes of the btc1 software: \"I don't control it\"",
+    "line": "\"It's an open source project, so I don't control it, but general sentiment is that it is done for now.\" That day he warns that the list \"will ban those that insist on spamming\", and bans one poster.",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, SegWit2x mailing list - reply of October 14, 2017 in the thread on a pool's withdrawal",
+      "url": "https://www.learnbitcoin.com/archive/m/CANxODZ-XayZ%3DVcd%2B69U3KqRf%2BDXtnmJM48AOVwFox-o1wJRr%3DQ%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - the warning of the same day",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ_qS_xTTsiTwf9dm_eAL_R%3Dr6-SMgDN7LUguKvS4o9Vzg%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2017-10-18-publishes-keeping-the-community-together",
+    "date": "2017-10-18",
+    "title": "Publishes \"Keeping the Community Together\"",
+    "line": "\"From the beginning, Segwit2x was designed to keep the community together.\" It calls replay protection \"a misnomer\". In an essay of October 14: \"2MB is still not close to enough.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe, Medium - Keeping the Community Together (October 18, 2017)",
+      "url": "https://medium.com/@mikebelshe/keeping-the-community-together-5c4dcda7aeb4",
+      "publisher": "his Medium account"
+    },
+    "support": [
+      {
+        "label": "Mike Belshe, Medium - Carpe Diem for Bitcoin (October 14, 2017), archived copy of October 16, 2017",
+        "url": "https://web.archive.org/web/20171016041401/https://medium.com/@mikebelshe/carpe-diem-for-bitcoin-9f02e8263126",
+        "publisher": "his Medium account, archive copy"
+      }
+    ]
+  },
+  {
     "id": "2017-11-08-segwit2x-hard-fork-is-called-off",
     "date": "2017-11-08",
     "title": "SegWit2x hard fork is called off",
@@ -3439,27 +3639,22 @@
     }
   },
   {
-    "id": "2017-11-08-mike-belshe-s-mail-suspends-segwit2x-it-carries",
+    "id": "2017-11-08-mike-belshe-s-mail-suspends-the-segwit2x-fork",
     "date": "2017-11-08",
-    "title": "Mike Belshe's mail suspends SegWit2x; it carries Jeff Garzik's name",
-    "line": "Belshe: \"we have not built sufficient consensus for a clean blocksize upgrade at this time\". Six names follow, Garzik's among them. His view, November 12: \"All #Bitcoin Core had to do was compromise.\"",
+    "title": "Mike Belshe's mail suspends the SegWit2x fork; six names close it",
+    "line": "\"Until then, we are suspending our plans for the upcoming 2MB upgrade.\" The reason given: no \"sufficient consensus\", and \"keeping the community together\" matters more. Six names; Belshe sent it.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
-      "jeff-garzik"
+      "jeff-garzik",
+      "mike-belshe"
     ],
     "source": {
       "label": "Mike Belshe, SegWit2x mailing list - Segwit2x Final Steps (November 8, 2017)",
       "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com",
       "publisher": "SegWit2x mailing list"
     },
-    "support": [
-      {
-        "label": "Jeff Garzik (@jgarzik), X - post of November 12, 2017",
-        "url": "https://x.com/jgarzik/status/929608214651351041",
-        "publisher": "his post on X"
-      }
-    ]
+    "support": []
   },
   {
     "id": "2017-11-11-turns-to-bitcoin-cash-after-segwit2x-is",
@@ -3488,6 +3683,40 @@
         "publisher": "BitcoinTalk"
       }
     ]
+  },
+  {
+    "id": "2017-11-12-posts-all-bitcoin-core-had-to-do-was-compromise",
+    "date": "2017-11-12",
+    "title": "Posts \"All #Bitcoin Core had to do was compromise.\"",
+    "line": "His post on X, four days after the mail that suspended the SegWit2x fork over six names, his among them.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Jeff Garzik (@jgarzik), X - post of November 12, 2017",
+      "url": "https://x.com/jgarzik/status/929608214651351041",
+      "publisher": "his post on X"
+    },
+    "support": []
+  },
+  {
+    "id": "2017-11-12-after-the-suspension-a-post-on-fees-no-more",
+    "date": "2017-11-12",
+    "title": "After the suspension: a post on fees, no more mail to the list",
+    "line": "\"Average BTC fee per transaction in last block- $19.42.\" The figure is his. The mail of November 8 is his last to the list; thirty-six by other people follow it.",
+    "page": "/glossary/segwit2x",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "Mike Belshe (@mikebelshe), X - post of November 12, 2017, 01:30 UTC (November 11 in the United States)",
+      "url": "https://x.com/mikebelshe/status/929521697362919424",
+      "publisher": "his post on X"
+    },
+    "support": []
   },
   {
     "id": "2017-12-20-says-on-cnbc-that-bitcoin-may-halt-if-mining",
@@ -4394,6 +4623,29 @@
         "label": "Gavin Andresen, his blog - Either/or : ignore! (November 16, 2016; Wayback Machine copy of August 7, 2025)",
         "url": "https://web.archive.org/web/20250807072628/http://gavinandresen.ninja/either-or-ignore",
         "publisher": "his post of November 2016"
+      }
+    ]
+  },
+  {
+    "id": "2023-03-09-testifies-to-a-subcommittee-of-the-us-house-of",
+    "date": "2023-03-09",
+    "title": "Testifies to a subcommittee of the US House of Representatives",
+    "line": "The record lists him as \"CEO and Co-Founder, BitGo\". His written statement says: \"For the last 10 years, I have focused specifically on digital assets\".",
+    "page": "/people/mike-belshe",
+    "importance": 3,
+    "people": [
+      "mike-belshe"
+    ],
+    "source": {
+      "label": "US House Committee on Financial Services - written statement of Mike Belshe (March 9, 2023)",
+      "url": "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf",
+      "publisher": "US House of Representatives"
+    },
+    "support": [
+      {
+        "label": "US House of Representatives - printed record of the hearing of March 9, 2023, Serial No. 118-9",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg52364/html/CHRG-118hhrg52364.htm",
+        "publisher": "US Government Publishing Office"
       }
     ]
   },
