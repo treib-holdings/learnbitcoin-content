@@ -1227,6 +1227,29 @@
     }
   },
   {
+    "id": "2013-03-11-warns-the-forum-about-weak-brain-wallet",
+    "date": "2013-03-11",
+    "title": "Warns the forum about weak brain wallet passphrases",
+    "line": "As aantonop on BitcoinTalk he opens a thread on passphrases: people who use names, birthdays or movie references for a brain wallet \"will lose their bitcoin\". He adds: \"Don't be one of them.\"",
+    "page": "/rabbit-hole/brain-wallets",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "aantonop, BitcoinTalk - Security starts with a good password/passphrase (March 11, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=151946.msg1612463#msg1612463",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "aantonop, BitcoinTalk - his second post in the thread, on brain wallets (March 11, 2013)",
+        "url": "https://bitcointalk.org/index.php?topic=151946.msg1612503#msg1612503",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2013-03-12-sends-the-developer-list-its-first-warning-of",
     "date": "2013-03-12",
     "title": "Sends the developer list its first warning of the chain fork",
@@ -1380,6 +1403,23 @@
     }
   },
   {
+    "id": "2013-03-17-defends-the-developers-handling-of-the-chain",
+    "date": "2013-03-17",
+    "title": "Defends the developers' handling of the chain fork",
+    "line": "Six days after the fork he writes of the return to version 0.7: \"The decision was 100% correct.\" And: \"This was not about purity of vision or block size, but about undiscovered bugs in BDB.\"",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "aantonop, BitcoinTalk - post of March 17, 2013 in the thread 'Dangerous precedents set on March 12 2013'",
+      "url": "https://bitcointalk.org/index.php?topic=153573.msg1633394#msg1633394",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
     "id": "2013-03-19-tells-the-story-himself-in-bitcoin-and-me",
     "date": "2013-03-19",
     "title": "Tells the story himself in \"Bitcoin and me\"",
@@ -1419,6 +1459,69 @@
     ]
   },
   {
+    "id": "2013-04-22-floats-a-bitcoin-book-on-the-forum",
+    "date": "2013-04-22",
+    "title": "Floats a Bitcoin book on the forum",
+    "line": "\"I am seeking co-authors, co-editors and general proposal-writing assistance\", he writes. On May 6 he adds that the proposal is now for \"a technical book, for developers and integrators\".",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "aantonop, BitcoinTalk - the book proposal thread (April 22, 2013; first post edited May 6, 2013)",
+      "url": "https://bitcointalk.org/index.php?topic=183728.msg1914129#msg1914129",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "aantonop, BitcoinTalk - reply of May 6, 2013 in the same thread",
+        "url": "https://bitcointalk.org/index.php?topic=183728.msg2051910#msg2051910",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2013-05-29-writes-bitcoin-is-a-money-platform-with-many",
+    "date": "2013-05-29",
+    "title": "Writes \"Bitcoin is a money platform with many APIs\"",
+    "line": "In O'Reilly Radar: \"Bitcoin is much more than just a digital currency. It is a protocol, a network, a currency and a transaction language.\"",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, O'Reilly Radar - Bitcoin is a money platform with many APIs (May 29, 2013), archived copy of June 7, 2013",
+      "url": "https://web.archive.org/web/20130607233454/http://radar.oreilly.com/2013/05/bitcoin-is-a-money-platform-with-many-apis.html",
+      "publisher": "O'Reilly Radar, archive copy"
+    },
+    "support": []
+  },
+  {
+    "id": "2013-06-06-tells-the-developer-list-the-protocol-should-be",
+    "date": "2013-06-06",
+    "title": "Tells the developer list the protocol should be \"neutral to payload\"",
+    "line": "His oldest mails in our archive of the list. \"I think it is a major mistake to make decisions that discriminate on the content of the transaction, saying that some uses are not appropriate.\"",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, bitcoin-development mailing list - reply of June 6, 2013",
+      "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8zG7iLnwm7iUwxyOXTe3SZxAOFoZdy3%3DoRa2WqYbiWsHQ%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Andreas M. Antonopoulos, bitcoin-development mailing list - second reply, seventeen minutes later",
+        "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8zDCjGR6cLUXQnWP4G0k6A85vdNW03k5NPAVyoJj0eEnQ%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      }
+    ]
+  },
+  {
     "id": "2013-07-01-the-winklevoss-twins-file-for-a-bitcoin",
     "date": "2013-07-01",
     "title": "The Winklevoss twins file for a bitcoin ETF",
@@ -1451,6 +1554,29 @@
       "publisher": "his YouTube channel"
     },
     "support": []
+  },
+  {
+    "id": "2013-07-17-starts-the-manuscript-of-mastering-bitcoin-in-a",
+    "date": "2013-07-17",
+    "title": "Starts the manuscript of Mastering Bitcoin in a repository",
+    "line": "The first commit, \"intro chapter test\", is made at 18:23 UTC; the next, three minutes later, heads the book file \"Mastering Bitcoin\".",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "bitcoinbook/bitcoinbook commit 34a17a6a - intro chapter test (Andreas M. Antonopoulos, July 17, 2013)",
+      "url": "https://github.com/bitcoinbook/bitcoinbook/commit/34a17a6af4162ab11fb7a907abecf0101b5e5cb1",
+      "publisher": "the book's repository"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook commit a37c46d6 - the next commit, which creates the book file",
+        "url": "https://github.com/bitcoinbook/bitcoinbook/commit/a37c46d62f35031e50861b225b5ee3607ba4cce4",
+        "publisher": "the book's repository"
+      }
+    ]
   },
   {
     "id": "2013-07-29-co-authors-bip-70-the-payment-protocol",
@@ -1526,6 +1652,29 @@
       "publisher": "BitcoinTalk"
     },
     "support": []
+  },
+  {
+    "id": "2013-08-26-gives-the-dinner-talk-that-the-crash-course",
+    "date": "2013-08-26",
+    "title": "Gives the dinner talk that The Crash Course retells",
+    "line": "He speaks to the Jefferson Club's Silicon Valley chapter at a dinner listed as \"Bitcoin: The Internet of Money\". The club publishes its film of the evening on September 25, 2013.",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Jefferson Club Silicon Valley - its record of the event of August 26, 2013 (6:30 pm in California)",
+      "url": "https://www.jeffersonclub.org/app/event/view?eventEntityId=105",
+      "publisher": "the club's own record"
+    },
+    "support": [
+      {
+        "label": "Jefferson Club Silicon Valley, YouTube - Bitcoin Cryptocurrency Crash Course with Andreas Antonopoulos (published September 25, 2013)",
+        "url": "https://www.youtube.com/watch?v=JP9-lAYngi4",
+        "publisher": "the club's channel"
+      }
+    ]
   },
   {
     "id": "2013-10-15-warns-against-brain-wallets-in-capitals",
@@ -1804,6 +1953,23 @@
     ]
   },
   {
+    "id": "2014-10-08-testifies-to-the-senate-of-canada-s-banking",
+    "date": "2014-10-08",
+    "title": "Testifies to the Senate of Canada's banking committee",
+    "line": "The record lists him as \"Author of Mastering Bitcoin, as an individual\". He tells the committee: \"Centralized custodial accounts are dangerous to consumers.\"",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Senate of Canada, Standing Senate Committee on Banking, Trade and Commerce - evidence of October 8, 2014",
+      "url": "https://sencanada.ca/en/Content/Sen/committee/412/banc/15ev-51627-e",
+      "publisher": "Senate of Canada"
+    },
+    "support": []
+  },
+  {
     "id": "2014-10-22-co-authors-the-pegged-sidechains-paper",
     "date": "2014-10-22",
     "title": "Co-authors the pegged sidechains paper",
@@ -1842,6 +2008,29 @@
       "publisher": "bitcoin-development mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2014-12-mastering-bitcoin-is-published",
+    "date": "2014-12",
+    "title": "Mastering Bitcoin is published",
+    "line": "The first edition comes out from O'Reilly Media under his name. On March 2, 2015 his commit sets its license to CC BY-SA 4.0, \"as negotiated with the publisher\".",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "bitcoinbook/bitcoinbook - the book's copyright page: 'December 2014: First Edition'",
+      "url": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/copyright.html",
+      "publisher": "the book's repository"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook commit a2031ea7 - New license for the book (Andreas M. Antonopoulos, March 2, 2015)",
+        "url": "https://github.com/bitcoinbook/bitcoinbook/commit/a2031ea7c9a9776f7caa2ce8a21d0116a7d4c168",
+        "publisher": "the book's repository"
+      }
+    ]
   },
   {
     "id": "2015-01-21-proposes-strict-der-signatures-bip-66",
@@ -2173,6 +2362,34 @@
       "publisher": "BitcoinTalk"
     },
     "support": []
+  },
+  {
+    "id": "2015-11-03-posts-not-your-keys-not-your-bitcoin",
+    "date": "2015-11-03",
+    "title": "Posts \"Not your keys, not your bitcoin.\"",
+    "line": "A reply to a reader. The form \"Not your keys, not your coins.\" is in his post of April 15, 2016 (UTC). His site says he coined the phrase in 2013; this is the earliest post of his with it we found.",
+    "page": "/glossary/not-your-keys-not-your-coins",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos (@aantonop), X - post of November 3, 2015",
+      "url": "https://x.com/aantonop/status/661607530896842752",
+      "publisher": "his post on X"
+    },
+    "support": [
+      {
+        "label": "Andreas M. Antonopoulos (@aantonop), X - post of April 15, 2016, 01:22 UTC",
+        "url": "https://x.com/aantonop/status/720784384572465152",
+        "publisher": "his post on X"
+      },
+      {
+        "label": "Andreas M. Antonopoulos, aantonop.com - About: 'In 2013, he coined the phrase' (read November 28, 2026)",
+        "url": "https://aantonop.com/about/",
+        "publisher": "his own site"
+      }
+    ]
   },
   {
     "id": "2015-11-17-describes-opt-in-replace-by-fee-to-the-list",
@@ -2724,6 +2941,29 @@
     ]
   },
   {
+    "id": "2017-03-29-asks-the-developer-list-to-check-the-second",
+    "date": "2017-03-29",
+    "title": "Asks the developer list to check the second edition",
+    "line": "He asks for \"feedback and corrections\"; the new edition covers \"segwit, bip9 signalling, timelocks, payment channels & lightning network\". It is published in June 2017.",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, bitcoin-dev mailing list - Request for Comments: Mastering Bitcoin 2nd Edition (March 29, 2017, 19:30 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8wyEwP1-zywTXFBxyCj1gcEfqAbbGD4oERijBFS87J1Gg%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook - copyright page of the second edition: 'June 2017: Second Edition'",
+        "url": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/second_edition_print_1/copyright.html",
+        "publisher": "the book's repository"
+      }
+    ]
+  },
+  {
     "id": "2017-03-bip-148-sets-a-user-activated-flag",
     "date": "2017-03",
     "title": "BIP-148 sets a user-activated flag day for SegWit",
@@ -2805,6 +3045,23 @@
       "url": "https://web.archive.org/web/20170525213444/https://medium.com/@DCGco/bitcoin-scaling-agreement-at-consensus-2017-133521fe9a77",
       "publisher": "Digital Currency Group, archive copy"
     }
+  },
+  {
+    "id": "2017-05-26-objects-to-tying-an-asicboost-fix-to-segwit-s",
+    "date": "2017-05-26",
+    "title": "Objects to tying an ASICBoost fix to SegWit's activation",
+    "line": "Named in a proposal, he replies that he prefers a fix \"which does not obligate miners to signal Segwit or implement Segwit\", and: \"Politicising CVE is damaging to the long term bitcoin development\".",
+    "page": "/glossary/asicboost",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, bitcoin-dev mailing list - reply of May 26, 2017 (06:52 UTC) in 'Emergency Deployment of SegWit as a partial mitigation of CVE-2017-9230'",
+      "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8zNkPj3my3CLzkXdpJ1xkD0GQk8ODg09qYnnj_ONGUtsQ%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2017-05-28-begins-work-on-btc1-the-segwit2x-software",
@@ -3873,6 +4130,34 @@
     ]
   },
   {
+    "id": "2023-11-the-third-edition-of-mastering-bitcoin-with-david",
+    "date": "2023-11",
+    "title": "The third edition of Mastering Bitcoin, with David A. Harding",
+    "line": "The title page reads \"Andreas M. Antonopoulos and David A. Harding\" and the copyright page November 2023. In the acknowledgments Harding thanks him \"for allowing me to update his\" text.",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "bitcoinbook/bitcoinbook - title page of the third edition",
+      "url": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/third_edition_print1/titlepage.html",
+      "publisher": "the book's repository"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook - the copyright page: 'November 2023: Third Edition'",
+        "url": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/copyright.html",
+        "publisher": "the book's repository"
+      },
+      {
+        "label": "bitcoinbook/bitcoinbook - README: 'third edition, first print', 'published in December 2023'",
+        "url": "https://github.com/bitcoinbook/bitcoinbook/blob/develop/README.md",
+        "publisher": "the book's repository"
+      }
+    ]
+  },
+  {
     "id": "2023-12-06-calls-inscriptions-an-exploit-of-a-bitcoin-core",
     "date": "2023-12-06",
     "title": "Calls inscriptions an exploit of a Bitcoin Core vulnerability",
@@ -4198,6 +4483,46 @@
     ]
   },
   {
+    "id": "2024-12-26-the-third-edition-is-released-under-cc-by-sa",
+    "date": "2024-12-26",
+    "title": "The third edition is released under CC BY-SA",
+    "line": "David A. Harding's commit, \"Third edition: relicense to CC-BY-SA 4.0 International\", is merged under Antonopoulos's name the same day. In November 2026 that merge is the repository's newest commit.",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "bitcoinbook/bitcoinbook commit 275c4eb8 - Merge pull request #1132 (Andreas M. Antonopoulos, December 26, 2024)",
+      "url": "https://github.com/bitcoinbook/bitcoinbook/commit/275c4eb8eab8800c6adc39f8def8e8f8fa356a57",
+      "publisher": "the book's repository"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook commit 94c9ba64 - Third edition: relicense to CC-BY-SA 4.0 International (David A. Harding, December 26, 2024)",
+        "url": "https://github.com/bitcoinbook/bitcoinbook/commit/94c9ba64b454eb79ca77904a48251bd4efab73cf",
+        "publisher": "the book's repository"
+      }
+    ]
+  },
+  {
+    "id": "2025-his-site-says-he-retired-from-public-life-in-2025",
+    "date": "2025",
+    "title": "His site says he retired from public life in 2025",
+    "line": "On a page last changed in September 2026: \"In 2025, Andreas retired from public life\". His books, videos and talks, it adds, \"remain available as a resource for anyone learning about Bitcoin\".",
+    "page": "/people/andreas-antonopoulos",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, aantonop.com - About (the site's record gives the page as last changed on September 26, 2026; read November 28, 2026)",
+      "url": "https://aantonop.com/about/",
+      "publisher": "his own site"
+    },
+    "support": []
+  },
+  {
     "id": "2025-03-06-us-executive-order-creates-a-strategic-bitcoin",
     "date": "2025-03-06",
     "title": "US executive order creates a Strategic Bitcoin Reserve",
@@ -4506,6 +4831,23 @@
         "publisher": "the motion"
       }
     ]
+  },
+  {
+    "id": "2026-01-is-awarded-the-finney-freedom-prize",
+    "date": "2026-01",
+    "title": "Is awarded the Finney Freedom Prize",
+    "line": "His own page says that in January 2026 he \"was awarded the\" Finney Freedom Prize \"in recognition of his work\". The Crash Course tells the award in full.",
+    "page": "/rabbit-hole/crash-course-2013",
+    "importance": 3,
+    "people": [
+      "andreas-antonopoulos"
+    ],
+    "source": {
+      "label": "Andreas M. Antonopoulos, aantonop.com - About (read November 28, 2026)",
+      "url": "https://aantonop.com/about/",
+      "publisher": "his own site"
+    },
+    "support": []
   },
   {
     "id": "2026-02-13-writes-on-the-limits-of-cryptographic-agility",
