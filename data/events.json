@@ -2446,10 +2446,10 @@
     ]
   },
   {
-    "id": "2014-04-12-posts-coinshuffle-to-the-bitcoin-forum-for",
+    "id": "2014-04-12-posts-coinshuffle-to-the-bitcoin-forum-for-its",
     "date": "2014-04-12",
-    "title": "Posts CoinShuffle to the Bitcoin forum, for three authors",
-    "line": "\"The key innovation is that it is decentralized and it does not require a mixing server.\" The paper, with Pedro Moreno-Sanchez and Aniket Kate, says it is \"inspired by CoinJoin\" and by Dissent.",
+    "title": "Posts CoinShuffle to the Bitcoin forum, for its three authors",
+    "line": "\"The key innovation is that it is decentralized and it does not require a mixing server.\" The paper, by Ruffing, Pedro Moreno-Sanchez and Aniket Kate, says it is \"inspired by CoinJoin\" and by Dissent.",
     "page": "/glossary/coinjoin",
     "importance": 3,
     "people": [
@@ -2601,7 +2601,7 @@
       "tim-ruffing"
     ],
     "source": {
-      "label": "Tim Ruffing, bitcoin-development mailing list - CoinShuffle: decentralized CoinJoin without trusted third parties (August 6, 2014 UTC)",
+      "label": "Tim Ruffing, bitcoin-development mailing list - CoinShuffle: decentralized CoinJoin without trusted third parties (August 6, 2014 UTC), signed by the paper's three authors",
       "url": "https://www.learnbitcoin.com/archive/m/8137823.B0x87S28xY%40calzone",
       "publisher": "bitcoin-development mailing list"
     },
@@ -4132,7 +4132,7 @@
     },
     "support": [
       {
-        "label": "The same paper as printed for NDSS 2017 (February 26 to March 1, 2017)",
+        "label": "The paper as revised for NDSS 2017 (February 26 to March 1, 2017)",
         "url": "https://www.ndss-symposium.org/wp-content/uploads/2017/09/ndss201701-4RuffingPaper.pdf",
         "publisher": "NDSS"
       }
@@ -5250,7 +5250,7 @@
     "id": "2018-01-24-sketches-a-way-to-move-old-coins-if-signatures",
     "date": "2018-01-24",
     "title": "Sketches a way to move old coins if signatures break",
-    "line": "In the Taproot thread Ruffing credits the idea to Joseph Bonneau and Andrew Miller and corrects a first version the same day (\"I think my proposal was wrong\"). The full scheme follows on January 26.",
+    "line": "Ruffing likens the steps to Guy Fawkes signatures, which Joseph Bonneau and Andrew Miller \"had the idea to use\" for cryptocurrency, and corrects a first version the same day. More detail: January 26.",
     "page": "/rabbit-hole/quantum-and-bitcoin",
     "importance": 3,
     "people": [
@@ -5493,10 +5493,10 @@
     "support": []
   },
   {
-    "id": "2018-09-06-asks-that-node-to-node-encryption-look-like",
+    "id": "2018-09-06-answers-jonas-schnelli-s-new-draft-for",
     "date": "2018-09-06",
-    "title": "Asks that node-to-node encryption look like random bytes",
-    "line": "On a new draft of BIP 151: \"I would rather love to see a simple ECDH key exchange as currently used but with an encoding of public key that provides indistinguishability from random bitstrings.\"",
+    "title": "Answers Jonas Schnelli's new draft for encrypting node connections",
+    "line": "On the BIP 151 draft: \"I would rather love to see a simple ECDH key exchange as currently used but with an encoding of public key that provides indistinguishability from random bitstrings.\"",
     "page": "/people/tim-ruffing",
     "importance": 3,
     "people": [
@@ -5507,7 +5507,13 @@
       "url": "https://www.learnbitcoin.com/archive/m/061aa38d8ceeb6caaae19d7c86e435a5f86b293b.camel%40timruffing.de",
       "publisher": "bitcoin-dev mailing list"
     },
-    "support": []
+    "support": [
+      {
+        "label": "Jonas Schnelli, bitcoin-dev mailing list - the mail of September 3, 2018 that Ruffing answers",
+        "url": "https://www.learnbitcoin.com/archive/m/640D015D-3DDB-43C4-9752-96ADABF64C91%40jonasschnelli.ch",
+        "publisher": "bitcoin-dev mailing list"
+      }
+    ]
   },
   {
     "id": "2018-09-17-inflation-bug-cve-2018-17144-is-reported",
@@ -5817,7 +5823,7 @@
     "id": "2019-12-18-jonas-nick-and-tim-ruffing-join-the-schnorr",
     "date": "2019-12-18",
     "title": "Jonas Nick and Tim Ruffing join the Schnorr draft's author line",
-    "line": "Pieter Wuille's commit \"Update authors\" adds both; the 2018 draft had thanked them for \"input\". It adds Nick and Anthony Towns to the Taproot drafts. BIPs 340 to 342 are merged on January 24, 2020.",
+    "line": "Pieter Wuille's commit \"Update authors\" adds both; the 2018 draft had thanked both for \"input\". It adds Nick and Anthony Towns to the Taproot drafts. BIPs 340 to 342 are merged on January 24, 2020.",
     "page": "/glossary/bip-340",
     "importance": 3,
     "people": [
@@ -6408,7 +6414,7 @@
     "id": "2022-05-10-posts-the-roast-paper-on-threshold-signing",
     "date": "2022-05-10",
     "title": "Posts the ROAST paper on threshold signing",
-    "line": "With four co-authors. The abstract: \"a simple wrapper that turns a given threshold signature scheme into a scheme with a robust and asynchronous signing protocol\". ACM CCS 2022 publishes it.",
+    "line": "With four co-authors. The abstract: \"a simple wrapper that turns a given threshold signature scheme into a scheme with a robust and asynchronous signing protocol\", on three conditions. ACM CCS 2022.",
     "page": "/people/tim-ruffing",
     "importance": 3,
     "people": [
@@ -6731,7 +6737,7 @@
     "id": "2023-01-04-bip-324-encrypted-transport-enters-the-bips",
     "date": "2023-01-04",
     "title": "BIP 324, encrypted transport, enters the BIPs repository",
-    "line": "Authors: Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille. It replaces Schnelli's BIP 151. In October 2023 Ruffing tells the list: \"we don't expect any further backwards-incompatible changes.\"",
+    "line": "Authors: Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille. It replaces BIP 151. October 2023, in a mail signed by three of them: \"we don't expect any further backwards-incompatible changes.\"",
     "page": "/people/tim-ruffing",
     "importance": 3,
     "people": [
@@ -7352,7 +7358,7 @@
     "id": "2024-07-08-tim-ruffing-posts-the-chilldkg-draft-written",
     "date": "2024-07-08",
     "title": "Tim Ruffing posts the ChillDKG draft, written with Jonas Nick",
-    "line": "\"Jonas Nick and I have been working on a BIP draft for Distributed Key Generation for FROST Threshold Signatures\". As of November 2026 it has no number and its pull request is still open.",
+    "line": "\"Jonas Nick and I have been working on a BIP draft for Distributed Key Generation for FROST Threshold Signatures\". By November 2026 it lists five authors and has no number; its pull request is open.",
     "page": "/glossary/key-generation-ceremony",
     "importance": 3,
     "people": [
@@ -7783,17 +7789,17 @@
     "support": []
   },
   {
-    "id": "2025-07-23-posts-that-taproot-s-script-path-is-post",
+    "id": "2025-07-23-posts-taproot-restricted-to-its-script-path-is",
     "date": "2025-07-23",
-    "title": "Posts that Taproot's script path \"is post-quantum secure\"",
-    "line": "\"Taproot, when restricted to script-path spends, is post-quantum secure.\" The paper of July 17 treats SHA256 as a black box and says a quantum attacker \"would be able to forge Schnorr signatures\".",
+    "title": "Posts: Taproot restricted to its script path \"is post-quantum secure\"",
+    "line": "\"Taproot, when restricted to script-path spends, is post-quantum secure.\" The paper of July 17 says \"a sufficiently powerful quantum adversary would be able to forge Schnorr signatures\".",
     "page": "/rabbit-hole/quantum-and-bitcoin",
     "importance": 3,
     "people": [
       "tim-ruffing"
     ],
     "source": {
-      "label": "Tim Ruffing, bitcoin-dev mailing list - Taproot is post-quantum secure when restricted to script-path spends (July 23, 2025)",
+      "label": "Tim Ruffing, bitcoin-dev mailing list - Taproot is post-quantum secure when restricted to script-path spends (July 23, 2025): the result 'holds in the quantum random oracle model', with SHA256 taken as a black box",
       "url": "https://www.learnbitcoin.com/archive/m/bee6b897379b9ae0c3d48f53d40a6d70fe7915f0.camel%40real-or-random.org",
       "publisher": "bitcoin-dev mailing list"
     },
@@ -8451,7 +8457,7 @@
     "id": "2026-11-02-bip-458-half-aggregation-enters-the-bips",
     "date": "2026-11-02",
     "title": "BIP 458, half-aggregation, enters the BIPs repository",
-    "line": "Authors: Tim Ruffing, Jonas Nick, Fabian Jahr; status Draft. Nick posted the first draft on July 8, 2022, thanking Ruffing and Elliott Jin for review. The BIP credits the idea to Tadge Dryja, 2017.",
+    "line": "Authors: Tim Ruffing, Jonas Nick, Fabian Jahr; status Draft. Nick posted the first draft on July 8, 2022, thanking Elliott Jin and Ruffing for review. The BIP credits the idea to Tadge Dryja, 2017.",
     "page": "/glossary/signature-aggregation",
     "importance": 3,
     "people": [
