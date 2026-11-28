@@ -379,6 +379,23 @@
     ]
   },
   {
+    "id": "2010-08-15-opens-the-forum-thread-that-reports-block-74638",
+    "date": "2010-08-15",
+    "title": "Opens the forum thread that reports block 74638",
+    "line": "An hour after the block he starts the thread \"Strange block 74638\", prints its outputs and asks: \"92233720368.54277039 BTC? Is that UINT64_MAX, I wonder?\"",
+    "page": "/rabbit-hole/inflation-bug-postmortem",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "jgarzik, BitcoinTalk - Strange block 74638 (August 15, 2010, 18:08 UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=822.msg9474#msg9474",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
     "id": "2010-08-16-the-patched-chain-overtakes-the-bad-one",
     "date": "2010-08-16",
     "title": "The patched chain overtakes the bad one",
@@ -390,6 +407,34 @@
       "url": "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/387/",
       "publisher": "Satoshi Nakamoto, Bitcoin forum"
     }
+  },
+  {
+    "id": "2010-10-03-posts-a-patch-to-raise-the-block-size-limit",
+    "date": "2010-10-03",
+    "title": "Posts a patch to raise the block size limit",
+    "line": "He wants Bitcoin to \"at least match Paypal's average transaction rate\". Satoshi replies: \"Don't use this patch\". In 2013 he writes that he has \"since backed down from that radical position\".",
+    "page": "/people/jeff-garzik",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "jgarzik, BitcoinTalk - [PATCH] increase block size limit (October 3, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=1347.msg15121#msg15121",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "satoshi, BitcoinTalk - reply in the same thread (October 3, 2010)",
+        "url": "https://bitcointalk.org/index.php?topic=1347.msg15139#msg15139",
+        "publisher": "Satoshi's reply"
+      },
+      {
+        "label": "Jeff Garzik, his blog - Bitcoin block size thoughts (February 25, 2013)",
+        "url": "https://garzikrants.blogspot.com/2013/02/bitcoin-block-size-thoughts.html",
+        "publisher": "his blog"
+      }
+    ]
   },
   {
     "id": "2010-10-04-says-a-larger-block-size-can-be-phased-in-later",
@@ -426,6 +471,29 @@
       "url": "https://web.archive.org/web/20101215103112/http://undergroundeconomist.com/post/1528511369",
       "publisher": "The Underground Economist, archive copy"
     }
+  },
+  {
+    "id": "2010-11-25-announces-cpuminer",
+    "date": "2010-11-25",
+    "title": "Announces cpuminer",
+    "line": "He announces \"A new CPU miner\", \"written in straight C\", for the new getwork command. On February 15, 2011 he posts a binary protocol for mining pools, in a post that links his server pushpool.",
+    "page": "/people/jeff-garzik",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "jgarzik, BitcoinTalk - the cpuminer announcement (November 25, 2010, 00:45 UTC, which is November 24 in US time; last edited July 13, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=1925.msg24217#msg24217",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "jgarzik, BitcoinTalk - the pushpool post (February 15, 2011; last edited May 10, 2011)",
+        "url": "https://bitcointalk.org/index.php?topic=3493.msg49110#msg49110",
+        "publisher": "his post of February 2011"
+      }
+    ]
   },
   {
     "id": "2010-12-05-asks-wikileaks-not-to-use-bitcoin",
@@ -601,6 +669,34 @@
     ]
   },
   {
+    "id": "2011-03-09-writes-his-oldest-commit-in-bitcoin-s-code",
+    "date": "2011-03-09",
+    "title": "Writes his oldest commit in Bitcoin's code",
+    "line": "\"DNS seeding\" lets a node find its first peers through DNS names. By May 6, 2011 he is merging other people's pull requests; the newest merge under his name is dated November 12, 2015.",
+    "page": "/people/jeff-garzik",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin commit f684aec4 - DNS seeding (author Jeff Garzik, March 9, 2011, 03:40 UTC, which is March 8 in US time)",
+      "url": "https://github.com/bitcoin/bitcoin/commit/f684aec4f38d6a9e48e870ca5dae6bd65da516cf",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit 62b427ec - Merge pull request #196 (committer Jeff Garzik, May 6, 2011)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/62b427ec5532065744f9836e6a7b1676428c3434",
+        "publisher": "his oldest merge of a pull request"
+      },
+      {
+        "label": "bitcoin/bitcoin commit 38ed190e - Merge #6771 (committer Jeff Garzik, November 12, 2015)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/38ed190eefccf8865d984e08f4dfe4063ed8a55b",
+        "publisher": "his newest merge"
+      }
+    ]
+  },
+  {
     "id": "2011-04-12-first-commit-of-his-own-is-merged",
     "date": "2011-04-12",
     "title": "First commit of his own is merged",
@@ -700,6 +796,34 @@
         "label": "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023 (archived copy of December 1, 2023)",
         "url": "https://web.archive.org/web/20231201213118/https://ocean.xyz/about",
         "publisher": "his message of 2023"
+      }
+    ]
+  },
+  {
+    "id": "2011-06-12-announces-the-developers-new-mailing-list",
+    "date": "2011-06-12",
+    "title": "Announces the developers' new mailing list",
+    "line": "He tells the forum: \"Gavin created bitcoin-development mailing list at SourceForge\". The oldest mail in our archive of that list is his, sent that night; the next day he announces version 0.3.23.",
+    "page": "/people/jeff-garzik",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "jgarzik, BitcoinTalk - post of June 12, 2011 on the new mailing list",
+      "url": "https://bitcointalk.org/index.php?topic=15527.msg205354#msg205354",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik, bitcoin-development mailing list - the oldest mail in our archive (June 12, 2011, 02:23 UTC)",
+        "url": "https://www.learnbitcoin.com/archive/m/BANLkTi%3D2VOhGTgX4HA_en00DATFbeWGVtg%40mail.gmail.com",
+        "publisher": "the list's oldest mail"
+      },
+      {
+        "label": "Jeff Garzik, bitcoin-development mailing list - Bitcoin v0.3.23 released (June 13, 2011)",
+        "url": "https://www.learnbitcoin.com/archive/m/BANLkTim1FP5t%3D4erKYeomB011WPo4xshow%40mail.gmail.com",
+        "publisher": "his release mail"
       }
     ]
   },
@@ -1132,6 +1256,23 @@
     "support": []
   },
   {
+    "id": "2013-03-12-agrees-to-prefer-the-old-chain-on-the-fork",
+    "date": "2013-03-12",
+    "title": "Agrees to prefer the old chain on the fork night",
+    "line": "In the developers' chat room he writes \"ACK on preferring 0.7 chain, for the moment\" and tells a miner: \"if mining, use 0.7. otherwise, just wait.\"",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "#bitcoin-dev chat log of March 12, 2013 (times in UTC; the evening of March 11 in US time), archived copy of September 21, 2020",
+      "url": "https://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "publisher": "the developers' chat log"
+    },
+    "support": []
+  },
+  {
     "id": "2013-03-17-announces-bcflick-to-harden-bitcoin-wallets",
     "date": "2013-03-17",
     "title": "Announces bcflick to harden Bitcoin wallets",
@@ -1548,6 +1689,23 @@
     }
   },
   {
+    "id": "2015-05-07-says-the-1-mb-limit-must-go-but-not-at-a-whim",
+    "date": "2015-05-07",
+    "title": "Says the 1 MB limit must go, but not at a whim",
+    "line": "He tells the developer list: \"The 1MB limit is an ancient anti-spam limit, and needs to go.\" And: \"The 1MB limit is economically entrenched at this point, and cannot be removed at a whim.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Jeff Garzik, bitcoin-development mailing list - reply in the thread Block Size Increase (May 7, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAJHLa0Mr6aQcVRKtidc%2BqVR7-esriyp5kzAw1LMHHwOcXhhG%2BQ%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2015-06-09-publishes-confidential-transactions",
     "date": "2015-06-09",
     "title": "Publishes Confidential Transactions",
@@ -1567,6 +1725,34 @@
         "label": "Greg Maxwell, his own site - the same write-up ('Principal Investigator: Greg Maxwell')",
         "url": "https://nt4tn.net/tech-notes/201505.confidential_values.txt",
         "publisher": "his own site"
+      }
+    ]
+  },
+  {
+    "id": "2015-06-14-sends-the-list-his-bip-100-draft",
+    "date": "2015-06-14",
+    "title": "Sends the list his BIP 100 draft",
+    "line": "His draft, \"Making Decentralized Economic Policy\", would drop the fixed 1 MB limit and let miners move a new one by vote. The BIP 100 he files in 2017 names three authors; it was not adopted.",
+    "page": "/people/jeff-garzik",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Jeff Garzik, bitcoin-development mailing list - mail of June 14, 2015 with the address of his draft",
+      "url": "https://www.learnbitcoin.com/archive/m/CAJHLa0OVJq-UqL5ecdEoXgy84WV40%3DYmpefnzn15DBhVBjCzuw%40mail.gmail.com",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik - Making Decentralized Economic Policy: BIP 100, Theory and Discussion, draft v0.8.1 (June 2015), on his own page",
+        "url": "http://gtf.org/garzik/bitcoin/BIP100-blocksizechangeproposal.pdf",
+        "publisher": "the 2015 draft"
+      },
+      {
+        "label": "Jeff Garzik, Tom Harding, Dagur Valberg Johannsson - BIP 100 as it stands in the BIPs repository (added by him March 8, 2017; status Closed)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0100.mediawiki",
+        "publisher": "BIP 100"
       }
     ]
   },
@@ -1610,6 +1796,29 @@
       "url": "https://gnusha.org/pi/bitcoindev/COL402-EAS128602FDFB9DA83AC6C1BD2CD950@phx.gbl/t/",
       "publisher": "Gregory Maxwell, bitcoin-dev"
     }
+  },
+  {
+    "id": "2015-07-17-opens-a-thread-on-bip-102-one-step-to-2-mb",
+    "date": "2015-07-17",
+    "title": "Opens a thread on BIP 102, one step to 2 MB",
+    "line": "Under the subject \"BIP 102 - kick the can down the road to 2MB\" he calls it \"a minimum viable alternative plan to my preferred proposal (BIP 100)\": \"A good backup plan.\"",
+    "page": "/glossary/bip-102-2mb-block-size",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Jeff Garzik, bitcoin-dev mailing list - BIP 102 - kick the can down the road to 2MB (July 17, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADm_WcZKoMAhYvXbFMbE%2B5K9HOD75YkQu8_qTW4S6YN6ZMrfjA%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik - BIP 102, Block size increase to 2MB (he is its only author; status Closed)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0102.mediawiki",
+        "publisher": "BIP 102"
+      }
+    ]
   },
   {
     "id": "2015-07-22-says-bitcoin-core-s-developers-do-not-set",
@@ -1795,6 +2004,29 @@
         "label": "Greg Maxwell (gmaxwell), BitcoinTalk - post of 2014: 'I'm nullc on reddit'",
         "url": "https://bitcointalk.org/index.php?topic=765936.msg8634218#msg8634218",
         "publisher": "his forum post"
+      }
+    ]
+  },
+  {
+    "id": "2015-12-16-argues-that-keeping-the-limit-is-itself-a",
+    "date": "2015-12-16",
+    "title": "Argues that keeping the limit is itself a choice",
+    "line": "He writes that not raising the block size \"is not obviously-conservative, it is a conscious choice\", and that segregated witness \"is not a short term scaling solution\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Jeff Garzik, bitcoin-dev mailing list - Block size: It's economics & user preparation & moral hazard (December 16, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADm_WcasDuBsop55ZWcTb2FvccaoREg8K032rUjgQUQhQ3g%3DXA%40mail.gmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik, bitcoin-dev mailing list - Segregated Witness in the context of Scaling Bitcoin (December 16, 2015)",
+        "url": "https://www.learnbitcoin.com/archive/m/CADm_WcYWh5EnBCzQQVc04sf-0seh2zrmc%2B5dH8Z-Bo78jhPnfA%40mail.gmail.com",
+        "publisher": "his second mail that day"
       }
     ]
   },
@@ -2167,6 +2399,34 @@
     }
   },
   {
+    "id": "2017-05-28-begins-work-on-btc1-the-segwit2x-software",
+    "date": "2017-05-28",
+    "title": "Begins work on btc1, the SegWit2x software",
+    "line": "His oldest commits on the segwit2x branch of btc1 are dated May 28; he writes two days later: \"A reference implementation was produced on Sunday\". He tags each release from June 16 to July 21.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "btc1 repository, branch segwit2x - its commits and release tags",
+      "url": "https://github.com/btc1/bitcoin",
+      "publisher": "the btc1 repository"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik, Medium - A personal note to the Bitcoin community (May 30, 2017)",
+        "url": "https://medium.com/@jgarzik/a-personal-note-to-the-bitcoin-community-c24aa0821ab",
+        "publisher": "his note of May 30"
+      },
+      {
+        "label": "Jeff Garzik, SegWit2x mailing list - SegWit2X Working Group and list charter (June 15, 2017)",
+        "url": "https://www.learnbitcoin.com/archive/m/CAHy7%3DM0wiwg57OCq4G-sjfjZzRJnttRUFb9NmT8kp7wsv%3D2r%3Dw%40mail.gmail.com",
+        "publisher": "the list's charter"
+      }
+    ]
+  },
+  {
     "id": "2017-06-20-reviews-the-pull-request-that-brings-his",
     "date": "2017-06-20",
     "title": "Reviews the pull request that brings his algorithm to Bitcoin Core",
@@ -2271,6 +2531,29 @@
       "url": "https://web.archive.org/web/20171110004634/https://lists.linuxfoundation.org/pipermail/bitcoin-segwit2x/2017-November/000685.html",
       "publisher": "SegWit2x mailing list, archive copy"
     }
+  },
+  {
+    "id": "2017-11-08-mike-belshe-s-mail-suspends-segwit2x-it-carries",
+    "date": "2017-11-08",
+    "title": "Mike Belshe's mail suspends SegWit2x; it carries Jeff Garzik's name",
+    "line": "Belshe writes: \"we are suspending our plans for the upcoming 2MB upgrade\". Six names are under it, Garzik's among them. On November 12 Garzik posts: \"All #Bitcoin Core had to do was compromise.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "jeff-garzik"
+    ],
+    "source": {
+      "label": "Mike Belshe, SegWit2x mailing list - Segwit2x Final Steps (November 8, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com",
+      "publisher": "SegWit2x mailing list"
+    },
+    "support": [
+      {
+        "label": "Jeff Garzik (@jgarzik), X - post of November 12, 2017",
+        "url": "https://x.com/jgarzik/status/929608214651351041",
+        "publisher": "his post on X"
+      }
+    ]
   },
   {
     "id": "2017-12-bitcoin-futures-begin-trading-at-cme-and",
