@@ -10,7 +10,7 @@ match: ["Marek Palatinus"]
 living: true
 eras: ["2009-2010", "2011-2012", "2013-2017", "2018-today"]
 roles: ["miner", "developer", "company"]
-summary: "Proposed pooled mining in November 2010 and opened a pool that December; designed the Stratum protocol; an author of BIPs 39, 43 and 44; announced the Trezor hardware wallet in 2012."
+summary: "Proposed a mining pool in November 2010 and opened it that December; designed the Stratum protocol; an author of BIPs 39, 43 and 44; co-announced in 2012 the hardware wallet later named Trezor."
 ownWords:
   - { title: "Cooperative mining (the post has been edited since; this is a capture of December 2010)", date: "2010-11-27", where: "Bitcoin forum, archived copy", url: "http://web.archive.org/web/20101206144824/http://www.bitcoin.org:80/smf/index.php?topic=1976.0" }
   - { title: "Post announcing his mining server", date: "2010-12-16", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=1976.msg30520#msg30520" }
@@ -28,31 +28,35 @@ reviewedAt: "2026-11-28"
 sources:
   - { label: "Marek Palatinus, bitcoin-dev mailing list - mail of August 31, 2021, sent under the name Marek Palatinus and signed 'slush'", url: "https://www.learnbitcoin.com/archive/m/CAJna-Hhtr0v_uEE-4ET4FPNnGnPv8sW2JXkVka0XDkphy_YmSg%40mail.gmail.com" }
   - { label: "slush, Bitcoin forum - Cooperative mining (November 27, 2010), as captured on December 6, 2010", url: "http://web.archive.org/web/20101206144824/http://www.bitcoin.org:80/smf/index.php?topic=1976.0" }
-  - { label: "puddinpop, BitcoinTalk - Pooled/Remote Mining (October 13, 2010)", url: "https://bitcointalk.org/index.php?topic=1458.0" }
-  - { label: "ribuck, BitcoinTalk - reply of November 27, 2010 in his thread, on counting work by easier hashes", url: "https://bitcointalk.org/index.php?topic=1976.msg24922#msg24922" }
+  - { label: "puddinpop, BitcoinTalk - Pooled/Remote Mining (October 13, 2010; edited since)", url: "https://bitcointalk.org/index.php?topic=1458.0" }
+  - { label: "ribuck, BitcoinTalk - reply of November 27, 2010 in his thread, on counting work by easier hashes (ribuck first posted the idea on October 14, in the older thread)", url: "https://bitcointalk.org/index.php?topic=1976.msg24922#msg24922" }
   - { label: "slush, BitcoinTalk - posts of December 16, 2010: the server opens; its first blocks are 97834 and 97886", url: "https://bitcointalk.org/index.php?topic=1976.msg30769#msg30769" }
   - { label: "His own page on Stratum mining, as captured on September 21, 2012: 'I originally designed Stratum protocol for lightweight Bitcoin client called Electrum'", url: "http://web.archive.org/web/20120921014023/http://mining.bitcoin.cz:80/stratum-mining" }
-  - { label: "slush, BitcoinTalk - the hardware wallet announcement of November 5, 2012, as captured on March 6, 2013", url: "http://web.archive.org/web/20130306144216/https://bitcointalk.org/index.php?topic=122438.0" }
+  - { label: "slush, BitcoinTalk - the hardware wallet announcement of November 5, 2012, as captured on March 6, 2013, after his edit of January 10, 2013", url: "http://web.archive.org/web/20130306144216/https://bitcointalk.org/index.php?topic=122438.0" }
+  - { label: "slush, BitcoinTalk - post of January 10, 2013 with the chosen name, Trezor", url: "https://bitcointalk.org/index.php?topic=122438.msg1445685#msg1445685" }
   - { label: "The #bitcoin-dev IRC log of March 12, 2013, archived copy", url: "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html" }
-  - { label: "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe - BIP 39, Mnemonic code for generating deterministic keys; since May 31, 2026 with a section: 'Some shortcomings have been identified with this proposal:'", url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" }
+  - { label: "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe - BIP 39, Mnemonic code for generating deterministic keys; status Deployed; since July 24, 2026 with a section: 'Some shortcomings have been identified with this proposal:'", url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki" }
+  - { label: "Peter Todd, bitcoin-development mailing list - reply of January 20, 2014 to the final call for BIP 39", url: "https://www.learnbitcoin.com/archive/m/20140120223502.GA1055%40petertodd.org" }
   - { label: "Marek Palatinus, Pavol Rusnak - BIP 43, Purpose Field for Deterministic Wallets", url: "https://github.com/bitcoin/bips/blob/master/bip-0043.mediawiki" }
   - { label: "Marek Palatinus, Pavol Rusnak - BIP 44, Multi-Account Hierarchy for Deterministic Wallets", url: "https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki" }
   - { label: "slush, X - post of January 4, 2021: 'I'm no longer affiliated with @slush_pool.'", url: "https://x.com/slush/status/1346139300547735555" }
-  - { label: "His X profile as captured on August 23, 2026: 'Co-founder @Satoshilabs @Trezor'", url: "http://web.archive.org/web/20260823135002/https://twitter.com/slush" }
+  - { label: "His X profile as captured on August 23, 2026, in part: 'Co-founder @Satoshilabs @Trezor'", url: "http://web.archive.org/web/20260823135002/https://twitter.com/slush" }
 ---
 
 Marek Palatinus, who signs his mail "slush", proposed pooled mining on
 the Bitcoin forum in November 2010 and opened a mining server that
-December; its first block is 97,834. Pooled mining software by another
-forum member is six weeks older than his proposal, and the way his pool
-counted work came from a third member in his thread. By his own page he
-designed the Stratum protocol first for the Electrum wallet and then for
-mining. With a second developer he announced a hardware wallet in
-November 2012; two months later it was named Trezor. His pool mined the
-block that split the chain in March 2013, and he was in the developers'
-chat that night as the pool was fixed. BIP 39, the word list for
-wallet seeds, lists him first of four authors, and BIPs 43 and 44 list
-him with Pavol Rusnak. Objections to BIP 39 are on the list's record,
-and since 2026 the BIP names its own shortcomings. In January 2021 he
-wrote that he was no longer affiliated with the pool. His profile on X
-read "Co-founder @Satoshilabs @Trezor" in August 2026.
+December, one that worked with the mining programs people already ran;
+its first block is 97,834. Pooled mining software by another forum
+member is six weeks older than his proposal, and the way his pool
+counted work came from a third member. By his own page he designed the
+Stratum protocol first for the Electrum wallet and then for mining. With
+a second developer he announced a hardware wallet in November 2012; two
+months later it was named Trezor. His pool mined the block that older
+software refused in March 2013, where the chain split, and he was in the
+developers' chat that night as the pool was fixed. BIP 39, the standard
+for a wallet's recovery words, lists him among its four authors and is
+marked Deployed, and BIPs 43 and 44 list him with Pavol Rusnak.
+Objections to BIP 39 are on the list's record, and since 2026 the BIP
+names its own shortcomings. In January 2021 he wrote that he was no
+longer affiliated with the pool. His profile on X read in part
+"Co-founder @Satoshilabs @Trezor" in August 2026.

@@ -499,7 +499,7 @@
     "id": "2010-11-27-proposes-pooled-mining-on-the-bitcoin-forum",
     "date": "2010-11-27",
     "title": "Proposes pooled mining on the Bitcoin forum",
-    "line": "\"Join poor CPU miners to one cluster and increase their chance to find a block!\" His pool's way of counting work is ribuck's, posted that day. Another member's pooled mining code is six weeks older.",
+    "line": "\"Join poor CPU miners to one cluster and increase their chance to find a block!\" His pool's way of counting work is ribuck's, first posted October 14. Another member's pooled code is six weeks older.",
     "page": "/glossary/mining-pool",
     "importance": 3,
     "people": [
@@ -517,8 +517,18 @@
         "publisher": "BitcoinTalk"
       },
       {
-        "label": "puddinpop, BitcoinTalk - Pooled/Remote Mining (October 13, 2010)",
+        "label": "puddinpop, BitcoinTalk - Pooled/Remote Mining (October 13, 2010; edited since)",
         "url": "https://bitcointalk.org/index.php?topic=1458.0",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "ribuck, BitcoinTalk - post of October 14, 2010 in that thread: remote miners 'send back genuine hashes at a lower level of difficulty'",
+        "url": "https://bitcointalk.org/index.php?topic=1458.msg16951#msg16951",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "slush, BitcoinTalk - post of November 28, 2010: 'Oh, thank you ribuck, I definitely catched all your ideas.'",
+        "url": "https://bitcointalk.org/index.php?topic=1976.msg25207#msg25207",
         "publisher": "BitcoinTalk"
       }
     ]
@@ -584,10 +594,10 @@
     ]
   },
   {
-    "id": "2010-12-16-opens-his-mining-server-its-first-block-comes",
+    "id": "2010-12-16-announces-his-mining-server-its-first-block",
     "date": "2010-12-16",
-    "title": "Opens his mining server; its first block comes that morning",
-    "line": "\"I just started my own bitcoin mining server\". Its first block, 97,834, is stamped 07:16 UTC that day. Another member had announced a pooled server, built on the earlier software, on December 1.",
+    "title": "Announces his mining server; its first block comes that morning",
+    "line": "\"I just started my own bitcoin mining server\". It \"works with all CPU/GPU miners\" of the usual kind; its first block, 97,834, is stamped 07:16 UTC. Another pooled server was announced December 1.",
     "page": "/glossary/mining-pool",
     "importance": 3,
     "people": [
@@ -1166,7 +1176,7 @@
     "id": "2012-09-11-announces-the-stratum-mining-protocol",
     "date": "2012-09-11",
     "title": "Announces the Stratum mining protocol",
-    "line": "\"I'd like to announce my proposal for new pooled mining protocol.\" By his own page he first designed Stratum for the Electrum wallet. The BIP index holds two numbers for it; no text was filed.",
+    "line": "\"I'd like to announce my proposal for new pooled mining protocol.\" By his own page he first designed Stratum for the Electrum wallet. Two BIP numbers are held for it; neither file exists.",
     "page": "/glossary/mining-pool",
     "importance": 3,
     "people": [
@@ -1299,7 +1309,7 @@
       "marek-palatinus"
     ],
     "source": {
-      "label": "slush, BitcoinTalk - the announcement of November 5, 2012, as captured on March 6, 2013; the post has been edited since",
+      "label": "slush, BitcoinTalk - the announcement of November 5, 2012, as captured on March 6, 2013, after his edit of January 10, 2013; the post has been edited again since",
       "url": "http://web.archive.org/web/20130306144216/https://bitcointalk.org/index.php?topic=122438.0",
       "publisher": "Internet Archive"
     },
@@ -1562,7 +1572,7 @@
     "id": "2013-03-12-reports-his-pool-fixed-on-the-night-of-the",
     "date": "2013-03-12",
     "title": "Reports his pool fixed on the night of the chain fork",
-    "line": "His pool mined the block old nodes refused. He joins the developers' chat at 01:37 UTC; at 03:17: \"ok, looks fixed\". Forum: \"0.8 with sipa patch, so it's safe here\". Six pool blocks are orphaned.",
+    "line": "His pool mined the block old nodes refused. In the developers' chat from 01:37 UTC; at 03:17: \"ok, looks fixed\". Forum: \"0.8 with sipa patch, so it's safe here\". He counts six pool blocks orphaned.",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
     "people": [
@@ -1575,8 +1585,13 @@
     },
     "support": [
       {
-        "label": "slush, BitcoinTalk - posts of March 12, 2013 in his pool's thread",
+        "label": "slush, BitcoinTalk - post of March 12, 2013 in his pool's thread: 'The problem is fixed now.'",
         "url": "https://bitcointalk.org/index.php?topic=1976.msg1613999#msg1613999",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "slush, BitcoinTalk - post of March 12, 2013 in the thread 'List of v0.7 pools on 3/11/2013, 3/12/2013'",
+        "url": "https://bitcointalk.org/index.php?topic=152048.msg1614002#msg1614002",
         "publisher": "BitcoinTalk"
       }
     ]
@@ -1930,7 +1945,7 @@
     "id": "2013-09-10-brings-bip-39-to-the-developer-list",
     "date": "2013-09-10",
     "title": "Brings BIP 39 to the developer list",
-    "line": "\"we just finalized the draft and reference implementation of BIP39.\" The mail speaks of three authors; the BIP lists four today, him first. On October 24 Thomas Voegtlin proposes to replace it.",
+    "line": "\"we just finalized the draft and reference implementation of BIP39.\" On October 24 Thomas Voegtlin proposes to replace it. The BIP lists \"ThomasV\" among its authors from December 2013 to October 2014.",
     "page": "/glossary/bip-39",
     "importance": 3,
     "people": [
@@ -1943,7 +1958,7 @@
     },
     "support": [
       {
-        "label": "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe - BIP 39, Mnemonic code for generating deterministic keys",
+        "label": "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe - BIP 39, Mnemonic code for generating deterministic keys (status Deployed); its history holds the commit 'removing myself from bip39 authors' (ThomasV, October 15, 2014)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki",
         "publisher": "BIP 39"
       },
@@ -2179,7 +2194,7 @@
     "id": "2014-01-20-sends-a-final-call-for-bip-39-objections-follow",
     "date": "2014-01-20",
     "title": "Sends a \"Final call\" for BIP 39; objections follow",
-    "line": "The new draft \"doesn't require any specific wordlist\". Peter Todd: \"more than enough to get a NACK from me\". Thomas Voegtlin: \"it seems to be a compromise\". Since 2026 the BIP lists its shortcomings.",
+    "line": "The new draft \"doesn't require any specific wordlist\". Peter Todd: \"more than enough to get a NACK from me\". Thomas Voegtlin calls it \"a compromise\" but is \"reluctant to make it default\" in Electrum.",
     "page": "/glossary/bip-39",
     "importance": 3,
     "people": [
@@ -2202,9 +2217,9 @@
         "publisher": "bitcoin-development mailing list"
       },
       {
-        "label": "BIP 39 today: 'Some shortcomings have been identified with this proposal:' (a section added May 31, 2026)",
-        "url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki",
-        "publisher": "BIP 39"
+        "label": "Thomas Voegtlin, bitcoin-development mailing list - reply of January 24, 2014",
+        "url": "https://www.learnbitcoin.com/archive/m/52E29919.7030404%40gmx.de",
+        "publisher": "bitcoin-development mailing list"
       }
     ]
   },
@@ -2433,9 +2448,9 @@
     }
   },
   {
-    "id": "2014-04-08-reports-an-agreed-layout-for-wallet-keys-it",
+    "id": "2014-04-08-reports-wide-agreement-on-a-layout-for-wallet",
     "date": "2014-04-08",
-    "title": "Reports an agreed layout for wallet keys; it becomes BIP 44",
+    "title": "Reports wide agreement on a layout for wallet keys; it becomes BIP 44",
     "line": "\"We're going to write down BIP describing such structure.\" The layout began at a meeting Mike Hearn reported on March 26. BIPs 43 and 44, by Palatinus and Pavol Rusnak, are merged on April 24, 2014.",
     "page": "/glossary/bip-44",
     "importance": 3,
@@ -2448,6 +2463,11 @@
       "publisher": "bitcoin-development mailing list"
     },
     "support": [
+      {
+        "label": "slush, bitcoin-development mailing list - his earlier mail of April 8, 2014 (12:43 UTC): 'it seems that there's quite wide agreement on that'",
+        "url": "https://www.learnbitcoin.com/archive/m/CAJna-HirtsGLfAhfUf9dAYEGWo6g%3Do%3DeAU187c2pdW8vDFGkPw%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      },
       {
         "label": "Mike Hearn, bitcoin-development mailing list - New BIP32 structure (March 26, 2014)",
         "url": "https://www.learnbitcoin.com/archive/m/CANEZrP2hbBVGqytmXR1rAcVama4ONnR586Se-Ch%3DdsxOzy2O4w%40mail.gmail.com",
@@ -2530,10 +2550,10 @@
     ]
   },
   {
-    "id": "2014-05-08-the-first-trezor-devices-ship-by-the-company-s",
+    "id": "2014-05-08-trezor-s-metal-edition-ships-by-the-company-s",
     "date": "2014-05-08",
-    "title": "The first Trezor devices ship, by the company's page",
-    "line": "SatoshiLabs' page of that day says the first devices, the metal edition, are \"now on their way to their owners\". By the company's pages, pre-orders had opened in June 2013.",
+    "title": "Trezor's metal edition ships, by the company's page",
+    "line": "SatoshiLabs' page of that day says the metal edition devices are \"now on their way to their owners\" and the plastic edition is delayed. By the company's pages, pre-orders had opened in June 2013.",
     "page": "/glossary/hardware-wallet",
     "importance": 3,
     "people": [
@@ -2592,18 +2612,24 @@
     "id": "2014-06-19-explains-why-pools-do-not-let-miners-build",
     "date": "2014-06-19",
     "title": "Explains why pools do not let miners build their own blocks",
-    "line": "\"I don't think it *cannot* be done, it is just extremely hard and there's no economic motivation for such complication on pool side.\" He suggests miners watch the pool with a light client instead.",
+    "line": "\"I don't think it *cannot* be done, it is just extremely hard and there's no economic motivation for such complication on pool side.\" He backs a proposal: miners watch the pool with a light client.",
     "page": "/glossary/mining-pool",
     "importance": 3,
     "people": [
       "marek-palatinus"
     ],
     "source": {
-      "label": "slush, bitcoin-development mailing list - mail of June 19, 2014",
-      "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgNnwARH2AN_LJ1LFkrWL5n4X4Lo-koW0WdOWw1RUiGJA%40mail.gmail.com",
+      "label": "slush, bitcoin-development mailing list - mail of June 19, 2014 (20:55 UTC)",
+      "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgP%3DRvbFpkdwqkoNP0fmMg6r80zDKrA-Cb2mcbmyjOTEA%40mail.gmail.com",
       "publisher": "bitcoin-development mailing list"
     },
-    "support": []
+    "support": [
+      {
+        "label": "slush, bitcoin-development mailing list - his earlier mail of June 19, 2014 (20:26 UTC), on a proposal he had read: miners checking the pool with a light client",
+        "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgNnwARH2AN_LJ1LFkrWL5n4X4Lo-koW0WdOWw1RUiGJA%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      }
+    ]
   },
   {
     "id": "2014-08-06-brings-coinshuffle-to-the-developer-list",
@@ -2843,7 +2869,7 @@
     "id": "2015-01-23-asks-for-signatures-that-cover-the-amount-being",
     "date": "2015-01-23",
     "title": "Asks for signatures that cover the amount being spent",
-    "line": "For a transaction with hundreds of inputs: \"I need to stream all previous transactions into device, for every signed input.\" In October 2016: \"Segwit is blessing for hardware wallets\".",
+    "line": "For a transaction with hundreds of inputs: \"I need to stream all previous transactions into device, for every signed input.\" On SegWit, 2016: \"it will reduce huge complexity in hardware wallets\".",
     "page": "/glossary/hardware-wallet",
     "importance": 3,
     "people": [
@@ -2855,6 +2881,11 @@
       "publisher": "bitcoin-development mailing list"
     },
     "support": [
+      {
+        "label": "slush, bitcoin-development mailing list - his reply of January 23, 2015 (16:18 UTC), which holds the sentence quoted",
+        "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgL_-PTfmS-kA00DfZiZ8uPFqQTytihY6o8De5KVvDThw%40mail.gmail.com",
+        "publisher": "bitcoin-development mailing list"
+      },
       {
         "label": "Marek Palatinus, bitcoin-dev mailing list - mail of October 16, 2016 on SegWit",
         "url": "https://www.learnbitcoin.com/archive/m/CAJna-Hh8qoxv0n7XrfJ2-p_K1qDErr%3Ddzakik2vAPcV-%2B-MYOw%40mail.gmail.com",
