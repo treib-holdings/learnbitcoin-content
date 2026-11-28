@@ -60,7 +60,7 @@ references; mails of August 2008, printed in a 2024 court judgment, show
 Satoshi Nakamoto asking him to check the citation. In 2013 he proposed
 moving coins one way onto a second chain and, on the Bitcoin forum, a way
 to hide amounts; Greg Maxwell, who built Confidential Transactions, later
-wrote that the work was first proposed in that thread. He is the first
+wrote that the work was first proposed there. He is the first
 listed, by the alphabet, of the nine authors of the 2014 sidechains
 paper, and one of the six names under Blockstream's founding post; his
 own page calls him its co-founder and CEO. In the block size dispute he
