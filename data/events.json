@@ -754,6 +754,34 @@
     }
   },
   {
+    "id": "2011-04-26-posts-that-his-company-will-take-bitcoins",
+    "date": "2011-04-26",
+    "title": "Posts that his company will take bitcoins",
+    "line": "Fifteen minutes after the forum account is registered he writes \"I am sold on the idea\" and that his company \"will now formally accept bit coins\". The next day he opens a thread on a radio campaign.",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of April 26, 2011",
+      "url": "https://bitcointalk.org/index.php?topic=4667.msg95746#msg95746",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "BitcoinTalk - profile of MemoryDealers: 'Date Registered: April 26, 2011, 07:45:22 AM'",
+        "url": "https://bitcointalk.org/index.php?action=profile;u=10310",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "MemoryDealers, BitcoinTalk - Bitcoin national radio campaign starting this week! (April 27, 2011; edited by him until May 12, 2011)",
+        "url": "https://bitcointalk.org/index.php?topic=6619.msg96743#msg96743",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2011-04-27-tells-the-forum-he-will-speak-at-the-cia",
     "date": "2011-04-27",
     "title": "Tells the forum he will speak at the CIA",
@@ -1092,6 +1120,29 @@
     ]
   },
   {
+    "id": "2012-11-03-announces-bitcoinstore-com",
+    "date": "2012-11-03",
+    "title": "Announces BitcoinStore.com",
+    "line": "\"I'm proud to announce the beta launch of BitcoinStore.com\", a shop for electronics: \"we accept Bitcoin only\". His own page lists him as its CEO from 2012 to 2014.",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - [ANN] BitcoinStore.com (Beta) (November 3, 2012; edited by him on December 16, 2012)",
+      "url": "https://bitcointalk.org/index.php?topic=122190.msg1314366#msg1314366",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Roger Ver, rogerver.com - Biography: 'Bitcoinstore.com - CEO', '2012 - 2014' (read November 28, 2026)",
+        "url": "https://www.rogerver.com/biography",
+        "publisher": "his own site"
+      }
+    ]
+  },
+  {
     "id": "2012-11-28-first-halving-cuts-the-subsidy-to-25",
     "date": "2012-11-28",
     "title": "First halving cuts the subsidy to 25 BTC",
@@ -1385,6 +1436,23 @@
     }
   },
   {
+    "id": "2013-07-17-records-a-video-at-mt-gox-s-office",
+    "date": "2013-07-17",
+    "title": "Records a video at Mt. Gox's office",
+    "line": "By the transcript he published with it, he says the exchange's withdrawal problems are caused by \"the traditional banking system, not because of a lack of liquidity at MTGOX\".",
+    "page": "/rabbit-hole/mt-gox-ftx-graveyard",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "Roger Ver, YouTube - Roger Ver on MTGOX Bitcoin exchange (July 17, 2013), with his transcript in the description",
+      "url": "https://www.youtube.com/watch?v=UP1YsMlrfF0",
+      "publisher": "his YouTube channel"
+    },
+    "support": []
+  },
+  {
     "id": "2013-07-29-co-authors-bip-70-the-payment-protocol",
     "date": "2013-07-29",
     "title": "Co-authors BIP 70, the payment protocol",
@@ -1544,6 +1612,29 @@
       "url": "https://web.archive.org/web/20140207054536/https://www.mtgox.com/press_release_20140207.html",
       "publisher": "Mt. Gox press release, archive copy"
     }
+  },
+  {
+    "id": "2014-02-26-writes-i-m-sorry-i-led-people-to-trust-mtgox",
+    "date": "2014-02-26",
+    "title": "Writes \"I'm sorry I led people to trust Mtgox.\"",
+    "line": "He adds: \"Liquidity != Solvency\". On February 9, answering a claim that he had called the exchange solvent, he wrote \"I never said this.\" and \"If I had to guess, I do think they are solvent\".",
+    "page": "/rabbit-hole/mt-gox-ftx-graveyard",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of February 26, 2014",
+      "url": "https://bitcointalk.org/index.php?topic=488055.msg5395216#msg5395216",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of February 9, 2014",
+        "url": "https://bitcointalk.org/index.php?topic=456298.msg5035011#msg5035011",
+        "publisher": "BitcoinTalk"
+      }
+    ]
   },
   {
     "id": "2014-02-28-mt-gox-files-for-bankruptcy-protection-850",
@@ -2014,6 +2105,23 @@
     ]
   },
   {
+    "id": "2015-08-16-tells-node-operators-to-install-xt-today",
+    "date": "2015-08-16",
+    "title": "Tells node operators to \"install XT today\"",
+    "line": "His post on X: \"If you run a full node, and support bigger blocks so more people around the world can use Bitcoin, install XT today\". It is still August 15 in the United States.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "Roger Ver (@rogerkver), X - post of August 16, 2015, 03:24 UTC",
+      "url": "https://x.com/rogerkver/status/632754773117157376",
+      "publisher": "his post on X"
+    },
+    "support": []
+  },
+  {
     "id": "2015-09-17-cftc-holds-that-bitcoin-is-a-commodity",
     "date": "2015-09-17",
     "title": "CFTC holds that bitcoin is a commodity",
@@ -2048,6 +2156,23 @@
         "publisher": "BIP 141"
       }
     ]
+  },
+  {
+    "id": "2015-10-27-writes-that-he-is-in-favor-of-bitcoin-scaling",
+    "date": "2015-10-27",
+    "title": "Writes that he is \"in favor of Bitcoin scaling\"",
+    "line": "On the forum: \"I don't care if it is with bigger blocks, lighting network or something else, as long as people maintain control over their own money.\" The spelling is his.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of October 27, 2015",
+      "url": "https://bitcointalk.org/index.php?topic=1221192.msg12797161#msg12797161",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2015-11-17-describes-opt-in-replace-by-fee-to-the-list",
@@ -2289,6 +2414,29 @@
     "support": []
   },
   {
+    "id": "2016-01-17-calls-himself-a-huge-fan-of-bitcoin-classic",
+    "date": "2016-01-17",
+    "title": "Calls himself \"a huge fan of Bitcoin Classic\"",
+    "line": "His post on X: \"I must admit it, I'm a huge fan of Bitcoin Classic.\" On February 5 he asks Reddit for \"public feedback for promoting Bitcoin Classic on Bitcoin.com\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "Roger Ver (@rogerkver), X - post of January 17, 2016",
+      "url": "https://x.com/rogerkver/status/688812282885713924",
+      "publisher": "his post on X"
+    },
+    "support": [
+      {
+        "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - Seeking public feedback for promoting Bitcoin Classic on Bitcoin.com (February 5, 2016)",
+        "url": "https://www.reddit.com/r/btc/comments/44ba4s/",
+        "publisher": "Reddit"
+      }
+    ]
+  },
+  {
     "id": "2016-01-23-becomes-a-release-builder-for-bitcoin-core",
     "date": "2016-01-23",
     "title": "Becomes a release builder for Bitcoin Core",
@@ -2404,6 +2552,23 @@
     ]
   },
   {
+    "id": "2016-06-03-answers-a-poster-who-wrote-that-he-dislikes",
+    "date": "2016-06-03",
+    "title": "Answers a poster who wrote that he dislikes Bitcoin Core",
+    "line": "\"Way to put words in my mouth!\" Then: \"I like Core, but they are misguided on the economics of this issue.\" And: \"I love Segwit, but it was supposed to be ready in April\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of June 3, 2016, 01:32 UTC, in the thread 'Roger Ver and blocksize'",
+      "url": "https://bitcointalk.org/index.php?topic=1496097.msg15063239#msg15063239",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
     "id": "2016-07-09-second-halving-cuts-the-subsidy-to-12",
     "date": "2016-07-09",
     "title": "Second halving cuts the subsidy to 12.5 BTC",
@@ -2459,6 +2624,29 @@
         "label": "Scaling Bitcoin, Milan, October 8 and 9, 2016 - the program: 'Simulation-based Evaluation of Coin Selection Strategies', presenter Mark Erhardt",
         "url": "https://milan2016.scalingbitcoin.org/",
         "publisher": "the workshop's program"
+      }
+    ]
+  },
+  {
+    "id": "2016-10-08-reports-his-company-s-pool-mining-with-bitcoin",
+    "date": "2016-10-08",
+    "title": "Reports his company's pool mining with Bitcoin Unlimited",
+    "line": "His Reddit title: \"Bitcoin.com's pool mined its 12th Bitcoin Unlimited block today\". On April 29, 2017 another says the pool joins five others \"in calling for a block size limit increase to 8MB\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of October 8, 2016",
+      "url": "https://www.reddit.com/r/btc/comments/56hmut/",
+      "publisher": "Reddit"
+    },
+    "support": [
+      {
+        "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of April 29, 2017",
+        "url": "https://www.reddit.com/r/btc/comments/687s2t/",
+        "publisher": "Reddit"
       }
     ]
   },
@@ -2665,6 +2853,40 @@
     ]
   },
   {
+    "id": "2017-07-25-posts-his-company-s-condition-for-backing",
+    "date": "2017-07-25",
+    "title": "Posts his company's condition for backing Bitcoin Cash",
+    "line": "His Reddit title: \"If the 2X portion of Segwit2x fails to activate, Bitcoin.com will immediately shift all company resources to supporting Bitcoin Cash exclusively.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of July 25, 2017",
+      "url": "https://www.reddit.com/r/btc/comments/6peqwr/",
+      "publisher": "Reddit"
+    },
+    "support": []
+  },
+  {
+    "id": "2017-07-28-asks-that-his-company-s-pool-be-listed-as",
+    "date": "2017-07-28",
+    "title": "Asks that his company's pool be listed as mining Bitcoin Cash",
+    "line": "In the thread announcing Bitcoin Cash: \"Please add Pool.Bitcoin.com to the list of pools.\" He adds: \"Bitcoin.com as an entity intends to follow through with the Segwit2X agreement.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of July 28, 2017, in '[ANN] Bitcoin Cash - Fork 1:1 of Bitcoin - Pro on-chain scaling'",
+      "url": "https://bitcointalk.org/index.php?topic=2040221.msg20442629#msg20442629",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
     "id": "2017-08-01-bitcoin-cash-forks-off-with-bigger-blocks",
     "date": "2017-08-01",
     "title": "Bitcoin Cash forks off with bigger blocks",
@@ -2767,6 +2989,52 @@
         "label": "Jeff Garzik (@jgarzik), X - post of November 12, 2017",
         "url": "https://x.com/jgarzik/status/929608214651351041",
         "publisher": "his post on X"
+      }
+    ]
+  },
+  {
+    "id": "2017-11-11-turns-to-bitcoin-cash-after-segwit2x-is",
+    "date": "2017-11-11",
+    "title": "Turns to Bitcoin Cash after SegWit2x is suspended",
+    "line": "Three days after Mike Belshe's mail suspends the SegWit2x fork he posts: \"#BitcoinCash is what I started working on in 2011: a store of value AND means of exchange.\"",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "Roger Ver (@rogerkver), X - post of November 11, 2017",
+      "url": "https://x.com/rogerkver/status/929433636067143681",
+      "publisher": "his post on X"
+    },
+    "support": [
+      {
+        "label": "Mike Belshe, SegWit2x mailing list - Segwit2x Final Steps (November 8, 2017)",
+        "url": "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2017-12-20-predicts-on-cnbc-that-bitcoin-may-come-to-a",
+    "date": "2017-12-20",
+    "title": "Predicts on CNBC that Bitcoin may come to a halt",
+    "line": "By the broadcaster's transcript he says the chain he calls Bitcoin Core may stop if Bitcoin Cash draws off enough mining power quickly. Two days earlier he held a Reddit AMA as \"CEO of Bitcoin.com\".",
+    "page": "/rabbit-hole/bitcoin-is-dead",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "CNBC - transcript of the Fast Money interview of December 20, 2017",
+      "url": "https://www.cnbc.com/2017/12/20/cnbc-transcript-bitcoin-com-ceo-roger-ver--bitcoin-jesus--talks-bitcoin-cash-with-cnbcs-fast-money-today.html",
+      "publisher": "CNBC"
+    },
+    "support": [
+      {
+        "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - AMA of December 18, 2017",
+        "url": "https://www.reddit.com/r/btc/comments/7klo1n/",
+        "publisher": "Reddit"
       }
     ]
   },
@@ -2946,6 +3214,29 @@
     ]
   },
   {
+    "id": "2018-11-18-sides-with-bitcoin-abc-as-bitcoin-cash-splits",
+    "date": "2018-11-18",
+    "title": "Sides with Bitcoin ABC as Bitcoin Cash splits in two",
+    "line": "On November 17 his Reddit title says that with Bitcoin ABC's new version \"we now have a permanent split between BCH and BSV\". The next day: \"SV lost the hash war because they have less hash than ABC.\"",
+    "page": "/glossary/bitcoin-sv-bsv",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - PSA: SV lost the hash war (November 18, 2018)",
+      "url": "https://www.reddit.com/r/btc/comments/9y4uqb/",
+      "publisher": "Reddit"
+    },
+    "support": [
+      {
+        "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of November 17, 2018",
+        "url": "https://www.reddit.com/r/btc/comments/9xtyrb/",
+        "publisher": "Reddit"
+      }
+    ]
+  },
+  {
     "id": "2018-12-09-quadrigacx-s-chief-dies-the-exchange-fails",
     "date": "2018-12-09",
     "title": "QuadrigaCX's chief dies; the exchange fails two months later",
@@ -3019,6 +3310,23 @@
         "publisher": "BIP 379"
       }
     ]
+  },
+  {
+    "id": "2019-09-18-writes-i-didn-t-create-bitcoin-cash",
+    "date": "2019-09-18",
+    "title": "Writes \"I didn't create Bitcoin Cash.\"",
+    "line": "\"I openly stated that if Segwit 2x was blocked, I would devote all of my time and resources to promoting Bitcoin Cash.\" And: \"I'm still supporting the very same coin I got involved with in 2011.\"",
+    "page": "/glossary/bitcoin-cash",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of September 18, 2019",
+      "url": "https://bitcointalk.org/index.php?topic=5184848.msg52486318#msg52486318",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2019-11-07-tells-the-developer-list-of-a-flaw-in-bech32",
@@ -3645,6 +3953,29 @@
     }
   },
   {
+    "id": "2024-03-17-announces-his-book-hijacking-bitcoin",
+    "date": "2024-03-17",
+    "title": "Announces his book, Hijacking Bitcoin",
+    "line": "\"Hijacking Bitcoin: The Hidden History of BTC\" tells, its site says, \"the untold story of Bitcoin's deviation from its original design\". He gives April 5 as the release date.",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of March 17, 2024, and his comment under it",
+      "url": "https://www.reddit.com/r/btc/comments/1bgzhfq/",
+      "publisher": "Reddit"
+    },
+    "support": [
+      {
+        "label": "The book's own site (read November 28, 2026)",
+        "url": "https://www.hijackingbitcoin.com/",
+        "publisher": "hijackingbitcoin.com"
+      }
+    ]
+  },
+  {
     "id": "2024-03-24-reopens-the-great-consensus-cleanup",
     "date": "2024-03-24",
     "title": "Reopens the Great Consensus Cleanup",
@@ -3720,6 +4051,39 @@
       "url": "https://web.archive.org/web/20261029010157/https://www.justice.gov/usao-sdny/pr/founders-and-ceo-cryptocurrency-mixing-service-arrested-and-charged-money-laundering",
       "publisher": "US Attorney, SDNY, archive copy"
     }
+  },
+  {
+    "id": "2024-04-30-the-justice-department-announces-tax-charges",
+    "date": "2024-04-30",
+    "title": "The Justice Department announces tax charges against Roger Ver",
+    "line": "An indictment of February 15, 2024 charges mail fraud, tax evasion and filing false tax returns. He was arrested in Spain on April 26. The release ends: \"An indictment is merely an allegation.\"",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "US Department of Justice - Early Bitcoin Investor Charged with Tax Fraud (April 30, 2024)",
+      "url": "https://www.justice.gov/archives/opa/pr/early-bitcoin-investor-charged-tax-fraud",
+      "publisher": "US Department of Justice"
+    },
+    "support": [
+      {
+        "label": "United States v. Ver, No. 2:24-cr-00103-MWF (C.D. Cal.) - the indictment, Document 1 (February 15, 2024)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.1.0.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "United States v. Ver - the government's opposition, Document 34 (January 13, 2025): 'Ver was arrested in Spain on April 26, 2024.'",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.34.0_1.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "CourtListener - docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/68485421/united-states-v-ver/",
+        "publisher": "court docket"
+      }
+    ]
   },
   {
     "id": "2024-07-03-sends-the-list-bitcoin-core-s-policy-for",
@@ -3974,6 +4338,29 @@
     ]
   },
   {
+    "id": "2025-09-23-roger-ver-signs-a-deferred-prosecution",
+    "date": "2025-09-23",
+    "title": "Roger Ver signs a deferred prosecution agreement",
+    "line": "In it he admits his 2014 tax returns did not report all his bitcoins and that this \"was willful\". The Justice Department says he has paid \"nearly $50 million in back taxes, penalties, and interest\".",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "United States v. Ver, No. 2:24-cr-00103-MWF (C.D. Cal.) - Deferred Prosecution Agreement, Document 63-1 (signed September 23, 2025; filed October 14, 2025)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.63.1.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "US Department of Justice - Roger Ver Admits to Misconduct and Enters into Deferred Prosecution Agreement (October 14, 2025)",
+        "url": "https://www.justice.gov/opa/pr/roger-ver-admits-misconduct-and-enters-deferred-prosecution-agreement",
+        "publisher": "US Department of Justice"
+      }
+    ]
+  },
+  {
     "id": "2025-10-03-sets-out-a-temporary-soft-fork-to-limit-data-in",
     "date": "2025-10-03",
     "title": "Sets out a temporary soft fork to limit data in transactions",
@@ -3993,6 +4380,34 @@
         "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork (merged February 7, 2026 UTC; status Closed since August 2026). Its Credits section reads: 'Original draft and advice: Luke-Jr'",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
         "publisher": "BIP 110"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-14-the-court-dismisses-roger-ver-s-indictment",
+    "date": "2025-10-14",
+    "title": "The court dismisses Roger Ver's indictment without prejudice",
+    "line": "On the government's unopposed motion: \"The indictment is hereby DISMISSED without prejudice\". No trial, no conviction. For three years the government may charge him again if he breaches the agreement.",
+    "page": "/people/roger-ver",
+    "importance": 3,
+    "people": [
+      "roger-ver"
+    ],
+    "source": {
+      "label": "United States v. Ver, No. 2:24-cr-00103-MWF (C.D. Cal.) - order granting the motion to dismiss the indictment without prejudice, Document 68 (October 14, 2025)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.68.0_2.pdf",
+      "publisher": "court document"
+    },
+    "support": [
+      {
+        "label": "United States v. Ver - the government's unopposed motion to dismiss, Document 63 (October 14, 2025)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.915322/gov.uscourts.cacd.915322.63.0_1.pdf",
+        "publisher": "court document"
+      },
+      {
+        "label": "CourtListener - docket of United States v. Ver, No. 2:24-cr-00103-MWF, Central District of California (read November 28, 2026)",
+        "url": "https://www.courtlistener.com/docket/68485421/united-states-v-ver/",
+        "publisher": "court docket"
       }
     ]
   },
