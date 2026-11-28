@@ -681,6 +681,29 @@
     ]
   },
   {
+    "id": "2011-04-27-opens-the-eligius-mining-pool-for-testing",
+    "date": "2011-04-27",
+    "title": "Opens the Eligius mining pool for testing",
+    "line": "He asks the forum to test a pool he has just got working: \"No registration. Just send username with the address you want payouts to\". In 2023 he writes: \"In 2011, I started the Eligius mining pool.\"",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke-Jr, BitcoinTalk - Please test: New Experimental Pool 'Eligius' (April 27, 2011; last edited April 30, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=6648.msg97122#msg97122",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023 (archived copy of December 1, 2023)",
+        "url": "http://web.archive.org/web/20231201213118/https://ocean.xyz/about",
+        "publisher": "his message of 2023"
+      }
+    ]
+  },
+  {
     "id": "2011-06-14-wikileaks-announces-it-accepts-bitcoin-donations",
     "date": "2011-06-14",
     "title": "WikiLeaks announces it accepts Bitcoin donations",
@@ -788,6 +811,34 @@
         "label": "bitcoin/bitcoin merge commit 075faaeb - Merge pull request #7174 (committer Gregory Maxwell, December 5, 2015), the newest merge that carries him as committer",
         "url": "https://github.com/bitcoin/bitcoin/commit/075faaebf2e534265ff8aca015eaf03a8a156f32",
         "publisher": "his last merge"
+      }
+    ]
+  },
+  {
+    "id": "2012-02-28-posts-the-draft-that-becomes-getblocktemplate",
+    "date": "2012-02-28",
+    "title": "Posts the draft that becomes getblocktemplate",
+    "line": "He asks the list to review a draft for the mining call then named getmemorypool. As BIP 22, \"the entire block structure is sent, and left to the miner to (optionally) customize and assemble\".",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke-Jr, bitcoin-development mailing list - getmemorypool BIP process (February 28, 2012)",
+      "url": "https://www.learnbitcoin.com/archive/m/201202281706.22650.luke%40dashjr.org",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Luke Dashjr - BIP 22, getblocktemplate - Fundamentals",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0022.mediawiki",
+        "publisher": "BIP 22"
+      },
+      {
+        "label": "Luke Dashjr - BIP 23, getblocktemplate - Pooled Mining",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0023.mediawiki",
+        "publisher": "BIP 23"
       }
     ]
   },
@@ -1060,6 +1111,23 @@
       "label": "Mike Hearn, BitcoinTalk - post of March 12, 2013, 08:09 UTC",
       "url": "https://bitcointalk.org/index.php?topic=152030.msg1615085#msg1615085",
       "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2013-03-12-finds-the-lock-error-on-the-night-of-the-chain",
+    "date": "2013-03-12",
+    "title": "Finds the lock error on the night of the chain fork",
+    "line": "In the developers' chat room he pastes the error from his own node's log, \"Lock table is out of available lock entries\", and tells Gavin Andresen: \"if we go with 0.8, we are hardforking\".",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "#bitcoin-dev chat log of March 12, 2013 (times in UTC; the evening of March 11 in US time), archived copy of September 21, 2020",
+      "url": "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html",
+      "publisher": "the developers' chat log"
     },
     "support": []
   },
@@ -1624,6 +1692,29 @@
     }
   },
   {
+    "id": "2015-10-21-tells-the-developers-segregated-witness-can-be",
+    "date": "2015-10-21",
+    "title": "Tells the developers segregated witness can be a soft fork",
+    "line": "He explains in the developers' chat how segregated witness can be a soft fork. Gregory Maxwell: \"damn you're right.\" BIP 141 thanks him \"for figuring out how to deploy this as a soft fork\".",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "#bitcoin-core-dev chat log of October 21, 2015 (times in UTC)",
+      "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2015-10-21.html",
+      "publisher": "the developers' chat log"
+    },
+    "support": [
+      {
+        "label": "Eric Lombrozo, Johnson Lau, Pieter Wuille - BIP 141, Segregated Witness (Consensus layer): 'Special thanks to ... Luke-Jr for figuring out how to deploy this as a soft fork'",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+        "publisher": "BIP 141"
+      }
+    ]
+  },
+  {
     "id": "2015-12-07-presents-segregated-witness-in-hong-kong",
     "date": "2015-12-07",
     "title": "Presents segregated witness in Hong Kong",
@@ -1721,6 +1812,29 @@
     }
   },
   {
+    "id": "2016-01-07-takes-over-as-bip-editor",
+    "date": "2016-01-07",
+    "title": "Takes over as BIP editor",
+    "line": "\"Greg has requested that I take over as the BIP editor responsible for assigning BIP numbers\", he tells the list. His commit of the day before is titled \"BIP 0001: Change BIP editor to Luke Dashjr\".",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr, bitcoin-dev mailing list - New BIP editor, and request for information (January 7, 2016)",
+      "url": "https://www.learnbitcoin.com/archive/m/201601071710.57868.luke%40dashjr.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bips commit 1c5c1492 - BIP 0001: Change BIP editor to Luke Dashjr (written January 6, 2016; merged January 8)",
+        "url": "https://github.com/bitcoin/bips/commit/1c5c149220ef9b0de95b9bed380a00abf61722f1",
+        "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
     "id": "2016-01-14-mike-hearn-declares-the-bitcoin-experiment-failed",
     "date": "2016-01-14",
     "title": "Mike Hearn declares the Bitcoin experiment failed",
@@ -1810,6 +1924,34 @@
     ]
   },
   {
+    "id": "2016-02-27-tags-the-oldest-release-named-bitcoin-knots",
+    "date": "2016-02-27",
+    "title": "Tags the oldest release named Bitcoin Knots",
+    "line": "He tags \"Bitcoin Knots 0.12.0.knots20160226.rc1\" and announces it on March 1. He is the tagger of every Knots release tag since; the project's site calls him \"lead maintainer of Bitcoin Knots\".",
+    "page": "/glossary/bitcoin-knots",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Bitcoin Knots repository - its release tags (the oldest named Knots is of February 27, 2016)",
+      "url": "https://github.com/bitcoinknots/bitcoin/tags",
+      "publisher": "the Bitcoin Knots repository"
+    },
+    "support": [
+      {
+        "label": "Luke Dashjr, bitcoin-dev mailing list - mail of March 1, 2016 announcing Bitcoin Knots 0.12.0.knots20160226.rc1",
+        "url": "https://www.learnbitcoin.com/archive/m/201603011712.35416.luke%40dashjr.org",
+        "publisher": "his announcement"
+      },
+      {
+        "label": "bitcoinknots.org: 'Only Luke Dashjr (lead maintainer of Bitcoin Knots) may send messages to the announce mailing list.' (read November 27, 2026)",
+        "url": "https://bitcoinknots.org/",
+        "publisher": "the project's site"
+      }
+    ]
+  },
+  {
     "id": "2016-05-02-writes-that-he-believes-craig-wright-invented",
     "date": "2016-05-02",
     "title": "Writes that he believes Craig Wright invented Bitcoin",
@@ -1891,6 +2033,34 @@
     "support": []
   },
   {
+    "id": "2016-12-15-puts-bip-2-his-rewrite-of-the-bip-process-into",
+    "date": "2016-12-15",
+    "title": "Puts BIP 2, his rewrite of the BIP process, into force",
+    "line": "He had told the list: \"I plan to merge this on December 14th.\" The merge is stamped 04:23 UTC on December 15, late on the 14th in US time. BIP 2 governs BIPs until BIP 3 replaces it in January 2026.",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "bitcoin/bips merge commit d2a8fb0 - Merge BIPs 123 & 2 activation and implementation (Luke Dashjr, December 15, 2016, 04:23 UTC)",
+      "url": "https://github.com/bitcoin/bips/commit/d2a8fb0",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Luke Dashjr, bitcoin-dev mailing list - mail of November 30, 2016: 'I plan to merge this on December 14th.'",
+        "url": "https://www.learnbitcoin.com/archive/m/201611301020.31747.luke%40dashjr.org",
+        "publisher": "his mail of November 2016"
+      },
+      {
+        "label": "Luke Dashjr - BIP 2, BIP process, revised (status Closed, replaced by BIP 3)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0002.mediawiki",
+        "publisher": "BIP 2"
+      }
+    ]
+  },
+  {
     "id": "2017-03-20-proposes-bech32-addresses-bip-173",
     "date": "2017-03-20",
     "title": "Proposes bech32 addresses, BIP 173",
@@ -1959,6 +2129,29 @@
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2017-04-25-argues-for-bip-148-on-the-developer-list",
+    "date": "2017-04-25",
+    "title": "Argues for BIP 148 on the developer list",
+    "line": "In the thread \"I do not support the BIP 148 UASF\" he answers: \"I think the tradeoffs right now favour BIP 148 as the best UASF deployment.\" His Knots release that June adds a BIP 148 option.",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr, bitcoin-dev mailing list - Re: I do not support the BIP 148 UASF (April 25, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/201704251846.10793.luke%40dashjr.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Knots 0.14.2.knots20170618 - release notes: 'Bitcoin Knots can either support BIP148 or leave it unsupported, giving the user the end decision.'",
+        "url": "https://github.com/bitcoinknots/bitcoin/blob/v0.14.2.knots20170618/doc/release-notes.md",
+        "publisher": "the release notes"
+      }
+    ]
   },
   {
     "id": "2017-05-23-the-new-york-agreement-is-signed",
@@ -2696,6 +2889,57 @@
     }
   },
   {
+    "id": "2023-11-28-relaunches-eligius-as-the-ocean-mining-pool",
+    "date": "2023-11-28",
+    "title": "Relaunches Eligius as the OCEAN mining pool",
+    "line": "\"I am relaunching Eligius as OCEAN, a new type of pool that enables miners to be truly miners again\", he writes in a message dated October 31. The pool's company announces the launch on November 28.",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr - Message from OCEAN founder Luke Dashjr, dated October 31, 2023 (archived copy of December 1, 2023)",
+      "url": "http://web.archive.org/web/20231201213118/https://ocean.xyz/about",
+      "publisher": "his message, archived copy"
+    },
+    "support": [
+      {
+        "label": "The pool's company - press release of November 28, 2023",
+        "url": "https://www.prnewswire.com/news-releases/jack-dorsey-leads-seed-round-in-support-of-oceans-mission-to-decentralize-bitcoin-mining-globally---announces-launch-at-future-of-bitcoin-mining-conference-301999073.html",
+        "publisher": "the company's press release"
+      }
+    ]
+  },
+  {
+    "id": "2023-12-06-calls-inscriptions-an-exploit-of-a-bitcoin-core",
+    "date": "2023-12-06",
+    "title": "Calls inscriptions an exploit of a Bitcoin Core vulnerability",
+    "line": "He posts on X that inscriptions \"are exploiting a vulnerability in #Bitcoin Core to spam the blockchain\". The CVE record published on December 9 notes that \"some others consider it\" not a bug.",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr (@LukeDashjr), X - post of December 6, 2023, 01:06 UTC (December 5 in US time)",
+      "url": "https://x.com/LukeDashjr/status/1732204937466032285",
+      "publisher": "his post on X"
+    },
+    "support": [
+      {
+        "label": "CVE Program - CVE-2023-50428 (published December 9, 2023): 'although this is a vulnerability from the perspective of the Bitcoin Knots project, some others consider it not a bug'",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2023-50428",
+        "publisher": "the CVE record"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 28408 - datacarriersize: Match more datacarrying, by luke-jr (opened September 5, 2023 UTC; closed January 5, 2024)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/28408",
+        "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
     "id": "2024-01-10-sec-approves-us-spot-bitcoin-etfs",
     "date": "2024-01-10",
     "title": "SEC approves US spot bitcoin ETFs",
@@ -2858,6 +3102,29 @@
     }
   },
   {
+    "id": "2025-04-26-opposes-lifting-the-limit-on-op-return-data",
+    "date": "2025-04-26",
+    "title": "Opposes lifting the limit on OP_RETURN data",
+    "line": "He replies to a proposal to drop Bitcoin Core's default limit: \"this idea is utter insanity\" and \"The bugs should be fixed, not the abuse embraced.\" The change ships in Bitcoin Core 30.0 that October.",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr, bitcoin-dev mailing list - Re: Relax OP_RETURN standardness restrictions (April 26, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/03be4934-f0ff-4b58-880d-861d63a4f970%40dashjr.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Core - release notes for version 30.0 (October 10, 2025): '-datacarriersize is increased to 100,000 by default'",
+        "url": "https://bitcoincore.org/en/releases/30.0/",
+        "publisher": "the release notes"
+      }
+    ]
+  },
+  {
     "id": "2025-05-02-writes-to-the-developer-list-again-on-what",
     "date": "2025-05-02",
     "title": "Writes to the developer list again, on what nodes relay",
@@ -2899,6 +3166,29 @@
         "label": "Bitcoin Core project - Bitcoin Core 30.0 release notes (the page is dated October 10, 2025)",
         "url": "https://bitcoincore.org/en/releases/30.0/",
         "publisher": "Bitcoin Core 30.0 release notes"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-03-sets-out-a-temporary-soft-fork-to-limit-data-in",
+    "date": "2025-10-03",
+    "title": "Sets out a temporary soft fork to limit data in transactions",
+    "line": "He lists five limits and writes: \"We can do these all together in a temporary softfork that self-expires after a year or two.\" BIP 110, by Dathon Ohm, enters the BIPs repository in February 2026.",
+    "page": "/people/luke-dashjr",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr, bitcoin-dev mailing list - Re: [BIP Proposal] Limit ScriptPubkey Size >= 520 Bytes Consensus. (October 3, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/001afe1d-0282-4c68-8b1c-ebcc778f57b0%40dashjr.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork (merged February 7, 2026 UTC; status Closed since August 2026)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
+        "publisher": "BIP 110"
       }
     ]
   },
@@ -3021,6 +3311,23 @@
     ]
   },
   {
+    "id": "2026-05-08-tags-the-bitcoin-knots-release-that-applies-bip",
+    "date": "2026-05-08",
+    "title": "Tags the Bitcoin Knots release that applies BIP 110",
+    "line": "Its notes say it applies the upgrade and \"asks for explicit confirmation\". The release he tagged a day earlier \"does not support the upcoming BIP110 (RDTS) network upgrade\".",
+    "page": "/glossary/bitcoin-knots",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Bitcoin Knots 29.3.knots20260508 - release page (tagged May 8, 2026; published May 9, 01:18 UTC)",
+      "url": "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.3.knots20260508",
+      "publisher": "the Bitcoin Knots repository"
+    },
+    "support": []
+  },
+  {
     "id": "2026-07-29-weak-coldcard-mk2-and-mk3-seeds-are",
     "date": "2026-07-29",
     "title": "Weak COLDCARD Mk2 and Mk3 seeds are drained",
@@ -3044,7 +3351,55 @@
       "label": "bitcoin/bips repository on GitHub (pull request opened by jonatack) - BIP 110: update status to Closed (bitcoin/bips pull request #2245)",
       "url": "https://github.com/bitcoin/bips/pull/2245",
       "publisher": "bitcoin/bips pull request 2245"
-    }
+    },
+    "people": [
+      "luke-dashjr"
+    ]
+  },
+  {
+    "id": "2026-08-10-luke-dashjr-is-removed-as-a-bip-editor-on-mark",
+    "date": "2026-08-10",
+    "title": "Luke Dashjr is removed as a BIP editor on Mark Erhardt's motion",
+    "line": "On August 9 Erhardt moves that Dashjr be removed. Dashjr replies: \"These are false accusations. I have followed the BIP process consistently for years.\" The list of editors is changed on August 10.",
+    "page": "/rabbit-hole/bip-process",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Luke Dashjr, bitcoin-dev mailing list - his reply of August 9, 2026 in the thread Motion to remove Luke Dashjr from BIP Editors",
+      "url": "https://www.learnbitcoin.com/archive/m/7f146572-8b49-4a73-9e03-3d9131226126%40dashjr.org",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": [
+      {
+        "label": "Murch, bitcoin-dev mailing list - Motion to remove Luke Dashjr from BIP Editors (August 9, 2026)",
+        "url": "https://www.learnbitcoin.com/archive/m/ad36522e-f479-4ac3-9904-cf00cfa8ec46%40murch.one",
+        "publisher": "the motion"
+      },
+      {
+        "label": "bitcoin/bips commit 967ed3fa - process: Remove Luke from BIP Editors (merged August 10, 2026 as pull request 2248)",
+        "url": "https://github.com/bitcoin/bips/commit/967ed3fa0b47a75ee41f7f78a366fce708975118",
+        "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-02-tags-a-bitcoin-knots-release-that-changes-the",
+    "date": "2026-09-02",
+    "title": "Tags a Bitcoin Knots release that changes the proof of work",
+    "line": "The release notes of Bitcoin Knots 29.4.1 say that \"Mitigating this attack unfortunately requires a backward-incompatible protocol\" change, and list a \"BLAKE2b proof-of-work algorithm\".",
+    "page": "/glossary/bitcoin-knots",
+    "importance": 3,
+    "people": [
+      "luke-dashjr"
+    ],
+    "source": {
+      "label": "Bitcoin Knots 29.4.1.knots20260508 - release page (tagged and published September 2, 2026)",
+      "url": "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.4.1.knots20260508",
+      "publisher": "the Bitcoin Knots repository"
+    },
+    "support": []
   },
   {
     "id": "2026-10-29-binance-loses-more-than-6-billion-to",
