@@ -669,10 +669,10 @@
     ]
   },
   {
-    "id": "2011-03-09-writes-his-oldest-commit-in-bitcoin-s-code",
+    "id": "2011-03-09-the-oldest-commit-under-his-name-in-bitcoin-s",
     "date": "2011-03-09",
-    "title": "Writes his oldest commit in Bitcoin's code",
-    "line": "\"DNS seeding\" lets a node find its first peers through DNS names. By May 6, 2011 he is merging other people's pull requests; the newest merge under his name is dated November 12, 2015.",
+    "title": "The oldest commit under his name in Bitcoin's code",
+    "line": "\"DNS seeding\" lets a node find its first peers through DNS names. By March 10, 2011 he is merging other people's branches; the newest merge under his name is dated November 12, 2015.",
     "page": "/people/jeff-garzik",
     "importance": 3,
     "people": [
@@ -685,9 +685,9 @@
     },
     "support": [
       {
-        "label": "bitcoin/bitcoin commit 62b427ec - Merge pull request #196 (committer Jeff Garzik, May 6, 2011)",
-        "url": "https://github.com/bitcoin/bitcoin/commit/62b427ec5532065744f9836e6a7b1676428c3434",
-        "publisher": "his oldest merge of a pull request"
+        "label": "bitcoin/bitcoin commit 12e09184 - Merge branch 'master' of https://github.com/devrandom/bitcoin into tmp (Jeff Garzik, March 10, 2011)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/12e091842f9ae3b2f2e995b96d10f932b31ef52d",
+        "publisher": "Bitcoin's code repository"
       },
       {
         "label": "bitcoin/bitcoin commit 38ed190e - Merge #6771 (committer Jeff Garzik, November 12, 2015)",
@@ -831,7 +831,7 @@
     "id": "2011-06-12-announces-the-developers-new-mailing-list",
     "date": "2011-06-12",
     "title": "Announces the developers' new mailing list",
-    "line": "He tells the forum: \"Gavin created bitcoin-development mailing list at SourceForge\". The oldest mail in our archive of that list is his, sent that night; the next day he announces version 0.3.23.",
+    "line": "He tells the forum: \"Gavin created bitcoin-development mailing list at SourceForge\". The oldest mail in our archive of that list is his, two hours earlier; the next day he announces version 0.3.23.",
     "page": "/people/jeff-garzik",
     "importance": 3,
     "people": [
@@ -995,9 +995,9 @@
     ]
   },
   {
-    "id": "2012-04-26-sends-the-developer-list-a-first-idea-trusted",
+    "id": "2012-04-26-sends-the-developer-list-an-idea-trusted",
     "date": "2012-04-26",
-    "title": "Sends the developer list a first idea, trusted identities",
+    "title": "Sends the developer list an idea, trusted identities",
     "line": "The oldest mail under Todd's name in our archive proposes using the block chain \"to create trusted identities\". The oldest commit under the name in Bitcoin's code was written two days later.",
     "page": "/people/peter-todd",
     "importance": 3,
@@ -1347,9 +1347,9 @@
     "support": []
   },
   {
-    "id": "2013-03-12-reports-a-0-7-node-on-the-wrong-chain-on-the",
+    "id": "2013-03-12-reports-a-0-7-node-that-seems-to-be-on-the",
     "date": "2013-03-12",
-    "title": "Reports a 0.7 node on the wrong chain on the fork night",
+    "title": "Reports a 0.7 node that seems to be on the chain meant to fail",
     "line": "Todd tells the developers' chat room that a 0.7 node \"seems to have followed the chain that was supposed to fail, but with copious error messages, and it's in safe mode\".",
     "page": "/rabbit-hole/2013-chain-fork",
     "importance": 3,
@@ -1412,7 +1412,7 @@
     },
     "support": [
       {
-        "label": "Peter Todd, BitcoinTalk - post of April 18, 2013: 'That's an idea I posted on the email list two days ago'",
+        "label": "Peter Todd, BitcoinTalk - post of April 18, 2013 (last edited August 31, 2013): 'That's an idea I posted on the email list two days ago'",
         "url": "https://bitcointalk.org/index.php?topic=179612.msg1873593#msg1873593",
         "publisher": "the forum post two days later"
       }
@@ -1923,9 +1923,9 @@
     ]
   },
   {
-    "id": "2015-06-14-sends-the-list-his-bip-100-draft",
+    "id": "2015-06-14-points-the-list-to-his-bip-100-draft",
     "date": "2015-06-14",
-    "title": "Sends the list his BIP 100 draft",
+    "title": "Points the list to his BIP 100 draft",
     "line": "His draft, \"Making Decentralized Economic Policy\", would drop the fixed 1 MB limit and let miners move a new one by vote. The BIP 100 he files in 2017 names three authors; it was not adopted.",
     "page": "/people/jeff-garzik",
     "importance": 3,
@@ -1954,7 +1954,7 @@
     "id": "2015-06-19-tells-the-list-a-large-pool-has-turned-on-full",
     "date": "2015-06-19",
     "title": "Tells the list a large pool has turned on full replace-by-fee",
-    "line": "Todd writes that F2Pool \"enabled full replace-by-fee (RBF) support after discussions with me\". The pool's operator answers the same day: \"We will switch to FSS RBF soon.\"",
+    "line": "Todd writes that F2Pool \"enabled full replace-by-fee (RBF) support after discussions with me\". A reply from the pool the same day: \"We will switch to FSS RBF soon.\" FSS is first-seen-safe.",
     "page": "/people/peter-todd",
     "importance": 3,
     "people": [
@@ -1967,9 +1967,9 @@
     },
     "support": [
       {
-        "label": "The pool operator's reply on the list the same day",
-        "url": "https://www.learnbitcoin.com/archive/m/CAFzgq-zbcARe4ePj_3wA9mEzKE3PsGQ3Kb0-ALyTk054uzrrTA%40mail.gmail.com",
-        "publisher": "the pool operator's reply"
+        "label": "A reply from the pool on the list the same day (June 19, 2015, 13:37 UTC)",
+        "url": "https://www.learnbitcoin.com/archive/m/CAFzgq-wgHAdPnW5omvcP6OfYbCAh3op%2BmAYtuzwk188AOZr2QA%40mail.gmail.com",
+        "publisher": "the pool's reply"
       }
     ]
   },
@@ -2257,7 +2257,7 @@
     "id": "2015-12-14-checklocktimeverify-takes-effect-at-block-388",
     "date": "2015-12-14",
     "title": "CHECKLOCKTIMEVERIFY takes effect at block 388,381",
-    "line": "Todd's two pull requests for it had been merged in June and October, after a mail headed \"It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.\" Bitcoin Core 0.11.2 shipped the change in November.",
+    "line": "The opcode was merged in June. In September Todd wrote \"It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.\"; the deployment was merged in October and Bitcoin Core 0.11.2 shipped it in November.",
     "page": "/glossary/bip-65-opchecklocktimeverify",
     "importance": 3,
     "people": [
@@ -2278,6 +2278,11 @@
         "label": "Peter Todd, bitcoin-dev mailing list - mail of September 27, 2015: 'It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.'",
         "url": "https://www.learnbitcoin.com/archive/m/20150927185031.GA20599%40savin.petertodd.org",
         "publisher": "the mail of September 2015"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 6124 - Mempool only CHECKLOCKTIMEVERIFY (BIP65) verification, by petertodd (merged June 26, 2015)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/6124",
+        "publisher": "Bitcoin's code repository"
       },
       {
         "label": "bitcoin/bitcoin pull request 6351 - CHECKLOCKTIMEVERIFY (BIP65) IsSuperMajority() soft-fork, by petertodd (merged October 23, 2015)",
@@ -2328,7 +2333,7 @@
     "id": "2015-12-16-argues-that-keeping-the-limit-is-itself-a",
     "date": "2015-12-16",
     "title": "Argues that keeping the limit is itself a choice",
-    "line": "He writes that not raising the block size \"is not obviously-conservative, it is a conscious choice\", and that segregated witness \"is not a short term scaling solution\".",
+    "line": "He writes that not raising the block size \"is not obviously-conservative, it is a conscious choice\", and that segregated witness \"has useful attributes\" but \"is not a short term scaling solution\".",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -2805,14 +2810,14 @@
     "id": "2017-05-28-begins-work-on-btc1-the-segwit2x-software",
     "date": "2017-05-28",
     "title": "Begins work on btc1, the SegWit2x software",
-    "line": "His oldest commits on the segwit2x branch of btc1 are dated May 28; he writes two days later: \"A reference implementation was produced on Sunday\". He tags each release from June 16 to July 21.",
+    "line": "His oldest commits on the segwit2x branch of btc1 are dated May 28; he writes two days later: \"A reference implementation was produced on Sunday\". He tags each release from June 16 to October 11.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
       "jeff-garzik"
     ],
     "source": {
-      "label": "btc1 repository, branch segwit2x - its commits and release tags",
+      "label": "btc1 repository - the commits of its segwit2x branch and its release tags v1.14.1rc1 to v1.15.1",
       "url": "https://github.com/btc1/bitcoin",
       "publisher": "the btc1 repository"
     },
@@ -2826,6 +2831,11 @@
         "label": "Jeff Garzik, SegWit2x mailing list - SegWit2X Working Group and list charter (June 15, 2017)",
         "url": "https://www.learnbitcoin.com/archive/m/CAHy7%3DM0wiwg57OCq4G-sjfjZzRJnttRUFb9NmT8kp7wsv%3D2r%3Dw%40mail.gmail.com",
         "publisher": "the list's charter"
+      },
+      {
+        "label": "Jeff Garzik, SegWit2x mailing list - segwit2x alpha release code drop (June 16, 2017): '\"segwit2x\" is the official release branch, at https://github.com/btc1/bitcoin'",
+        "url": "https://www.learnbitcoin.com/archive/m/CAHy7%3DM3JuDaXgvB0HTvVBCqPQ_J%2BzEQaf4XUjPULmRRXqe6jJQ%40mail.gmail.com",
+        "publisher": "SegWit2x mailing list"
       }
     ]
   },
@@ -2973,7 +2983,7 @@
     "id": "2017-11-08-mike-belshe-s-mail-suspends-segwit2x-it-carries",
     "date": "2017-11-08",
     "title": "Mike Belshe's mail suspends SegWit2x; it carries Jeff Garzik's name",
-    "line": "Belshe writes: \"we are suspending our plans for the upcoming 2MB upgrade\". Six names are under it, Garzik's among them. On November 12 Garzik posts: \"All #Bitcoin Core had to do was compromise.\"",
+    "line": "Belshe: \"we have not built sufficient consensus for a clean blocksize upgrade at this time\". Six names follow, Garzik's among them. His view, November 12: \"All #Bitcoin Core had to do was compromise.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -3571,7 +3581,7 @@
     "id": "2022-01-25-opens-the-pull-requests-that-bring-miniscript",
     "date": "2022-01-25",
     "title": "Opens the pull requests that bring Miniscript to Bitcoin Core",
-    "line": "Three pull requests, the first titled \"Miniscript integration\". Version 24.0.1 can watch coins under a Miniscript descriptor; 25.0 can spend them. Poinsot's page says \"I contributed to\" Miniscript.",
+    "line": "The first, \"Miniscript integration\", opens: \"Miniscript was designed by Pieter Wuille, Andrew Poelstra and Sanket Kanjalkar.\" Version 24.0.1 can watch coins under such a descriptor; 25.0 can spend.",
     "page": "/people/antoine-poinsot",
     "importance": 3,
     "people": [
@@ -3592,6 +3602,11 @@
         "label": "bitcoin/bitcoin pull request 24149 - Signing support for Miniscript Descriptors, by darosior",
         "url": "https://github.com/bitcoin/bitcoin/pull/24149",
         "publisher": "the third pull request"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 24.0.1 (December 12, 2022): 'The wsh() output descriptor was extended with Miniscript support.'",
+        "url": "https://bitcoincore.org/en/releases/24.0.1/",
+        "publisher": "the release notes"
       },
       {
         "label": "Bitcoin Core - release notes for version 25.0 (May 26, 2023): 'Descriptor wallets can now spend coins sent to P2WSH Miniscript descriptors.'",
@@ -3715,9 +3730,9 @@
     }
   },
   {
-    "id": "2022-12-21-tags-the-first-release-of-the-liana-wallet",
+    "id": "2022-12-21-tags-the-first-beta-release-of-the-liana-wallet",
     "date": "2022-12-21",
-    "title": "Tags the first release of the Liana wallet",
+    "title": "Tags the first beta release of the Liana wallet",
     "line": "Version 0.1 is tagged \"first beta release of Liana\". The wallet adds a recovery key that \"is disabled until a configurable amount of time has passed\". The first commit, Poinsot's, is of July 20, 2022.",
     "page": "/people/antoine-poinsot",
     "importance": 3,
@@ -3897,7 +3912,7 @@
     "id": "2024-01-24-mentions-my-libre-relay-fork-on-the-list",
     "date": "2024-01-24",
     "title": "Mentions \"my Libre Relay fork\" on the list",
-    "line": "In a reply Todd writes of changes made \"in my Libre Relay fork\", a branch of Bitcoin Core kept in Todd's own repository, and adds that it \"also removes the restrictions on OP_Return\".",
+    "line": "In a reply Todd writes of changes made \"in my Libre Relay fork\", a branch of Bitcoin Core kept in the petertodd repository on GitHub, and adds that it \"also removes the restrictions on OP_Return\".",
     "page": "/people/peter-todd",
     "importance": 3,
     "people": [
@@ -4222,7 +4237,7 @@
     "id": "2025-04-17-proposes-dropping-bitcoin-core-s-default-limits",
     "date": "2025-04-17",
     "title": "Proposes dropping Bitcoin Core's default limits on OP_RETURN",
-    "line": "The limits, Poinsot writes, \"encourage harmful practices while being ineffective in deterring unwanted usage\". On May 14: \"A better communication from my part could have avoided unnecessary worries\".",
+    "line": "The limits, Poinsot writes, \"encourage harmful practices while being ineffective in deterring unwanted usage\". Objections follow. Another developer's change lifts the default limit in version 30.0.",
     "page": "/people/antoine-poinsot",
     "importance": 3,
     "people": [
@@ -4235,9 +4250,14 @@
     },
     "support": [
       {
-        "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of May 14, 2025 answering objections",
-        "url": "https://www.learnbitcoin.com/archive/m/qps_M7VTLROH7U1v1n_5snfjf-H-Gl-BX-V9qc1JSzzyqfsRoPrbaCzQAQFa1pU4w0cfXZHVnUta6Z7UryG1hUhtpcGXw1ZHiHOfl3HR2jo%3D%40protonmail.com",
-        "publisher": "the mail of May 14"
+        "label": "bitcoin/bitcoin merge commit f3bbc746 - Merge #32406: policy: uncap datacarrier by default (June 9, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/f3bbc746647d1fd23bf5cfe357e32f38c5f6319c",
+        "publisher": "the merge of June 2025"
+      },
+      {
+        "label": "Bitcoin Core - release notes for version 30.0 (October 10, 2025): '-datacarriersize is increased to 100,000 by default, which effectively uncaps the limit'",
+        "url": "https://bitcoincore.org/en/releases/30.0/",
+        "publisher": "the release notes"
       }
     ]
   },
@@ -4336,6 +4356,23 @@
         "publisher": "Bitcoin Core 30.0 release notes"
       }
     ]
+  },
+  {
+    "id": "2025-05-14-answers-the-objections-to-the-op-return",
+    "date": "2025-05-14",
+    "title": "Answers the objections to the OP_RETURN proposal",
+    "line": "Poinsot: \"severe mischaracterizations\" of it \"led to genuine concerns among the community\", and \"A better communication from my part could have avoided unnecessary worries among bitcoiners\".",
+    "page": "/people/antoine-poinsot",
+    "importance": 3,
+    "people": [
+      "antoine-poinsot"
+    ],
+    "source": {
+      "label": "Antoine Poinsot, bitcoin-dev mailing list - mail of May 14, 2025 answering objections",
+      "url": "https://www.learnbitcoin.com/archive/m/qps_M7VTLROH7U1v1n_5snfjf-H-Gl-BX-V9qc1JSzzyqfsRoPrbaCzQAQFa1pU4w0cfXZHVnUta6Z7UryG1hUhtpcGXw1ZHiHOfl3HR2jo%3D%40protonmail.com",
+      "publisher": "bitcoin-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2025-09-23-roger-ver-signs-a-deferred-prosecution",
@@ -4550,7 +4587,7 @@
     "id": "2026-05-22-marks-the-text-of-bip-54-complete",
     "date": "2026-05-22",
     "title": "Marks the text of BIP 54 complete",
-    "line": "The commit \"bip-0054: move to complete\" changes the BIP's status and is merged that day. Since February the rules had been \"active on Inquisition\", a test network. They are not activated on Bitcoin.",
+    "line": "\"bip-0054: move to complete\" is merged that day. Since February the rules had been \"active on Inquisition\", test software for the Signet network. As of November 2026 they are not active on Bitcoin.",
     "page": "/glossary/great-consensus-cleanup",
     "importance": 3,
     "people": [
@@ -4571,6 +4608,11 @@
         "label": "Antoine Poinsot, Matt Corallo - BIP 54, Consensus Cleanup (status Complete)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0054.md",
         "publisher": "BIP 54"
+      },
+      {
+        "label": "bitcoin/bitcoin pull request 35793 - Implement BIP 54 (Consensus Cleanup) without mainnet activation, by darosior (open on November 28, 2026): 'Mainnet activation, if any, is to be considered separately.'",
+        "url": "https://github.com/bitcoin/bitcoin/pull/35793",
+        "publisher": "Bitcoin's code repository"
       }
     ]
   },
@@ -4605,9 +4647,9 @@
     }
   },
   {
-    "id": "2026-08-07-publishes-a-review-of-the-bip-110-code-in",
+    "id": "2026-08-07-publishes-a-review-of-the-bip-110-consensus",
     "date": "2026-08-07",
-    "title": "Publishes a review of the BIP 110 code in Bitcoin Knots",
+    "title": "Publishes a review of the BIP 110 consensus code in Bitcoin Knots",
     "line": "Todd's summary: \"I do not believe that the BIP-110 implementation does anything particularly interesting from the point of view of someone running a non-BIP-110 node.\"",
     "page": "/people/peter-todd",
     "importance": 3,
@@ -4712,7 +4754,7 @@
     "id": "2026-10-22-announces-a-change-to-bitcoin-core-s-security",
     "date": "2026-10-22",
     "title": "Announces a change to Bitcoin Core's security policy",
-    "line": "Poinsot tells the list that reports of bugs easy to find again have risen, \"largely due to LLMs\". Such bugs will now be fixed in all maintained releases at once and published with them.",
+    "line": "Reports of easily found bugs have risen, \"largely due to LLMs\". Bugs flagged as easy to discover will be fixed in all maintained releases as soon as possible, with some details published.",
     "page": "/people/antoine-poinsot",
     "importance": 3,
     "people": [
@@ -4739,10 +4781,10 @@
     }
   },
   {
-    "id": "2026-11-06-checks-this-site-s-table-of-time-warp-seams",
+    "id": "2026-11-06-reproduces-the-worst-figure-in-this-site-s",
     "date": "2026-11-06",
-    "title": "Checks this site's table of time warp seams",
-    "line": "Answering a post of ours on Delving Bitcoin, Poinsot patches the BIP 54 code to test every block in history and writes: \"i was able to reproduce the worst seam figure from the CSV file.\"",
+    "title": "Reproduces the worst figure in this site's table of time warp seams",
+    "line": "Answering a post of ours on Delving Bitcoin, Poinsot runs the BIP 54 code with the rule enabled for all blocks and writes: \"i was able to reproduce the worst seam figure from the CSV file.\"",
     "page": "/rabbit-hole/time-warp",
     "importance": 3,
     "people": [
