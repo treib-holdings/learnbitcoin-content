@@ -1773,6 +1773,23 @@
     "support": []
   },
   {
+    "id": "2013-10-20-publishes-the-first-episode-of-the-blackboard",
+    "date": "2013-10-20",
+    "title": "Publishes the first episode of the blackboard series",
+    "line": "The description of \"Understanding The Name Is Key To Understanding Bitcoin\" calls it \"the 1st episode in our blackboard series\". The video is private today; a 2014 capture keeps the description.",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Understanding The Name Is Key To Understanding Bitcoin (published October 20, 2013), as captured on May 24, 2014",
+      "url": "https://web.archive.org/web/20140524005642/http://www.youtube.com/watch?v=D8T_hp7KY4I",
+      "publisher": "Internet Archive"
+    },
+    "support": []
+  },
+  {
     "id": "2013-10-a-fistful-of-bitcoins-shows-how-coins",
     "date": "2013-10",
     "title": "'A Fistful of Bitcoins' shows how coins can be traced",
@@ -1869,6 +1886,34 @@
     "support": []
   },
   {
+    "id": "2014-01-06-publishes-a-paper-wallet-lesson-with-the-wallet",
+    "date": "2014-01-06",
+    "title": "Publishes a paper wallet lesson, with the wallet's key",
+    "line": "The description prints the key and says a dollar was sent to it on January 5: \"the funds in these wallets are spendable by anyone because the private key is public\". It is spent 24 minutes later.",
+    "page": "/glossary/paper-wallet",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Intro to Paper Wallets & Cold Storage (published January 6, 2014)",
+      "url": "https://www.youtube.com/watch?v=I1uefzJJ6nM",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "The payment in, in block 278,811 (January 5, 2014)",
+        "url": "https://mempool.space/tx/57ef79d97f806f6d91d8a024164afe4b43c6de2da7e1dc68eb67f1fb06ffb859",
+        "publisher": "mempool.space"
+      },
+      {
+        "label": "The spend, in block 278,962 (January 6, 2014, 18:02 UTC)",
+        "url": "https://mempool.space/tx/b176ed8da6a68f75c859450ab56c45d4b26b3b121c49a1b9f5c96992b35e274f",
+        "publisher": "mempool.space"
+      }
+    ]
+  },
+  {
     "id": "2014-02-07-mt-gox-halts-withdrawals",
     "date": "2014-02-07",
     "title": "Mt. Gox halts withdrawals",
@@ -1880,6 +1925,29 @@
       "url": "https://web.archive.org/web/20140207054536/https://www.mtgox.com/press_release_20140207.html",
       "publisher": "Mt. Gox press release, archive copy"
     }
+  },
+  {
+    "id": "2014-02-09-publishes-fun-with-brain-wallets",
+    "date": "2014-02-09",
+    "title": "Publishes \"Fun with Brain Wallets\"",
+    "line": "\"In this video we set up and play with a number of brain wallets\". Three passphrase addresses were paid from its tip jar the day before; one was spent at once, two within 34 minutes of release.",
+    "page": "/rabbit-hole/brain-wallets",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Fun with Brain Wallets (Making and Playing With Them) - Bitcoin Security (published February 9, 2014, 21:00 UTC)",
+      "url": "https://www.youtube.com/watch?v=fBOWAqmS7qY",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "This site's Brain Wallets rabbit hole, which gives the six transactions",
+        "url": "https://www.learnbitcoin.com/rabbit-hole/brain-wallets",
+        "publisher": "LearnBitcoin"
+      }
+    ]
   },
   {
     "id": "2014-02-26-writes-i-m-sorry-i-led-people-to-trust-mtgox",
@@ -1918,6 +1986,29 @@
     }
   },
   {
+    "id": "2014-03-01-publishes-a-merkle-root-lesson-and-begins-to",
+    "date": "2014-03-01",
+    "title": "Publishes a Merkle root lesson and begins to add code",
+    "line": "\"James starts incorporating actual python examples\", the description says, and calls the code \"Our reworking of Ken's code\". On March 12 (UTC) a GitHub repository opens for the series' Python files.",
+    "page": "/glossary/merkle-root",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Merkle Roots and Merkle Trees - Bitcoin Coding and Software - The Block Header (published March 1, 2014)",
+      "url": "https://www.youtube.com/watch?v=gUwXCt1qkBU",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "wobine/blackboard101 - the repository: 'python files from the blackboard 101 series on world bitcoin network' (created March 12, 2014 UTC)",
+        "url": "https://github.com/wobine/blackboard101",
+        "publisher": "the series' repository"
+      }
+    ]
+  },
+  {
     "id": "2014-03-04-is-appointed-a-moderator-of-bitcoin-stack",
     "date": "2014-03-04",
     "title": "Is appointed a moderator of Bitcoin Stack Exchange",
@@ -1942,6 +2033,29 @@
         "label": "Bitcoin Stack Exchange - profile of Murch (member since June 3, 2013; the site marks him as a moderator; badge: 'Served as an elected moderator for at least 1 year')",
         "url": "https://bitcoin.stackexchange.com/users/5406/murch",
         "publisher": "his profile"
+      }
+    ]
+  },
+  {
+    "id": "2014-03-14-publishes-two-lessons-on-multi-signature",
+    "date": "2014-03-14",
+    "title": "Publishes two lessons on multi-signature addresses",
+    "line": "Part 1 makes such an address in code; part 2, a day later, spends from it, \"going line by line through some simple python code\". The description credits \"Jeff Garzik's Bitcoin python library\".",
+    "page": "/rabbit-hole/multisig-and-inheritance",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Multi-Signature Addresses pt1 - Coding This Major Security Improvement (published March 14, 2014)",
+      "url": "https://www.youtube.com/watch?v=zIbUSaZBJgU",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Multi-Signature Addresses pt2 - Spending, Protocol & Coding (published March 15, 2014)",
+        "url": "https://www.youtube.com/watch?v=OSA1pwlaypc",
+        "publisher": "the channel's video page"
       }
     ]
   },
@@ -2021,6 +2135,75 @@
         "label": "Tim Ruffing, Pedro Moreno-Sanchez, Aniket Kate - CoinShuffle: Practical Decentralized Coin Mixing for Bitcoin (the paper, 2014)",
         "url": "https://petsymposium.org/2014/papers/Ruffing.pdf",
         "publisher": "the paper"
+      }
+    ]
+  },
+  {
+    "id": "2014-04-12-publishes-the-nightmare-of-a-51-attack",
+    "date": "2014-04-12",
+    "title": "Publishes \"The Nightmare of a 51% Attack\"",
+    "line": "Part 1 is \"a cost analysis of the current hardware needed to launch a successful 51% attack\". Part 2, on April 20, lists kinds of attack and \"proposed patches and solutions\". The figures are of 2014.",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - The Nightmare of a 51% Attack - Part 1 - Calculating the Costs (published April 12, 2014)",
+      "url": "https://www.youtube.com/watch?v=bi2thGzzNSs",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "World Bitcoin Network, YouTube - Bitcoin 101 - The Nightmare of a 51% Attack - Part 2 - How to Destroy Bitcoin (published April 20, 2014)",
+        "url": "https://www.youtube.com/watch?v=Kjtgp5h-jEY",
+        "publisher": "the channel's video page"
+      }
+    ]
+  },
+  {
+    "id": "2014-05-08-publishes-what-is-bitcoin-from-a-talk-at",
+    "date": "2014-05-08",
+    "title": "Publishes \"What is Bitcoin?\", from a talk at Harvard",
+    "line": "\"This video is the result of a talk we did at Harvard University in April 2014 for Bitcoin beginners.\" On April 28 he had written that he would speak there on April 30, and at the MIT Bitcoin Expo.",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - What is Bitcoin? (published May 8, 2014 UTC; May 7 in the United States)",
+      "url": "https://www.youtube.com/watch?v=Bhe61JaNFLU",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "u/worldbitcoinnetwork, Reddit - post of April 28, 2014 (UTC), signed 'James', announcing two talks",
+        "url": "https://www.reddit.com/r/Bitcoin/comments/245nkj/",
+        "publisher": "Reddit"
+      }
+    ]
+  },
+  {
+    "id": "2014-06-08-publishes-elliptic-curve-lessons-with-their",
+    "date": "2014-06-08",
+    "title": "Publishes elliptic curve lessons with their code",
+    "line": "Part 4: \"In just 44 lines of code, with no special functions or imports, we produce the elliptic curve public key for use in Bitcoin.\" It was released first. Part 5, on June 12, signs and verifies.",
+    "page": "/glossary/elliptic-curve",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Elliptic Curve Cryptography - Part 4 - Generating the Public Key (in Python) (published June 8, 2014)",
+      "url": "https://www.youtube.com/watch?v=iB3HcPgm_FI",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Elliptic Curve Cryptography - Part 5 - The Magic of Signing & Verifying (published June 12, 2014)",
+        "url": "https://www.youtube.com/watch?v=U2bw_N6kQL8",
+        "publisher": "the channel's video page"
       }
     ]
   },
@@ -2106,6 +2289,29 @@
     ]
   },
   {
+    "id": "2014-09-15-says-he-is-about-to-speak-at-mit",
+    "date": "2014-09-15",
+    "title": "Says he is about to speak at MIT",
+    "line": "\"Speaking live in about an hour at MIT\", he posts, at \"the first event to introduce the lucky undergrads to their $100 of bitcoin\". The notice calls him \"host of the Bitcoin 101 Blackboard Series\".",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "James G. D'Angelo, X - post of September 15, 2014",
+      "url": "https://x.com/JamesGDAngelo/status/511645219306356736",
+      "publisher": "X"
+    },
+    "support": [
+      {
+        "label": "The MIT Bitcoin Club's notice for the evening of September 15, 2014",
+        "url": "https://us8.campaign-archive.com/?u=406b2cc09818db20e09fc2f62&id=335dab36bf",
+        "publisher": "the organizers' notice"
+      }
+    ]
+  },
+  {
     "id": "2014-10-01-proposes-checklocktimeverify",
     "date": "2014-10-01",
     "title": "Proposes CHECKLOCKTIMEVERIFY",
@@ -2142,6 +2348,23 @@
       "label": "Senate of Canada, Standing Senate Committee on Banking, Trade and Commerce - evidence of October 8, 2014",
       "url": "https://sencanada.ca/en/Content/Sen/committee/412/banc/15ev-51627-e",
       "publisher": "Senate of Canada"
+    },
+    "support": []
+  },
+  {
+    "id": "2014-10-17-publishes-the-quindecillions-lesson-on-private",
+    "date": "2014-10-17",
+    "title": "Publishes the Quindecillions lesson on private keys",
+    "line": "\"By using an analogy to drawers and pirates, James dives into this math, revealing not only how simple the idea is, but how well it works.\" This site's Quindecillions rabbit hole retells the lesson.",
+    "page": "/rabbit-hole/quindecillions",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Quindecillions & The Amazing Math Of Bitcoin's Private Keys (published October 17, 2014)",
+      "url": "https://www.youtube.com/watch?v=ZloHVKk7DHk",
+      "publisher": "the channel's video page"
     },
     "support": []
   },
@@ -2274,6 +2497,34 @@
         "label": "bitcoin/bitcoin commit 9c27379 - Reduce fingerprinting through timestamps in 'addr' messages (Pieter Wuille; merged March 17, 2015): 'Suggested by Jonas Nick.'",
         "url": "https://github.com/bitcoin/bitcoin/commit/9c2737901b5203f267d21d728019d64b46f1d9f3",
         "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
+    "id": "2015-03-10-publishes-the-second-of-two-million-killer-apps",
+    "date": "2015-03-10",
+    "title": "Publishes the second of two \"Million Killer Apps\" lessons",
+    "line": "\"Just launched my new video (Million Killer Apps Part 2) looking at Bitcoin's phenomenal ability to manage history\", he posts. Part 1, of December 29, 2014, is on Nick Szabo's idea of smart contracts.",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - A Million Killer Apps - Part 2 - Blockchains, The WWL & A Global Shared History (published March 10, 2015)",
+      "url": "https://www.youtube.com/watch?v=Uci0Df7zO8c",
+      "publisher": "the channel's video page"
+    },
+    "support": [
+      {
+        "label": "James G. D'Angelo, X - post of March 10, 2015",
+        "url": "https://x.com/JamesGDAngelo/status/575294994199748609",
+        "publisher": "X"
+      },
+      {
+        "label": "World Bitcoin Network, YouTube - Bitcoin 101 - A Million Killer Apps - Part 1 - Smart Contracts & Bitcoin's Big Bang of Disruption (published December 29, 2014)",
+        "url": "https://www.youtube.com/watch?v=4nOfHpOFhN8",
+        "publisher": "the channel's video page"
       }
     ]
   },
@@ -2769,6 +3020,23 @@
     ]
   },
   {
+    "id": "2015-11-11-publishes-bitcoin-nodes-vs-noses-on-the-block",
+    "date": "2015-11-11",
+    "title": "Publishes \"Bitcoin Nodes vs. Noses\" on the block size debate",
+    "line": "His argument, in the description's words: \"The block-size debate is a proxy war between centralization and anonymity.\" He says the ideas \"were built in collaboration with Conner Davidson\".",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "World Bitcoin Network, YouTube - Bitcoin Nodes vs. Noses - An Axiom For Discussing Bitcoin's Scaling & Centralization Problem (published November 11, 2015)",
+      "url": "https://www.youtube.com/watch?v=J52AM5SrOHw",
+      "publisher": "the channel's video page"
+    },
+    "support": []
+  },
+  {
     "id": "2015-11-17-describes-opt-in-replace-by-fee-to-the-list",
     "date": "2015-11-17",
     "title": "Describes opt-in replace-by-fee to the list",
@@ -3211,6 +3479,29 @@
         "label": "bitcoinknots.org: 'Only Luke Dashjr (lead maintainer of Bitcoin Knots) may send messages to the announce mailing list.' (read November 27, 2026)",
         "url": "https://bitcoinknots.org/",
         "publisher": "the project's site"
+      }
+    ]
+  },
+  {
+    "id": "2016-03-05-speaks-at-the-mit-bitcoin-expo",
+    "date": "2016-03-05",
+    "title": "Speaks at the MIT Bitcoin Expo",
+    "line": "The programme lists his talk as \"The Scaling Debate is a Proxy Battle Over Centralization\". His own description of an earlier video says he \"spoke about this at the MIT conference on Scaling in 2016\".",
+    "page": "/people/james-dangelo",
+    "importance": 3,
+    "people": [
+      "james-dangelo"
+    ],
+    "source": {
+      "label": "MIT Bitcoin Expo 2016 - the event's site as captured on March 6, 2016",
+      "url": "https://web.archive.org/web/20160306131816/http://mitbitcoinexpo.org/",
+      "publisher": "the event's own page"
+    },
+    "support": [
+      {
+        "label": "MIT Bitcoin Club, YouTube - MIT Bitcoin Expo 2016 Day 1 (streamed March 5, 2016)",
+        "url": "https://www.youtube.com/watch?v=UVuUZm4l-ss",
+        "publisher": "the organizers' video page"
       }
     ]
   },
