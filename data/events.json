@@ -1995,10 +1995,10 @@
     "support": []
   },
   {
-    "id": "2013-10-20-publishes-the-first-episode-of-the-blackboard",
+    "id": "2013-10-20-the-channel-publishes-the-first-episode-of-the",
     "date": "2013-10-20",
-    "title": "Publishes the first episode of the blackboard series",
-    "line": "The description of \"Understanding The Name Is Key To Understanding Bitcoin\" calls it \"the 1st episode in our blackboard series\". The video is private today; a 2014 capture keeps the description.",
+    "title": "The channel publishes the first episode of the blackboard series",
+    "line": "The description of \"Understanding The Name Is Key To Understanding Bitcoin\" calls it \"the 1st episode in our blackboard series\" and names no host. The video is private today; a 2014 capture keeps it.",
     "page": "/people/james-dangelo",
     "importance": 3,
     "people": [
@@ -2151,14 +2151,14 @@
     "id": "2014-01-06-publishes-a-paper-wallet-lesson-with-the-wallet",
     "date": "2014-01-06",
     "title": "Publishes a paper wallet lesson, with the wallet's key",
-    "line": "The description prints the key and says a dollar was sent to it on January 5: \"the funds in these wallets are spendable by anyone because the private key is public\". It is spent 24 minutes later.",
+    "line": "The description prints the key and says a dollar was sent to it on January 5: \"the funds in these wallets are spendable by anyone because the private key is public\". Spent 24 minutes after release.",
     "page": "/glossary/paper-wallet",
     "importance": 3,
     "people": [
       "james-dangelo"
     ],
     "source": {
-      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Intro to Paper Wallets & Cold Storage (published January 6, 2014)",
+      "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Intro to Paper Wallets & Cold Storage - Bitcoin Security & Fun with Sloppy Wallets (published January 6, 2014)",
       "url": "https://www.youtube.com/watch?v=I1uefzJJ6nM",
       "publisher": "the channel's video page"
     },
@@ -2225,7 +2225,7 @@
     "id": "2014-02-09-publishes-fun-with-brain-wallets",
     "date": "2014-02-09",
     "title": "Publishes \"Fun with Brain Wallets\"",
-    "line": "\"In this video we set up and play with a number of brain wallets\". Three passphrase addresses were paid from its tip jar the day before; one was spent at once, two within 34 minutes of release.",
+    "line": "\"In this video we set up and play with a number of brain wallets\". Three passphrase addresses were paid from the tip jar the day before; one was spent at once, two within 34 minutes of release.",
     "page": "/rabbit-hole/brain-wallets",
     "importance": 3,
     "people": [
@@ -2284,7 +2284,7 @@
     "id": "2014-03-01-publishes-a-merkle-root-lesson-and-begins-to",
     "date": "2014-03-01",
     "title": "Publishes a Merkle root lesson and begins to add code",
-    "line": "\"James starts incorporating actual python examples\", the description says, and calls the code \"Our reworking of Ken's code\". On March 12 (UTC) a GitHub repository opens for the series' Python files.",
+    "line": "\"James starts incorporating actual python examples\", the description says. It links \"Ken's great blog and code\" and calls its own \"Our reworking of Ken's code\". A repository opens on March 12 (UTC).",
     "page": "/glossary/merkle-root",
     "importance": 3,
     "people": [
@@ -2300,6 +2300,11 @@
         "label": "wobine/blackboard101 - the repository: 'python files from the blackboard 101 series on world bitcoin network' (created March 12, 2014 UTC)",
         "url": "https://github.com/wobine/blackboard101",
         "publisher": "the series' repository"
+      },
+      {
+        "label": "Ken Shirriff, righto.com - Bitcoin mining the hard way: the algorithms, protocols, and bytes (the post the description links)",
+        "url": "http://www.righto.com/2014/02/bitcoin-mining-hard-way-algorithms.html",
+        "publisher": "Ken Shirriff's blog"
       }
     ]
   },
@@ -2335,7 +2340,7 @@
     "id": "2014-03-14-publishes-two-lessons-on-multi-signature",
     "date": "2014-03-14",
     "title": "Publishes two lessons on multi-signature addresses",
-    "line": "Part 1 makes such an address in code; part 2, a day later, spends from it, \"going line by line through some simple python code\". The description credits \"Jeff Garzik's Bitcoin python library\".",
+    "line": "Part 1 makes such an address in code; part 2, a day later, spends from it, \"going line by line through some simple python code\". The descriptions link \"Jeff Garzik's Bitcoin python library\".",
     "page": "/rabbit-hole/multisig-and-inheritance",
     "importance": 3,
     "people": [
@@ -2482,7 +2487,7 @@
     "id": "2014-04-12-publishes-the-nightmare-of-a-51-attack",
     "date": "2014-04-12",
     "title": "Publishes \"The Nightmare of a 51% Attack\"",
-    "line": "Part 1 is \"a cost analysis of the current hardware needed to launch a successful 51% attack\". Part 2, on April 20, lists kinds of attack and \"proposed patches and solutions\". The figures are of 2014.",
+    "line": "Part 1 is \"a cost analysis of the current hardware needed to launch a successful 51% attack\". Part 2, on April 20, finds \"fault with proposed patches and solutions\". The figures are of 2014.",
     "page": "/people/james-dangelo",
     "importance": 3,
     "people": [
@@ -2502,10 +2507,10 @@
     ]
   },
   {
-    "id": "2014-05-08-publishes-what-is-bitcoin-from-a-talk-at",
+    "id": "2014-05-08-publishes-what-is-bitcoin-after-a-talk-at",
     "date": "2014-05-08",
-    "title": "Publishes \"What is Bitcoin?\", from a talk at Harvard",
-    "line": "\"This video is the result of a talk we did at Harvard University in April 2014 for Bitcoin beginners.\" On April 28 he had written that he would speak there on April 30, and at the MIT Bitcoin Expo.",
+    "title": "Publishes \"What is Bitcoin?\", after a talk at Harvard",
+    "line": "\"This video is the result of a talk we did at Harvard University in April 2014 for Bitcoin beginners.\" On April 28 (UTC) he wrote that he would speak there on April 30, and at the MIT Bitcoin Expo.",
     "page": "/people/james-dangelo",
     "importance": 3,
     "people": [
@@ -2672,7 +2677,7 @@
     "id": "2014-09-15-says-he-is-about-to-speak-at-mit",
     "date": "2014-09-15",
     "title": "Says he is about to speak at MIT",
-    "line": "\"Speaking live in about an hour at MIT\", he posts, at \"the first event to introduce the lucky undergrads to their $100 of bitcoin\". The notice calls him \"host of the Bitcoin 101 Blackboard Series\".",
+    "line": "\"Speaking live in about an hour at MIT\", he posts, \"as the first event to introduce the lucky undergrads to their $100 of bitcoin\". The notice calls him \"host of the Bitcoin 101 Blackboard Series\".",
     "page": "/people/james-dangelo",
     "importance": 3,
     "people": [
@@ -2904,10 +2909,10 @@
     ]
   },
   {
-    "id": "2015-03-10-publishes-the-second-of-two-million-killer-apps",
+    "id": "2015-03-10-publishes-part-2-of-the-million-killer-apps",
     "date": "2015-03-10",
-    "title": "Publishes the second of two \"Million Killer Apps\" lessons",
-    "line": "\"Just launched my new video (Million Killer Apps Part 2) looking at Bitcoin's phenomenal ability to manage history\", he posts. Part 1, of December 29, 2014, is on Nick Szabo's idea of smart contracts.",
+    "title": "Publishes part 2 of the \"Million Killer Apps\" lessons",
+    "line": "\"Just launched my new video (Million Killer Apps Part 2) looking at Bitcoin's phenomenal ability to manage history\", he posts. Part 1 (December 29, 2014) sums up Nick Szabo's idea of smart contracts.",
     "page": "/people/james-dangelo",
     "importance": 3,
     "people": [
@@ -3971,7 +3976,7 @@
     "source": {
       "label": "MIT Bitcoin Expo 2016 - the event's site as captured on March 6, 2016",
       "url": "https://web.archive.org/web/20160306131816/http://mitbitcoinexpo.org/",
-      "publisher": "the event's own page"
+      "publisher": "Internet Archive"
     },
     "support": [
       {
