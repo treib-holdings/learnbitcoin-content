@@ -36,7 +36,7 @@ sources:
   - { label: "Nicolas Courtois, Guangyan Song, Ryan Castellucci - Speed Optimizations in Bitcoin Key Recovery Attacks (Cryptology ePrint Archive 2016/103)", url: "https://eprint.iacr.org/2016/103" }
 ---
 
-Ryan Castellucci is a security researcher. In their own words of 2016:
+Ryan Castellucci is a [security researcher](https://rya.nc/about.html). In their own words of 2016:
 "I wrote brainflayer and have coauthored two papers about brainwallet
 cracking." Brainflayer is a program that tests guessed passphrases
 against every Bitcoin address at once. By their slides, an earlier
