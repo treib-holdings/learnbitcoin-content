@@ -56,7 +56,7 @@
     "date": "2009-01-12",
     "title": "Satoshi sends the first Bitcoin transaction to Hal Finney",
     "line": "Hal Finney receives the first Bitcoin transaction, ten coins from Satoshi, in block 170.",
-    "page": "/rabbit-hole/bitcoin-units",
+    "page": "/rabbit-hole/life-of-a-bitcoin",
     "importance": 1,
     "source": {
       "label": "mempool.space (block explorer API; data from the Bitcoin blockchain) - Block 170 (block data, JSON); Hal Finney, 'Bitcoin and me', BitcoinTalk, March 19, 2013",

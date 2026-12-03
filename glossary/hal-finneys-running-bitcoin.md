@@ -2,7 +2,7 @@
 title: "Hal Finney's Running Bitcoin"
 slug: hal-finneys-running-bitcoin
 draft: false
-updated: "2026-10-10"
+updated: "2026-12-03"
 shortDefinition: "A historic January 10, 2009 tweet: 'Running bitcoin,' marking one of the earliest known Bitcoin adopters."
 keyTakeaways:
   - "Hal Finney was a key figure in Bitcoin's early development"
@@ -33,7 +33,7 @@ liveWidget: ~
 
 The context: Bitcoin had launched a week earlier when [Satoshi](/glossary/satoshi-nakamoto) mined the [genesis block](/glossary/genesis-block). Satoshi had announced Bitcoin v0.1 on the Cryptography Mailing List on January 8, 2009. Hal Finney - a legendary cryptographer who'd worked on PGP and authored RPOW (an earlier reusable-proof-of-work system) - downloaded the software, ran it, and tweeted those two words.
 
-He was the second person ever known to run Bitcoin. On January 12, 2009, Satoshi sent him 10 BTC in block 170, the first known Bitcoin transaction from one person to another. In those first few days he also traded emails with Satoshi, mostly reporting bugs that Satoshi then fixed.
+He was the second person ever known to run Bitcoin. On January 12, 2009, Satoshi sent him 10 BTC in block 170, the first known Bitcoin transaction from one person to another. [The Life of a Bitcoin](/rabbit-hole/life-of-a-bitcoin) follows those coins to today. In those first few days he also traded emails with Satoshi, mostly reporting bugs that Satoshi then fixed.
 
 Hal was diagnosed with ALS later that year. As the disease progressed, he wrote a Bitcoin Talk forum post in 2013 reflecting on his early days with Bitcoin, his illness, and his decision to keep his BTC. He died in 2014. His body was cryonically preserved by the Alcor Life Extension Foundation - a choice consistent with the broader transhumanist current that ran through the early cypherpunk community.
 
