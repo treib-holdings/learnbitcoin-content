@@ -13,6 +13,19 @@
     }
   },
   {
+    "id": "1982-08-david-chaum-proposes-blind-signatures-for-untraceable",
+    "date": "1982-08",
+    "title": "David Chaum proposes blind signatures for untraceable payments",
+    "line": "His paper describes a bank that signs a digital note without seeing it, so it cannot tell who paid whom. The bank still keeps the list of spent notes. Bitcoin replaced that bank with a public record.",
+    "page": "/glossary/blind-signatures",
+    "importance": 2,
+    "source": {
+      "label": "David Chaum - Blind Signatures for Untraceable Payments, in Advances in Cryptology: Proceedings of Crypto 82, pages 199-203 (the copy on David Chaum's own site); the book's front matter says the workshop was held August 23-25, 1982, at the University of California, Santa Barbara, and that Plenum Press published it in 1983",
+      "url": "https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf",
+      "publisher": "Advances in Cryptology: Proceedings of Crypto 82"
+    }
+  },
+  {
     "id": "2008-10-31-satoshi-announces-the-bitcoin-whitepaper",
     "date": "2008-10-31",
     "title": "Satoshi announces the Bitcoin whitepaper",
