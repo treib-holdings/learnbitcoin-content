@@ -1,0 +1,67 @@
+---
+title: "Tripwire"
+slug: tripwire
+linkText:
+  - "Tripwire"
+draft: false
+published: "2026-12-08"
+shortDefinition: "A proposed consensus rule that switches off a kind of signature the moment someone proves it is broken. The proof is a spend from an address whose private key nobody has, which can only be done by breaking the math. A draft idea, not part of Bitcoin."
+keyTakeaways:
+  - "A one-way trigger: once tripped, the elliptic-curve spending paths it covers stop working from the next block, for everyone"
+  - "The trigger is a spend from an address locked to a NUMS point, a key with no known private key. Making that spend proves the curve's math no longer holds"
+  - "Named in Pieter Wuille's message to the bitcoin-dev list on June 25, 2026, which credits the idea to Tadge Dryja; conduition posted a draft BIP on December 5, 2026"
+  - "Its designers say it is not expected to fire and is not a security feature. Its job is to make everyone using a new output type keep a post-quantum backup ready"
+  - "It is disputed. Critics say it hands whoever can break the curve, or a future majority, a switch over other people's spending paths"
+sources:
+  - { label: "Pieter Wuille - Giving teeth to expected EC disabling: P2XX(-T)(-ML) (bitcoin-dev list, June 25, 2026): the tripwire defined, credited to Tadge Dryja; a NUMS point spend disables elliptic-curve paths in the new output type as of the next block; an upper bound, not a replacement for a later soft fork; why disabling is then not confiscatory; how it differs from a canary; 'isn't actually expected to ever trigger'", url: "https://www.learnbitcoin.com/archive/t/2026/giving-teeth-to-expected-ec-disabling-p2xx-t-ml#m-50f4581e" }
+  - { label: "conduition - Tripwire BIP draft (bitcoin-dev list, December 5, 2026): 'ECDLP Tripwire: Trigger for cryptanalytic breakthroughs'; a one-way trigger with two activation conditions, BIP-9 signaling with a 20-year timeout and a spend from the Tripwire Address; the address, a Taproot output keyed to BIP-341's NUMS point; new rules begin after the activation block; why a weaker-curve canary is rejected", url: "https://www.learnbitcoin.com/archive/t/2026/tripwire-bip-draft#m-e6b3a6be" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and the replies read on December 8: a Tripwire to disable the P-521 leaf version; 'It is not a security mechanism'; replies 3 (Pieter Wuille), 9, 36 and 37", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "BIP-341 - Taproot: the NUMS point, whose X coordinate is the SHA256 hash of the base point's encoding", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }
+  - { label: "BIP-9 - Version bits with timeout and delay: the miner-signaling method the draft reuses", url: "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" }
+relatedTerms:
+  - nums-point
+  - shrincs
+  - hybrid-signature
+  - bip-360
+  - bip-361
+  - q-day
+  - soft-fork
+  - bip-9-versionbits
+  - coin-freeze
+  - elliptic-curve
+  - post-quantum-bitcoin
+liveWidget: ~
+---
+
+A tripwire, in the Bitcoin proposals of 2026, is a rule that would switch off a kind of signature the moment somebody proves that kind of signature is broken. It is an idea in drafts. Nothing in Bitcoin works this way today.
+
+**The problem it answers.** Proposals for a post-quantum Bitcoin offer a new kind of address that can be spent two ways: with a familiar [elliptic-curve](/glossary/elliptic-curve) signature, which is small and cheap, or with a much larger post-quantum signature kept as a backup. The plan is that if the curve is ever broken, a later [soft fork](/glossary/soft-fork) turns the elliptic-curve way off and everyone uses the backup.
+
+But a plan is not a rule. Nobody can promise what a future Bitcoin community will agree to, or how fast. And if some users never set up the backup, turning the curve off would lock them out of their coins, which is an argument for never turning it off.
+
+**The mechanism.** Pick a public key for which nobody has the private key. Bitcoin already has such a thing, a [NUMS point](/glossary/nums-point): a point on the curve made from a hash, so that no one could have chosen it with a private key in hand. Write into the consensus rules that if a signature for that key ever appears on the chain, the elliptic-curve spending paths in the new address type are disabled from the next block.
+
+Under ordinary conditions that signature cannot exist. The only way to make it is to break the curve (or the hash function the point was made with). Pieter Wuille, who set the idea out on the bitcoin-dev list on June 25, 2026, and credited it to Tadge Dryja, called such a signature "an unequivocal proof that the secp256k1 ECDLP assumption no longer holds". Anyone who can break the curve can trip the wire, and needs nobody's permission.
+
+**What it is for.** The same message says the tripwire "isn't actually expected to ever trigger". The expectation is still that people would agree to disable the curve in time. The tripwire sets a latest possible moment, and it changes how people behave before then. Because the switch could be thrown at any time, everyone using the new address type has to keep the backup path working. And because everyone was told so from the start, switching the curve off later takes nothing from anyone who followed the rules. In the message's words, it "cannot be considered confiscatory".
+
+**It is not a canary.** A different idea, the canary, watches for a proven break of a weaker, smaller curve as an early warning. A Tripwire Spend gives no warning: it can only happen as proof that the real curve is broken. The December 2026 draft considers the canary design as a trigger and says: "We reject this approach."
+
+**The draft.** On December 5, 2026, conduition posted a draft BIP, "ECDLP Tripwire: Trigger for cryptanalytic breakthroughs". It defines only the trigger; what happens afterward is left to other proposals that depend on it. It can go off in two ways:
+
+- **A Tripwire Spend.** Any valid spend from the Tripwire Address, a [Taproot](/glossary/taproot) address whose key is the NUMS point given in BIP-341.
+- **Miner signaling.** The [BIP-9](/glossary/bip-9-versionbits) method, with a timeout 20 years out, so that miners can trip it deliberately if a break is seen coming.
+
+It is one-way. Once tripped it stays tripped.
+
+**In the December 2026 design.** The design that Antoine Poinsot posted for ten contributors on December 7 includes a tripwire for its elliptic-curve branch, which uses a larger curve, P-521. Wallets would have to include a [SHRINCS](/glossary/shrincs) path so that coins stay spendable if it trips. The post is frank about its purpose: "It is not a security mechanism as it can only be triggered by a benign ECDLP breaker." A thief who could break the curve would take coins and stay quiet. Only someone who wanted the network to know would trip it.
+
+**The objections.** The replies were not all friendly.
+
+- One reply said it "gives a well-resourced attacker (or a future soft-fork coalition) the ability to permanently disable spending paths" that might still suit smaller holders, leaving them with the larger, costlier signatures for good.
+- Another called it "overcooked" for the purpose.
+- A third could accept a tripwire that users opt into, and called a mandatory one "a deal-breaker".
+
+A separate question, whether coins in today's old address types should ever be frozen, is a different argument. See [BIP-361](/glossary/bip-361). The December design says it takes no position on that.
+
+**Read it:** [Pieter Wuille's message](/archive/t/2026/giving-teeth-to-expected-ec-disabling-p2xx-t-ml#m-50f4581e) of June 25, 2026, and [the draft BIP](/archive/t/2026/tripwire-bip-draft#m-e6b3a6be).

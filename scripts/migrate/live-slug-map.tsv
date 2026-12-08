@@ -286,6 +286,9 @@ Hardware Wallet	hardware-wallet
 Hash	hash
 Hash Puzzle	hash-puzzle
 Hash Rate	hash-rate
+hash-based signature	hash-based-signature
+hash-based signature scheme	hash-based-signature
+hash-based signatures	hash-based-signature
 Hash-Rate Derivative	hash-rate-derivative
 Hashlet	hashlet
 HD Wallet (Hierarchical Deterministic Wallet)	hd-wallet-hierarchical-deterministic-wallet
@@ -300,6 +303,9 @@ HODL Waves	hodl-waves
 HTLC (Hashed Time-Locked Contract)	htlc-hashed-time-locked-contract
 HTLC Invoice	htlc-invoice
 HTLC Preimage Manager	htlc-preimage-manager
+hybrid signature	hybrid-signature
+hybrid signature scheme	hybrid-signature
+hybrid signatures	hybrid-signature
 I2P (Invisible Internet Project)	i2p-invisible-internet-project
 Iceberg Order	iceberg-order
 in-kind creation	creation-redemption
@@ -491,6 +497,7 @@ Pruning Mode	pruning-mode
 PSBT (Partially Signed Bitcoin Transaction)	psbt
 Public Key	public-key
 Public Key Exposure	public-key-exposure
+Q-Day	q-day
 Quadriga	quadriga-cx
 QuadrigaCX	quadriga-cx
 Quorum Signatures	quorum-signatures
@@ -535,6 +542,7 @@ Shamir's Secret Sharing	shamir-secret-sharing
 Shielded CoinJoin	shielded-coinjoin
 Shor's	shors-algorithm
 Shor's algorithm	shors-algorithm
+SHRINCS	shrincs
 Sidechain	sidechain
 SIGHASH	sighash
 SIGHASH_ANYONECANPAY	sighashanyonecanpay
@@ -556,6 +564,11 @@ spot ETFs	spot-bitcoin-etf
 SPV (Simplified Payment Verification)	spv-simplified-payment-verification
 Stale Block	stale-block
 State Channel	state-channel
+stateful and stateless signatures	stateful-and-stateless-signatures
+stateful signature	stateful-and-stateless-signatures
+stateful signatures	stateful-and-stateless-signatures
+stateless signature	stateful-and-stateless-signatures
+stateless signatures	stateful-and-stateless-signatures
 Static Channel Backup (SCB)	static-channel-backup-scb
 Stealth Address	stealth-address
 stranded energy	stranded-energy
@@ -581,6 +594,7 @@ Transaction Chaining	transaction-chaining
 Transaction Fee	transaction-fee
 Transaction Finality	transaction-finality
 Transaction Index (txindex)	transaction-index-txindex
+Tripwire	tripwire
 tulip bubble	tulip-mania
 tulip mania	tulip-mania
 tweaked key	taproot-tweak

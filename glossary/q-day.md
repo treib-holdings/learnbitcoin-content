@@ -1,0 +1,58 @@
+---
+title: "Q-Day"
+slug: q-day
+linkText:
+  - "Q-Day"
+draft: false
+published: "2026-12-08"
+shortDefinition: "Shorthand for the day a quantum computer can work a private key out of a public key fast enough to steal coins. Nobody knows the date, and it may not be a single day: the first such machine could be slow, and its owner might not announce it."
+keyTakeaways:
+  - "Q-Day is the day a cryptographically relevant quantum computer exists and can be used. It is a threshold, not a date on a calendar"
+  - "On that day, coins whose public key is already visible could be taken. Coins behind a hash, at an address never spent from, hold until they are spent"
+  - "It may pass unnoticed. BIP 361 warns that an attacker could take coins slowly and say nothing, so that Q-Day 'may be only known much later'"
+  - "It is about quantum computers. A break of the same math by ordinary computers would hurt in the same places but is a different event"
+  - "Estimates of when run from a few years to no time soon. Bitcoin's developers are preparing without agreeing on a date"
+sources:
+  - { label: "BIP 361 - Post Quantum Migration and Legacy Signature Sunset (draft, assigned February 11, 2026): 'Q-Day may be only known much later'; over 34% of all bitcoin had revealed a public key on-chain as of March 1, 2026; road-maps that estimate a cryptographically relevant quantum computer as early as 2027-2030", url: "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki" }
+  - { label: "BIP 360 - Pay-to-Merkle-Root (draft): long exposure attacks, on keys left visible on the chain, 'are likely to be the earliest quantum attacks made possible on Bitcoin'; short exposure attacks, on keys visible only while a payment waits to confirm", url: "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" }
+  - { label: "Pieter Wuille - Giving teeth to expected EC disabling: P2XX(-T)(-ML) (bitcoin-dev list, June 25, 2026): the word as developers use it, 'when Q-day is too close'", url: "https://www.learnbitcoin.com/archive/t/2026/giving-teeth-to-expected-ec-disabling-p2xx-t-ml#m-50f4581e" }
+  - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026): post-quantum signatures as their top priority; 'not aware of any concrete attacks'", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and the replies read on December 8: it says it addresses a 'claimed cryptanalysis breakthrough', and aims to cover 'a scenario where secp256k1 security is weakened through classical cryptanalysis'; reply 40 on not having seen the details", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Tao Effect - Re: Tripwire BIP draft (bitcoin-dev list, December 5, 2026): the skeptical view, 'There is no urgency'", url: "https://www.learnbitcoin.com/archive/t/2026/tripwire-bip-draft#m-cbe870d5" }
+relatedTerms:
+  - crqc-cryptographically-relevant-quantum-computer
+  - public-key-exposure
+  - shors-algorithm
+  - post-quantum-bitcoin
+  - bip-361
+  - bip-360
+  - address-reuse
+  - tripwire
+  - shrincs
+  - hybrid-signature
+liveWidget: ~
+---
+
+Q-Day is shorthand for the day a quantum computer becomes able to break the public-key cryptography in everyday use, Bitcoin's included. On that day, somebody with such a machine could take a bitcoin public key and work out the private key behind it.
+
+The machine has a name of its own, a cryptographically relevant quantum computer, or [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer). Q-Day is the day one exists and can be used. Bitcoin's draft proposals use the word as a marker: before Q-Day, after Q-Day.
+
+**What would happen to bitcoin.** The attack is [Shor's algorithm](/glossary/shors-algorithm), and it needs a public key to start from. So the question for any coin is whether its public key can be seen.
+
+- **Keys already visible.** Early coins paid straight to a public key, [Taproot](/glossary/taproot) addresses, and any address that has been spent from and still holds coins. These could be attacked at leisure. BIP 361 counted over 34 percent of all bitcoin in this state as of March 1, 2026. See [public key exposure](/glossary/public-key-exposure).
+- **Keys behind a hash.** An address that has never been spent from shows only a hash of its key, and Shor's algorithm cannot start from a hash. These coins hold until the owner spends, which reveals the key for the minutes the payment waits to confirm.
+- **Mining and the chain itself** rest on hash functions, which a quantum computer weakens without breaking. See [Grover's algorithm](/glossary/grovers-algorithm).
+
+**Why "day" is the wrong word.** The name suggests a morning when everything changes. Two things make that unlikely.
+
+First, the earliest machines would be slow. BIP 360 expects attacks on keys that have sat in the open for years to come first, since the attacker has "ample time", and attacks fast enough to catch a key during the minutes of a payment to come later. The two may not arrive together.
+
+Second, nobody has to announce it. Whoever gets there first may prefer to stay quiet. BIP 361 warns of an attacker who drains coins slowly so as not to alert anyone: "Q-Day may be only known much later".
+
+**When.** Nobody knows. BIP 361 cites road-maps that put a CRQC "as early as 2027-2030". One poster on the developers' list sees no reason for haste and says so bluntly: "There is no urgency." The hardware milestones that would settle it are in the [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer) entry. Neither camp can prove a date, and changing Bitcoin's signatures would take years in any case.
+
+**Not every break is Q-Day.** The word is about quantum computers. The same elliptic-curve math could in principle be weakened another way, by better mathematics run on ordinary computers. That would not be Q-Day, though a coin with a visible key would be exposed in much the same way.
+
+On December 3, 2026, nine Bitcoin developers made post-quantum signatures their top priority, citing recent events and adding that they were "not aware of any concrete attacks". A design posted on December 7 says it addresses a "claimed cryptanalysis breakthrough" and aims to cover "a scenario where secp256k1 security is weakened through classical cryptanalysis" (secp256k1 is the curve Bitcoin uses). People discussing it the next day said they had not seen the details of the claim. This entry makes no guess about it.
+
+**What a holder can do today.** Nothing in Bitcoin has changed, and no new address type exists yet. The one habit that already matters is not reusing addresses, because the first spend from an address shows its key to the world. See [address reuse](/glossary/address-reuse). The proposals being drafted, among them [SHRINCS](/glossary/shrincs), [hybrid signatures](/glossary/hybrid-signature) and a [Tripwire](/glossary/tripwire), are about what comes after.
