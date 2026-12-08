@@ -11,6 +11,7 @@ Address Indexing	address-indexing
 Address Reuse	address-reuse
 Air-gapped	air-gapped
 Airdrop (BTC Fork)	airdrop-btc-fork
+algorithm agility	cryptographic-agility
 Alt Season	alt-season
 Altcoin	altcoin
 AML (Anti-Money Laundering)	aml-anti-money-laundering
@@ -170,6 +171,8 @@ Coinbase (Transaction)	coinbase-transaction
 CoinGrinder	coingrinder
 CoinJoin	coinjoin
 Colored Coins	colored-coins
+commit-reveal rescue	commit-reveal-rescue
+commit/reveal rescue	commit-reveal-rescue
 Competitive Block Propagation	competitive-block-propagation
 Competitive Mining	competitive-mining
 Consensus Cleanup	great-consensus-cleanup
@@ -186,6 +189,9 @@ creation unit	creation-redemption
 creation units	creation-redemption
 creation/redemption	creation-redemption
 CRQC	crqc-cryptographically-relevant-quantum-computer
+crypto agility	cryptographic-agility
+crypto-agility	cryptographic-agility
+cryptographic agility	cryptographic-agility
 curtailment	curtailment
 Custodial Lightning Wallet	custodial-lightning-wallet
 Custodial Wallet	custodial-wallet
@@ -213,6 +219,8 @@ difficulty retarget	difficulty-retargeting
 difficulty retargeting	difficulty-retargeting
 Dilithium	ml-dsa-dilithium
 Discard Threshold	discard-threshold
+discrete log problem	ecdlp
+discrete logarithm problem	ecdlp
 Disinflation	disinflation
 Double Spend	double-spend
 Double Spend Relay	double-spend-relay
@@ -222,12 +230,14 @@ Dust Attack	dust-attack
 Dust Limit	dust-limit
 Dust Sweeping	dust-sweeping
 Eavesdropping Attack	eavesdropping-attack
+ECDLP	ecdlp
 ECDSA (Elliptic Curve Digital Signature Algorithm)	ecdsa-elliptic-curve-digital-signature-algorithm
 Eclipse Attack	eclipse-attack
 EDA	emergency-difficulty-adjustment-eda
 effective value	effective-value
 effective values	effective-value
 Elliptic Curve	elliptic-curve
+elliptic curve discrete logarithm problem	ecdlp
 Eltoo	eltoo
 Emergency Difficulty Adjustment	emergency-difficulty-adjustment-eda
 emergency difficulty adjustment (EDA)	emergency-difficulty-adjustment-eda
@@ -338,6 +348,8 @@ key-path spend	key-path-spend
 key-path spending	key-path-spend
 key-path spends	key-path-spend
 KYC (Know Your Customer)	kyc-know-your-customer
+Lamport signature	one-time-signature
+Lamport signatures	one-time-signature
 Layer 1	layer-1
 Lightning Anchor Commitment	lightning-anchor-commitment
 Lightning Channel	lightning-channel
@@ -436,6 +448,8 @@ NUMS	nums-point
 NUMS point	nums-point
 NYA	new-york-agreement-nya
 Off-Chain	off-chain
+one-time signature	one-time-signature
+one-time signatures	one-time-signature
 One-Way Peg	one-way-peg
 Onion Routing (Lightning)	onion-routing-lightning
 OP Code (Operation Code)	op-code-operation-code
@@ -614,8 +628,17 @@ waste score	waste-metric
 Watch-Only Wallet	watch-only-wallet
 Whirlpool	whirlpool-samourai
 Whitepaper	whitepaper
+Winternitz signature	one-time-signature
+Winternitz signatures	one-time-signature
+WOTS	one-time-signature
 Wumbo Channels (Lightning)	wumbo-channels-lightning
 x-only	x-only-public-key
 x-only pubkey	x-only-public-key
 Xpub (Extended Public Key)	xpub-extended-public-key
+zero knowledge proof	zero-knowledge-proof
+zero-knowledge proof	zero-knowledge-proof
+zero-knowledge proofs	zero-knowledge-proof
+zk-STARK	zero-knowledge-proof
+zk-STARKs	zero-knowledge-proof
 ZKCP (Zero-Knowledge Contingent Payment)	zkcp-zero-knowledge-contingent-payment
+ZKP	zero-knowledge-proof
