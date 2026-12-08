@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-08-crqc-cryptographically-relevant-quantum-computer",
+    "date": "2026-12-08",
+    "page": "/glossary/crqc-cryptographically-relevant-quantum-computer",
+    "title": "CRQC (Cryptographically-Relevant Quantum Computer)",
+    "wrong": "The entry gave about 2,330 logical qubits and 13 to 317 million physical qubits as the working estimates for breaking Bitcoin's curve, and said none of the estimates is within an order of magnitude of any existing system.",
+    "fixed": "Papers published in March and September 2026 put it at fewer than 1,450 logical qubits and, depending on the kind of machine, fewer than half a million, about 26,000 or 19,397 physical qubits. The entry now gives each figure with its paper and says what has and has not been demonstrated.",
+    "commit": "1ada70e",
+    "source": "https://arxiv.org/abs/2603.28846"
+  },
+  {
+    "id": "2026-12-08-quantum-and-bitcoin",
+    "date": "2026-12-08",
+    "page": "/rabbit-hole/quantum-and-bitcoin",
+    "title": "Quantum and Bitcoin",
+    "wrong": "The chapter said a quantum computer able to break Bitcoin's signatures needs millions of stable physical qubits, that several orders of magnitude separate today's machines from one, and that the threshold keeps moving further away. Its tagline called the timeline slow. It also described SHRINCS as compatible with SLH-DSA.",
+    "fixed": "Three papers published in 2026 put the machine at fewer than half a million superconducting qubits, about 26,000 neutral-atom qubits or 19,397 trapped-ion qubits, on paper. The chapter now gives those figures, says no such machine has been demonstrated, and calls the timeline uncertain. It adds the US government statements of December 2, 2026 and the Bitcoin developers' response. SHRINCS is described as built partly from SLH-DSA's algorithms.",
+    "commit": "566c405",
+    "source": "https://arxiv.org/abs/2603.28846"
+  },
+  {
+    "id": "2026-12-08-shors-algorithm",
+    "date": "2026-12-08",
+    "page": "/glossary/shors-algorithm",
+    "title": "Shor's Algorithm",
+    "wrong": "The entry said Shor's algorithm had been run on quantum hardware to factor 15, 21 and sometimes larger numbers.",
+    "fixed": "A quantum computer factored 15 in 2001. The number 21 has not been factored: the reported larger factorings rely on shortcuts that amount to knowing the answer in advance.",
+    "commit": "1ada70e",
+    "source": "https://algassert.com/post/2500"
+  },
+  {
     "id": "2026-11-28-satoshi-nakamoto",
     "date": "2026-11-28",
     "page": "/glossary/satoshi-nakamoto",
