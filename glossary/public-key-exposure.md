@@ -17,6 +17,7 @@ sources:
   - { label: "Project Eleven - Bitcoin Risq List", url: "https://bitcoin-risq-list.projecteleven.com/" }
   - { label: "Glassnode Research - Measuring Bitcoin's Quantum-Exposed Supply (May 20, 2026)", url: "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/" }
   - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026): 'recent discoveries that impact the security of some cryptographic systems currently in use'", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
+  - { label: "NSA - Immediate Actions to Push Toward Post-Quantum (cybersecurity advisory PP-26-4956, December 2026, version 1.0; PDF, seven pages): the inventory step lists algorithms 'not approved in CNSA 2.0 or CNSA 1.0'; the document describes no attack", url: "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" }
 relatedTerms:
   - address-reuse
   - post-quantum-bitcoin
@@ -38,7 +39,7 @@ relatedTerms:
 liveWidget: ~
 ---
 
-"Exposed" means the [public key](/glossary/public-key) that controls a coin is out of your hands: on the chain, where everyone can read it, or handed to someone else, as a shared [xpub](/glossary/xpub-extended-public-key) hands over every key under it. The counts on this page cover the on-chain case only. Exposed does not mean stolen. No published method works a private key out of a public key on its own, and no cryptographically relevant quantum computer has been demonstrated. (In December 2026 the NSA said that AI companies (its term is "Frontier SI companies") had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use", without saying which. [Q-Day](/glossary/q-day) sets out what is and is not known.) Signing bugs such as [nonce reuse](/glossary/nonce-reuse) are a different problem: they leak the key through flawed signatures, not through the public key. What matters here is whether a hash still stands in front of the key.
+"Exposed" means the [public key](/glossary/public-key) that controls a coin is out of your hands: on the chain, where everyone can read it, or handed to someone else, as a shared [xpub](/glossary/xpub-extended-public-key) hands over every key under it. The counts on this page cover the on-chain case only. Exposed does not mean stolen. No published method works a private key out of a public key on its own, and no cryptographically relevant quantum computer has been demonstrated. (In December 2026 the NSA said that AI companies (its term is "Frontier SI companies") had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use", without saying which; its advisory lists algorithms outside its own approved lists and describes no attack. [Q-Day](/glossary/q-day) sets out what is and is not known.) Signing bugs such as [nonce reuse](/glossary/nonce-reuse) are a different problem: they leak the key through flawed signatures, not through the public key. What matters here is whether a hash still stands in front of the key.
 
 Two classes:
 
