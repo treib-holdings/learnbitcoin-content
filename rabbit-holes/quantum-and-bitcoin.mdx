@@ -3,15 +3,16 @@ title: "Quantum and Bitcoin"
 slug: quantum-and-bitcoin
 draft: false
 published: "2026-06-11"
-updated: "2026-10-15"
+updated: "2026-12-08"
 status: live
 section: rabbit-hole
 category: hard-questions
 alsoIn: ["custody-privacy"]
 featured: true
-tagline: "A real threat on a slow timeline. What a large quantum computer could break, which coins are exposed, and how Bitcoin could upgrade first."
+tagline: "A real threat on an uncertain timeline. What a large quantum computer could break, which coins are exposed, and how Bitcoin could upgrade first."
+ogImage: "/og/rabbit-hole/quantum-and-bitcoin.png?v=2"
 order: 12
-estimatedMinutes: 14
+estimatedMinutes: 17
 level: advanced
 sources:
   - { label: "ChainQuery quantum-exposure report (live, weekly; figures in this chapter from the 2026-10-11 snapshot, block 970,878)", url: "https://chainquery.com/reports/quantum-exposure" }
@@ -30,6 +31,16 @@ sources:
   - { label: "Bitcoin Optech Newsletter #412 - why Bitcoin post-quantum work has focused on hash-based signatures (July 3, 2026)", url: "https://bitcoinops.org/en/newsletters/2026/07/03/" }
   - { label: "Bitcoin Optech Newsletter #417 - Pieter Wuille's thread on post-quantum output types: P2MR, P2TRv2, P2TRH, P2QR (August 7, 2026)", url: "https://bitcoinops.org/en/newsletters/2026/08/07/" }
   - { label: "Bitcoin Optech Newsletter #421 - SHRINCS draft BIP, a semi-stateful hash-based signature scheme (September 4, 2026)", url: "https://bitcoinops.org/en/newsletters/2026/09/04/" }
+  - { label: "Ryan Babbush and eight co-authors - Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations (arXiv, March 30, 2026): a 256-bit elliptic curve with fewer than 1,450 logical qubits; on superconducting hardware, minutes using fewer than half a million physical qubits; the first fast machines would enable attacks on the mempool transactions of some cryptocurrencies", url: "https://arxiv.org/abs/2603.28846" }
+  - { label: "Madelyn Cain and eight co-authors - Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits (arXiv, March 30, 2026): a few days for a 256-bit curve with 26,000 physical qubits; experiments so far compute on arrays of hundreds of qubits and trap arrays of more than 6,000", url: "https://arxiv.org/abs/2603.28627" }
+  - { label: "Thomas Haner and thirteen co-authors at IonQ - Computing 256-bit elliptic curve discrete logarithms in 26 days on a fault-tolerant trapped-ion quantum computer with 20,000 qubits (IACR ePrint 2026/1916, September 2026): secp256k1 in about 25.7 days using 19,397 physical qubits, with an estimated 63 percent chance of success", url: "https://eprint.iacr.org/2026/1916" }
+  - { label: "Craig Gidney - The French have the Quantum Circuits (June 1, 2026): a quantum computer able to break today's cryptography 'within years' is possible (over 10 percent) but not likely (not over 50 percent)", url: "https://algassert.com/post/2602" }
+  - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
+  - { label: "NSA - Immediate Actions to Push Toward Post-Quantum (cybersecurity advisory PP-26-4956, December 2026, version 1.0; PDF, seven pages): the inventory step and its examples; the appendix of CNSA 2.0 and CNSA 1.0 algorithms", url: "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" }
+  - { label: "Office of the National Cyber Director, NSA and CISA - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" }
+  - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026)", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026)", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Trail of Bits - Answering your questions about Anthropic's lattice cryptography results, by Keegan Ryan (December 1, 2026)", url: "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/" }
 relatedTerms:
   - post-quantum-bitcoin
   - shors-algorithm
@@ -42,9 +53,17 @@ relatedTerms:
   - taproot
   - p2pk-pay-public-key
   - address-reuse
+  - q-day
+  - public-key-exposure
+  - shrincs
+  - hash-based-signature
+  - hybrid-signature
+  - tripwire
+  - bip-360
+  - bip-361
 ---
 
-> **Where you're going:** Bitcoin's signatures rely on math a sufficiently large quantum computer could break. That computer does not exist yet. The math has been understood since 1994. This page walks through what is actually exposed, what is not, what Bitcoin can do about it, and why the answer is governance, not panic.
+> **Where you're going:** Bitcoin's signatures rely on math a sufficiently large quantum computer could break. No such computer has been demonstrated. The math has been understood since 1994. This page walks through what is actually exposed, what is not, what Bitcoin can do about it, and why the answer is governance, not panic.
 
 <figure>
   <video
@@ -62,7 +81,7 @@ relatedTerms:
   <figcaption>Forty-five seconds. The bar moves when Bitcoin prepares. It stays still when quantum arrives. Preparation, not panic.</figcaption>
 </figure>
 
-Quantum is the FUD claim that comes up most often after fiat-debasement and energy. Most of the noise is either doom ("quantum breaks Bitcoin tomorrow") or dismissal ("decades away, ignore it"). Both are wrong. The honest version is more interesting and more useful: the threat is real, the timeline is slow, the fix is governance, and Bitcoin has agency. That last word matters. The system was designed to evolve under exactly this kind of constraint.
+Quantum is the FUD claim that comes up most often after fiat-debasement and energy. Most of the noise is either doom ("quantum breaks Bitcoin tomorrow") or dismissal ("decades away, ignore it"). Both are wrong. The honest version is more interesting and more useful: the threat is real, the timeline is uncertain, the fix is governance, and Bitcoin has agency. That last word matters. The system was designed to evolve under exactly this kind of constraint.
 
 ## The number that lands
 
@@ -121,10 +140,10 @@ A natural question: if reuse is the biggest bucket, why does this number not jus
 
 The always-exposed pool (about 1.93 million BTC, almost all of it in the P2PK and P2TR buckets above) is a different problem. P2PK coinbase rewards from 2009-2010 require the original private keys to move, and a large fraction of those keys are presumed lost forever. Bare multisig has the same lost-key problem at smaller scale. And [P2TR](/glossary/taproot) has no unreveal: the bech32m address IS the tweaked pubkey, so every new taproot output adds to always-exposed supply at creation time. You cannot migrate out of P2TR without a destination type that does not exist yet.
 
-**The act of migrating creates its own attack surface.** Every spend from a hashed-address type reveals the pubkey for the few minutes between broadcast and confirmation. Today no [CRQC (cryptographically-relevant quantum computer)](/glossary/crqc-cryptographically-relevant-quantum-computer) exists, so this window is theoretical. But if a CRQC did exist and was watching the mempool, an attacker could derive the private key in real time, broadcast a competing transaction with a higher fee, and steal the funds before the original transaction confirmed. The spend itself becomes the vector. This is the "in-flight" attack that any post-quantum migration framework has to contend with.
+**The act of migrating creates its own attack surface.** Every spend from a hashed-address type reveals the pubkey for the few minutes between broadcast and confirmation. No [CRQC (cryptographically-relevant quantum computer)](/glossary/crqc-cryptographically-relevant-quantum-computer) has been demonstrated, so today this window is theoretical. But if a CRQC did exist and was watching the mempool, an attacker could derive the private key in real time, broadcast a competing transaction with a higher fee, and steal the funds before the original transaction confirmed. The spend itself becomes the vector. This is the "in-flight" attack that any post-quantum migration framework has to contend with.
 
 <figure>
-  <img src="/diagrams/quantum-inflight-attack.svg" alt="A swimlane timeline showing the in-flight attack. Top lane: Alice signs a 10 BTC transaction to Bob; the signature and pubkey go visible in the witness while the tx waits in the mempool for about 10 minutes; her transaction is dropped at the block. Bottom lane: an attacker reads the now-public pubkey from the mempool, derives the private key via Shor's algorithm, and broadcasts a competing transaction with a higher fee that confirms first. Today this is theoretical because no CRQC exists; after a CRQC it would be routine." />
+  <img src="/diagrams/quantum-inflight-attack.svg" alt="A swimlane timeline showing the in-flight attack. Top lane: Alice signs a 10 BTC transaction to Bob; the signature and pubkey go visible in the witness while the tx waits in the mempool for about 10 minutes; her transaction is dropped at the block. Bottom lane: an attacker reads the now-public pubkey from the mempool, derives the private key via Shor's algorithm, and broadcasts a competing transaction with a higher fee that confirms first. Today this is theoretical because no CRQC has been demonstrated; after a CRQC it would be routine." />
   <figcaption>The mempool window is the attack surface. Today this is theoretical. In a CRQC era it is the single biggest migration risk, which is why mass-migrating at once concentrates the danger rather than diffusing it.</figcaption>
 </figure>
 
@@ -144,15 +163,27 @@ The signature is the weak link, not the hash. That is the entire story of why "p
 
 ## The timeline, honest version
 
-No [cryptographically-relevant quantum computer (CRQC)](/glossary/crqc-cryptographically-relevant-quantum-computer) exists. A CRQC capable of running Shor's against secp256k1 needs millions of stable physical qubits arranged into thousands of logical qubits via error correction, with sustained coherence across millions of gate operations and gate fidelity high enough that the error-correction overhead does not blow up.
+No [cryptographically-relevant quantum computer (CRQC)](/glossary/crqc-cryptographically-relevant-quantum-computer) has been demonstrated. What changed in 2026 is the estimate of how big one has to be.
 
-State of the art in 2026: physical qubit counts in the hundreds to low thousands, and demonstrated logical (error-corrected or error-detected) qubits in the dozens at best, all on small codes. Multiple orders of magnitude separate today's systems from CRQC, on several axes (qubit count, error rates, coherence time).
+For years the working figure was millions of physical qubits. Three papers in 2026 cut it sharply, each for a different kind of machine:
 
-The progress curve is steady but it is not Moore's Law. Doubling logical qubits is much harder than doubling transistors because error correction overhead scales with system size. Most expert estimates put a CRQC capable of breaking 256-bit ECDSA somewhere in a 10-to-30-year window. BIP-361's authors cite a 2027 to 2030 window, sourced to McKinsey's Quantum Technology Monitor 2025. Pessimistic accounts push to the 2040s or later.
+- **Superconducting:** fewer than half a million physical qubits, running for minutes.
+- **Neutral atoms:** about 26,000, running for a few days, for a 256-bit curve of the same size as Bitcoin's.
+- **Trapped ions:** 19,397, running for about 26 days a try, with an estimated 63 percent chance of success.
 
-The discipline is to plan for the optimistic case while the optimistic case is still future tense. The optimistic case has been "as early as 2027" since 2017, and the threshold keeps moving forward as quantum hardware progress meets the engineering reality of error correction. The trend line is toward eventual capability. The honest answer is "before we are ready, and possibly suddenly."
+The first and third papers put the job at roughly 1,200 to 1,450 error-corrected logical qubits kept alive through 40 to 90 million operations. The first paper adds a point that bears on the in-flight attack described above: it says the first machines that fast would be able to attack the transactions of some cryptocurrencies while they wait in the mempool.
 
-The right planning horizon is therefore "before that, with margin." Bitcoin's governance moves in years. That matches.
+Those are designs on paper, and the laboratory is short of them. The neutral-atom paper, whose title says the job is possible with as few as 10,000 qubits, sums up the experiments in its own field as fault-tolerant operations below the error-correction threshold, computation on arrays of hundreds of qubits, and arrays of more than 6,000 atoms trapped. It adds that "substantial engineering challenges remain". So the gap has two parts. In raw qubit count it has narrowed a great deal, on paper. In running a long error-corrected computation it is still wide. The [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer) entry gives each figure with its source.
+
+How long, then? Nobody can say. One of the researchers behind the new estimates wrote in June 2026 that such a machine "within years" is possible, meaning over a 10 percent chance, though not likely, meaning not over 50. The same post adds: "if your job is security then that's dispositive". BIP-361's authors cite a 2027 to 2030 window, sourced to McKinsey's Quantum Technology Monitor 2025. Pessimistic accounts push to the 2040s or later.
+
+**December 2026.** On December 2 the NSA told the operators of US national security systems to "immediately accelerate the transition to post-quantum cryptography". Its stated reason was not quantum hardware alone. It said that AI companies (its term is "Frontier SI companies") had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use". Three US agencies said the same day that those advances "do not present an immediate and widespread threat". Neither statement says which systems are meant.
+
+The NSA's [advisory](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) of the same week is a checklist for those operators. Its first step is to find algorithms "not approved in CNSA 2.0 or CNSA 1.0", the agency's own approved lists, and its examples include "elliptic curves other than P-384 or P-521". Bitcoin's curve, secp256k1, falls under that description, as does every curve that was never on those lists. The advisory gives no reason beyond the lists and describes no attack. This page does not guess at more. [Q-Day](/glossary/q-day) sets out what is and is not known.
+
+The discipline is to plan for the optimistic case while the optimistic case is still future tense. The trend line is toward eventual capability. The honest answer is "before we are ready, and possibly suddenly."
+
+The right planning horizon is therefore "before that, with margin." Bitcoin's governance moves in years, which is why nine of its developers wrote in December 2026 that "the time to act is now".
 
 ## What Bitcoin can do, and is doing
 
@@ -168,17 +199,19 @@ This is free. It is also voluntary, which is the limit.
 
 **2. Soft-fork to deprecate vulnerable script types.** Disable spends from P2PK and other always-exposed scripts after a specified block height. Force migration before the threat lands. The contentious part: coins whose keys are lost (or whose owner is silent) become permanently locked. Whether that is a feature or a bug is the most charged question in the whole debate.
 
-**3. Soft-fork to add post-quantum signature schemes.** New output types that use post-quantum signatures. Users move coins to PQ addresses over years. This is the likely path. Two BIPs already in draft frame the work: [BIP-360](/glossary/bip-360) proposes Pay-to-Merkle-Root (P2MR), a Taproot variant that removes the key path spend so the bech32m address no longer reveals a pubkey - fixing long-exposure quantum risk on tapscript outputs and providing the tapscript-capable platform a future PQ signature opcode would need. [BIP-361](/glossary/bip-361) defines the migration framework that sunsets ECDSA and Schnorr over a multi-year window. P2MR is not the only output design under discussion: in 2026 Pieter Wuille opened a Delving Bitcoin thread weighing it against alternatives such as P2TRv2, a new Taproot version that would carry a post-quantum signature opcode, and P2TRH, a Taproot variant with a hashed output key. The signature scheme itself is still pre-consensus. In 2026 the SHRINCS working group posted a first draft BIP for SHRINCS, a hash-based scheme compatible with SLH-DSA.
+**3. Soft-fork to add post-quantum signature schemes.** New output types that use post-quantum signatures. Users move coins to PQ addresses over years. This is the likely path. Two BIPs already in draft frame the work: [BIP-360](/glossary/bip-360) proposes Pay-to-Merkle-Root (P2MR), a Taproot variant that removes the key path spend so the bech32m address no longer reveals a pubkey - fixing long-exposure quantum risk on tapscript outputs and providing the tapscript-capable platform a future PQ signature opcode would need. [BIP-361](/glossary/bip-361) defines the migration framework that sunsets ECDSA and Schnorr over a multi-year window. P2MR is not the only output design under discussion: in 2026 Pieter Wuille opened a Delving Bitcoin thread weighing it against alternatives such as P2TRv2, a new Taproot version that would carry a post-quantum signature opcode, and P2TRH, a Taproot variant with a hashed output key. The signature scheme itself is still pre-consensus. In 2026 the SHRINCS working group posted a first draft BIP for [SHRINCS](/glossary/shrincs), a hash-based scheme built partly from SLH-DSA's algorithms.
+
+In December 2026 the pace changed. Nine developers announced that post-quantum signatures were now their top priority, and four days later a design followed for a new output type shaped like P2MR: SHRINCS as its cornerstone, an elliptic-curve option on a larger curve, a [hybrid](/glossary/hybrid-signature) of the two, and a [Tripwire](/glossary/tripwire) that would switch the elliptic-curve option off if that curve is ever shown broken (its authors call it a way to set expectations, not a security mechanism). The design offers no spending path on the curve Bitcoin uses today. Its stated reason: confidence in that curve's security "seems to be eroding today". The nine developers, for their part, wrote that they were "not aware of any concrete attacks" and had "no non-public information". It is a design under argument, not a decision. [Post-Quantum Bitcoin](/glossary/post-quantum-bitcoin) has the detail.
 
 All three categories run through the same governance process. There is no fast governance. There is no central upgrade authority. The slowness is the feature, and it is also the constraint. See [Bitcoin governance](/glossary/bitcoin-governance) for the five-veto model that decides which soft forks actually activate.
 
 ## The candidate replacements
 
-NIST finalized two post-quantum signature standards in August 2024. Both are on the table.
+NIST finalized two post-quantum signature standards in August 2024. Both have been candidates. The developers' design of December 2026 adopts neither as standardized.
 
 <figure>
   <img src="/diagrams/pq-signature-sizes.svg" alt="Horizontal bar chart comparing on-chain signature sizes. Schnorr is 64 bytes; ECDSA is roughly 71 bytes. ML-DSA-65 is about 3,293 bytes, 51 times larger than Schnorr. SLH-DSA-128s is about 7,856 bytes, 123 times larger. SLH-DSA-256f is about 49,856 bytes, 779 times larger. A 4-MB block fits roughly 4,500 spends today, around 1,000 ML-DSA-65 spends, and only about 80 SLH-DSA-256f spends." />
-  <figcaption>Block-space cost is where the migration is felt. The cryptographic choice between ML-DSA and SLH-DSA is also a fee-market decision.</figcaption>
+  <figcaption>Block-space cost is where the migration is felt. The choice of signature scheme is also a fee-market decision.</figcaption>
 </figure>
 
 The two schemes side by side:
@@ -193,7 +226,9 @@ The two schemes side by side:
 | Trade | Smaller and faster, less mature | Larger and slower, more conservative |
 | Spec | [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) | [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) |
 
-Bitcoin's post-quantum work has mostly focused on the hash-based family in the SLH-DSA column. Its signatures are big, but its security rests only on the hash function holding, and it is simpler to implement. The SHRINCS draft BIP is an example: by keeping a little state in the wallet, it gets a hash-based signature down to 548 bytes, with a 5,777-byte fallback that needs no state. Lattice schemes such as ML-DSA and Falcon have smaller signatures than SLH-DSA and keep coming up in the discussion, but the math behind them is newer. A hybrid scheme that combines a classical signature with a PQ signature during the transition window is also being discussed - belt and suspenders against the possibility that the PQ scheme itself is broken before the classical scheme falls.
+Bitcoin's post-quantum work has mostly focused on the hash-based family in the SLH-DSA column. Its signatures are big, but its security rests only on the hash function holding, and it is simpler to implement. The SHRINCS draft BIP is an example: by keeping a little state in the wallet, it gets a hash-based signature down to 548 bytes, with a 5,777-byte fallback that needs no state. Lattice schemes such as ML-DSA and Falcon have smaller signatures than SLH-DSA and keep coming up in the discussion, but the math behind them is newer. That caution was tested at the end of November 2026, when the AI company Anthropic posted research on quantum algorithms for lattice problems. Trail of Bits, a security firm that reviewed it, wrote that the results "do not break lattice-based cryptography" and that "no practical attack exists". To its own question whether the standards are broken, its answer was "Not yet", and it said their strengths should be reassessed. The NSA's statement of December 2 does not say whether its warning has anything to do with this research. The design Bitcoin developers posted that December leaves lattice schemes out for now; see [ML-DSA](/glossary/ml-dsa-dilithium).
+
+A [hybrid signature](/glossary/hybrid-signature) that combines a classical signature with a PQ signature is also being discussed - belt and suspenders against the possibility that the PQ scheme itself is broken before the classical scheme falls. The December design includes one as an option. Its authors' stated reason is the risk of wallet bugs, not doubt about the hash-based math.
 
 The final choice is downstream of consensus. There is no committee. There is the same governance process that produced [Taproot](/glossary/taproot) and [SegWit](/glossary/segwit-segregated-witness-bip-141), running on its native timescale.
 
@@ -205,16 +240,17 @@ The actions that actually help.
 - **Use modern hashed scripts.** P2WPKH and P2PKH are pubkey-hashed. The pubkey is not revealed until you spend. If you spend once and never reuse, your exposure window is the few minutes between broadcast and confirmation.
 - **Never reuse addresses.** Modern wallets default to this. Do not override the default.
 - **Be deliberate about Taproot for long-term cold storage.** P2TR is exposed at creation. The advantages of Taproot are real (privacy, efficiency for complex scripts) but for "park it for ten years and forget it" storage, hashed scripts have a smaller attack surface across the migration window.
-- **Do not panic-move coins.** The threat is not imminent. A poorly-considered consolidation tx is a bigger risk to your stack today than a CRQC is.
+- **Do not panic-move coins.** No public source reports an attack that works today, and the developers who made this their top priority wrote that they were "not aware of any concrete attacks". A rushed consolidation has costs you can count now: fees, lost privacy, mistakes, and a key shown in the mempool.
 - **Follow the BIP discussions.** The community needs informed nodes more than it needs anxious ones.
 
 ## The honest uncertainty
 
 Things we do not know.
 
-- When a CRQC arrives. Estimates from 5 years to 50 years all exist. The honest answer is "before we are ready, and possibly suddenly."
+- When a CRQC arrives. Estimates run from a few years to decades. The honest answer is "before we are ready, and possibly suddenly."
 - Whether the first CRQC will be public. A state actor or a private lab could build one before anyone announces it.
-- Whether ML-DSA or SLH-DSA will hold up under future cryptanalysis. Lattice math is younger than RSA or ECDSA; the cryptographic community has less collective experience attacking it.
+- Whether ML-DSA or SLH-DSA will hold up under future cryptanalysis. Lattice math is younger than RSA or ECDSA; the cryptographic community has less collective experience attacking it. The research posted in late 2026 was a reminder: theoretical so far, and still being studied.
+- Whether a quantum computer is the only way in. The December 2026 disclosures concern "some cryptographic systems currently in use", with no detail given, and the design Bitcoin developers posted that month is written to also cover the elliptic curve being weakened by ordinary computers. Nothing published shows such a break. See [Q-Day](/glossary/q-day).
 - Whether Bitcoin's governance can ship a soft fork on the timeline that is needed. It has before. There is no guarantee it will again.
 
 These uncertainties do not change the answer. They sharpen it. **Bitcoin's preparation has to start before the threat is concrete, because once the threat is concrete it is too late.**
