@@ -6,7 +6,7 @@ linkText:
   - "Grover's"
 draft: false
 published: "2026-06-01"
-updated: "2026-10-09"
+updated: "2026-12-08"
 shortDefinition: "The quantum algorithm that halves SHA-256's effective security - weakened, not broken - preserving Bitcoin's proof-of-work and hashed addresses at reduced margin."
 keyTakeaways:
   - "Quadratic speedup on unstructured search - meaningful but not catastrophic"
@@ -17,6 +17,8 @@ sources:
   - { label: "BIP 141 - P2WPKH uses a 20-byte (160-bit) key hash, and 2^80 work is not infeasible anymore", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
   - { label: "NIST Post-Quantum Cryptography Call for Proposals (2016) - Grover needs long serial runs (section 4.A.5)", url: "https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/call-for-proposals-final-dec-2016.pdf" }
   - { label: "Aggarwal et al. (2017) - Quantum attacks on Bitcoin, and how to protect against them", url: "https://arxiv.org/abs/1710.10377" }
+  - { label: "SHRINCS draft BIP (text as of December 8, 2026): 16-byte hash outputs, targeting '128 bits of classical and 64 bits of quantum security'", url: "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md" }
+  - { label: "Mikhail Kudinov and Jonas Nick - Hash-Based Signatures for Bitcoin's Post-Quantum Future (bitcoin-dev list, December 8, 2025): quantum attacks need about 2^78 Toffoli depth in practice, not just 2^64 operations, with limited benefit from parallel machines", url: "https://www.learnbitcoin.com/archive/t/2025/hash-based-signatures-for-bitcoin-s-post-quantum-future#m-80315918" }
 relatedTerms:
   - post-quantum-bitcoin
   - shors-algorithm
@@ -26,6 +28,8 @@ relatedTerms:
   - p2pkh-pay-public-key-hash
   - p2wpkh-pay-witness-public-key-hash
   - difficulty
+  - hash-based-signature
+  - shrincs
 liveWidget: ~
 ---
 
@@ -69,5 +73,9 @@ For Bitcoin's hashed address types, Grover's effectively halves the security par
 - The realistic attack scenario assumes [Shor's](/glossary/shors-algorithm) is already available against exposed pubkeys; Grover's would be the secondary tool for hashed-address attacks, not the primary threat.
 
 Grover's is the quantum threat that lets Bitcoin keep its hash function. Shor's is the one that forces the signature rewrite.
+
+## Why it matters for the replacement
+
+The signatures proposed to replace Bitcoin's are mostly [hash-based signatures](/glossary/hash-based-signature), built from a hash function and nothing else. Shor's has no purchase on them, so Grover's is the quantum attack their designers size them against. [SHRINCS](/glossary/shrincs), the scheme drafted for Bitcoin, uses 128-bit hash outputs and states its target as "128 bits of classical and 64 bits of quantum security": the Grover haircut, written into the specification. Two of its authors argued in 2025 that a real quantum attack would cost well above that bare figure, and that it gains little from running on many machines at once.
 
 See the [Quantum and Bitcoin rabbit hole](/rabbit-hole/quantum-and-bitcoin) for why the signature is the weak link, not the hash.

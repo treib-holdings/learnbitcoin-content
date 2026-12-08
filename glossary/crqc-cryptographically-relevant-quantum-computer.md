@@ -5,12 +5,13 @@ linkText:
   - "CRQC"
 draft: false
 published: "2026-06-01"
-updated: "2026-10-15"
+updated: "2026-12-08"
 shortDefinition: "The threshold at which a quantum computer is large and stable enough to break real-world cryptography - specifically, ECDSA on secp256k1 for Bitcoin."
 keyTakeaways:
   - "Threshold of quantum hardware capable of breaking real-world cryptography"
   - "Logical qubits, coherence time, and gate fidelity matter as much as raw qubit counts"
-  - "Current systems are orders of magnitude below CRQC for Bitcoin on multiple axes"
+  - "Estimates of the machine needed fell sharply in 2026: from millions of physical qubits to tens or hundreds of thousands, depending on the design"
+  - "No such machine has been demonstrated. Neutral-atom experiments so far compute on hundreds of qubits"
 sources:
   - { label: "Roetteler, Naehrig, Svore and Lauter - Quantum resource estimates for computing elliptic curve discrete logarithms, ASIACRYPT 2017 (at most 9n + 2 log2(n) + 10 logical qubits, which is 2,330 for a 256-bit curve, and about 1.3 x 10^11 Toffoli gates)", url: "https://arxiv.org/abs/1706.06752" }
   - { label: "Webber et al. - The Impact of Hardware Specifications on Reaching Quantum Advantage in the Fault Tolerant Regime (2021; 317 million physical qubits to break Bitcoin's 256-bit elliptic curve key within one hour, 13 million within one day, at a 0.1 percent gate error rate and a one-microsecond code cycle)", url: "https://arxiv.org/abs/2108.12371" }
@@ -18,6 +19,13 @@ sources:
   - { label: "Bluvstein et al. - Logical quantum processor based on reconfigurable atom arrays, Nature (December 6, 2023; up to 280 physical qubits and circuits with up to 48 logical qubits, using error detection)", url: "https://www.nature.com/articles/s41586-023-06927-3" }
   - { label: "BIP 361 - Post Quantum Migration and Legacy Signature Sunset (draft; academic road-maps now estimate a cryptographically-relevant quantum computer as early as 2027-2030, citing McKinsey's 2025 Quantum Technology Monitor)", url: "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki" }
   - { label: "Michele Mosca - Cybersecurity in an era with quantum computers, will we be ready? (IACR ePrint 2015/1075; a 1/2 chance of breaking RSA-2048 by 2031)", url: "https://eprint.iacr.org/2015/1075" }
+  - { label: "Ryan Babbush and eight co-authors, Craig Gidney among them - Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations (arXiv, March 30, 2026): the 256-bit elliptic curve problem with fewer than 1,200 logical qubits and 90 million Toffoli gates, or fewer than 1,450 and 70 million; on superconducting hardware, minutes using fewer than half a million physical qubits; a zero-knowledge proof in place of the circuits", url: "https://arxiv.org/abs/2603.28846" }
+  - { label: "Cain, Xu, King, Picard, Levine, Endres, Preskill, Huang and Bluvstein - Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits (arXiv, March 30, 2026): a few days for discrete logarithms on the P-256 curve with 26,000 physical qubits; experiments so far compute on arrays of hundreds of qubits and trap arrays of more than 6,000", url: "https://arxiv.org/abs/2603.28627" }
+  - { label: "Andre Schrottenloher - Optimized Point Addition Circuits for Elliptic Curve Discrete Logarithms (arXiv, June 1, 2026): published circuits with costs similar to the March paper's, for secp256k1", url: "https://arxiv.org/abs/2606.02235" }
+  - { label: "Thomas Haner and thirteen co-authors at IonQ - Computing 256-bit elliptic curve discrete logarithms in 26 days on a fault-tolerant trapped-ion quantum computer with 20,000 qubits (IACR ePrint 2026/1916, received September 8, 2026): secp256k1 in about 25.7 days using 19,397 physical qubits, on an architecture the authors propose", url: "https://eprint.iacr.org/2026/1916" }
+  - { label: "Craig Gidney - The French have the Quantum Circuits (June 1, 2026): 'It seems possible that cryptographically relevant quantum computers (CRQCs) could exist within years', which the post rates as possible (over 10 percent) but not likely (not over 50 percent)", url: "https://algassert.com/post/2602" }
+  - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
+  - { label: "Office of the National Cyber Director, NSA and CISA - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (December 2, 2026): recent advances 'do not present an immediate and widespread threat to that cryptography'", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" }
 relatedTerms:
   - post-quantum-bitcoin
   - shors-algorithm
@@ -27,6 +35,8 @@ relatedTerms:
   - schnorr-signature
   - elliptic-curve
   - public-key
+  - q-day
+  - public-key-exposure
 liveWidget: ~
 ---
 
@@ -39,37 +49,51 @@ CRQC is the working term for the scale of quantum hardware needed to actually br
 A quantum computer with N physical qubits is not equivalent to "N qubits of cryptographic-attack capability." Three factors separate raw hardware from CRQC status:
 
 - **Logical vs. physical qubits.** Quantum operations are noisy. Reliable computation requires error correction, which uses many physical qubits to encode each fault-tolerant logical qubit. The surface code needs 2d^2 - 1 physical qubits per logical qubit at code distance d, around a hundred for the distance-7 code Google demonstrated in 2024, and the error rates a Shor run needs are millions of times lower than those codes deliver, so the distance and the overhead have to grow well beyond that.
-- **Coherence time.** Quantum states decohere quickly. Running Shor's at cryptographic scale requires sustained coherence across millions of gate operations.
+- **Coherence time.** Quantum states decohere quickly. Running Shor's at cryptographic scale requires sustained coherence across tens of millions of gate operations.
 - **Gate fidelity.** Each quantum gate operation has an error rate. Lower fidelity means more error correction, which means more physical qubits per logical qubit. Once the hardware is below the code's threshold the payoff is exponential: on Google's Willow chip, every increase of two in code distance cut the logical error rate by a factor of 2.14, so small fidelity gains pay back disproportionately.
 
 ## What's needed for Bitcoin
 
-Working estimates for the hardware to break [secp256k1](/glossary/elliptic-curve) via Shor's algorithm:
+Estimates of the hardware needed to break [secp256k1](/glossary/elliptic-curve) with Shor's algorithm have fallen with each round of papers, and they fell again in 2026.
 
-- About 2,330 logical (error-corrected) qubits and on the order of 10^11 Toffoli gates, by the standard 2017 estimate
-- Millions of physical qubits once error correction is counted: a 2021 estimate puts it at 13 million to finish within a day, or 317 million to finish within an hour, assuming a surface code, a 0.1 percent gate error rate and a one-microsecond cycle
-- Sustained quantum coherence on the timescale of the full computation - hours to days
+**Logical qubits and gates.**
 
-The exact numbers depend on the assumptions: gate error rate, cycle time, how the qubits are wired together, and how long the attacker can afford to wait. None of the estimates are within a single order of magnitude of any system that exists today.
+- 2017: about 2,330 logical (error-corrected) qubits and on the order of 10^11 Toffoli gates, long the standard estimate.
+- March 2026: fewer than 1,200 logical qubits and 90 million Toffoli gates, or fewer than 1,450 and 70 million, in a paper by Ryan Babbush and eight co-authors. That is two to three times below a 2023 estimate on each count. The authors withheld the circuits and published a zero-knowledge proof that they exist. On June 1, 2026 Andre Schrottenloher, a researcher at Inria in France, published circuits of similar cost.
+
+**Physical qubits**, once error correction is counted. Each figure is for a different kind of machine:
+
+- 2021: 13 million to finish within a day, or 317 million within an hour, assuming a surface code, a 0.1 percent gate error rate and a one-microsecond cycle.
+- March 2026, superconducting: fewer than half a million, running for minutes.
+- March 2026, neutral atoms: about 26,000, running for a few days. That estimate is for P-256, a curve the same size as Bitcoin's.
+- September 2026, trapped ions: 19,397, running for about 26 days a try with an estimated 63 percent chance of success, for secp256k1 itself.
+
+These are designs on paper. Each assumes error rates, wiring and control that have so far been shown only at small scale, and the trapped-ion figure is for an architecture its own authors propose. But the distance between the estimates and the laboratory is no longer what it was. The neutral-atom paper notes that arrays of more than 6,000 atoms have already been trapped, against the 10,000 to 26,000 its design calls for. What nobody has shown is error-corrected computation at that scale: the same paper puts the experiments so far at "computation on arrays of hundreds of qubits".
 
 ## Where the hardware is
 
 Public quantum systems span multiple architectures, each with different scaling profiles:
 
 - **Superconducting circuits.** Google's Willow processors ran surface codes below the error-correction threshold in 2024: a 101-qubit distance-7 code holding one logical qubit at 0.143 percent error per cycle, with each increase of two in code distance cutting the logical error rate by a factor of 2.14.
-- **Neutral-atom arrays.** A processor with up to 280 trapped atoms ran circuits with up to 48 logical qubits in 2023, on small codes and with error detection rather than the deep correction a Shor run needs.
+- **Neutral-atom arrays.** A processor with up to 280 trapped atoms ran circuits with up to 48 logical qubits in 2023, on small codes and with error detection rather than the deep correction a Shor run needs. By March 2026, researchers in the field reported fault-tolerant operations below the error-correction threshold, computation on arrays of hundreds of qubits, and arrays of more than 6,000 trapped atoms.
 - **Trapped ions, photonics, topological qubits and other architectures** are in the same race, and the same three constraints apply to all of them.
 
-Across all of them, **demonstrated logical qubit counts are in the dozens at most, and only on small codes**. Raw physical qubit counts are the most visible metric in press releases, but they're not the binding constraint - gate fidelity, coherence time, and error-correction overhead matter more for actually running Shor's at cryptographic scale.
+Raw physical qubit counts are the most visible metric in press releases, but they're not the binding constraint - gate fidelity, coherence time, and error-correction overhead matter more for actually running Shor's at cryptographic scale. The attack needs more than a thousand logical qubits kept alive through tens of millions of gates. The demonstrations above held one logical qubit, or a few dozen on small codes.
 
-No demonstrated CRQC capability against any real-world cryptography exists. The gap remains multiple orders of magnitude on multiple axes.
+No CRQC has been demonstrated against any real-world cryptography. On raw qubit count the gap has narrowed a great deal on paper. On running a long error-corrected computation, it is still wide.
 
-## Why the timeline keeps slipping but not closing
+## Why the timeline is hard to call
 
-Forecasts have put a CRQC somewhere in the next ten to twenty years since at least 2015, when Michele Mosca estimated a one-in-two chance of RSA-2048 being broken by 2031. The frustrating pattern: each year brings real progress in qubit counts and error correction, but the engineering challenges scale superlinearly with system size. Adding qubits creates new noise problems; new noise problems require new error-correction overhead; new overhead pushes the CRQC threshold further away.
+Forecasts have put a CRQC somewhere in the next ten to twenty years since at least 2015, when Michele Mosca estimated a one-in-two chance of RSA-2048 being broken by 2031. Two things move at once. The hardware improves step by step, and every added qubit adds noise that has to be corrected. The estimate of what the hardware must do has been falling much faster, as the 2026 figures above show.
 
-But the trend line is still forward. The question isn't whether CRQCs are buildable in principle - Shor's algorithm proves they are - it's whether the engineering progress curve will eventually meet the threshold. The open question is *when*.
+Craig Gidney, one of the authors of the March 2026 paper, put it this way on June 1, 2026: "It seems possible that cryptographically relevant quantum computers (CRQCs) could exist within years." The same post rates that as not likely, meaning under a 50 percent chance, but possible, meaning over 10 percent.
 
-For Bitcoin, the implication is that the migration must start well before CRQC arrival, because coordinating the network on a new signature scheme takes years. [BIP-361's](/glossary/bip-361) authors cite this directly: *"academic road-maps now estimate a cryptographically-relevant quantum computer as early as 2027-2030."*
+For Bitcoin, the implication is that the migration must start well before a CRQC arrives, because coordinating the network on a new signature scheme takes years. [BIP-361's](/glossary/bip-361) authors cite this directly: *"academic road-maps now estimate a cryptographically-relevant quantum computer as early as 2027-2030."*
+
+## December 2026
+
+The pressure rose in December 2026 for a reason that is not only about quantum hardware. On December 2 the NSA [told the owners and operators of US national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) to "immediately accelerate the transition to post-quantum cryptography", saying that AI companies (its term is "Frontier SI companies") had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use". A joint statement from three US agencies the same day gave their assessment that the advances "do not present an immediate and widespread threat to that cryptography". Neither document says which systems are meant.
+
+Nine Bitcoin developers responded the next day by making post-quantum signatures their top priority. What they proposed is in [Post-Quantum Bitcoin](/glossary/post-quantum-bitcoin), and what a break would and would not mean for a coin is in [Q-Day](/glossary/q-day).
 
 See the [Quantum and Bitcoin rabbit hole](/rabbit-hole/quantum-and-bitcoin) for the honest timeline and what the migration window means in practice.

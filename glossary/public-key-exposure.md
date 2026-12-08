@@ -3,19 +3,20 @@ title: "Public Key Exposure"
 slug: public-key-exposure
 draft: false
 published: "2026-10-12"
-updated: "2026-10-15"
+updated: "2026-12-08"
 shortDefinition: "The state of a coin whose public key is out in the open, on the chain or in someone else's hands, so that anyone with a way to break the key, such as a future quantum computer, could spend it. Exposed is not the same as stolen. Some script types show the key from creation; hashed types show it on their first spend, which is why address reuse is the main way modern coins end up exposed."
 keyTakeaways:
   - "Two classes: always-exposed (P2PK, bare multisig, Taproot) show the key from creation; reuse-exposed (P2PKH, P2SH, P2WPKH, P2WSH) hide it behind a hash until the first spend, after which every later deposit to that address sits behind a public key"
   - "BIP-360 splits the threat into long exposure attacks on keys left public for years and short exposure attacks on keys in the mempool for minutes; wallet hygiene prevents the first class and cannot prevent the second"
-  - "ChainQuery's count at block 970,878 (snapshot 2026-10-11): about 35 percent of supply exposed, 7,105,243 BTC, of which 5,172,596 BTC is reuse-exposed, about one coin in four; the largest bucket is P2WPKH at 2,081,021 BTC"
+  - "ChainQuery's count at block 978,978 (snapshot 2026-12-06): about 35.7 percent of supply exposed, 7,185,508 BTC, of which 5,281,344 BTC is reuse-exposed, about one coin in four; the largest bucket is P2WPKH at 2,148,011 BTC"
 sources:
   - { label: "BIP-360 - Pay-to-Merkle-Root (P2MR): long exposure and short exposure attacks", url: "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" }
   - { label: "BIP-141 - Segregated Witness (P2WPKH and P2SH-P2WPKH: the key is in the witness)", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
   - { label: "BIP-341 - Taproot (the witness program is the tweaked public key)", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }
-  - { label: "ChainQuery - Quantum exposure report (figures from snapshot 2026-10-11, block 970,878)", url: "https://chainquery.com/reports/quantum-exposure" }
+  - { label: "ChainQuery - Quantum exposure report (figures from snapshot 2026-12-06, block 978,978)", url: "https://chainquery.com/reports/quantum-exposure" }
   - { label: "Project Eleven - Bitcoin Risq List", url: "https://bitcoin-risq-list.projecteleven.com/" }
   - { label: "Glassnode Research - Measuring Bitcoin's Quantum-Exposed Supply (May 20, 2026)", url: "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/" }
+  - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026): 'recent discoveries that impact the security of some cryptographic systems currently in use'", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
 relatedTerms:
   - address-reuse
   - post-quantum-bitcoin
@@ -33,10 +34,11 @@ relatedTerms:
   - nonce-reuse
   - crqc-cryptographically-relevant-quantum-computer
   - shors-algorithm
+  - q-day
 liveWidget: ~
 ---
 
-"Exposed" means the [public key](/glossary/public-key) that controls a coin is out of your hands: on the chain, where everyone can read it, or handed to someone else, as a shared [xpub](/glossary/xpub-extended-public-key) hands over every key under it. The counts on this page cover the on-chain case only. Exposed does not mean stolen. There is no known way to work a private key out of a public key on its own, and no cryptographically relevant quantum computer exists. Signing bugs such as [nonce reuse](/glossary/nonce-reuse) are a different problem: they leak the key through flawed signatures, not through the public key. What matters here is whether a hash still stands in front of the key.
+"Exposed" means the [public key](/glossary/public-key) that controls a coin is out of your hands: on the chain, where everyone can read it, or handed to someone else, as a shared [xpub](/glossary/xpub-extended-public-key) hands over every key under it. The counts on this page cover the on-chain case only. Exposed does not mean stolen. No published method works a private key out of a public key on its own, and no cryptographically relevant quantum computer has been demonstrated. (In December 2026 the NSA said that AI companies (its term is "Frontier SI companies") had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use", without saying which. [Q-Day](/glossary/q-day) sets out what is and is not known.) Signing bugs such as [nonce reuse](/glossary/nonce-reuse) are a different problem: they leak the key through flawed signatures, not through the public key. What matters here is whether a hash still stands in front of the key.
 
 Two classes:
 
@@ -47,6 +49,6 @@ Exposure follows the key, not the address string. One private key yields a P2PKH
 
 [BIP-360](/glossary/bip-360) names the two cases. A long exposure attack "Attempts to derive private keys from public keys that are exposed for an extended period of time; that is, longer than the window of time that a public key is generally exposed in the mempool while waiting to be confirmed." Short exposure attacks "cannot be prevented through wallet hygiene, as revealing a public key is necessary for spending." And the line that puts the job on users: "Protection from long exposure quantum attacks does not depend on the activation of post-quantum signatures in Bitcoin, but requires that users do not expose their public keys to attackers via public key reuse or other unsafe practices."
 
-How much is exposed depends on the counting rule. ChainQuery's quantum-exposure report at block 970,878 (snapshot 2026-10-11) put the total at about 35 percent of supply, 7,105,243 BTC. Of that, 5,172,596 BTC was reuse-exposed, about one coin in four, and the largest bucket was P2WPKH at 2,081,021 BTC: segwit-era wallets, not Satoshi's. Project Eleven's Risq List and Glassnode count under different rules, so the three figures bracket each other rather than agree to the coin.
+How much is exposed depends on the counting rule. ChainQuery's quantum-exposure report at block 978,978 (snapshot 2026-12-06) put the total at about 35.7 percent of supply, 7,185,508 BTC. Of that, 5,281,344 BTC was reuse-exposed, about one coin in four, and the largest bucket was P2WPKH at 2,148,011 BTC: segwit-era wallets, not Satoshi's. Project Eleven's Risq List and Glassnode count under different rules, so the three figures bracket each other rather than agree to the coin.
 
 The way out is the oldest advice in Bitcoin: use each address once, and if you already spent from a reused address, move everything there to a fresh hashed address in one transaction. The [Use It Once rabbit hole](/rabbit-hole/address-reuse) walks through why one spend exposes every later deposit. See [Address Reuse](/glossary/address-reuse), [Post-Quantum Bitcoin](/glossary/post-quantum-bitcoin) and the [Quantum and Bitcoin rabbit hole](/rabbit-hole/quantum-and-bitcoin).

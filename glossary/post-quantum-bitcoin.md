@@ -7,12 +7,13 @@ linkText:
   - "post-quantum"
 draft: false
 published: "2026-06-01"
-updated: "2026-10-15"
+updated: "2026-12-08"
 shortDefinition: "The set of protocol changes Bitcoin needs to stay secure against a sufficiently powerful quantum computer - concentrated in the signature schemes, not the hash function."
 keyTakeaways:
   - "Bitcoin's quantum exposure is in the signatures (ECDSA, Schnorr), not the hash function (SHA-256)"
   - "Over 34% of all BTC sits at addresses with revealed public keys - quantum-spendable once a CRQC arrives"
-  - "NIST has standardized two PQ signature candidates (ML-DSA, SLH-DSA); Bitcoin hasn't committed to one"
+  - "NIST has standardized two post-quantum signature schemes (ML-DSA, SLH-DSA). Bitcoin has committed to none"
+  - "In December 2026 nine developers made post-quantum signatures their top priority, and a design followed built on SHRINCS, a hash-based scheme drafted for Bitcoin. It is a design, not a decision"
 sources:
   - { label: "BIP-361 - Post Quantum Migration and Legacy Signature Sunset, draft assigned 2026-02-11: as of March 1, 2026, over 34% of all bitcoin have revealed a public key on-chain; Phase A at 160,000 blocks (about 3 years) after activation and Phase B 2 years after that; requires a TBD Post Quantum Signature BIP; the rescue example is a BIP-32 hardened-derivation proof, and no rescue protocol is currently believed possible for P2PK", url: "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki" }
   - { label: "NIST - NIST Releases First 3 Finalized Post-Quantum Encryption Standards (August 13, 2024): FIPS 204 (ML-DSA, from CRYSTALS-Dilithium) and FIPS 205 (SLH-DSA, from SPHINCS+) are the two signature standards; a draft FIPS 206 built around FALCON, to be called FN-DSA, was still to come", url: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" }
@@ -20,11 +21,23 @@ sources:
   - { label: "Aggarwal, Brennen, Lee, Santha, Tomamichel - Quantum attacks on Bitcoin, and how to protect against them (arXiv, October 28, 2017): proof-of-work is relatively resistant to quantum speedup; the elliptic curve signature scheme could be completely broken as early as 2027 by the most optimistic estimates", url: "https://arxiv.org/abs/1710.10377" }
   - { label: "NIST IR 8105 - Report on Post-Quantum Cryptography (April 2016): Grover's algorithm gives a quadratic speed-up on unstructured search, so symmetric ciphers and hash functions need larger sizes rather than replacement", url: "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf" }
   - { label: "Global Risk Institute - Quantum Threat Timeline Report 2024, executive summary (December 2024): experts gave likelihood ranges for a CRQC over 5 to 30 years; about 34% within a decade on an optimistic reading and about 19% on a pessimistic one", url: "https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf" }
+  - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026): post-quantum signatures as their top priority; proposals to be drafted by the end of January 2027; 'not aware of any concrete attacks'", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026): an output type like P2MR with SHRINCS as a cornerstone, a P-521 option, a hybrid of the two and a Tripwire; no stance on freezing or burning vulnerable coins", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Office of the National Cyber Director, NSA and CISA - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" }
+  - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
+  - { label: "Craig Gidney - The French have the Quantum Circuits (June 1, 2026): a quantum computer able to break today's cryptography 'within years' is possible (over 10 percent) but not likely (not over 50 percent)", url: "https://algassert.com/post/2602" }
 relatedTerms:
   - shors-algorithm
   - grovers-algorithm
   - crqc-cryptographically-relevant-quantum-computer
+  - q-day
+  - public-key-exposure
+  - bip-360
   - bip-361
+  - shrincs
+  - hash-based-signature
+  - hybrid-signature
+  - tripwire
   - ml-dsa-dilithium
   - slh-dsa-sphincs-plus
   - ecdsa-elliptic-curve-digital-signature-algorithm
@@ -70,15 +83,28 @@ Never-spent P2PKH and P2WPKH addresses are quantum-safe today. The pubkey is has
 
 NIST finalized two post-quantum signature standards in August 2024 - [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) ([ML-DSA](/glossary/ml-dsa-dilithium), based on Dilithium) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) ([SLH-DSA](/glossary/slh-dsa-sphincs-plus), based on SPHINCS+). A third (Falcon, to become FN-DSA) is still in standardization.
 
-For Bitcoin specifically, the migration framework is [BIP-361](/glossary/bip-361) - a draft proposal that sunsets ECDSA and Schnorr spends over five years via a two-phase soft fork. The PQ signature scheme itself is deferred to a separate "TBD Post Quantum Signature BIP" that hasn't been published yet.
+For Bitcoin specifically, the migration framework is [BIP-361](/glossary/bip-361) - a draft proposal that sunsets ECDSA and Schnorr spends over five years via a two-phase soft fork. The PQ signature scheme itself is deferred to a separate "TBD Post Quantum Signature BIP". The nearest thing is the [SHRINCS](/glossary/shrincs) draft of August 2026, which has no BIP number yet.
 
 One consequence worth naming: under BIP-361's Phase B, coins at legacy outputs can only move through a rescue protocol, and the BIP's example is a [BIP-32](/glossary/bip-32) hardened-derivation proof that a quantum attacker holding only the public key cannot produce. [Satoshi's](/glossary/satoshi-nakamoto) P2PK outputs predate BIP-32 (2012), and the BIP says no rescue protocol is currently believed possible for P2PK at all, pointing to a separate "Hourglass" proposal for those coins instead. Under BIP-361 alone, they are permanently locked. Whether that's a feature or a bug is the most charged part of the debate.
+
+## Where it stands (December 2026)
+
+On December 3, 2026, nine Bitcoin developers announced on the bitcoin-dev list that "the availability of post-quantum signatures in Bitcoin" was now their top priority. They said they intend to draft proposals by the end of January 2027: a signature scheme, its integration into Bitcoin Script, and at least one new output type. They cited recent events, among them discoveries the US government had referred to the day before, and wrote that they were "not aware of any concrete attacks".
+
+Four days later a design followed on Delving Bitcoin, posted by Antoine Poinsot for ten contributors. In outline:
+
+- **A new output type** shaped like [BIP-360's](/glossary/bip-360) P2MR: the address commits to a tree of scripts and shows no public key.
+- **[SHRINCS](/glossary/shrincs) as its cornerstone.** A [hash-based signature](/glossary/hash-based-signature) drafted for Bitcoin, not one of NIST's two as standardized.
+- **An elliptic-curve option on a larger curve**, P-521, and a [hybrid](/glossary/hybrid-signature) that requires both kinds of signature. The post gives "immediate concerns about the security of 256-bit elliptic curves" as the reason for the larger curve. It names no attack.
+- **A [Tripwire](/glossary/tripwire)** that would switch the elliptic-curve option off if that curve is ever shown broken. Its authors describe it as a way to set expectations, not as a security mechanism, and do not expect it to fire.
+
+It is a design, and the first day of replies argued over much of it. Nothing has been activated or scheduled. The new output type would be opt-in. What should happen to coins that never move, which is BIP-361's subject, is a separate question, and the design says its authors take no position on it.
 
 ## The timeline
 
 Estimates for when a [cryptographically-relevant quantum computer (CRQC)](/glossary/crqc-cryptographically-relevant-quantum-computer) arrives range from "as early as 2027" (Aggarwal et al., 2017) to multiple decades out. BIP-361's authors cite academic roadmaps pointing at 2027-2030. The Global Risk Institute's 2024 expert survey spreads the odds across a 5-to-30-year window, with roughly a one-in-five to one-in-three chance inside ten years.
 
-The discipline is to plan for the optimistic case. The optimistic case has been "as early as 2027" since 2017, and the threshold keeps moving forward as quantum advances meet the engineering reality of error correction. The trend line is toward eventual capability - when, not whether. The five-year migration window in BIP-361 isn't paranoia; it's roughly the time it actually takes to coordinate wallets, exchanges, and custodians on a new signature scheme.
+The discipline is to plan for the optimistic case. In 2026 that case got harder to dismiss: the estimated size of the machine fell from millions of physical qubits to tens or hundreds of thousands (see [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer)), and one of the researchers behind the new estimates rated such a machine "within years" as not likely, meaning under a 50 percent chance, but possible, meaning over 10 percent. On December 2, 2026 the NSA told the operators of US national security systems to "immediately accelerate" their own move to post-quantum cryptography, citing discoveries disclosed by AI companies, which it did not describe, alongside the quantum threat. Three US agencies said the same day that those advances "do not present an immediate and widespread threat". The trend line is toward eventual capability - when, not whether. The five-year migration window in BIP-361 isn't paranoia; it's roughly the time it actually takes to coordinate wallets, exchanges, and custodians on a new signature scheme.
 
 Go deeper in the [Quantum and Bitcoin rabbit hole](/rabbit-hole/quantum-and-bitcoin) - the full exposure measurement, what is and is not at risk, the honest timeline, and what to actually do today.
 
