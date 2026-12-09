@@ -50,15 +50,15 @@ doctoral student at ETH Zurich. Another paper with Wattenhofer, in March
 that malleability attacks had drained its accounts, and concluded that
 such attacks "did not have any substantial influence in the loss of
 bitcoins incurred by MtGox". A 2015 paper with Wattenhofer, taken up in
-his thesis of 2016, proposed two-way payment channels. He drafted the
+his thesis of 2016, proposed a design for two-way payment channels. He drafted the
 onion routing part of the Lightning specification in 2016, from what his
 mail calls "Olaoluwa's Sphinx implementation", was the buyer in a test
 payment on the test network reported that October, and tagged version
 0.6 of c-lightning in 2018; he is second, after Rusty Russell, by number
 of commits in that repository. In April 2018 he announced the eltoo
 paper, of which he is the first of three authors, and proposed the
-signature flag it needs in what became BIP 118, which credits the flag
-to Joseph Poon and Thaddeus Dryja. A revision by Anthony Towns replaced
+signature flag it needs in what became BIP 118, which as filed credited the
+flag to Joseph Poon and Thaddeus Dryja. A revision by Anthony Towns replaced
 that BIP's text in 2021; Decker is still its first author. His DNS seed
 was in Bitcoin's code from 2014 to 2024. The eltoo paper gives his
 affiliation as Blockstream, and his GitHub profile names the company

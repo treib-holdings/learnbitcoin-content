@@ -135,9 +135,9 @@
     ]
   },
   {
-    "id": "2008-08-20-satoshi-nakamoto-asks-him-to-check-the-hashcash",
+    "id": "2008-08-20-a-mail-under-satoshi-s-name-asks-him-to-check",
     "date": "2008-08-20",
-    "title": "Satoshi Nakamoto asks him to check the Hashcash citation",
+    "title": "A mail under Satoshi's name asks him to check the citation",
     "line": "As a 2024 judgment prints the mails: \"I'm getting ready to release a paper that references your Hashcash paper\". Back replies the next day: \"Yes citation looks fine\", and points to Wei Dai's b-money.",
     "page": "/glossary/whitepaper",
     "importance": 3,
@@ -1479,10 +1479,7 @@
       "label": "bitcoin.org (Bitcoin Project) notice, Wayback Machine capture of March 13, 2013 - 11/12 March 2013 Chain Fork Information",
       "url": "http://web.archive.org/web/20130313221825/http://bitcoin.org/chainfork.html",
       "publisher": "bitcoin.org, 2013 archive copy"
-    },
-    "people": [
-      "marek-palatinus"
-    ]
+    }
   },
   {
     "id": "2013-03-11-warns-the-forum-about-weak-brain-wallet",
@@ -1843,7 +1840,7 @@
     "id": "2013-05-19-asks-the-list-for-a-second-chain-to-try-new",
     "date": "2013-05-19",
     "title": "Asks the list for a second chain to try new features on",
-    "line": "He calls it \"bitcoin-staging\". By October the move is one way: \"It cant be reanimated, its dead.\" In March 2014: \"Greg Maxwell proposed in Dec last year a practically compact way to do 2-way pegging\".",
+    "line": "He calls it \"bitcoin-staging\". By October coins move one way: \"It cant be reanimated, its dead.\" In March 2014: \"Greg Maxwell proposed in Dec last year a practically compact way to do 2-way pegging\".",
     "page": "/glossary/sidechain",
     "importance": 3,
     "people": [
@@ -1858,12 +1855,12 @@
       {
         "label": "Adam Back, bitcoin-development mailing list - mail of October 14, 2013: 'It cant be reanimated, its dead.'",
         "url": "https://www.learnbitcoin.com/archive/m/20131014180807.GA32082%40netbook.cypherspace.org",
-        "publisher": "bitcoin-development mailing list"
+        "publisher": "his mail of October 14, 2013"
       },
       {
         "label": "Adam Back, bitcoin-development mailing list - mail of March 16, 2014 on two-way pegging",
         "url": "https://www.learnbitcoin.com/archive/m/20140316225819.GA19846%40netbook.cypherspace.org",
-        "publisher": "bitcoin-development mailing list"
+        "publisher": "his mail of March 16, 2014"
       }
     ]
   },
@@ -2132,12 +2129,12 @@
       {
         "label": "gmaxwell, BitcoinTalk - Confidential Transactions (June 9, 2015): 'To build CT I had to implement several new cryptosystems'",
         "url": "https://bitcointalk.org/index.php?topic=1085273.msg11572844#msg11572844",
-        "publisher": "BitcoinTalk"
+        "publisher": "Greg Maxwell's post of 2015"
       },
       {
         "label": "The first page of that thread as captured on September 7, 2015: the sentence stands there",
         "url": "https://web.archive.org/web/20150907121553/https://bitcointalk.org/index.php?topic=1085273.0",
-        "publisher": "Internet Archive"
+        "publisher": "that thread as captured in 2015"
       }
     ]
   },
@@ -2725,7 +2722,7 @@
     "id": "2014-06-08-publishes-elliptic-curve-lessons-with-their",
     "date": "2014-06-08",
     "title": "Publishes elliptic curve lessons with their code",
-    "line": "Part 4: \"In just 44 lines of code, with no special functions or imports, we produce the elliptic curve public key for use in Bitcoin.\" It was released first. Part 5, on June 12, signs and verifies.",
+    "line": "Part 4: \"In just 44 lines of code, with no special functions or imports, we produce the elliptic curve public key for use in Bitcoin.\" It preceded parts 1 to 3. Part 5, on June 12, signs and verifies.",
     "page": "/glossary/elliptic-curve",
     "importance": 3,
     "people": [
@@ -2993,7 +2990,7 @@
       {
         "label": "Blockstream - its team page as captured on February 28, 2015",
         "url": "https://web.archive.org/web/20150228003347/http://www.blockstream.com/team/",
-        "publisher": "Internet Archive"
+        "publisher": "its team page of February 2015"
       },
       {
         "label": "Adam Back, adam3.us - About: 'I am co-founder and CEO of blockstream.' (on the page since July 29, 2017)",
@@ -3274,12 +3271,12 @@
       {
         "label": "Gavin Andresen, bitcoin-development mailing list - reply of May 30, 2015 (UTC)",
         "url": "https://www.learnbitcoin.com/archive/m/CABsx9T309r6rT%2BsVtOb0Qmi%3DPLr%2BCUGApmLjuXs-_NcMS4K%3Dgg%40mail.gmail.com",
-        "publisher": "bitcoin-development mailing list"
+        "publisher": "Gavin Andresen's reply"
       },
       {
         "label": "Adam Back, bitcoin-development mailing list - mail of June 1, 2015",
         "url": "https://www.learnbitcoin.com/archive/m/CALqxMTHfU5%2B1ezP-Jnn5obpd621EHwpstseFzTjAvOdhDkfj%3Dg%40mail.gmail.com",
-        "publisher": "bitcoin-development mailing list"
+        "publisher": "his mail of June 1"
       }
     ]
   },
@@ -3304,7 +3301,7 @@
     "id": "2015-06-09-publishes-confidential-transactions",
     "date": "2015-06-09",
     "title": "Publishes Confidential Transactions",
-    "line": "It hides amounts \"while preserving the ability of the public network to verify that the ledger entries still add up\". He writes that it is \"being explored in the Elements sidechain\".",
+    "line": "It hides amounts \"while preserving the ability of the public network to verify that the ledger entries still add up\". He writes that the work \"was originally proposed by Adam Back\".",
     "page": "/people/greg-maxwell",
     "importance": 3,
     "people": [
@@ -3562,7 +3559,7 @@
     "id": "2015-08-10-states-i-have-not-taken-anyone-s-bitcoins",
     "date": "2015-08-10",
     "title": "States: \"I have not taken anyone's bitcoins\"",
-    "line": "\"I want to be absolutely clear - other than by accident (and those coins were returned within minutes) - I have not taken anyone's bitcoins.\" The 733 BTC, they add, is \"the most they ever held\".",
+    "line": "\"I want to be absolutely clear - other than by accident (and those coins were returned within minutes) - I have not taken anyone's bitcoins.\" The 733 BTC, they add, is the most the wallets ever held.",
     "page": "/rabbit-hole/quindecillions",
     "importance": 3,
     "people": [
@@ -3629,7 +3626,7 @@
     "id": "2015-08-16-tells-nodes-that-back-bigger-blocks-to-install",
     "date": "2015-08-16",
     "title": "Tells nodes that back bigger blocks to \"install XT today\"",
-    "line": "His post on X: \"If you run a full node, and support bigger blocks so more people around the world can use Bitcoin, install XT today\". It is still August 15 in the United States.",
+    "line": "His post on X: \"If you run a full node, and support bigger blocks so more people around the world can use Bitcoin, install XT today\".",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -3646,7 +3643,7 @@
     "id": "2015-08-21-writes-that-bip-37-s-filtering-gives-little-to",
     "date": "2015-08-21",
     "title": "Writes that BIP 37's filtering gives \"little to no privacy\"",
-    "line": "Reviving Peter Todd's draft of a service bit, he writes that BIP 37's filtering \"has been shown to provide little to no privacy\". He is one of BIP 37's two authors. It becomes BIP 111, with Todd.",
+    "line": "Reviving Peter Todd's draft of a service bit, he writes that BIP 37's filtering \"has been shown to provide little to no privacy\". He is one of BIP 37's two authors. The bit becomes BIP 111, with Todd.",
     "page": "/glossary/bip-37",
     "importance": 3,
     "people": [
@@ -3860,7 +3857,7 @@
     "source": {
       "label": "Scaling Bitcoin Hong Kong, December 6 and 7, 2015 - the workshop's own page: 'Segregated witness and its impact on scalability', December 7th, 09:05 (Hong Kong time)",
       "url": "https://hongkong2015.scalingbitcoin.org/",
-      "publisher": "Scaling Bitcoin Hong Kong, programme"
+      "publisher": "Scaling Bitcoin Hong Kong, program"
     },
     "support": [
       {
@@ -4202,10 +4199,23 @@
     ]
   },
   {
-    "id": "2016-02-20-his-name-is-under-the-hong-kong-roundtable",
-    "date": "2016-02-20",
+    "id": "2016-02-21-hong-kong-roundtable-ends-in-a-segwit",
+    "date": "2016-02-21",
+    "title": "Hong Kong roundtable ends in a SegWit-for-2 MB deal",
+    "line": "",
+    "page": "/rabbit-hole/block-size-war",
+    "importance": 2,
+    "source": {
+      "label": "Bitcoin Roundtable, Medium (Wayback Machine capture of February 20, 2016, 20:41 UTC) - Bitcoin Roundtable Consensus",
+      "url": "https://web.archive.org/web/20160220204109/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
+      "publisher": "Bitcoin Roundtable statement, archive copy"
+    }
+  },
+  {
+    "id": "2016-02-21-his-name-is-under-the-hong-kong-roundtable",
+    "date": "2016-02-21",
     "title": "His name is under the Hong Kong roundtable statement",
-    "line": "It puts SegWit first, then a hard fork \"with broad support\". A February 20 capture lists him as \"Individual\"; one of April 2 as \"President\" of Blockstream; five others as Bitcoin Core contributors.",
+    "line": "It puts SegWit first, then a hard fork \"with broad support\". A February 20 (UTC) capture lists him as \"Individual\"; by April 2 as \"President\" of Blockstream; five others as Bitcoin Core contributors.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -4220,22 +4230,9 @@
       {
         "label": "The same page as captured on April 2, 2016",
         "url": "https://web.archive.org/web/20160402120259/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
-        "publisher": "Internet Archive"
+        "publisher": "the same page as captured on April 2, 2016"
       }
     ]
-  },
-  {
-    "id": "2016-02-21-hong-kong-roundtable-ends-in-a-segwit",
-    "date": "2016-02-21",
-    "title": "Hong Kong roundtable ends in a SegWit-for-2 MB deal",
-    "line": "",
-    "page": "/rabbit-hole/block-size-war",
-    "importance": 2,
-    "source": {
-      "label": "Bitcoin Roundtable, Medium (Wayback Machine capture of February 20, 2016, 20:41 UTC) - Bitcoin Roundtable Consensus",
-      "url": "https://web.archive.org/web/20160220204109/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
-      "publisher": "Bitcoin Roundtable statement, archive copy"
-    }
   },
   {
     "id": "2016-02-25-a-paper-they-co-wrote-measures-brain-wallet-use",
@@ -4408,9 +4405,9 @@
     "support": []
   },
   {
-    "id": "2016-06-03-answers-a-poster-who-wrote-that-he-dislikes",
+    "id": "2016-06-03-answers-a-poster-who-wrote-that-ver-dislikes",
     "date": "2016-06-03",
-    "title": "Answers a poster who wrote that he dislikes Bitcoin Core",
+    "title": "Answers a poster who wrote that Ver dislikes Bitcoin Core",
     "line": "\"Way to put words in my mouth!\" Then: \"I like Core, but they are misguided on the economics of this issue.\" And: \"I love Segwit, but it was supposed to be ready in April\".",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
@@ -4636,7 +4633,7 @@
     "id": "2016-12-15-puts-bip-2-his-rewrite-of-the-bip-process-into",
     "date": "2016-12-15",
     "title": "Puts BIP 2, his rewrite of the BIP process, into force",
-    "line": "He had told the list: \"I plan to merge this on December 14th.\" The merge is stamped 04:23 UTC on December 15, late on the 14th in US time. BIP 2 governs BIPs until BIP 3 replaces it in January 2026.",
+    "line": "He had told the list: \"I plan to merge this on December 14th.\" The merge is stamped 04:23 UTC on December 15. BIP 2 governs BIPs until BIP 3 replaces it in January 2026.",
     "page": "/rabbit-hole/bip-process",
     "importance": 3,
     "people": [
@@ -4811,7 +4808,7 @@
     "id": "2017-04-01-calls-an-x-y-hard-fork-compromise-not-a-new",
     "date": "2017-04-01",
     "title": "Calls an \"X+Y\" hard-fork compromise \"not a new proposal\"",
-    "line": "A day after \"Segwit2Mb\" reaches the list: this \"X+Y\" compromise \"is not a new proposal\". On the SegWit2x list, June 14: \"Rushing a hard-fork seems highly likely to lead to a major problems.\"",
+    "line": "A day after \"Segwit2Mb\" reaches the list he says this \"X+Y\" compromise \"is not a new proposal\". On the SegWit2x list, June 14: \"Rushing a hard-fork seems highly likely to lead to a major problems.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -4826,12 +4823,12 @@
       {
         "label": "Dr Adam Back, SegWit2x mailing list - mail of June 14, 2017 (UTC)",
         "url": "https://www.learnbitcoin.com/archive/lists/segwit2x/t/2017/alpha-milestone#m-ffb7f53c",
-        "publisher": "SegWit2x mailing list"
+        "publisher": "his mail to the SegWit2x list"
       },
       {
         "label": "Sergio Demian Lerner, bitcoin-dev mailing list - Segwit2Mb - combined soft/hard fork - Request For Comments (March 31, 2017)",
         "url": "https://www.learnbitcoin.com/archive/m/CAKzdR-oN6tGvGSb04_awCf%3DJsf3wgKJN5xUhCr8G2D2W9YgJww%40mail.gmail.com",
-        "publisher": "bitcoin-dev mailing list"
+        "publisher": "Sergio Demian Lerner's proposal"
       }
     ]
   },
@@ -5470,9 +5467,9 @@
     }
   },
   {
-    "id": "2017-11-08-belshe-s-mail-suspends-the-segwit2x-fork-over",
+    "id": "2017-11-08-belshe-s-mail-closed-by-six-names-garzik-s-one",
     "date": "2017-11-08",
-    "title": "Belshe's mail suspends the SegWit2x fork over six names, Garzik's one",
+    "title": "Belshe's mail, closed by six names, Garzik's one, suspends SegWit2x",
     "line": "\"Until then, we are suspending our plans for the upcoming 2MB upgrade.\" Reasons given: no \"sufficient consensus\"; \"keeping the community together\" outweighs larger blocks. Six names; Belshe sent it.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
@@ -5491,7 +5488,7 @@
     "id": "2017-11-11-turns-to-bitcoin-cash-after-segwit2x-is",
     "date": "2017-11-11",
     "title": "Turns to Bitcoin Cash after SegWit2x is suspended",
-    "line": "Three days after Mike Belshe's mail suspends the SegWit2x fork he posts: \"#BitcoinCash is what I started working on in 2011: a store of value AND means of exchange.\"",
+    "line": "Three days after the mail Mike Belshe sent, closed by six names, suspends the SegWit2x fork he posts: \"#BitcoinCash is what I started working on in 2011: a store of value AND means of exchange.\"",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -5519,7 +5516,7 @@
     "id": "2017-11-12-posts-all-bitcoin-core-had-to-do-was-compromise",
     "date": "2017-11-12",
     "title": "Posts \"All #Bitcoin Core had to do was compromise.\"",
-    "line": "His post on X, four days after the mail that suspended the SegWit2x fork over six names, his among them.",
+    "line": "His post on X, four days after the mail closed by six names, his among them, that suspended the SegWit2x fork.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 3,
     "people": [
@@ -6133,7 +6130,7 @@
     "id": "2019-08-19-announces-miniscript",
     "date": "2019-08-19",
     "title": "Announces Miniscript",
-    "line": "He describes to the developer list \"a language for writing (a subset of) Bitcoin Scripts in a structured way, enabling analysis, composition, generic signing and more\", built with two co-workers.",
+    "line": "He describes to the developer list \"a language for writing (a subset of) Bitcoin Scripts in a structured way\", the result of work with Andrew Poelstra and Sanket Kanjalkar.",
     "page": "/people/pieter-wuille",
     "importance": 3,
     "people": [
@@ -6196,7 +6193,7 @@
     "id": "2019-11-07-tells-the-developer-list-of-a-flaw-in-bech32",
     "date": "2019-11-07",
     "title": "Tells the developer list of a flaw in bech32",
-    "line": "He writes that bech32, the checksum he designed, \"has a mutation weakness\" that someone else found: \"I'm sorry it wasn't caught earlier.\" The repaired format, bech32m, is his BIP 350.",
+    "line": "He writes that bech32 \"has a mutation weakness\" that someone else found: \"I'm sorry it wasn't caught earlier.\" The repaired format, bech32m, is his BIP 350.",
     "page": "/glossary/bech32m",
     "importance": 3,
     "people": [
@@ -6340,7 +6337,7 @@
     "id": "2020-07-14-posts-a-draft-on-how-soft-forks-should-activate",
     "date": "2020-07-14",
     "title": "Posts a draft on how soft forks should activate",
-    "line": "It builds on a method Matt Corallo posted in January; its threshold \"starts at 95%, gradually decreases until 50%, then mandatorily activates\". Towns leans to BIP 8 first. It never becomes a BIP.",
+    "line": "It builds on a method Matt Corallo posted in January; its threshold \"starts at 95%, gradually decreases until 50%, then mandatorily activates\". It never becomes a BIP. Towns leans to BIP 8 first.",
     "page": "/rabbit-hole/bip-process",
     "importance": 3,
     "people": [
@@ -6510,7 +6507,7 @@
     "id": "2021-02-28-suggests-a-plain-flag-day-to-activate-taproot",
     "date": "2021-02-28",
     "title": "Suggests a plain flag day to activate Taproot",
-    "line": "He suggests \"a traditional, no-frills, flag-day (or -height) activation with a flag day of roughly August, 2022\". Taproot is activated by another method, which this site's Taproot chapter tells.",
+    "line": "He suggests \"a traditional, no-frills, flag-day (or -height) activation with a flag day of roughly August, 2022\". Taproot is activated by another method, which this site's Taproot rabbit hole tells.",
     "page": "/rabbit-hole/how-taproot-works",
     "importance": 3,
     "people": [
@@ -6584,9 +6581,9 @@
     }
   },
   {
-    "id": "2021-06-29-writes-down-descriptors-as-seven-bips",
+    "id": "2021-06-29-writes-down-descriptors-as-seven-bips-with",
     "date": "2021-06-29",
-    "title": "Writes down descriptors as seven BIPs",
+    "title": "Writes down descriptors as seven BIPs, with Pieter Wuille",
     "line": "\"I've decided to split it into 7 BIPs, rather than a single one\", she tells the developer list. A week earlier she had proposed Taproot fields for PSBT and a key derivation scheme for Taproot.",
     "page": "/people/ava-chow",
     "importance": 3,
@@ -6628,7 +6625,7 @@
     "id": "2021-07-08-adds-himself-to-bitcoin-optech-s-site",
     "date": "2021-07-08",
     "title": "Adds himself to Bitcoin Optech's site",
-    "line": "His own commit, \"Add Murch to associates\", lists him as \"Engineer, Optech\". The oldest recap on Optech's podcast page, of July 27, 2022, names him; the host calls him \"my co-host, Murch\".",
+    "line": "His own commit, \"Add Murch to associates\", lists him as \"Engineer, Optech\". The oldest recap on Optech's podcast page, of July 27, 2022, names him; in 2024 the host says \"my co-host, Murch\".",
     "page": "/people/mark-erhardt",
     "importance": 3,
     "people": [
@@ -7591,7 +7588,7 @@
     "id": "2024-03-17-posts-about-his-new-book-hijacking-bitcoin",
     "date": "2024-03-17",
     "title": "Posts about his new book, Hijacking Bitcoin",
-    "line": "\"Hijacking Bitcoin: The Hidden History of BTC\" tells, its site says, \"the untold story of Bitcoin's deviation from its original design\". He gives April 5 as the release date.",
+    "line": "\"Hijacking Bitcoin: The Hidden History of BTC\", with Steve Patterson, tells, its site says, \"the untold story of Bitcoin's deviation from its original design\". He gives April 5 as the release date.",
     "page": "/people/roger-ver",
     "importance": 3,
     "people": [
@@ -8155,7 +8152,7 @@
     "id": "2025-04-30-argues-that-filtering-data-out-of-transactions",
     "date": "2025-04-30",
     "title": "Argues that filtering data out of transactions cannot work",
-    "line": "\"In a permissionless system, attempting to filter encoded data is a losing proposition.\" Towns approves lifting the limit; marking its setting for removal \"doesn't seem necessary to me\".",
+    "line": "\"In a permissionless system, attempting to filter encoded data is a losing proposition.\" Towns approves lifting the OP_RETURN limit; marking its setting for removal \"doesn't seem necessary to me\".",
     "page": "/glossary/opreturn",
     "importance": 3,
     "people": [
@@ -8705,7 +8702,7 @@
     "id": "2026-06-25-steps-down-as-a-maintainer-of-libsecp256k1",
     "date": "2026-06-25",
     "title": "Steps down as a maintainer of libsecp256k1",
-    "line": "At the developers' meeting: \"I'm stepping down as a libsecp256k1 maintainer.\" Nick cites a lack of \"the time and attention that the role deserves\". The key leaves the security contacts on June 30.",
+    "line": "At the developers' meeting: \"I'm stepping down as a libsecp256k1 maintainer.\" Nick cites a lack of \"the time and attention that the role deserves\". Nick's key leaves the security contacts on June 30.",
     "page": "/people/jonas-nick",
     "importance": 3,
     "people": [
@@ -8788,7 +8785,7 @@
     "id": "2026-08-08-knots-nodes-that-applied-bip-110-reject-block",
     "date": "2026-08-08",
     "title": "Knots nodes that applied BIP 110 reject block 961,632",
-    "line": "Block 961,632 does not signal for BIP 110, so nodes that applied it reject it. This site calls the chain they left the main chain; the Knots notes say miners \"abandoned Bitcoin en masse\".",
+    "line": "Block 961,632 does not signal for BIP 110, so nodes applying it reject it. This site calls the chain they rejected the main chain; the Knots notes say \"most former miners abandoned Bitcoin en masse\".",
     "page": "/glossary/bitcoin-knots",
     "importance": 3,
     "people": [
@@ -8816,7 +8813,7 @@
     "id": "2026-08-10-luke-dashjr-is-removed-as-a-bip-editor-on-mark",
     "date": "2026-08-10",
     "title": "Luke Dashjr is removed as a BIP editor on Mark Erhardt's motion",
-    "line": "On August 9 Erhardt moves that Dashjr be removed. Dashjr replies: \"These are false accusations. I have followed the BIP process consistently for years.\" Jon Atack merges the change the next day.",
+    "line": "On August 9 Erhardt moves that Dashjr be removed, giving reasons. Dashjr: \"These are false accusations. I have followed the BIP process consistently for years.\" Jon Atack merges it the next day.",
     "page": "/rabbit-hole/bip-process",
     "importance": 3,
     "people": [

@@ -27,7 +27,7 @@ reviewedAt: "2026-11-28"
 sources:
   - { label: "Pieter Wuille, Jonas Nick, Anthony Towns - BIP 341, Taproot: SegWit version 1 spending rules", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }
   - { label: "Pieter Wuille, Jonas Nick, Anthony Towns - BIP 342, Validation of Taproot Scripts", url: "https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki" }
-  - { label: "Anthony Towns, bitcoin-dev mailing list - mail of August 2, 2015 (UTC), the oldest under the name in our archive", url: "https://www.learnbitcoin.com/archive/m/20150802223545.GA14286%40navy" }
+  - { label: "Anthony Towns, bitcoin-dev mailing list - mail of August 2, 2015 (UTC), the oldest under the name in our archive of that list", url: "https://www.learnbitcoin.com/archive/m/20150802223545.GA14286%40navy" }
   - { label: "Anthony Towns, bitcoin-dev mailing list - reply of January 23, 2018 in the Taproot thread", url: "https://www.learnbitcoin.com/archive/m/20180123064419.GA1296%40erisian.com.au" }
   - { label: "Christian Decker, Anthony Towns - BIP 118, SIGHASH_ANYPREVOUT for Taproot Scripts (status Draft)", url: "https://github.com/bitcoin/bips/blob/master/bip-0118.mediawiki" }
   - { label: "bitcoin/bips commit 5e05217 - Update BIP 118 for taproot, rename to ANYPREVOUT (Anthony Towns; merged July 8, 2021); until then the BIP was titled SIGHASH_NOINPUT, sole author Christian Decker", url: "https://github.com/bitcoin/bips/commit/5e05217" }
@@ -48,7 +48,7 @@ sources:
 
 Anthony Towns is the third of three authors of the Taproot and
 Tapscript BIPs, 341 and 342, after Pieter Wuille and Jonas Nick. The
-oldest mail under the name in our archive of the developer list is of
+oldest mail under the name in our archive of the bitcoin-dev list is of
 August 2015. In January 2018 Towns answered Gregory Maxwell's Taproot
 proposal on the day it was posted. In May 2019 Towns posted a draft
 that, revised, replaced the text of BIP 118, Christian Decker's

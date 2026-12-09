@@ -58,4 +58,4 @@ limits on data in transactions. The Knots release he tagged on May 8,
 2026 applies BIP 110, which credits him with its original draft. Nodes
 that applied it rejected block 961,632 on August 8, 2026 and every block
 built on it. This site calls the chain they rejected Bitcoin's main
-chain; his release notes say that miners "abandoned Bitcoin".
+chain; the Knots release notes say that "most former miners abandoned Bitcoin".

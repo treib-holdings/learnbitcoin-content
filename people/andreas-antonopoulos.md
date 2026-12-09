@@ -52,9 +52,10 @@ manuscript in a repository in July 2013. In October 2014 he testified to
 a committee of the Senate of Canada. The first edition came out that
 December, and in March 2015 its license was changed to Creative Commons
 Attribution-ShareAlike. A second edition followed in 2017 and a third,
-with David A. Harding, in 2023. He also co-wrote Mastering Ethereum
-(2018) and [Mastering the Lightning
-Network](https://github.com/lnbook/lnbook) (2021), and three volumes of
+with David A. Harding, in 2023. He also wrote Mastering Ethereum (2018)
+with Gavin Wood and [Mastering the Lightning
+Network](https://github.com/lnbook/lnbook) (2021) with Olaoluwa Osuntokun
+and Rene Pickhardt, and three volumes of
 his talks were published as The Internet of Money. His own page says he
 was a permanent host of the Let's Talk Bitcoin podcast and a teaching
 fellow for the University of Nicosia's free course on digital

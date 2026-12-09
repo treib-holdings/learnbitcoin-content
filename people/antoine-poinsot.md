@@ -52,8 +52,9 @@ Corallo's 2019 proposal; the two are the authors of BIP 54, whose text
 was marked Complete in May 2026. As of November 2026 BIP 54 has not been
 activated on Bitcoin. By October 2024 Poinsot was working at [Chaincode
 Labs](https://chaincode.com/). In April 2025 Poinsot proposed that
-Bitcoin Core drop its default limits on OP_RETURN data. The proposal met
-objections, and a month later Poinsot wrote: "A better communication
+Bitcoin Core drop its default limits on OP_RETURN data. The proposal met objections, and a month later Poinsot wrote that
+"severe mischaracterizations of the change being proposed led to genuine
+concerns among the community", and: "A better communication
 from my part could have avoided unnecessary worries". Version 30.0
 lifted the default limit. Poinsot's own page reads: "I'm involved in
 handling vulnerability reports to Bitcoin Core".

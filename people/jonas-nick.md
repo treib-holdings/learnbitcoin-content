@@ -10,7 +10,7 @@ handles:
 match: ["Jonas Nick"]
 living: true
 eras: ["2013-2017", "2018-today"]
-roles: ["cryptographer", "developer"]
+roles: ["cryptographer", "developer", "maintainer"]
 summary: "Second listed author of BIP 340, Schnorr signatures, and of the Taproot and Tapscript BIPs; first listed author of the MuSig2 BIP; co-author of the MuSig2 and DahLIAS papers."
 ownWords:
   - { title: "Privacy in BitcoinJ", date: "2015-02-12", where: "Jonas Nick's blog", url: "https://nickler.ninja/blog/2015/02/12/privacy-in-bitcoinj/" }

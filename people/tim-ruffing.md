@@ -64,6 +64,6 @@ posted the ChillDKG draft, then written with Nick; it has no BIP number.
 Ruffing is one of the maintainers of libsecp256k1 and has signed three
 of its release tags. The ePrint record of the MuSig2 paper gives
 Ruffing's affiliation as Blockstream; the records of the 2025 papers
-give Blockstream Research. A paper of July 2025 argues that Taproot,
+give Blockstream Research. Ruffing's paper of July 2025 argues that Taproot,
 once restricted to script-path spends, holds against a quantum attacker;
 the key path does not.

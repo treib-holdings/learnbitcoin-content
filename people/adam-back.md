@@ -12,7 +12,7 @@ match: ["Adam Back"]
 living: true
 eras: ["before-bitcoin", "2013-2017", "2018-today"]
 roles: ["cryptographer", "company"]
-summary: "Announced Hashcash in 1997, the proof-of-work scheme the Bitcoin white paper cites; one of nine authors of the 2014 sidechains paper; in his own words co-founder and CEO of Blockstream."
+summary: "Announced Hashcash in 1997, the proof-of-work scheme the Bitcoin white paper cites; by his own page co-founder and CEO of Blockstream; one of nine authors of the 2014 sidechains paper."
 ownWords:
   - { title: "[ANNOUNCE] hash cash postage implementation", date: "1997-03-28", where: "cypherpunks mailing list", url: "http://www.hashcash.org/papers/announce.txt" }
   - { title: "Hashcash - A Denial of Service Counter-Measure", date: "2002-08-01", where: "hashcash.org", url: "http://www.hashcash.org/papers/hashcash.pdf" }
@@ -56,8 +56,9 @@ for remailers and as a filter against spam. His 2002 paper on it uses the
 words "proof-of-work" and credits earlier work by Cynthia Dwork and Moni
 Naor that he had not known of. The Bitcoin white paper says its proof of
 work is "similar to Adam Back's Hashcash" and lists that paper among its
-references; mails of August 2008, printed in a 2024 court judgment, show
-Satoshi Nakamoto asking him to check the citation. In 2013 he proposed
+references; mails
+of August 2008, as a 2024 court judgment prints them, have Satoshi
+Nakamoto asking him to check the citation. In 2013 he proposed
 moving coins one way onto a second chain and, on the Bitcoin forum, a way
 to hide amounts; Greg Maxwell, who built Confidential Transactions, later
 wrote that the work was first proposed there. He is the first

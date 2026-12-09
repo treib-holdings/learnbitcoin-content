@@ -22,7 +22,7 @@ ownWords:
   - { title: "Reply in '[ANN] Bitcoin Cash - Fork 1:1 of Bitcoin - Pro on-chain scaling'", date: "2017-07-28", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=2040221.msg20442629#msg20442629" }
   - { title: "Why Bitcoin Cash is Bitcoin (video)", date: "2018-04-28", where: "his YouTube channel", url: "https://www.youtube.com/watch?v=vufeM92bfJw" }
   - { title: "Reply of September 18, 2019: 'I didn't create Bitcoin Cash.'", date: "2019-09-18", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=5184848.msg52486318#msg52486318" }
-  - { title: "Hijacking Bitcoin: The Hidden History of BTC (book; April 5, 2024 is the release date he announced)", date: "2024-04-05", where: "the book's own site", url: "https://www.hijackingbitcoin.com/" }
+  - { title: "Hijacking Bitcoin: The Hidden History of BTC (book, with Steve Patterson; April 5, 2024 is the release date he announced)", date: "2024-04-05", where: "the book's own site", url: "https://www.hijackingbitcoin.com/" }
 photo: null
 published: "2026-11-28"
 reviewedAt: "2026-11-28"

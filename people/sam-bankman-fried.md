@@ -30,8 +30,8 @@ Sam Bankman-Fried was chief executive of the exchange FTX from its
 founding in 2019 until November 11, 2022, the day it filed for
 bankruptcy, unable to meet its customers' withdrawals. He is on this
 list because FTX's customers had left their coins with a company and
-could not withdraw them when it failed; [the custody
-chapter](/rabbit-hole/mt-gox-ftx-graveyard) tells it. He was arrested in
+could not withdraw them when it failed; [the custody rabbit
+hole](/rabbit-hole/mt-gox-ftx-graveyard) tells it. He was arrested in
 December 2022 on a United States indictment and pleaded not guilty. On
 November 2, 2023 a jury found him guilty on all seven counts he was
 tried on, of fraud and conspiracy; every other count was dismissed at

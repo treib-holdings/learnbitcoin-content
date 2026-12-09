@@ -34,7 +34,7 @@ sources:
   - { label: "Greg Maxwell (nullc), Reddit - comment of October 1, 2016: 'I removed my commit access, of my own accord ... on December 16th 2015'", url: "https://www.reddit.com/r/btc/comments/558und/_/d89cxm8/" }
   - { label: "#bitcoin-dev chat log of March 12, 2013 (UTC), archived copy", url: "http://web.archive.org/web/20200921053434/https://buildingbitcoin.org/bitcoin-dev/log-2013-03-12.html" }
   - { label: "Greg Maxwell (gmaxwell), BitcoinTalk - CoinJoin: Bitcoin privacy for the real world (August 22, 2013 UTC)", url: "https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902" }
-  - { label: "Adam Back and eight others, Gregory Maxwell among them - Enabling Blockchain Innovations with Pegged Sidechains (dated 2014-10-22)", url: "https://blockstream.com/sidechains.pdf" }
+  - { label: "Adam Back and eight others, Gregory Maxwell among them - Enabling Blockchain Innovations with Pegged Sidechains (dated October 22, 2014)", url: "https://blockstream.com/sidechains.pdf" }
   - { label: "Gregory Maxwell, bitcoin-dev mailing list - Change in contact info (January 19, 2018 UTC): 'I resigned from Blockstream last November'; 'Back when we founded the company'", url: "https://www.learnbitcoin.com/archive/m/CAAS2fgQtYJ%2B9tnYBXBP9xTTw4j-qW1bU3Xp31e1N2f142YMJrA%40mail.gmail.com" }
   - { label: "Greg Maxwell (gmaxwell), BitcoinTalk - Confidential Transactions, Content privacy for Bitcoin transactions (June 9, 2015)", url: "https://bitcointalk.org/index.php?topic=1085273.msg11572844#msg11572844" }
   - { label: "Gregory Maxwell, bitcoin-dev mailing list - Capacity increases for the Bitcoin system. (December 7, 2015)", url: "https://www.learnbitcoin.com/archive/m/CAAS2fgQyVs1fAEj%2Bvqp8E2%3DFRnqsgs7VUKqALNBHNxRMDsHdVg%40mail.gmail.com" }

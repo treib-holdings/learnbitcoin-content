@@ -32,7 +32,7 @@ sources:
   - { label: "Pieter Wuille - BIP 32, Hierarchical Deterministic Wallets (he is its only author)", url: "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki" }
   - { label: "Bitcoin Core project - release notes for version 0.8.0: 'Pieter Wuille implemented many optimizations to the way transactions are verified'", url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.8.0.md" }
   - { label: "Bitcoin Core project - release notes for version 0.10.0: libsecp256k1 'was created by Bitcoin Core developer Pieter Wuille'", url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.10.0.md" }
-  - { label: "Scaling Bitcoin Hong Kong, December 6 and 7, 2015 - the workshop's programme: 'Segregated witness and its impact on scalability'", url: "https://hongkong2015.scalingbitcoin.org/" }
+  - { label: "Scaling Bitcoin Hong Kong, December 6 and 7, 2015 - the workshop's program: 'Segregated witness and its impact on scalability'", url: "https://hongkong2015.scalingbitcoin.org/" }
   - { label: "Eric Lombrozo, Johnson Lau, Pieter Wuille - BIP 141, Segregated Witness (Consensus layer)", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
   - { label: "Pieter Wuille, Greg Maxwell - BIP 173, Base32 address format for native v0-16 witness outputs", url: "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki" }
   - { label: "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1", url: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" }

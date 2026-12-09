@@ -10,7 +10,7 @@ match: ["Marek Palatinus"]
 living: true
 eras: ["2009-2010", "2011-2012", "2013-2017", "2018-today"]
 roles: ["miner", "developer", "company"]
-summary: "Proposed a mining pool in November 2010 and opened it that December; designed the Stratum protocol; an author of BIPs 39, 43 and 44; co-announced in 2012 the hardware wallet later named Trezor."
+summary: "Proposed a mining pool in November 2010 and opened it that December; announced the Stratum protocol; an author of BIPs 39, 43 and 44; co-announced in 2012 the hardware wallet later named Trezor."
 ownWords:
   - { title: "Cooperative mining (the post has been edited since; this is a capture of December 2010)", date: "2010-11-27", where: "Bitcoin forum, archived copy", url: "http://web.archive.org/web/20101206144824/http://www.bitcoin.org:80/smf/index.php?topic=1976.0" }
   - { title: "Post announcing his mining server", date: "2010-12-16", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=1976.msg30520#msg30520" }

@@ -10,7 +10,7 @@ match: ["Mike Belshe"]
 living: true
 eras: ["2013-2017", "2018-today"]
 roles: ["company"]
-summary: "Sent the mail of November 8, 2017 that suspended the SegWit2x fork, over six names; his address is one of four that the SegWit2x list's own page names as running it."
+summary: "Sent the mail of November 8, 2017, closed by six names, that suspended the SegWit2x fork; his address is one of four that the SegWit2x list's own page named as running the list."
 ownWords:
   - { title: "Reply in the thread 'DarkWallet Best Practices'", date: "2013-12-19", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCtWXURDiKHvXfbAu2z-TzZQWA1Z42a0EhP3hKHyEv9ZyA%40mail.gmail.com" }
   - { title: "Reply in the thread 'New BIP32 structure'", date: "2014-03-27", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCs0JzNaik8abLu-qeDgRZDu75_oeUGG3SgrQs02U%3DxvxA%40mail.gmail.com" }
@@ -18,7 +18,7 @@ ownWords:
   - { title: "August Status Report for SegWit2x", date: "2017-08-23", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ8wp7jSxgPZkbqMk5%2BQZB%3DoNNO4x43VZ%3DSECs92h2n1HA%40mail.gmail.com" }
   - { title: "Carpe Diem for Bitcoin", date: "2017-10-14", where: "Medium, archived copy", url: "https://web.archive.org/web/20171016041401/https://medium.com/@mikebelshe/carpe-diem-for-bitcoin-9f02e8263126" }
   - { title: "Keeping the Community Together", date: "2017-10-18", where: "Medium", url: "https://medium.com/@mikebelshe/keeping-the-community-together-5c4dcda7aeb4" }
-  - { title: "Segwit2x Final Steps (sent over six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
+  - { title: "Segwit2x Final Steps (closed by six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
   - { title: "Written statement to a subcommittee of the US House Committee on Financial Services", date: "2023-03-09", where: "US House of Representatives", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 photo: null
 archive: "mike-belshe"
