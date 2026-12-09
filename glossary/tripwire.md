@@ -5,6 +5,7 @@ linkText:
   - "Tripwire"
 draft: false
 published: "2026-12-08"
+updated: "2026-12-09"
 shortDefinition: "A proposed consensus rule that switches off a kind of signature the moment someone proves it is broken. The proof is a spend from an address whose private key nobody has, which can only be done by breaking the math. A draft idea, not part of Bitcoin."
 keyTakeaways:
   - "A one-way trigger: once tripped, the elliptic-curve spending paths it covers stop working from the next block, for everyone"
@@ -15,7 +16,7 @@ keyTakeaways:
 sources:
   - { label: "Pieter Wuille - Giving teeth to expected EC disabling: P2XX(-T)(-ML) (bitcoin-dev list, June 25, 2026): the tripwire defined, credited to Tadge Dryja; a NUMS point spend disables elliptic-curve paths in the new output type as of the next block; an upper bound, not a replacement for a later soft fork; why disabling is then not confiscatory; how it differs from a canary; 'isn't actually expected to ever trigger'", url: "https://www.learnbitcoin.com/archive/t/2026/giving-teeth-to-expected-ec-disabling-p2xx-t-ml#m-50f4581e" }
   - { label: "conduition - Tripwire BIP draft (bitcoin-dev list, December 5, 2026): 'ECDLP Tripwire: Trigger for cryptanalytic breakthroughs'; a one-way trigger with two activation conditions, BIP-9 signaling with a 20-year timeout and a spend from the Tripwire Address; the address, a Taproot output keyed to BIP-341's NUMS point; new rules begin after the activation block; why a weaker-curve canary is rejected", url: "https://www.learnbitcoin.com/archive/t/2026/tripwire-bip-draft#m-e6b3a6be" }
-  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and the replies read on December 8: a Tripwire to disable the P-521 leaf version; 'It is not a security mechanism'; replies 3 (Pieter Wuille), 9, 36 and 37", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026), and the replies read on December 8 and 9: a Tripwire to disable the elliptic-curve leaf version; 'It is not a security mechanism'; replies 3 (Pieter Wuille), 9, 36, 37 and 80", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
   - { label: "BIP-341 - Taproot: the NUMS point, whose X coordinate is the SHA256 hash of the base point's encoding", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }
   - { label: "BIP-9 - Version bits with timeout and delay: the miner-signaling method the draft reuses", url: "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" }
 relatedTerms:
@@ -61,6 +62,8 @@ It is one-way. Once tripped it stays tripped.
 - One reply said it "gives a well-resourced attacker (or a future soft-fork coalition) the ability to permanently disable spending paths" that might still suit smaller holders, leaving them with the larger, costlier signatures for good.
 - Another called it "overcooked" for the purpose.
 - A third could accept a tripwire that users opt into, and called a mandatory one "a deal-breaker".
+
+A little over a day after the design was posted, its authors edited it to add options that pair P-521 with secp256k1, the curve Bitcoin uses now (see [hybrid signature](/glossary/hybrid-signature)). The edit changed nothing in what the post says about the tripwire. The elliptic-curve leaves it would switch off now include that pairing. The objections went on: a reply after the edit called the tripwire "a non-starter by design".
 
 A separate question, whether coins in today's old address types should ever be frozen, is a different argument. See [BIP-361](/glossary/bip-361). The December design says it takes no position on that.
 

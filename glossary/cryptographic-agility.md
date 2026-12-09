@@ -8,19 +8,20 @@ linkText:
   - "algorithm agility"
 draft: false
 published: "2026-12-08"
+updated: "2026-12-09"
 shortDefinition: "The ability of a system to replace one cryptographic algorithm with another without being rebuilt. In Bitcoin the idea is argued both ways: coins should be able to move to stronger signatures, yet a currency in which everyone picks their own cryptography is only as trusted as its weakest popular choice."
 keyTakeaways:
   - "The principle, from internet engineering: assume every algorithm will become obsolete some day, and build in a way to move off it"
   - "Bitcoin already has the plumbing: new address versions and new script versions can introduce new signature checks by soft fork"
   - "The case for: a holder should be able to lock coins so that they survive a break of one algorithm, quantum or not, without waiting for an emergency"
   - "The case against treating it as a cure: your coins lose value if other people's coins are stolen, so what matters is what the whole network trusts, not what you chose"
-  - "The December 2026 design takes a narrow line: one hash-based scheme, one larger curve, and an expectation that the curve can be switched off later"
+  - "The December 2026 design takes a narrow line: one hash-based scheme, one larger curve (today's curve is allowed only alongside it), and an expectation that the elliptic-curve option can be switched off later"
 sources:
   - { label: "RFC 7696 - Guidelines for Cryptographic Algorithm Agility and Selecting Mandatory-to-Implement Algorithms (IETF Best Current Practice 201, November 2015): designers 'need to assume' that any algorithm will eventually become obsolete; protocols need ways to migrate", url: "https://www.rfc-editor.org/rfc/rfc7696" }
   - { label: "Ethan Heilman - Algorithm Agility for Bitcoin to maintain security in the face of quantum and classic breaks in the signature algorithms (bitcoin-dev list, February 9, 2026): two signature algorithms in separate script leaves, so that a break of one leaves the other; the coffee-can test; concern about a break that needs no quantum computer", url: "https://www.learnbitcoin.com/archive/t/2026/algorithm-agility-for-bitcoin-to-maintain-security-in-the-face-of-quantum-and#m-4511969b" }
   - { label: "Pieter Wuille - The limitations of cryptographic agility in Bitcoin (bitcoin-dev list, February 13, 2026): fungibility ties every holder to what others trust; Bitcoin 'essentially requires users to share trust assumptions in the cryptography'; adding a scheme at scale changes the assumption to both schemes being secure", url: "https://www.learnbitcoin.com/archive/t/2026/the-limitations-of-cryptographic-agility-in-bitcoin#m-c034bd66" }
   - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026): 'Ensure systems support cryptographic agility'", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
-  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and reply 45, read December 8: 'we cannot assume in today's climate that it will be the last one'; why a third curve was left out; the reply arguing for letting each holder choose", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026), and reply 45, read December 8: 'we cannot assume in today's climate that it will be the last one'; why a third curve was left out; the reply arguing for letting each holder choose", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
 relatedTerms:
   - post-quantum-bitcoin
   - hybrid-signature
@@ -56,7 +57,7 @@ Two things follow in that argument.
 
 **How December 2026 answered it.** The NSA's advice to operators of government systems that month includes the line "Ensure systems support cryptographic agility". The design Bitcoin developers posted on December 7 is agile in a narrow, deliberate way.
 
-- It offers a small menu: one hash-based scheme, [SHRINCS](/glossary/shrincs), one larger elliptic curve, P-521, and a [hybrid](/glossary/hybrid-signature) of the two. A second larger curve, P-384, was left out because, its authors wrote, the benefit did not justify "the added complexity".
+- It offers a small menu: one hash-based scheme, [SHRINCS](/glossary/shrincs), one larger elliptic curve, P-521, and a [hybrid](/glossary/hybrid-signature) of the two. An edit a little over a day later lengthened the menu a little, with options the post calls hybrids: a signature on secp256k1, the curve Bitcoin uses now, alongside the P-521 one. A second larger curve, P-384, was left out because, its authors wrote, the benefit did not justify "the added complexity".
 - It plans for removal from the start. The elliptic-curve branch comes with a [Tripwire](/glossary/tripwire) and the stated expectation that it may be disabled.
 - It does not claim to be final: "This is a migration attempt to new cryptography, but we cannot assume in today's climate that it will be the last one".
 

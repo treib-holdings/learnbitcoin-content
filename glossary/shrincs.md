@@ -5,6 +5,7 @@ linkText:
   - "SHRINCS"
 draft: false
 published: "2026-12-08"
+updated: "2026-12-09"
 shortDefinition: "A post-quantum signature scheme designed for Bitcoin and built only from SHA256. A wallet that keeps careful count of its signatures makes them as small as 548 bytes; after a restore from a seed backup it falls back to signatures of 5,777 bytes. A draft, not yet part of Bitcoin."
 keyTakeaways:
   - "A hash-based signature scheme: its security rests only on the SHA256 hash function, which Bitcoin already depends on"
@@ -19,7 +20,7 @@ sources:
   - { label: "conduition - SHRINCS: an efficient hash-based signature scheme for Bitcoin (first draft) (bitcoin-dev list, August 26, 2026): the draft BIP announced on behalf of the SHRINCS Working Group, with the warning 'Do NOT use in production'", url: "https://www.learnbitcoin.com/archive/t/2026/shrincs-an-efficient-hash-based-signature-scheme-for-bitcoin-first-draft#m-36494bd1" }
   - { label: "conduition - Re: A look at SHRINCS (bitcoin-dev list, June 9, 2026): the version published then was not the one that would be proposed for Bitcoin", url: "https://www.learnbitcoin.com/archive/t/2026/a-look-at-shrincs#m-93849b88" }
   - { label: "Jonas Nick - SHRIMPS: 2.5 KB post-quantum signatures across multiple stateful devices (Delving Bitcoin, March 27, 2026): a companion scheme in which backup devices loaded from the same seed make signatures of about 2,564 bytes", url: "https://delvingbitcoin.org/t/shrimps-2-5-kb-post-quantum-signatures-across-multiple-stateful-devices/2355" }
-  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and the replies read on December 8: SHRINCS 'as a cornerstone' and 'a permanent foundation for Bitcoin's signature security'; the question about how much independent cryptanalysis SHRINCS has seen (reply 16)", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026), and the replies read on December 8 and 9: SHRINCS 'as a cornerstone' and 'a permanent foundation for Bitcoin's signature security'; the question about how much independent cryptanalysis SHRINCS has seen (reply 16); Antoine Poinsot on SHRINCS as 'the long-term secure backup option' (reply 65)", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
 relatedTerms:
   - hash-based-signature
   - stateful-and-stateless-signatures
@@ -46,7 +47,7 @@ The point of having both is the seed backup. Restore a wallet from its seed and 
 
 **Where it came from.** Jonas Nick described SHRINCS on Delving Bitcoin on December 11, 2025. A report by Mikhail Kudinov and Jonas Nick from the same month, "Hash-based Signature Schemes for Bitcoin", covers it briefly in an appendix. A working group wrote it up as a draft BIP, which conduition posted to the bitcoin-dev list on August 26, 2026. The draft now names six authors: conduition, Ethan Heilman, Mikhail Kudinov, Oleksandr Kurbatov, Jonas Nick and remix7531. In March 2026 Jonas Nick added a companion scheme, SHRIMPS, in which several devices loaded from the same seed can each make signatures of about 2,564 bytes instead of falling back to the large ones.
 
-**Where it stands.** On December 7, 2026, Antoine Poinsot posted on Delving Bitcoin a design written with nine other contributors for a new output type built like [P2MR](/glossary/bip-360), "with SHRINCS as a cornerstone". The post says it is intended as "a permanent foundation for Bitcoin's signature security", next to an elliptic-curve option and a [hybrid](/glossary/hybrid-signature) of the two. The group says it means to write BIP drafts with code. Using SHRINCS on Bitcoin would take a soft fork, and none has been proposed in final form, let alone activated.
+**Where it stands.** On December 7, 2026, Antoine Poinsot posted on Delving Bitcoin a design written with nine other contributors for a new output type built like [P2MR](/glossary/bip-360), "with SHRINCS as a cornerstone". The post says it is intended as "a permanent foundation for Bitcoin's signature security", next to an elliptic-curve option and a [hybrid](/glossary/hybrid-signature) of the two. A little over a day later the authors edited the design to add hybrids that also carry secp256k1, the curve Bitcoin uses now. Announcing the edit, Poinsot wrote that SHRINCS is intended to be "the long-term secure backup option, but impractical for usage at scale due to size and lack of BIP32 xpubs or other features". (An [xpub](/glossary/xpub-extended-public-key) is what lets a wallet make fresh addresses without its private keys.) The group says it means to write BIP drafts with code. Using SHRINCS on Bitcoin would take a soft fork, and none has been proposed in final form, let alone activated.
 
 **The fine print.**
 

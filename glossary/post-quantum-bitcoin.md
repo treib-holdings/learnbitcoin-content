@@ -7,7 +7,7 @@ linkText:
   - "post-quantum"
 draft: false
 published: "2026-06-01"
-updated: "2026-12-08"
+updated: "2026-12-09"
 shortDefinition: "The set of protocol changes Bitcoin needs to stay secure against a sufficiently powerful quantum computer - concentrated in the signature schemes, not the hash function."
 keyTakeaways:
   - "Bitcoin's quantum exposure is in the signatures (ECDSA, Schnorr), not the hash function (SHA-256)"
@@ -22,7 +22,7 @@ sources:
   - { label: "NIST IR 8105 - Report on Post-Quantum Cryptography (April 2016): Grover's algorithm gives a quadratic speed-up on unstructured search, so symmetric ciphers and hash functions need larger sizes rather than replacement", url: "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf" }
   - { label: "Global Risk Institute - Quantum Threat Timeline Report 2024, executive summary (December 2024): experts gave likelihood ranges for a CRQC over 5 to 30 years; about 34% within a decade on an optimistic reading and about 19% on a pessimistic one", url: "https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf" }
   - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026): post-quantum signatures as their top priority; proposals to be drafted by the end of January 2027; 'not aware of any concrete attacks'", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
-  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026): an output type like P2MR with SHRINCS as a cornerstone, a P-521 option, a hybrid of the two and a Tripwire; no stance on freezing or burning vulnerable coins", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026, and replies 3 and 65): an output type like P2MR with SHRINCS as a cornerstone, a P-521 option, hybrids (since the edit, also with secp256k1) and a Tripwire; no stance on freezing or burning vulnerable coins", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
   - { label: "Office of the National Cyber Director, NSA and CISA - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" }
   - { label: "NSA - Immediate Actions to Push Toward Post-Quantum (cybersecurity advisory PP-26-4956, December 2026, version 1.0; PDF, seven pages): the inventory step lists algorithms 'not approved in CNSA 2.0 or CNSA 1.0'; the document describes no attack", url: "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" }
   - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
@@ -97,9 +97,10 @@ Four days later a design followed on Delving Bitcoin, posted by Antoine Poinsot 
 - **A new output type** shaped like [BIP-360's](/glossary/bip-360) P2MR: the address commits to a tree of scripts and shows no public key.
 - **[SHRINCS](/glossary/shrincs) as its cornerstone.** A [hash-based signature](/glossary/hash-based-signature) drafted for Bitcoin, not one of NIST's two as standardized.
 - **An elliptic-curve option on a larger curve**, P-521, and a [hybrid](/glossary/hybrid-signature) that requires both kinds of signature. The post gives "immediate concerns about the security of 256-bit elliptic curves" as the reason for the larger curve. It names no attack.
-- **A [Tripwire](/glossary/tripwire)** that would switch the elliptic-curve option off if that curve is ever shown broken. Its authors describe it as a way to set expectations, not as a security mechanism, and do not expect it to fire.
+- **A [Tripwire](/glossary/tripwire)** that would switch the elliptic-curve option off if that curve is ever shown broken. Its authors describe it as a way to set expectations, not as a security mechanism, and Pieter Wuille, one of them, wrote that it "isn't expected to trigger".
+- **Nothing on today's curve alone.** As first posted, the design left out secp256k1, the curve Bitcoin uses now. A little over a day later its authors edited it to add options the post calls hybrids, in which a secp256k1 signature goes alongside the P-521 one. Antoine Poinsot called the earlier lack of them "an oversight". A spend signed with secp256k1 and nothing else is still not offered.
 
-It is a design, and the first day of replies argued over much of it. Nothing has been activated or scheduled. The new output type would be opt-in. What should happen to coins that never move, which is BIP-361's subject, is a separate question, and the design says its authors take no position on it.
+It is a design, and it is still moving: the first day of replies argued over much of it, and its authors edited it a little over a day after posting it. Nothing has been activated or scheduled. The new output type would be opt-in. What should happen to coins that never move, which is BIP-361's subject, is a separate question, and the design says its authors take no position on it.
 
 ## The timeline
 

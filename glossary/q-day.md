@@ -5,6 +5,7 @@ linkText:
   - "Q-Day"
 draft: false
 published: "2026-12-08"
+updated: "2026-12-09"
 shortDefinition: "Shorthand for the day a quantum computer can work a private key out of a public key fast enough to steal coins. Nobody knows the date, and it may not be a single day: the first such machine could be slow, and its owner might not announce it."
 keyTakeaways:
   - "Q-Day is the day a cryptographically relevant quantum computer exists and can be used. It is a threshold, not a date on a calendar"
@@ -15,6 +16,7 @@ keyTakeaways:
 sources:
   - { label: "BIP 361 - Post Quantum Migration and Legacy Signature Sunset (draft, assigned February 11, 2026): 'Q-Day may be only known much later'; over 34% of all bitcoin had revealed a public key on-chain as of March 1, 2026; road-maps that estimate a cryptographically relevant quantum computer as early as 2027-2030", url: "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki" }
   - { label: "BIP 360 - Pay-to-Merkle-Root (draft): long exposure attacks, on keys left visible on the chain, 'are likely to be the earliest quantum attacks made possible on Bitcoin'; short exposure attacks, on keys visible only while a payment waits to confirm", url: "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" }
+  - { label: "Tanuj Khattar, Adam Zalcman, Martin Ekera, Ryan Babbush and Craig Gidney - Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies (arXiv 2612.13694, December 8, 2026; four authors at Google Quantum AI, Martin Ekera at KTH and the Swedish NCSA): a fleet of machines working in parallel cuts the time to find a key, once it is seen, to about 21 seconds on fast hardware; slower kinds of machine, taken as 100 times slower, would succeed against Bitcoin with probability exceeding 3 percent", url: "https://arxiv.org/abs/2612.13694" }
   - { label: "Pieter Wuille - Giving teeth to expected EC disabling: P2XX(-T)(-ML) (bitcoin-dev list, June 25, 2026): the word as developers use it, 'when Q-day is too close'", url: "https://www.learnbitcoin.com/archive/t/2026/giving-teeth-to-expected-ec-disabling-p2xx-t-ml#m-50f4581e" }
   - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026): post-quantum signatures as their top priority; 'not aware of any concrete attacks'", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
   - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and the replies read on December 8: it says it addresses a 'claimed cryptanalysis breakthrough', and aims to cover 'a scenario where secp256k1 security is weakened through classical cryptanalysis'; reply 40 on not having seen the details", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
@@ -48,7 +50,7 @@ The machine has a name of its own, a cryptographically relevant quantum computer
 
 **Why "day" is the wrong word.** The name suggests a morning when everything changes. Two things make that unlikely.
 
-First, the earliest machines would be slow. BIP 360 expects attacks on keys that have sat in the open for years to come first, since the attacker has "ample time", and attacks fast enough to catch a key during the minutes of a payment to come later. The two may not arrive together.
+First, the earliest machines would be slow. BIP 360 expects attacks on keys that have sat in the open for years to come first, since the attacker has "ample time", and attacks fast enough to catch a key during the minutes of a payment to come later. The two may not arrive together. A paper posted on December 8, 2026 argues the gap could be narrower than that: by its estimate a fleet of machines working together could run the fast attack, and even slow machines would have some chance at it. No such fleet has been built. See [public key exposure](/glossary/public-key-exposure).
 
 Second, nobody has to announce it. Whoever gets there first may prefer to stay quiet. BIP 361 warns of an attacker who drains coins slowly so as not to alert anyone: "Q-Day may be only known much later".
 
