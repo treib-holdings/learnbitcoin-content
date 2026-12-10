@@ -21,7 +21,7 @@ ownWords:
   - { title: "Block size: It's economics & user preparation & moral hazard", date: "2015-12-16", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CADm_WcasDuBsop55ZWcTb2FvccaoREg8K032rUjgQUQhQ3g%3DXA%40mail.gmail.com" }
   - { title: "A personal note to the Bitcoin community", date: "2017-05-30", where: "Medium", url: "https://medium.com/@jgarzik/a-personal-note-to-the-bitcoin-community-c24aa0821ab" }
   - { title: "SegWit2X Working Group and list charter", date: "2017-06-15", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CAHy7%3DM0wiwg57OCq4G-sjfjZzRJnttRUFb9NmT8kp7wsv%3D2r%3Dw%40mail.gmail.com" }
-photo: null
+photo: { file: "jeff-garzik.jpg", alt: "Jeff Garzik, smiling, in glasses.", credit: "Bloq team page", creditUrl: "https://bloq.com/team/" }
 archive: "jeff-garzik"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

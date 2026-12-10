@@ -21,7 +21,7 @@ ownWords:
   - { title: "Relax OP_RETURN standardness restrictions", date: "2025-04-17", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/rhfyCHr4RfaEalbfGejVdolYCVWIyf84PT2062DQbs5-eU8BPYty5sGyvI3hKeRZQtVC7rn_ugjUWFnWCymz9e9Chbn7FjWJePllFhZRKYk%3D%40protonmail.com" }
   - { title: "Implement BIP 54 (Consensus Cleanup) without mainnet activation (pull request)", date: "2026-07-24", where: "Bitcoin's code repository", url: "https://github.com/bitcoin/bitcoin/pull/35793" }
   - { title: "Bitcoin Core security policy update", date: "2026-10-22", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/1ehBdwhbU-1cUjU5SjRxn75XNUBvIfNbkfqPCJRFPlOfsBu5gHWotmNRNxcMirTl1baT2H-zBfJMeWM6rl-XJG8zV6gHf8vQ9b_TRB9vnIk%3D%40antoinep.com" }
-photo: null
+photo: { file: "antoine-poinsot.jpg", alt: "Antoine Poinsot, standing, in a leather jacket.", credit: "Chaincode Labs team page", creditUrl: "https://chaincode.com/team" }
 archive: "antoine-poinsot"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

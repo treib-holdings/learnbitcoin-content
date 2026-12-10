@@ -20,7 +20,7 @@ ownWords:
   - { title: "Miniscript", date: "2019-08-19", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAPg%2BsBiknRwBc8RV62wtuRVYi6wE1HNw6_ePquYVMWvjwp46bg%40mail.gmail.com" }
   - { title: "Bech32 weakness and impact on bip-taproot addresses", date: "2019-11-07", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAPg%2BsBjC-D2iWYywj_X-evQoWx56nb0YnASLVwCSCzWT6Guu3A%40mail.gmail.com" }
   - { title: "The limitations of cryptographic agility in Bitcoin", date: "2026-02-13", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/t/2026/the-limitations-of-cryptographic-agility-in-bitcoin" }
-photo: null
+photo: { file: "pieter-wuille.jpg", alt: "Pieter Wuille, smiling, hills behind.", credit: "Chaincode Labs team page", creditUrl: "https://chaincode.com/team" }
 archive: "pieter-wuille"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

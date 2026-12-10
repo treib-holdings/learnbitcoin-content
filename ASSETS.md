@@ -219,6 +219,22 @@ Other people's photographs, each used under the licence its own page on Wikimedi
 | Roger Ver | `roger-ver.jpg` | Roger Ver (permission on file at Wikimedia, ticket 2017120210008023) | CC BY-SA 4.0 | [File:Roger Ver.jpg](https://commons.wikimedia.org/wiki/File:Roger_Ver.jpg) | December 18, 2016 | cropped to a square; the cropped file is under the same licence |
 | Sam Bankman-Fried | `sam-bankman-fried.jpg` | Cointelegraph (a frame of its video interview, published on YouTube under CC BY) | CC BY 3.0 | [File:Sam Bankman-Fried (cropped).png](https://commons.wikimedia.org/wiki/File:Sam_Bankman-Fried_(cropped).png) | June 2021 | cropped to a square, saved as JPEG |
 
+**Pictures with no licence stated.** The eleven below were published by the person, or by an organisation the person works with or spoke for, on the page linked; none states a licence that allows reuse. Each is shown on its profile with a credit that names and links that page. Fetched December 10, 2026.
+
+| Person | File | Published on | Terms stated there | Changed |
+|---|---|---|---|---|
+| Antoine Poinsot | `antoine-poinsot.jpg` | [Chaincode Labs team page](https://chaincode.com/team) | none stated | as published, saved as JPEG without metadata |
+| Luke Dashjr | `luke-dashjr.jpg` | [bitcoin++ speaker profile](https://btcpp.dev/whois/luke-jr) | the speaker keeps the rights (site terms, section 4) | as published, saved as JPEG without metadata |
+| Marek Palatinus | `marek-palatinus.jpg` | [SatoshiLabs press kit](https://www.satoshilabs.com/presskit) | all rights reserved (site footer) | scaled down to 640 pixels, saved as JPEG without metadata |
+| Matt Corallo | `matt-corallo.jpg` | [Bitcoin Policy Summit 2025 speaker page](https://www.btcpolicysummit.org/2025-summit-speakers/matt-corallo) | none stated | cropped to a square and scaled down to 640 pixels, saved as JPEG without metadata |
+| Mike Hearn | `mike-hearn.jpg` | [Mike Hearn's own site](https://plan99.net/~mike/) | none stated | as published, saved as JPEG without metadata |
+| Peter Todd | `peter-todd.jpg` | [bitcoin++ speaker profile](https://btcpp.dev/whois/petertodd) | the speaker keeps the rights (site terms, section 4) | as published, saved as JPEG without metadata |
+| Pieter Wuille | `pieter-wuille.jpg` | [Chaincode Labs team page](https://chaincode.com/team) | none stated | as published, saved as JPEG without metadata |
+| Tim Ruffing | `tim-ruffing.jpg` | [Tim Ruffing's GitHub profile](https://github.com/real-or-random) | none stated | as published, saved as JPEG without metadata |
+| Jeff Garzik | `jeff-garzik.jpg` | [Bloq team page](https://bloq.com/team/) | all rights reserved (site footer) | as published (a round picture, laid on white), saved as JPEG without metadata |
+| Jonas Nick | `jonas-nick.jpg` | [bitcoin++ speaker profile](https://btcpp.dev/whois/jonasnick) | the speaker keeps the rights (site terms, section 4) | as published, saved as JPEG without metadata |
+| Mike Belshe | `mike-belshe.jpg` | [Mike Belshe's GitHub profile](https://github.com/mbelshe) | none stated | as published, saved as JPEG without metadata |
+
 To add one: the file's own page must name the person and state the licence; fetch the copy, cut it with the People tools (`_scratch/people-pilot-2026-11-27/tools/photo_crop.py`), put it in the web repo first, then name it in the profile, then add its row here.
 
 ### How to embed a photo

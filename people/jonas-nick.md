@@ -23,7 +23,7 @@ ownWords:
   - { title: "DahLIAS: Discrete Logarithm-Based Interactive Aggregate Signatures", date: "2025-04-17", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/be3813bf-467d-4880-9383-2a0b0223e7e5%40gmail.com" }
   - { title: "SHRINCS: 324-byte stateful post-quantum signatures with static backups", date: "2025-12-11", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158" }
   - { title: "BIP SHRINCS", date: "2026-08-26", where: "Jonas Nick's blog", url: "https://nickler.ninja/blog/2026/08/26/bip-shrincs/" }
-photo: null
+photo: { file: "jonas-nick.jpg", alt: "Jonas Nick, seen from the side, looking out over wooded hills.", credit: "bitcoin++ speaker profile", creditUrl: "https://btcpp.dev/whois/jonasnick" }
 archive: "jonas-nick"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

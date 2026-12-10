@@ -21,7 +21,7 @@ ownWords:
   - { title: "Why is Bitcoin forking?", date: "2015-08-15", where: "Medium, archived copy", url: "https://web.archive.org/web/20150816013301/https://medium.com/@octskyward/why-is-bitcoin-forking-d647312d22c1" }
   - { title: "The resolution of the Bitcoin experiment", date: "2016-01-14", where: "Medium, archived copy", url: "https://web.archive.org/web/20160116005312/https://medium.com/@octskyward/the-resolution-of-the-bitcoin-experiment-dabb30201f7" }
   - { title: "AMA: Ask Mike Anything", date: "2018-04-05", where: "Reddit", url: "https://www.reddit.com/r/btc/comments/89z483/ama_ask_mike_anything/" }
-photo: null
+photo: { file: "mike-hearn.jpg", alt: "Mike Hearn, arms crossed, in a checked shirt; black and white.", credit: "Mike Hearn's own site", creditUrl: "https://plan99.net/~mike/" }
 archive: "mike-hearn"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

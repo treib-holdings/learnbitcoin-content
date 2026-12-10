@@ -21,7 +21,7 @@ ownWords:
   - { title: "SIGHASH_WITHINPUTVALUE", date: "2015-01-23", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CAJna-HjwMRff_%2B7BvcR2YME9f2yUQPvfKOGZ1qq9d0nOGqORkg%40mail.gmail.com" }
   - { title: "Mail of May 11, 2016 on AsicBoost", date: "2016-05-11", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAJna-HjM-4D4EXMkeSSquRT3r0TMWd%2BzL8ZRZZ5iQfesqZdB2g%40mail.gmail.com" }
   - { title: "Post of January 4, 2021", date: "2021-01-04", where: "X", url: "https://x.com/slush/status/1346139300547735555" }
-photo: null
+photo: { file: "marek-palatinus.jpg", alt: "Marek Palatinus, arms crossed.", credit: "SatoshiLabs press kit", creditUrl: "https://www.satoshilabs.com/presskit" }
 archive: "marek-palatinus"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

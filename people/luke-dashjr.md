@@ -22,7 +22,7 @@ ownWords:
   - { title: "Re: Relax OP_RETURN standardness restrictions", date: "2025-04-26", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/03be4934-f0ff-4b58-880d-861d63a4f970%40dashjr.org" }
   - { title: "Re: [BIP Proposal] Limit ScriptPubkey Size >= 520 Bytes Consensus.", date: "2025-10-03", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/001afe1d-0282-4c68-8b1c-ebcc778f57b0%40dashjr.org" }
   - { title: "Re: Motion to remove Luke Dashjr from BIP Editors", date: "2026-08-09", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/7f146572-8b49-4a73-9e03-3d9131226126%40dashjr.org" }
-photo: null
+photo: { file: "luke-dashjr.jpg", alt: "Luke Dashjr, hand at the chin.", credit: "bitcoin++ speaker profile", creditUrl: "https://btcpp.dev/whois/luke-jr" }
 archive: "luke-dashjr"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

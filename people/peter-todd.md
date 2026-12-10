@@ -22,7 +22,7 @@ ownWords:
   - { title: "Surprisingly, Tail Emission Is Not Inflationary", date: "2022-07-09", where: "petertodd.org", url: "https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary" }
   - { title: "Remove arbitrary limits on OP_Return (datacarrier) outputs (pull request)", date: "2025-04-27", where: "Bitcoin's code repository", url: "https://github.com/bitcoin/bitcoin/pull/32359" }
   - { title: "BIP-110 Code Review", date: "2026-08-07", where: "petertodd.org", url: "https://petertodd.org/2026/bip-110-code-review" }
-photo: null
+photo: { file: "peter-todd.jpg", alt: "Peter Todd in sunglasses, mountains behind.", credit: "bitcoin++ speaker profile", creditUrl: "https://btcpp.dev/whois/petertodd" }
 archive: "peter-todd"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

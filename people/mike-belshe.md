@@ -20,7 +20,7 @@ ownWords:
   - { title: "Keeping the Community Together", date: "2017-10-18", where: "Medium", url: "https://medium.com/@mikebelshe/keeping-the-community-together-5c4dcda7aeb4" }
   - { title: "Segwit2x Final Steps (closed by six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
   - { title: "Written statement to a subcommittee of the US House Committee on Financial Services", date: "2023-03-09", where: "US House of Representatives", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
-photo: null
+photo: { file: "mike-belshe.jpg", alt: "Mike Belshe, chin on hand.", credit: "Mike Belshe's GitHub profile", creditUrl: "https://github.com/mbelshe" }
 archive: "mike-belshe"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

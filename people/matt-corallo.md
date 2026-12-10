@@ -21,7 +21,7 @@ ownWords:
   - { title: "BIP Proposal: The Great Consensus Cleanup", date: "2019-03-06", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/bf96c2fb-2e2e-a47f-e59f-87e56d83eca3%40mattcorallo.com" }
   - { title: "Modern Soft Fork Activation", date: "2020-01-10", where: "his blog", url: "https://bluematt.bitcoin.ninja/2020/01/10/modern-soft-fork-activation/" }
   - { title: "PQC - What is our Goal, Even?", date: "2026-04-15", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/05E6D06B-1F72-48F6-B4F3-0225675BCC1F%40mattcorallo.com" }
-photo: null
+photo: { file: "matt-corallo.jpg", alt: "Matt Corallo, smiling.", credit: "Bitcoin Policy Summit 2025 speaker page", creditUrl: "https://www.btcpolicysummit.org/2025-summit-speakers/matt-corallo", note: "Cropped." }
 archive: "matt-corallo"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

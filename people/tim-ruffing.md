@@ -22,7 +22,7 @@ ownWords:
   - { title: "BIP Draft: ChillDKG: Distributed Key Generation for FROST", date: "2024-07-08", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/8768422323203aa3a8b280940abd776526fab12e.camel%40timruffing.de" }
   - { title: "The Post-Quantum Security of Bitcoin's Taproot as a Commitment Scheme", date: "2025-07-17", where: "Cryptology ePrint Archive", url: "https://eprint.iacr.org/2025/1307" }
   - { title: "Taproot is post-quantum secure when restricted to script-path spends", date: "2025-07-23", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/bee6b897379b9ae0c3d48f53d40a6d70fe7915f0.camel%40real-or-random.org" }
-photo: null
+photo: { file: "tim-ruffing.jpg", alt: "Tim Ruffing, smiling, in glasses.", credit: "Tim Ruffing's GitHub profile", creditUrl: "https://github.com/real-or-random" }
 archive: "tim-ruffing"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
