@@ -18,7 +18,7 @@ ownWords:
   - { title: "August Status Report for SegWit2x", date: "2017-08-23", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ8wp7jSxgPZkbqMk5%2BQZB%3DoNNO4x43VZ%3DSECs92h2n1HA%40mail.gmail.com" }
   - { title: "Carpe Diem for Bitcoin", date: "2017-10-14", where: "Medium, archived copy", url: "https://web.archive.org/web/20171016041401/https://medium.com/@mikebelshe/carpe-diem-for-bitcoin-9f02e8263126" }
   - { title: "Keeping the Community Together", date: "2017-10-18", where: "Medium", url: "https://medium.com/@mikebelshe/keeping-the-community-together-5c4dcda7aeb4" }
-  - { title: "Segwit2x Final Steps (closed by six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
+  - { title: "Segwit2x Final Steps (signed by six names)", date: "2017-11-08", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }
   - { title: "Written statement to a subcommittee of the US House Committee on Financial Services", date: "2023-03-09", where: "US House of Representatives", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 photo: { file: "mike-belshe.jpg", alt: "Mike Belshe, chin on hand.", credit: "Mike Belshe's GitHub profile", creditUrl: "https://github.com/mbelshe" }
 archive: "mike-belshe"
@@ -37,7 +37,7 @@ sources:
   - { label: "US House Committee on Financial Services - written statement of Mike Belshe (March 9, 2023)", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 ---
 
-Mike Belshe sent the mail, closed by six names, that suspended the
+Mike Belshe sent the mail, signed by six names, that suspended the
 SegWit2x fork on November 8, 2017. His five mails in our archive of the
 developer list are of 2013 and 2014; two are on how wallets that need
 several keys should be built. In 2017 the SegWit2x list opened with a
