@@ -21,7 +21,7 @@ ownWords:
   - { title: "Bitcoin Core Maintainer: Wladimir van der Laan", date: "2014-04-07", where: "Bitcoin Foundation blog, archived copy", url: "https://web.archive.org/web/20140511084233/https://bitcoinfoundation.org/2014/04/07/bitcoin-core-maintainer-wladimir-van-der-laan/" }
   - { title: "Time to roll out bigger blocks", date: "2015-05-04", where: "his blog, archived copy", url: "https://web.archive.org/web/20250909071337/http://gavinandresen.ninja/time-to-roll-out-bigger-blocks" }
   - { title: "Eleven years ago today...", date: "2022-04-26", where: "his blog, archived copy", url: "https://web.archive.org/web/20251006173237/http://gavinandresen.ninja/eleven-years-ago-today" }
-photo: null
+photo: { file: "gavin-andresen.jpg", alt: "Gavin Andresen on stage at Web Summit in Dublin, November 2014.", credit: "Stephen McCarthy / SPORTSFILE / Web Summit", creditUrl: "https://commons.wikimedia.org/wiki/File:Gavin_Andresen_at_2014_Web_Summit.jpg", licence: "CC BY 2.0", licenceUrl: "https://creativecommons.org/licenses/by/2.0/", note: "Cropped." }
 archive: "gavin-andresen"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

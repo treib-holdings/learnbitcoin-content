@@ -22,7 +22,7 @@ ownWords:
   - { title: "Post of November 3, 2015: 'Not your keys, not your bitcoin.'", date: "2015-11-03", where: "X", url: "https://x.com/aantonop/status/661607530896842752" }
   - { title: "Request for Comments: Mastering Bitcoin 2nd Edition", date: "2017-03-29", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAFmyj8wyEwP1-zywTXFBxyCj1gcEfqAbbGD4oERijBFS87J1Gg%40mail.gmail.com" }
   - { title: "Reply in 'Emergency Deployment of SegWit as a partial mitigation of CVE-2017-9230'", date: "2017-05-26", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAFmyj8zNkPj3my3CLzkXdpJ1xkD0GQk8ODg09qYnnj_ONGUtsQ%40mail.gmail.com" }
-photo: null
+photo: { file: "andreas-antonopoulos.jpg", alt: "Andreas M. Antonopoulos giving the keynote at Internetdagarna 2017.", credit: "The Swedish Internet Foundation", creditUrl: "https://commons.wikimedia.org/wiki/File:Internetdagarna_2017_(38513379582)_(cropped).jpg", licence: "CC0", licenceUrl: "https://creativecommons.org/publicdomain/zero/1.0/", note: "Cropped." }
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:

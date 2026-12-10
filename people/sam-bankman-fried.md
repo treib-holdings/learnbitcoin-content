@@ -13,7 +13,7 @@ ownWords:
   - { title: "Post of November 10, 2022: 'I'm sorry.'", date: "2022-11-10", where: "X", url: "https://x.com/SBF_FTX/status/1590709166515310593" }
   - { title: "Post of November 11, 2022: 'Today, I filed FTX, FTX US, and Alameda for voluntary Chapter 11 proceedings in the US.'", date: "2022-11-11", where: "X", url: "https://x.com/SBF_FTX/status/1591089317300293636" }
   - { title: "FTX Pre-Mortem Overview", date: "2023-01-12", where: "his Substack", url: "https://sambf.substack.com/p/ftx-pre-mortem-overview" }
-photo: null
+photo: { file: "sam-bankman-fried.jpg", alt: "Sam Bankman-Fried in a video interview at the Bitcoin 2021 conference.", credit: "Cointelegraph", creditUrl: "https://commons.wikimedia.org/wiki/File:Sam_Bankman-Fried_(cropped).png", licence: "CC BY 3.0", licenceUrl: "https://creativecommons.org/licenses/by/3.0/", note: "A frame of a video, cropped." }
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:

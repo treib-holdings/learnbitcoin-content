@@ -26,7 +26,7 @@ ownWords:
   - { title: "Mail of April 1, 2017 on hard-fork compromises", date: "2017-04-01", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CALqxMTHjsCeyy%2By-ViouHP7DBNrBGp4QxgpP2nq0uStBC10BfQ%40mail.gmail.com" }
   - { title: "Post of December 16, 2023", date: "2023-12-16", where: "X", url: "https://x.com/adam3us/status/1736148203001553125" }
   - { title: "Post of September 5, 2025", date: "2025-09-05", where: "X", url: "https://x.com/adam3us/status/1963830548012372324" }
-photo: null
+photo: { file: "adam-back.jpg", alt: "Adam Back in December 2014.", credit: "Joi Ito", creditUrl: "https://commons.wikimedia.org/wiki/File:Adam_Back_2014.jpg", licence: "CC BY 2.0", licenceUrl: "https://creativecommons.org/licenses/by/2.0/", note: "Cropped." }
 archive: "adam-back"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
