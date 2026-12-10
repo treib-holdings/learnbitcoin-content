@@ -20,7 +20,7 @@ ownWords:
   - { title: "Barry Silbert segwit agreement", date: "2017-05-22", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/2zSehquWdVTgHhfHfQpAHZTGAyzv-XFias7rRsns0j6TpJryz6Fyvst3N0v_2_Q3KsYiyRn9qd9Gb1QLUxh5F11RAlVmvezYN8d4m8q5F-A%3D%40protonmail.ch" }
 photo: null
 archive: "shaolinfry"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "shaolinfry, bitcoin-dev mailing list - Moving towards user activated soft fork activation (February 25, 2017), the oldest of sixteen mails under the name in our archive", url: "https://www.learnbitcoin.com/archive/m/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s%3D%40protonmail.ch" }

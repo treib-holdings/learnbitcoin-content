@@ -19,7 +19,7 @@ ownWords:
   - { title: "Adding New BIP Editors", date: "2024-02-27", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/t/2024/adding-new-bip-editors" }
 photo: null
 archive: "ava-chow"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Ava Chow - achow101.com, home page: 'Currently I am an engineer at Blockstream', 'I primarily work on, and am a maintainer of, the Bitcoin Core', 'My focus is on wallet functionality and interoperability between different wallet software' (read November 27, 2026)", url: "https://achow101.com/" }

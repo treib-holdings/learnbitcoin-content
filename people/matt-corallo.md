@@ -23,7 +23,7 @@ ownWords:
   - { title: "PQC - What is our Goal, Even?", date: "2026-04-15", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/05E6D06B-1F72-48F6-B4F3-0225675BCC1F%40mattcorallo.com" }
 photo: null
 archive: "matt-corallo"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "bitcoin/bitcoin commit 279ab5e6 (Matt Corallo, March 5, 2011), the oldest under his name", url: "https://github.com/bitcoin/bitcoin/commit/279ab5e62" }

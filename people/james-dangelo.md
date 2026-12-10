@@ -23,7 +23,7 @@ ownWords:
   - { title: "Bitcoin 101 - Quindecillions & The Amazing Math Of Bitcoin's Private Keys", date: "2014-10-17", where: "YouTube", url: "https://www.youtube.com/watch?v=ZloHVKk7DHk" }
   - { title: "Bitcoin Nodes vs. Noses - An Axiom For Discussing Bitcoin's Scaling & Centralization Problem", date: "2015-11-11", where: "YouTube", url: "https://www.youtube.com/watch?v=J52AM5SrOHw" }
 photo: null
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "World Bitcoin Network, YouTube - Bitcoin 101 - What is Bitcoin? (May 2014), its description: 'WBN's Bitcoin 101 Blackboard Series -- a full beginner to expert course in Bitcoin, hosted by James D'Angelo.'", url: "https://www.youtube.com/watch?v=Bhe61JaNFLU" }

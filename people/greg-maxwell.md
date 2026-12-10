@@ -25,7 +25,7 @@ ownWords:
   - { title: "Re: Relax OP_RETURN standardness restrictions", date: "2025-05-02", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/9c50244f-0ca0-40a5-8b76-01ba0d67ec1bn%40googlegroups.com" }
 photo: null
 archive: "greg-maxwell"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Greg Maxwell - his own page, nt4tn.net: 'Welcome! I'm Greg Maxwell, a retired software engineer'; 'contributed to the development of the Bitcoin protocol until 2018'; its description calls him 'an independent researcher, open source contributor, and former Bitcoin developer' (read November 27, 2026)", url: "https://nt4tn.net/" }

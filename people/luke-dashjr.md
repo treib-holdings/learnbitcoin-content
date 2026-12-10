@@ -24,7 +24,7 @@ ownWords:
   - { title: "Re: Motion to remove Luke Dashjr from BIP Editors", date: "2026-08-09", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/7f146572-8b49-4a73-9e03-3d9131226126%40dashjr.org" }
 photo: null
 archive: "luke-dashjr"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "BitcoinTalk - profile of Luke-Jr ('Date Registered: January 08, 2011')", url: "https://bitcointalk.org/index.php?action=profile;u=3318" }

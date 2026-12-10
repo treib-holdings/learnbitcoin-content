@@ -24,7 +24,7 @@ ownWords:
   - { title: "Reply of September 18, 2019: 'I didn't create Bitcoin Cash.'", date: "2019-09-18", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=5184848.msg52486318#msg52486318" }
   - { title: "Hijacking Bitcoin: The Hidden History of BTC (book, with Steve Patterson; April 5, 2024 is the release date he announced)", date: "2024-04-05", where: "the book's own site", url: "https://www.hijackingbitcoin.com/" }
 photo: null
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "BitcoinTalk - profile of MemoryDealers: 'Date Registered: April 26, 2011, 07:45:22 AM'; signature: 'I'm Roger Ver' (read November 28, 2026)", url: "https://bitcointalk.org/index.php?action=profile;u=10310" }

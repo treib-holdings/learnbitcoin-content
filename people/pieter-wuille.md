@@ -22,7 +22,7 @@ ownWords:
   - { title: "The limitations of cryptographic agility in Bitcoin", date: "2026-02-13", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/t/2026/the-limitations-of-cryptographic-agility-in-bitcoin" }
 photo: null
 archive: "pieter-wuille"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Pieter Wuille - wuille.net, About me: 'My name is Pieter Wuille and I do Bitcoin research and development at Chaincode Labs' (read November 27, 2026)", url: "https://wuille.net/about/" }

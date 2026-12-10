@@ -24,7 +24,7 @@ ownWords:
   - { title: "[ANN] bcflick - using TPM's and Trusted Computing to strengthen Bitcoin wallets", date: "2013-03-17", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=154290.msg1635481#msg1635481" }
   - { title: "Bitcoin and me (Hal Finney)", date: "2013-03-19", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833" }
 photo: null
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Hal Finney, BitcoinTalk - Bitcoin and me (Hal Finney), March 19, 2013: his own account of PGP, the remailer, RPOW, the first release, the first transaction, his diagnosis in August 2009 and his retirement in early 2011", url: "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833" }

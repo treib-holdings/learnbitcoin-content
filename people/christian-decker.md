@@ -24,7 +24,7 @@ ownWords:
   - { title: "Reply of April 13, 2026 on an eltoo demonstration", date: "2026-04-13", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/eltoo-state-chain-on-signet-three-rounds-six-transactions-apo-ctv/2413/2" }
 photo: null
 archive: "christian-decker"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Christian Decker, Roger Wattenhofer - Information Propagation in the Bitcoin Network (13th IEEE International Conference on Peer-to-Peer Computing, September 2013)", url: "https://tik-db.ee.ethz.ch/file/49318d3f56c1d525aabf7fda78b23fc0/P2P2013_041.pdf" }

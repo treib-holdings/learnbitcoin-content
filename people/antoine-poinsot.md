@@ -23,7 +23,7 @@ ownWords:
   - { title: "Bitcoin Core security policy update", date: "2026-10-22", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/1ehBdwhbU-1cUjU5SjRxn75XNUBvIfNbkfqPCJRFPlOfsBu5gHWotmNRNxcMirTl1baT2H-zBfJMeWM6rl-XJG8zV6gHf8vQ9b_TRB9vnIk%3D%40antoinep.com" }
 photo: null
 archive: "antoine-poinsot"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Antoine Poinsot - antoinep.com: 'I work on Bitcoin at Chaincode Labs'; 'I'm involved in handling vulnerability reports to Bitcoin Core'; 'I previously co-founded Wizardsardine'; 'I contributed to Miniscript' (read November 28, 2026)", url: "https://antoinep.com/" }

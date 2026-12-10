@@ -22,7 +22,7 @@ ownWords:
   - { title: "On who needs to run a node", date: "2010-07-29", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=532.msg6306#msg6306" }
   - { title: "On the energy that proof of work uses", date: "2010-08-07", where: "BitcoinTalk", url: "https://bitcointalk.org/index.php?topic=721.msg8114#msg8114" }
 photo: null
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Satoshi Nakamoto - Bitcoin: A Peer-to-Peer Electronic Cash System (the paper; our copy of the March 2009 revision)", url: "https://www.learnbitcoin.com/bitcoin.pdf" }

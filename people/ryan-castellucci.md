@@ -22,7 +22,7 @@ ownWords:
   - { title: "Measuring the Use and Abuse of Brain Wallets (the slides; Marie Vasek and Ryan Castellucci)", date: "2017-07-25", where: "Ryan Castellucci's site", url: "https://rya.nc/files/measuring_the_use_and_abuse_of_brain_wallets.pdf" }
   - { title: "Bitfi's Hardware Wallet is Terrible", date: "2018-07-27", where: "Ryan Castellucci's site", url: "https://rya.nc/bitfi-wallet.html" }
 photo: null
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Ryan Castellucci, rya.nc - About (last modified March 8, 2025; read November 28, 2026): 'I'm a professional computer security researcher'", url: "https://rya.nc/about.html" }

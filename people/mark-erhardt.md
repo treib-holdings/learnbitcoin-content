@@ -24,7 +24,7 @@ ownWords:
   - { title: "RFC: Two years of BIP Editing, time for some new faces?", date: "2026-04-22", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/3cfa2ee0-07ae-43db-8664-a817af477c95%40murch.one" }
 photo: null
 archive: "murch"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Bitcoin Stack Exchange - profile of Murch: member since June 3, 2013, marked as a moderator; his own text there: 'Later, he worked first at Chaincode Labs and now at Localhost Research contributing to the Bitcoin project full time.' (read November 27, 2026)", url: "https://bitcoin.stackexchange.com/users/5406/murch" }

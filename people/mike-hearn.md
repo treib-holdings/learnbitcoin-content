@@ -23,7 +23,7 @@ ownWords:
   - { title: "AMA: Ask Mike Anything", date: "2018-04-05", where: "Reddit", url: "https://www.reddit.com/r/btc/comments/89z483/ama_ask_mike_anything/" }
 photo: null
 archive: "mike-hearn"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Mike Hearn - his home page: 'In 2014 I left Google to focus on Bitcoin development full time. After two years of doing that, I joined R3 as the lead platform engineer, where I led development of the Corda project. I am currently leading Hydraulic Software, a developer tools company.' (read November 27, 2026)", url: "https://plan99.net/~mike/" }

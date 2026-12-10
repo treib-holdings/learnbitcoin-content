@@ -25,7 +25,7 @@ ownWords:
   - { title: "BIP SHRINCS", date: "2026-08-26", where: "Jonas Nick's blog", url: "https://nickler.ninja/blog/2026/08/26/bip-shrincs/" }
 photo: null
 archive: "jonas-nick"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1", url: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" }

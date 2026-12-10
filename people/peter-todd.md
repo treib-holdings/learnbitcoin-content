@@ -24,7 +24,7 @@ ownWords:
   - { title: "BIP-110 Code Review", date: "2026-08-07", where: "petertodd.org", url: "https://petertodd.org/2026/bip-110-code-review" }
 photo: null
 archive: "peter-todd"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Peter Todd, bitcoin-development mailing list - Trusted identities (April 26, 2012), the oldest mail under the name in our archive", url: "https://www.learnbitcoin.com/archive/m/20120426154928.GA13737%40savin.lan" }

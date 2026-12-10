@@ -23,7 +23,7 @@ ownWords:
   - { title: "Post of January 4, 2021", date: "2021-01-04", where: "X", url: "https://x.com/slush/status/1346139300547735555" }
 photo: null
 archive: "marek-palatinus"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Marek Palatinus, bitcoin-dev mailing list - mail of August 31, 2021, sent under the name Marek Palatinus and signed 'slush'", url: "https://www.learnbitcoin.com/archive/m/CAJna-Hhtr0v_uEE-4ET4FPNnGnPv8sW2JXkVka0XDkphy_YmSg%40mail.gmail.com" }

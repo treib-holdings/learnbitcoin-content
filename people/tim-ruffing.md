@@ -24,7 +24,7 @@ ownWords:
   - { title: "Taproot is post-quantum secure when restricted to script-path spends", date: "2025-07-23", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/bee6b897379b9ae0c3d48f53d40a6d70fe7915f0.camel%40real-or-random.org" }
 photo: null
 archive: "tim-ruffing"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1", url: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" }

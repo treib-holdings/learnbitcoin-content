@@ -23,7 +23,7 @@ ownWords:
   - { title: "Eleven years ago today...", date: "2022-04-26", where: "his blog, archived copy", url: "https://web.archive.org/web/20251006173237/http://gavinandresen.ninja/eleven-years-ago-today" }
 photo: null
 archive: "gavin-andresen"
-published: "2026-11-27"
+published: "2026-12-10"
 reviewedAt: "2026-11-27"
 sources:
   - { label: "Gavin Andresen, BitcoinTalk - profile ('Date Registered: May 28, 2010')", url: "https://bitcointalk.org/index.php?action=profile;u=224" }

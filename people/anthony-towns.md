@@ -22,7 +22,7 @@ ownWords:
   - { title: "Bitcoin Inqusition 29.2", date: "2026-02-07", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/bitcoin-inqusition-29-2/2236/1" }
 photo: null
 archive: "anthony-towns"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Pieter Wuille, Jonas Nick, Anthony Towns - BIP 341, Taproot: SegWit version 1 spending rules", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }

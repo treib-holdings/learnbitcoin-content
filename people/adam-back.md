@@ -28,7 +28,7 @@ ownWords:
   - { title: "Post of September 5, 2025", date: "2025-09-05", where: "X", url: "https://x.com/adam3us/status/1963830548012372324" }
 photo: null
 archive: "adam-back"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Adam Back, cypherpunks mailing list - [ANNOUNCE] hash cash postage implementation (March 28, 1997), the copy on his own site", url: "http://www.hashcash.org/papers/announce.txt" }

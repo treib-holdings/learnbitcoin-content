@@ -22,7 +22,7 @@ ownWords:
   - { title: "Written statement to a subcommittee of the US House Committee on Financial Services", date: "2023-03-09", where: "US House of Representatives", url: "https://docs.house.gov/meetings/BA/BA21/20230309/115389/HHRG-118-BA21-Wstate-BelsheM-20230309.pdf" }
 photo: null
 archive: "mike-belshe"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Mike Belshe, SegWit2x mailing list - Segwit2x Final Steps (November 8, 2017): 'Until then, we are suspending our plans for the upcoming 2MB upgrade.'; six names close it; signed 'Mike Belshe', 'CEO, BitGo, Inc'", url: "https://www.learnbitcoin.com/archive/m/CANxODZ9E3LnvFafvfhrb%2B7yhPbrioeXxYp%2BBSpyArBL%3D2npmTw%40mail.gmail.com" }

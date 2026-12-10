@@ -23,7 +23,7 @@ ownWords:
   - { title: "Request for Comments: Mastering Bitcoin 2nd Edition", date: "2017-03-29", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAFmyj8wyEwP1-zywTXFBxyCj1gcEfqAbbGD4oERijBFS87J1Gg%40mail.gmail.com" }
   - { title: "Reply in 'Emergency Deployment of SegWit as a partial mitigation of CVE-2017-9230'", date: "2017-05-26", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAFmyj8zNkPj3my3CLzkXdpJ1xkD0GQk8ODg09qYnnj_ONGUtsQ%40mail.gmail.com" }
 photo: null
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "aantonop.com - About: 'In 2025, Andreas retired from public life'; 'served as a teaching fellow for the free Introduction to Digital Currencies course offered to the public by the University of Nicosia'; 'a permanent host of the Let's Talk Bitcoin podcast' (read November 28, 2026)", url: "https://aantonop.com/about/" }

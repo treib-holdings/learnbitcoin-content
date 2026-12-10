@@ -23,7 +23,7 @@ ownWords:
   - { title: "SegWit2X Working Group and list charter", date: "2017-06-15", where: "SegWit2x mailing list", url: "https://www.learnbitcoin.com/archive/m/CAHy7%3DM0wiwg57OCq4G-sjfjZzRJnttRUFb9NmT8kp7wsv%3D2r%3Dw%40mail.gmail.com" }
 photo: null
 archive: "jeff-garzik"
-published: "2026-11-28"
+published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "BitcoinTalk - profile of jgarzik: 'Date Registered: July 21, 2010'; signature: 'Jeff Garzik, Bloq CEO, former bitcoin core dev team; opinions are my own.' (read November 28, 2026)", url: "https://bitcointalk.org/index.php?action=profile;u=541" }
