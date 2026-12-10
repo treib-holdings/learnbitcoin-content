@@ -10,7 +10,7 @@ match: ["Mike Belshe"]
 living: true
 eras: ["2013-2017", "2018-today"]
 roles: ["company"]
-summary: "Sent the mail of November 8, 2017, closed by six names, that suspended the SegWit2x fork; his address is one of four that the SegWit2x list's own page named as running the list."
+summary: "Sent the mail of November 8, 2017, signed by six names, that suspended the SegWit2x fork; his address is one of four that the SegWit2x list's own page named as running the list."
 ownWords:
   - { title: "Reply in the thread 'DarkWallet Best Practices'", date: "2013-12-19", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCtWXURDiKHvXfbAu2z-TzZQWA1Z42a0EhP3hKHyEv9ZyA%40mail.gmail.com" }
   - { title: "Reply in the thread 'New BIP32 structure'", date: "2014-03-27", where: "bitcoin-development mailing list", url: "https://www.learnbitcoin.com/archive/m/CABaLYCs0JzNaik8abLu-qeDgRZDu75_oeUGG3SgrQs02U%3DxvxA%40mail.gmail.com" }
