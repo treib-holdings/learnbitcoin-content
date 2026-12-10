@@ -1,5 +1,18 @@
 [
   {
+    "id": "1957-william-fellers-probability-textbook-appears-in-its",
+    "date": "1957",
+    "title": "William Feller's probability textbook appears in its second edition",
+    "line": "Its chapter on random walks solves the gambler's ruin problem. Bitcoin's whitepaper cites the book for an attacker's chance of catching up with the honest chain. It is the paper's oldest reference.",
+    "page": "/glossary/gamblers-ruin",
+    "importance": 2,
+    "source": {
+      "label": "Library of Congress - catalog record 57010805: Feller, William, 1906-1970, An introduction to probability theory and its applications, 2d ed., New York, Wiley, 1957-71, 2 volumes; the whitepaper's reference 8 gives the year 1957",
+      "url": "https://lccn.loc.gov/57010805",
+      "publisher": "Library of Congress"
+    }
+  },
+  {
     "id": "1976-11-diffie-and-hellman-publish-the-idea-of",
     "date": "1976-11",
     "title": "Diffie and Hellman publish the idea of public and private keys",
@@ -13,6 +26,19 @@
     }
   },
   {
+    "id": "1980-04-ralph-merkles-paper-describes-the-hash-tree",
+    "date": "1980-04",
+    "title": "Ralph Merkle's paper describes the hash tree later named after him",
+    "line": "\"Protocols for Public Key Cryptosystems\" hashes a whole file down to one short value, the root, and checks any one entry with a few hashes. Every Bitcoin block is built that way.",
+    "page": "/glossary/protocols-for-public-key-cryptosystems",
+    "importance": 2,
+    "source": {
+      "label": "Ralph C. Merkle - Protocols for Public Key Cryptosystems, pages 122-134 of the proceedings of the 1980 IEEE Symposium on Security and Privacy (the copy on Ralph Merkle's own site); IEEE Xplore's record of the paper says the symposium was held in Oakland, California, April 14-16, 1980",
+      "url": "https://www.ralphmerkle.com/papers/Protocols.pdf",
+      "publisher": "1980 IEEE Symposium on Security and Privacy"
+    }
+  },
+  {
     "id": "1982-08-david-chaum-proposes-blind-signatures-for-untraceable",
     "date": "1982-08",
     "title": "David Chaum proposes blind signatures for untraceable payments",
@@ -23,6 +49,19 @@
       "label": "David Chaum - Blind Signatures for Untraceable Payments, in Advances in Cryptology: Proceedings of Crypto 82, pages 199-203 (the copy on David Chaum's own site); the book's front matter says the workshop was held August 23-25, 1982, at the University of California, Santa Barbara, and that Plenum Press published it in 1983",
       "url": "https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf",
       "publisher": "Advances in Cryptology: Proceedings of Crypto 82"
+    }
+  },
+  {
+    "id": "1991-01-haber-and-stornetta-show-how-to-time",
+    "date": "1991-01",
+    "title": "Haber and Stornetta show how to time-stamp a digital document",
+    "line": "Each certificate includes the hash from the request before it, so the certificates form a chain that cannot be quietly rewritten. Bitcoin's whitepaper builds its timestamp server on the idea.",
+    "page": "/glossary/digital-time-stamping",
+    "importance": 2,
+    "source": {
+      "label": "Stuart Haber and W. Scott Stornetta - How to Time-Stamp a Digital Document, Journal of Cryptology, vol. 3, no. 2, January 1991, pages 99-111 (the publisher's record; the paper says it was received August 19, 1990)",
+      "url": "https://doi.org/10.1007/BF00196791",
+      "publisher": "Journal of Cryptology"
     }
   },
   {
@@ -72,12 +111,25 @@
     ]
   },
   {
+    "id": "1993-bayer-haber-and-stornetta-put-many-documents",
+    "date": "1993",
+    "title": "Bayer, Haber and Stornetta put many documents under one hash",
+    "line": "Their paper gathers a period's documents into a tree, as Ralph Merkle had done for keys, and suggests printing the top value in a newspaper. A Bitcoin block gathers its transactions the same way.",
+    "page": "/glossary/digital-time-stamping",
+    "importance": 2,
+    "source": {
+      "label": "Dave Bayer, Stuart Haber and W. Scott Stornetta - Improving the Efficiency and Reliability of Digital Time-Stamping, in Sequences II: Methods in Communication, Security, and Computer Science, Springer-Verlag, 1993, pages 329-334 (the publisher's record; the paper itself is dated March 1992)",
+      "url": "https://doi.org/10.1007/978-1-4613-9323-8_24",
+      "publisher": "Sequences II (Springer-Verlag)"
+    }
+  },
+  {
     "id": "1997-03-28-announces-hashcash-to-the-cypherpunks-list",
     "date": "1997-03-28",
-    "title": "Announces Hashcash to the cypherpunks list",
+    "title": "Adam Back announces Hashcash to the cypherpunks list",
     "line": "\"Hashcash is free, all you've got to do is burn some cycles on your PC.\" It offers \"a partial hash collision based postage scheme\" for remailers and against spam: costly to make, instant to check.",
-    "page": "/glossary/proof-work-pow",
-    "importance": 3,
+    "page": "/glossary/hashcash",
+    "importance": 2,
     "people": [
       "adam-back"
     ],
@@ -93,6 +145,45 @@
         "publisher": "cypherpunks list archive"
       }
     ]
+  },
+  {
+    "id": "1997-04-haber-and-stornetta-name-a-document-by",
+    "date": "1997-04",
+    "title": "Haber and Stornetta name a document by its place in a graph of hashes",
+    "line": "\"Secure Names for Bit-Strings\" describes a growing graph of hash values, with a tree for each interval tied to the one before. The paper says the service had been in use since January 1995.",
+    "page": "/glossary/digital-time-stamping",
+    "importance": 2,
+    "source": {
+      "label": "Stuart Haber and W. Scott Stornetta - Secure Names for Bit-Strings, Proceedings of the 4th ACM Conference on Computer and Communications Security, Zurich, April 1997, pages 28-35 (the publisher's record)",
+      "url": "https://doi.org/10.1145/266420.266430",
+      "publisher": "4th ACM Conference on Computer and Communications Security"
+    }
+  },
+  {
+    "id": "1998-11-26-wei-dai-describes-b-money-a-design",
+    "date": "1998-11-26",
+    "title": "Wei Dai describes b-money, a design for money with no bank",
+    "line": "Everyone keeps a copy of who owns what, and new money goes to whoever does computing work. Dai never coded it. Ten years later it became the first reference in Bitcoin's whitepaper.",
+    "page": "/glossary/b-money",
+    "importance": 2,
+    "source": {
+      "label": "Wei Dai - PipeNet 1.1 and b-money, cypherpunks mailing list, dated Thu, 26 Nov 1998 15:33:49 -0800 (the cypherpunks.venona.com archive, as saved by the Internet Archive on February 11, 2026)",
+      "url": "https://web.archive.org/web/20260211205927/http://cypherpunks.venona.com/date/1998/11/msg00941.html",
+      "publisher": "Cypherpunks mailing list"
+    }
+  },
+  {
+    "id": "1999-05-a-belgian-design-chains-rounds-of-time",
+    "date": "1999-05",
+    "title": "A Belgian design chains rounds of time-stamps, a tree for each round",
+    "line": "Massias, Serret Avila and Quisquater hash each round's requests into a tree and tie each round to the one before, with as little trust in the service as possible. It is the whitepaper's reference 2.",
+    "page": "/glossary/digital-time-stamping",
+    "importance": 2,
+    "source": {
+      "label": "H. Massias, X. Serret Avila and J.-J. Quisquater - Design of a Secure Timestamping Service with Minimal Trust Requirement, 20th Symposium on Information Theory in the Benelux, Haasrode, Belgium, May 27-28, 1999 (the symposium's programme, as saved by the Internet Archive on October 1, 1999)",
+      "url": "https://web.archive.org/web/19991001094116/http://www.esat.kuleuven.ac.be:80/%7Evanroose/WIC/Symposium99/Programme.html",
+      "publisher": "20th Symposium on Information Theory in the Benelux"
+    }
   },
   {
     "id": "2002-08-01-writes-the-hashcash-paper",
