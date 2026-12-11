@@ -2,14 +2,14 @@
 title: "Úsala una sola vez: por qué reutilizar una dirección de Bitcoin es peligroso"
 slug: reutilizacion-de-direcciones
 translationOf: address-reuse
-sourceHash: "f7850f756d6a"
-sourceCommit: "46b1511"
-sourceUpdated: "2026-10-20"
+sourceHash: "ea9ff2fd44b9"
+sourceCommit: "769de4f"
+sourceUpdated: "2026-12-11"
 translation:
   method: "llm-draft"
 draft: false
 published: "2026-10-15"
-updated: "2026-10-20"
+updated: "2026-12-11"
 status: live
 section: rabbit-hole
 category: custody-privacy
@@ -168,7 +168,7 @@ La reutilización fue racional alguna vez: antes de las [billeteras HD](/es/glos
 
 Por qué persiste de todos modos, según el desarrollador de Bitcoin Matt Corallo en la lista de correo bitcoin-dev, el 19 de abril de 2026: "the more I think about the address reuse problem ... the more I don't think its going away" (cuanto más pienso en el problema de la reutilización de direcciones ... menos creo que vaya a desaparecer). Sus tres razones: "wallets get user complaints when their address changes" (las billeteras reciben quejas de los usuarios cuando su dirección cambia); para "funds, family offices, many custodians, and exchange hot wallets, address reuse is an important security feature" (fondos, family offices, muchos custodios y billeteras calientes de exchanges, la reutilización de direcciones es una función de seguridad importante), ya que "much of the large-bitcoin-wallet industry is built around keeping a list of allowed addresses" (buena parte de la industria de las grandes billeteras de bitcoin está construida alrededor de mantener una lista de direcciones permitidas); y usuarios "just reusing an address that was provided to them" (que simplemente reutilizan una dirección que les dieron). Un proveedor de custodia lo confirmó después de Drake. Fireblocks, 8 de octubre de 2026: "By default, change from every spend returns to the permanent address, so once that address has spent it stays exposed" (por defecto, el cambio de cada gasto vuelve a la dirección permanente, así que una vez que esa dirección ha gastado se queda expuesta).
 
-Los grandes saldos reutilizados son institucionales. Las veinte direcciones expuestas más grandes de ChainQuery son, todas, expuestas por reutilización. Dos direcciones de [prueba de reservas](/es/glosario/prueba-de-reservas) de Binance, etiquetadas a partir del propio feed de Binance, guardan unos 249,000 y 171,000 BTC, y las cinco direcciones principales suman unos 787,000 BTC, el 11% de todo lo expuesto. Rafael Schultze-Kraft, cofundador de Glassnode, publicó el 8 de octubre las cuotas de exposición por exchange con una salvedad que también aplica a las etiquetas de ChainQuery: "None of it should be read as a risk ranking, solvency signal, or a statement about the security of any exchange or custodian. Entity balances cover labeled addresses only" (nada de esto debe leerse como un ranking de riesgo, una señal de solvencia ni una afirmación sobre la seguridad de ningún exchange o custodio; los saldos por entidad cubren solo las direcciones etiquetadas). Las direcciones de pago de los pools de minería y las direcciones de donación publicadas se reutilizan por diseño.
+Los grandes saldos reutilizados son institucionales. Las veinte direcciones expuestas más grandes de ChainQuery son, todas, expuestas por reutilización. Cuando salió este capítulo, en octubre de 2026, las dos más grandes eran direcciones de [prueba de reservas](/es/glosario/prueba-de-reservas) de Binance, etiquetadas a partir del propio feed de Binance, que guardaban unos 249,000 y 171,000 BTC, y las cinco direcciones principales sumaban unos 787,000 BTC, el 11% de todo lo expuesto. Las dos direcciones de Binance se vaciaron en diciembre de 2026, la primera el 6 de diciembre y la segunda para el 11 de diciembre: las monedas se enviaron a otras direcciones y queda menos de 1 BTC. Rafael Schultze-Kraft, cofundador de Glassnode, publicó el 8 de octubre las cuotas de exposición por exchange con una salvedad que también aplica a las etiquetas de ChainQuery: "None of it should be read as a risk ranking, solvency signal, or a statement about the security of any exchange or custodian. Entity balances cover labeled addresses only" (nada de esto debe leerse como un ranking de riesgo, una señal de solvencia ni una afirmación sobre la seguridad de ningún exchange o custodio; los saldos por entidad cubren solo las direcciones etiquetadas). Las direcciones de pago de los pools de minería y las direcciones de donación publicadas se reutilizan por diseño.
 
 En el mismo hilo de Delving, Wuille pregunta, sobre los usuarios que ya reutilizaron, cómo "can stop being paid to the same address" (pueden dejar de recibir pagos en la misma dirección). No puedes impedir que otras personas reutilicen tu dirección, y algunas lo hacen a propósito.
 
