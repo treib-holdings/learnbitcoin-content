@@ -3,7 +3,7 @@ title: "Use It Once: Why Reusing a Bitcoin Address Is Dangerous"
 slug: address-reuse
 draft: false
 published: "2026-10-15"
-updated: "2026-10-20"
+updated: "2026-12-11"
 status: live
 section: rabbit-hole
 category: custody-privacy
@@ -162,7 +162,7 @@ Reuse was once rational: before [HD wallets](/glossary/hd-wallet-hierarchical-de
 
 Why it persists anyway, from Bitcoin developer Matt Corallo on the bitcoin-dev mailing list, April 19, 2026: "the more I think about the address reuse problem ... the more I don't think its going away." His three reasons: "wallets get user complaints when their address changes"; for "funds, family offices, many custodians, and exchange hot wallets, address reuse is an important security feature", since "much of the large-bitcoin-wallet industry is built around keeping a list of allowed addresses"; and users "just reusing an address that was provided to them." A custody provider confirmed it after Drake. Fireblocks, October 8, 2026: "By default, change from every spend returns to the permanent address, so once that address has spent it stays exposed".
 
-The big reused balances are institutional. All twenty of ChainQuery's largest exposed addresses are reuse-exposed. Two Binance [proof-of-reserves](/glossary/proof-of-reserves) addresses, labeled from Binance's own feed, hold about 249,000 and 171,000 BTC, and the top five addresses together hold about 787,000 BTC, 11 percent of everything exposed. Rafael Schultze-Kraft, a Glassnode co-founder, posted per-exchange exposure shares on October 8 with a caveat that applies to ChainQuery's labels too: "None of it should be read as a risk ranking, solvency signal, or a statement about the security of any exchange or custodian. Entity balances cover labeled addresses only." Mining pool payout addresses and published donation addresses are reused by design.
+The big reused balances are institutional. All twenty of ChainQuery's largest exposed addresses are reuse-exposed. When this chapter came out in October 2026, the two largest were Binance [proof-of-reserves](/glossary/proof-of-reserves) addresses, labeled from Binance's own feed, holding about 249,000 and 171,000 BTC, and the top five addresses together held about 787,000 BTC, 11 percent of everything exposed. Both Binance addresses were emptied in December 2026, the first on December 6 and the second by December 11: the coins were sent on to other addresses, and less than 1 BTC is left. Rafael Schultze-Kraft, a Glassnode co-founder, posted per-exchange exposure shares on October 8 with a caveat that applies to ChainQuery's labels too: "None of it should be read as a risk ranking, solvency signal, or a statement about the security of any exchange or custodian. Entity balances cover labeled addresses only." Mining pool payout addresses and published donation addresses are reused by design.
 
 In the same Delving thread, Wuille asks of users who already reused how they "can stop being paid to the same address". You cannot stop other people reusing your address, and some do it on purpose.
 
