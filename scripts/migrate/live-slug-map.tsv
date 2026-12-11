@@ -29,6 +29,7 @@ Audiobook Model (Lightning)	audiobook-model-lightning
 Authorized Participant	authorized-participant
 Autopilot (Lightning)	autopilot-lightning
 avoid_reuse	avoid-reuse
+b-money	b-money
 B32 Address	b32-address
 Balanced Channel (Lightning)	balanced-channel-lightning
 Batch Transaction	batch-transaction
@@ -113,6 +114,8 @@ Bitcoin SV	bitcoin-sv-bsv
 Bitcoin Vault	bitcoin-vault
 Bitcoin's governance	bitcoin-governance
 BitLicense	bitlicense
+blind signature	blind-signatures
+blind signatures	blind-signatures
 Block	block
 Block Explorer	block-explorer
 Block Header	block-header
@@ -217,6 +220,7 @@ difficulty epoch	difficulty-retargeting
 difficulty period	difficulty-retargeting
 difficulty retarget	difficulty-retargeting
 difficulty retargeting	difficulty-retargeting
+digital time-stamping	digital-time-stamping
 Dilithium	ml-dsa-dilithium
 Discard Threshold	discard-threshold
 discrete log problem	ecdlp
@@ -273,6 +277,7 @@ Full RBF	full-rbf
 Full Validation	full-validation
 Fungibility	fungibility
 Futures	futures
+Gambler's Ruin	gamblers-ruin
 Gap Limit	gap-limit
 Genesis Block	genesis-block
 Geographic Mining Distribution	geographic-mining-distribution
@@ -300,6 +305,7 @@ hash-based signature	hash-based-signature
 hash-based signature scheme	hash-based-signature
 hash-based signatures	hash-based-signature
 Hash-Rate Derivative	hash-rate-derivative
+Hashcash	hashcash
 Hashlet	hashlet
 HD Wallet (Hierarchical Deterministic Wallet)	hd-wallet-hierarchical-deterministic-wallet
 HDM (Multi-Signature HD Wallet)	hdm-multi-signature-hd-wallet
@@ -507,6 +513,7 @@ proof of reserves	proof-of-reserves
 proof-of-reserves	proof-of-reserves
 Proof-of-Work (PoW)	proof-work-pow
 Proprietary Mining Firmware	proprietary-mining-firmware
+Protocols for Public Key Cryptosystems	protocols-for-public-key-cryptosystems
 Pruning Mode	pruning-mode
 PSBT (Partially Signed Bitcoin Transaction)	psbt
 Public Key	public-key
