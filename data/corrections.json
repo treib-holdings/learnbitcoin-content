@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-11-address-reuse",
+    "date": "2026-12-11",
+    "page": "/rabbit-hole/address-reuse",
+    "title": "Use It Once: Why Reusing a Bitcoin Address Is Dangerous",
+    "wrong": "The chapter said two Binance proof-of-reserves addresses hold about 249,000 and 171,000 BTC, and that the five largest exposed addresses together hold about 787,000 BTC, 11 percent of everything exposed. Those were the figures of October 11, 2026, written as if they were still true. Both Binance addresses were emptied in December 2026.",
+    "fixed": "It now gives those figures as October 2026's and says both addresses were emptied in December 2026, the first on December 6 and the second by December 11, with less than 1 BTC left. Checked on ChainQuery's node at block 979,688 on December 11, 2026.",
+    "commit": "769de4f",
+    "source": "https://chainquery.com/address/34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo"
+  },
+  {
     "id": "2026-12-08-crqc-cryptographically-relevant-quantum-computer",
     "date": "2026-12-08",
     "page": "/glossary/crqc-cryptographically-relevant-quantum-computer",
