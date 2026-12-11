@@ -9,9 +9,12 @@
  *
  * Run this whenever:
  *   - You add or remove glossary entries
+ *   - You publish an entry (draft: true becomes false), or take one back
  *   - You rename a slug or change a title
  *   - You add or change a linkText list
- *   - The audit script flags a drift between glossary/*.md and the TSV
+ *   - You bring a branch onto a main whose glossary has grown: a file made
+ *     on the branch does not hold the entries main gained, so make it
+ *     again after the rebase or merge
  *
  * Usage (from the content repo root):
  *   node scripts/generate-slug-map.mjs                 # writes scripts/migrate/live-slug-map.tsv
@@ -161,7 +164,10 @@ try {
   process.exit(1);
 }
 
-const files = readdirSync(GLOSSARY_DIR).filter((f) => f.endsWith('.md'));
+// Read in sorted order, so that the rows are the same on every machine:
+// when two entries claim one phrase the first file keeps it, and the order
+// a directory is read in differs from one file system to the next.
+const files = readdirSync(GLOSSARY_DIR).filter((f) => f.endsWith('.md')).sort();
 const rows = [];
 const seen = new Set();
 const phraseOwner = new Map(); // lowercased phrase -> slug

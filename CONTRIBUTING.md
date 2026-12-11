@@ -465,6 +465,35 @@ slug, English title, aliases, avoid, reviewed), run `pnpm terminology`
 in the web repo (`--lang <code>`; Spanish when left out); it is made from
 the language's `glossary/*.md`, so to change a term, change the entry.
 
+## Glossary link words
+
+On an English page the site links the first mention of a glossary term
+to its entry, without a writer adding a link. The words it looks for are
+one file here, `scripts/migrate/live-slug-map.tsv`: a row for each
+phrase, made from the glossary's frontmatter. An entry's phrase is its
+`title`, unless the entry lists the words that prose really uses in an
+optional `linkText`:
+
+    title: "Hashcash (1997)"
+    linkText:
+      - "Hashcash"
+
+With `linkText` the title itself is not linked unless it is in the list,
+and `linkText: []` keeps an entry out of automatic linking altogether. A
+draft is never in the file.
+
+The file is made, never edited by hand. When an entry is added,
+published, renamed or given other link words, make the file again and
+commit it with that change:
+
+    node scripts/generate-slug-map.mjs
+
+An entry that is missing from the file gets no automatic link from any
+page. A file made on a branch does not hold entries that main gained
+meanwhile, so make it again after bringing the branch up to date. The
+other languages need no such file: their words are read from their own
+`glossary/*.md` at every build (`aliases`, above).
+
 ## Rabbit-hole shelves
 
 The rabbit holes are grouped into shelves on `/rabbit-holes`. The
