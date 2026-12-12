@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-12-casascius-coins",
+    "date": "2026-12-12",
+    "page": "/glossary/casascius-coins",
+    "title": "Casascius Coins",
+    "wrong": "The entry, published earlier the same day, said that one of the 43 coins and bars first spent from between December 2 and December 8, 2026 was a bar of 100 BTC.",
+    "fixed": "Two were: one bar first spent from on December 2 and one on December 5. The count of 43 and the other figures were right. The slip came from our own count as posted to the bitcoin-dev list on December 8, and the entry now says so.",
+    "commit": "3121640",
+    "source": "https://mempool.space/address/1GdSSz5U9U7UKhQbFe5L7Gn4Ftw52gfGmZ"
+  },
+  {
     "id": "2026-12-11-address-reuse",
     "date": "2026-12-11",
     "page": "/rabbit-hole/address-reuse",
