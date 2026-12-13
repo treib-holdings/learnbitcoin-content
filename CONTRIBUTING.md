@@ -510,8 +510,9 @@ one page at a time in `data/thread-overrides.json`.
 - A Journey chapter shows its "Go deeper" entries and your pins, however
   many.
 - The build picks no cards for a profile. A card you pin on a profile
-  will show there. A person can be pinned on any other page:
-  `person:<slug>`.
+  will show there, and a person can be pinned on any other page:
+  `person:<slug>`. A rule about people can refuse such a pin. The build
+  then leaves it out and says so.
 - The Naughty and Nice pages show no cards, and their entries cannot be
   pinned or hidden.
 - An id that matches nothing is left out, and so is a pin that cannot
