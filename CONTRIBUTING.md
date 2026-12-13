@@ -465,6 +465,55 @@ slug, English title, aliases, avoid, reviewed), run `pnpm terminology`
 in the web repo (`--lang <code>`; Spanish when left out); it is made from
 the language's `glossary/*.md`, so to change a term, change the entry.
 
+## Pinning and hiding cards
+
+Pages on the site will show a few cards that lead to related pages: a
+person, a moment on the timeline, a term, the mailing list. The build
+picks them from the links a page already has. You can overrule it for
+one page at a time in `data/thread-overrides.json`.
+
+```json
+{
+  "rabbit-hole:block-size-war": {
+    "pin": ["person:mike-hearn"],
+    "hide": ["term:bitcoin-core"]
+  }
+}
+```
+
+- The key is the page you are changing. The lists hold the cards you pin
+  or hide there.
+- A pinned card comes first, in the order you list them. A hidden card
+  never shows on that page.
+- Both act on that one page. A pin puts no card on the pinned page in
+  return.
+- An id is the type, a colon, and the page's own slug:
+  `rabbit-hole:<slug>`, `journey:<slug>`, `term:<slug>`,
+  `person:<slug>`, `bip:<number>`, `archive-topic:<slug>`,
+  `guide:<slug>`. A moment on the timeline is `event:` and the id it has
+  in `data/events.json`. A Spanish page puts `es/` before its slug:
+  `term:es/<slug>`.
+- A rabbit hole or a glossary entry shows three or four cards, or none.
+  A pin counts toward the three. A fifth pin is left out.
+- A Journey chapter shows its "Go deeper" entries and your pins, however
+  many.
+- The build picks no cards for a profile. A card you pin on a profile
+  will show there. A person can be pinned on any other page:
+  `person:<slug>`.
+- The Naughty and Nice pages show no cards, and their entries cannot be
+  pinned or hidden.
+- An id that matches nothing is left out, and so is a pin that cannot
+  show. The build says so in its log and in the deploy's summary, and it
+  does not stop the deploy.
+- The file must be valid JSON. If it is not, the deploy stops and the
+  site stays as it was until the file is mended.
+- A change takes effect with the next deploy, which a push to this repo
+  starts.
+
+To see a page's cards before you push, from the web repo:
+`node scripts/content-index.mjs --show rabbit-hole:block-size-war`. It
+prints the cards and why each is there, and changes nothing.
+
 ## Glossary link words
 
 On an English page the site links the first mention of a glossary term
