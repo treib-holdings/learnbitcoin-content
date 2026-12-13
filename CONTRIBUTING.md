@@ -487,6 +487,10 @@ one page at a time in `data/thread-overrides.json`.
   never shows on that page.
 - Both act on that one page. A pin puts no card on the pinned page in
   return.
+- A Spanish page with three cards of its own borrows one English card
+  from its English page. So what you pin or hide on the English page can
+  change that one card on the Spanish page. To keep a card off the
+  Spanish page, hide it there too.
 - An id is the type, a colon, and the page's own slug:
   `rabbit-hole:<slug>`, `journey:<slug>`, `term:<slug>`,
   `person:<slug>`, `bip:<number>`, `archive-topic:<slug>`,
