@@ -310,6 +310,88 @@
       "notSureBody": "If Bitcoin is new to you, start with Learn and come back."
     }
   },
+  "threads": {
+    "typeRabbitHole": "Rabbit hole",
+    "typeJourney": "Journey",
+    "typeTerm": "Term",
+    "typePerson": "Person",
+    "typeEvent": "Moment",
+    "typeArchiveThread": "Thread",
+    "typeArchiveTopic": "Topic",
+    "typeBip": "BIP",
+    "typeRelease": "Release",
+    "typeGuide": "Guide",
+    "typeMailingList": "List",
+    "typeArchivePerson": "Mail",
+    "typeDataset": "Data",
+    "typePracticeWallet": "Practice",
+    "pull": "Pull the thread",
+    "pullDeck": "Pages to read next, and why each is here.",
+    "deeperDeck": "Rabbit holes the writer picked for this chapter.",
+    "above": "From the text above",
+    "moreBelow": "More at the end of the page",
+    "pagesLabel": "Related pages",
+    "peopleNamed": "People named on this page",
+    "peopleNoteLead": "Each has a profile in",
+    "peopleNoteLink": "People of Bitcoin",
+    "peopleNoteTail": ": what they did, by date, with the document behind every entry.",
+    "onList": "On the mailing list",
+    "data": "Data",
+    "dataNote": "The numbers behind this page, as files you can open.",
+    "fileCsv": "CSV, {size}",
+    "sizeKb": "{n} KB",
+    "sizeMb": "{n} MB",
+    "newTab": "(opens in a new tab)",
+    "monthYear": "{month} {year}",
+    "countPeople": {
+      "one": "{n} person named here",
+      "other": "{n} people named here"
+    },
+    "countLists": {
+      "one": "{n} mailing-list page",
+      "other": "{n} mailing-list pages"
+    },
+    "countPages": {
+      "one": "{n} related page",
+      "other": "{n} related pages"
+    },
+    "both": "{a} and {b}",
+    "whyPin": "Picked for this page.",
+    "whyEnglish": "On the English version of this page.",
+    "whyTimeline": "On the timeline.",
+    "whyEntries": {
+      "one": "A dated entry on this profile leads here.",
+      "other": "{n} dated entries on this profile lead here."
+    },
+    "whyTopicTerm": "The mailing list's topic for this term.",
+    "whyTopicPage": "The mailing list's topic for this page.",
+    "whyGuide": "The mailing list's guide to this page's topic.",
+    "whyBipPage": "The mailing list's page for this BIP.",
+    "whyList": "A mailing list on this subject.",
+    "whyUsed": "Used on this page.",
+    "whyUsedTimes": {
+      "one": "Used {n} time on this page.",
+      "other": "Used {n} times on this page."
+    },
+    "whyNamed": "Named on this page.",
+    "whyNamedTimes": {
+      "one": "Named {n} time on this page.",
+      "other": "Named {n} times on this page."
+    },
+    "whyLinked": "Linked in the text.",
+    "whyLinkedTimes": {
+      "one": "Linked {n} time in the text.",
+      "other": "Linked {n} times in the text."
+    },
+    "whyRelated": "A related term.",
+    "whyUsesTerm": "Uses this term.",
+    "whyUsesTermTimes": {
+      "one": "Uses this term {n} time.",
+      "other": "Uses this term {n} times."
+    },
+    "whyRelatedPage": "A related page.",
+    "whySendsHere": "Sends its readers here."
+  },
   "translatedBy": "Translated by {who}.",
   "notYetChecked": "Not yet checked by a second reader of this language.",
   "checkedBy": "Checked by {who} on {date}.",
