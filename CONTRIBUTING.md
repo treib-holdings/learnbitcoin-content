@@ -493,6 +493,14 @@ one page at a time in `data/thread-overrides.json`.
   `guide:<slug>`. A moment on the timeline is `event:` and the id it has
   in `data/events.json`. A Spanish page puts `es/` before its slug:
   `term:es/<slug>`.
+- A thread of the mailing list is `archive-thread:<list>/<year>/<slug>`,
+  with the year and the slug of its address. The list is `bitcoin-dev`
+  when the address starts with `/archive/t/`, and the name in the
+  address when it starts with `/archive/lists/`. So the thread at
+  `/archive/t/2015/<slug>` is `archive-thread:bitcoin-dev/2015/<slug>`,
+  and the one at `/archive/lists/lightning-dev/t/2016/<slug>` is
+  `archive-thread:lightning-dev/2016/<slug>`. A thread shows on a page
+  only when you pin it there.
 - A rabbit hole or a glossary entry shows three or four cards, or none.
   A pin counts toward the three. A fifth pin is left out.
 - A Journey chapter shows its "Go deeper" entries and your pins, however
