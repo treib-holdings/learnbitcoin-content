@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-13-luke-dashjr",
+    "date": "2026-12-13",
+    "page": "/people/luke-dashjr",
+    "title": "Luke Dashjr",
+    "wrong": "The profile's account of his mining pools stopped in 2023, when he relaunched Eligius as OCEAN. A joint statement of OCEAN and Luke Dashjr dated August 29, 2026, more than three months before the page was published, says that he has separated from OCEAN and will pursue a new venture, CONVOY. The page also gave his time as a BIP editor as January 2016 to August 2026 without saying that he disputes his removal.",
+    "fixed": "The profile now has an entry for the joint statement of OCEAN and Luke Dashjr dated August 29, 2026, in its words: he has separated from OCEAN and will pursue a new venture, CONVOY. His own later description of CONVOY is beside it. The profile also says now, in his words, that he disputes his removal from the list of BIP editors on August 10, 2026.",
+    "commit": "2f8e5af",
+    "source": "https://www.prnewswire.com/news-releases/joint-statement-of-ocean-and-luke-dashjr-302864347.html"
+  },
+  {
     "id": "2026-12-12-casascius-coins",
     "date": "2026-12-12",
     "page": "/glossary/casascius-coins",
