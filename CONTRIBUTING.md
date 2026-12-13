@@ -525,7 +525,9 @@ one page at a time in `data/thread-overrides.json`.
 
 To see a page's cards before you push, from the web repo:
 `node scripts/content-index.mjs --show rabbit-hole:block-size-war`. It
-prints the cards and why each is there, and changes nothing.
+prints the cards and why each is there, and changes nothing. Each card's
+line gives its id after its title: copy the id from there when you pin
+or hide that card.
 
 ## Glossary link words
 
