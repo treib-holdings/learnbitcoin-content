@@ -4,8 +4,9 @@ heading: "Un nodo de Bitcoin en vivo, a la vista de todos."
 description: "Datos en vivo de un nodo completo de Bitcoin vía ChainQuery: altura de bloque, cuenta regresiva del halving, oferta, dificultad y mempool. Precio BTC/USD de mempool.space."
 published: "2026-10-15"
 translationOf: "node"
-sourceHash: "0b71e33f5a59"
-sourceCommit: "cc76beb"
+sourceHash: "b1f83991d961"
+sourceCommit: "834ced9"
+sourceUpdated: "2026-10-09"
 translation:
   method: "llm-draft"
 ---
