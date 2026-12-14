@@ -281,6 +281,88 @@
       "notSureBody": "Si Bitcoin es nuevo para ti, empieza por Aprende y vuelve después."
     }
   },
+  "threads": {
+    "typeRabbitHole": "A fondo",
+    "typeJourney": "Recorrido",
+    "typeTerm": "Término",
+    "typePerson": "Persona",
+    "typeEvent": "Momento",
+    "typeArchiveThread": "Hilo",
+    "typeArchiveTopic": "Tema",
+    "typeBip": "BIP",
+    "typeRelease": "Versión",
+    "typeGuide": "Guía",
+    "typeMailingList": "Lista",
+    "typeArchivePerson": "Correo",
+    "typeDataset": "Datos",
+    "typePracticeWallet": "Práctica",
+    "pull": "Tira del hilo",
+    "pullDeck": "Páginas para seguir leyendo, y por qué está cada una aquí.",
+    "deeperDeck": "Temas a fondo elegidos a mano para este capítulo.",
+    "above": "Del texto de arriba",
+    "moreBelow": "Más al final de la página",
+    "pagesLabel": "Páginas relacionadas",
+    "peopleNamed": "Personas nombradas en esta página",
+    "peopleNoteLead": "Cada una tiene un perfil en",
+    "peopleNoteLink": "People of Bitcoin",
+    "peopleNoteTail": ": lo que hizo, por fecha, con el documento detrás de cada entrada.",
+    "onList": "En la lista de correo",
+    "data": "Datos",
+    "dataNote": "Los números detrás de esta página, en archivos que puedes abrir.",
+    "fileCsv": "CSV, {size}",
+    "sizeKb": "{n} KB",
+    "sizeMb": "{n} MB",
+    "newTab": "(se abre en una pestaña nueva)",
+    "monthYear": "{month} de {year}",
+    "countPeople": {
+      "one": "{n} persona nombrada aquí",
+      "other": "{n} personas nombradas aquí"
+    },
+    "countLists": {
+      "one": "{n} página de la lista de correo",
+      "other": "{n} páginas de la lista de correo"
+    },
+    "countPages": {
+      "one": "{n} página relacionada",
+      "other": "{n} páginas relacionadas"
+    },
+    "both": "{a} y {b}",
+    "whyPin": "Elegido para esta página.",
+    "whyEnglish": "Está en la versión en inglés de esta página.",
+    "whyTimeline": "En la línea de tiempo.",
+    "whyEntries": {
+      "one": "Una entrada con fecha de este perfil lleva aquí.",
+      "other": "{n} entradas con fecha de este perfil llevan aquí."
+    },
+    "whyTopicTerm": "El tema de la lista de correo para este término.",
+    "whyTopicPage": "El tema de la lista de correo para esta página.",
+    "whyGuide": "La guía de la lista de correo sobre el tema de esta página.",
+    "whyBipPage": "La página de la lista de correo sobre este BIP.",
+    "whyList": "Una lista de correo sobre este tema.",
+    "whyUsed": "Se usa en esta página.",
+    "whyUsedTimes": {
+      "one": "Se usa {n} vez en esta página.",
+      "other": "Se usa {n} veces en esta página."
+    },
+    "whyNamed": "Se nombra en esta página.",
+    "whyNamedTimes": {
+      "one": "Se nombra {n} vez en esta página.",
+      "other": "Se nombra {n} veces en esta página."
+    },
+    "whyLinked": "Enlazado en el texto.",
+    "whyLinkedTimes": {
+      "one": "Enlazado {n} vez en el texto.",
+      "other": "Enlazado {n} veces en el texto."
+    },
+    "whyRelated": "Un término relacionado.",
+    "whyUsesTerm": "Una página que usa este término.",
+    "whyUsesTermTimes": {
+      "one": "Una página que usa este término {n} vez.",
+      "other": "Una página que usa este término {n} veces."
+    },
+    "whyRelatedPage": "Una página relacionada.",
+    "whySendsHere": "Una página que envía aquí a sus lectores."
+  },
   "translatedBy": "Traducción de {who}.",
   "notYetChecked": "Todavía no la ha revisado una segunda persona que lea español.",
   "checkedBy": "Revisada por {who} el {date}.",
