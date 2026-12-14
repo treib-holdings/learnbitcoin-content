@@ -25,6 +25,7 @@ sources:
 relatedTerms:
   - hashcash
   - blind-signatures
+  - crypto-anarchist-manifesto
   - double-spend
   - proof-work-pow
   - public-key

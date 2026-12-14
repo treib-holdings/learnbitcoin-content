@@ -52,6 +52,19 @@
     }
   },
   {
+    "id": "1988-timothy-c-may-writes-the-crypto-anarchist",
+    "date": "1988",
+    "title": "Timothy C. May writes The Crypto Anarchist Manifesto",
+    "line": "One page predicting that cryptography will let people do business without learning each other's legal names, and that no government will stop it. Its text describes no money. The year is May's word.",
+    "page": "/glossary/crypto-anarchist-manifesto",
+    "importance": 2,
+    "source": {
+      "label": "Timothy C. May - The Crypto Anarchist Manifesto, as he sent it to the cypherpunks mailing list on Sunday, November 22, 1992 (the copy at activism.net); his note above it says it dates back to mid-1988 and was given out at a cryptography conference that year",
+      "url": "https://www.activism.net/cypherpunk/crypto-anarchy.html",
+      "publisher": "Cypherpunks mailing list"
+    }
+  },
+  {
     "id": "1991-01-haber-and-stornetta-show-how-to-time",
     "date": "1991-01",
     "title": "Haber and Stornetta show how to time-stamp a digital document",
