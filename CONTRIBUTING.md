@@ -467,7 +467,7 @@ the language's `glossary/*.md`, so to change a term, change the entry.
 
 ## Pinning and hiding cards
 
-Pages on the site will show a few cards that lead to related pages: a
+Pages on the site show a few cards that lead to related pages: a
 person, a moment on the timeline, a term, the mailing list. The build
 picks them from the links a page already has. You can overrule it for
 one page at a time in `data/thread-overrides.json`.
@@ -484,7 +484,9 @@ one page at a time in `data/thread-overrides.json`.
 - The key is the page you are changing. The lists hold the cards you pin
   or hide there.
 - A pinned card comes first, in the order you list them. A hidden card
-  never shows on that page.
+  never shows on that page. A hide does not change the lists under the
+  cards (the related terms, the pages and the people a page names) or a
+  profile's own two lists: those are the page's record of what it names.
 - Both act on that one page. A pin puts no card on the pinned page in
   return.
 - A Spanish page with three cards of its own borrows one English card
@@ -505,14 +507,16 @@ one page at a time in `data/thread-overrides.json`.
   and the one at `/archive/lists/lightning-dev/t/2016/<slug>` is
   `archive-thread:lightning-dev/2016/<slug>`. A thread shows on a page
   only when you pin it there.
+- The practice wallet is `practice-wallet:wallet`. It becomes a card
+  only by a pin, and its card opens in a new tab.
 - A rabbit hole or a glossary entry shows three or four cards, or none.
   A pin counts toward the three. A fifth pin is left out.
 - A Journey chapter shows its "Go deeper" entries and your pins, however
   many.
 - The build picks no cards for a profile. A card you pin on a profile
   will show there, and a person can be pinned on any other page:
-  `person:<slug>`. A rule about people can refuse such a pin. The build
-  then leaves it out and says so.
+  `person:<slug>`. A rule about people can refuse a pin, on any page.
+  The build then leaves it out and says so.
 - The Naughty and Nice pages show no cards, and their entries cannot be
   pinned or hidden.
 - An id that matches nothing is left out, and so is a pin that cannot
