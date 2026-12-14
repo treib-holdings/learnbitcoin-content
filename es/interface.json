@@ -296,8 +296,8 @@
     "typeArchivePerson": "Correo",
     "typeDataset": "Datos",
     "typePracticeWallet": "Práctica",
-    "pull": "Tira del hilo",
-    "pullDeck": "Páginas para seguir leyendo, y por qué está cada una aquí.",
+    "pull": "Sigue el hilo",
+    "pullDeck": "Páginas para leer después, y por qué está cada una aquí.",
     "deeperDeck": "Temas a fondo elegidos a mano para este capítulo.",
     "above": "Del texto de arriba",
     "moreBelow": "Más al final de la página",
@@ -349,10 +349,10 @@
       "one": "Se nombra {n} vez en esta página.",
       "other": "Se nombra {n} veces en esta página."
     },
-    "whyLinked": "Enlazado en el texto.",
+    "whyLinked": "Con enlace en el texto.",
     "whyLinkedTimes": {
-      "one": "Enlazado {n} vez en el texto.",
-      "other": "Enlazado {n} veces en el texto."
+      "one": "Con {n} enlace en el texto.",
+      "other": "Con {n} enlaces en el texto."
     },
     "whyRelated": "Un término relacionado.",
     "whyUsesTerm": "Una página que usa este término.",
