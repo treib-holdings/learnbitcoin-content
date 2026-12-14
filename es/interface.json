@@ -302,7 +302,7 @@
     "above": "Del texto de arriba",
     "moreBelow": "Más al final de la página",
     "pagesLabel": "Páginas relacionadas",
-    "peopleNamed": "Personas nombradas en esta página",
+    "peopleNamed": "Personas mencionadas en esta página",
     "peopleNoteLead": "Cada una tiene un perfil en",
     "peopleNoteLink": "People of Bitcoin",
     "peopleNoteTail": ": lo que hizo, por fecha, con el documento detrás de cada entrada.",
@@ -315,8 +315,8 @@
     "newTab": "(se abre en una pestaña nueva)",
     "monthYear": "{month} de {year}",
     "countPeople": {
-      "one": "{n} persona nombrada aquí",
-      "other": "{n} personas nombradas aquí"
+      "one": "{n} persona mencionada aquí",
+      "other": "{n} personas mencionadas aquí"
     },
     "countLists": {
       "one": "{n} página de la lista de correo",
@@ -327,15 +327,15 @@
       "other": "{n} páginas relacionadas"
     },
     "both": "{a} y {b}",
-    "whyPin": "Elegido para esta página.",
+    "whyPin": "Se eligió para esta página.",
     "whyEnglish": "Está en la versión en inglés de esta página.",
     "whyTimeline": "En la línea de tiempo.",
     "whyEntries": {
-      "one": "Una entrada con fecha de este perfil lleva aquí.",
-      "other": "{n} entradas con fecha de este perfil llevan aquí."
+      "one": "Una entrada fechada de este perfil lleva aquí.",
+      "other": "{n} entradas fechadas de este perfil llevan aquí."
     },
-    "whyTopicTerm": "El tema de la lista de correo para este término.",
-    "whyTopicPage": "El tema de la lista de correo para esta página.",
+    "whyTopicTerm": "El tema de la lista de correo sobre este término.",
+    "whyTopicPage": "El tema de la lista de correo que corresponde a esta página.",
     "whyGuide": "La guía de la lista de correo sobre el tema de esta página.",
     "whyBipPage": "La página de la lista de correo sobre este BIP.",
     "whyList": "Una lista de correo sobre este tema.",
@@ -344,10 +344,10 @@
       "one": "Se usa {n} vez en esta página.",
       "other": "Se usa {n} veces en esta página."
     },
-    "whyNamed": "Se nombra en esta página.",
+    "whyNamed": "Se menciona en esta página.",
     "whyNamedTimes": {
-      "one": "Se nombra {n} vez en esta página.",
-      "other": "Se nombra {n} veces en esta página."
+      "one": "Se menciona {n} vez en esta página.",
+      "other": "Se menciona {n} veces en esta página."
     },
     "whyLinked": "Con enlace en el texto.",
     "whyLinkedTimes": {
