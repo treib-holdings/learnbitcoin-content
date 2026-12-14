@@ -3,7 +3,7 @@ title: "Privacy"
 heading: "Here is everything we know about you."
 description: "What data LearnBitcoin collects, who sees it, how long it lives. Short version: almost nothing, unless you subscribe to the newsletter."
 published: "2026-05-14"
-updated: "2026-11-26"
+updated: "2026-12-15"
 ---
 
 **Changed November 17, 2026:** some pages now have "Do it"
@@ -60,7 +60,10 @@ profile. It tells us "this page got N views this week" without knowing
 which views were yours. The same script also reports each click on a
 link that leaves this site, with the address the link leads to. A
 "Do it" card is such a link, so a click on one is reported with the
-step and the page it stands on in its address. With each page view and each
+step and the page it stands on in its address. The script also
+reports each click on a card that leads to a related page: the page
+the card is on, the page it leads to, and the card's place on the
+page. With each page view and each
 click the script also sends the page or site you came from, if your
 browser gives one, with one exception: when the practice wallet's link
 brings you back, the page view that is counted names the page and
