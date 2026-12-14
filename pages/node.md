@@ -2,6 +2,8 @@
 title: "Node Status"
 heading: "A live Bitcoin node, in public."
 description: "Live data from a full Bitcoin node via ChainQuery: block height, halving countdown, supply, difficulty and mempool. BTC/USD price from mempool.space."
+published: "2026-05-14"
+updated: "2026-10-09"
 ---
 
 Every live on-chain number on this site - block height, supply,

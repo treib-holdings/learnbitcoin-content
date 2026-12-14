@@ -2,6 +2,7 @@
 title: "Newsletter"
 heading: "An email when there is something worth sending."
 description: "LearnBitcoin's email newsletter: new chapters, corrections and major Bitcoin news, written by the person who runs the site. We ask only for an email address. Sent by Buttondown, which records opens and clicks."
+published: "2026-10-11"
 ---
 
 ## What you get
