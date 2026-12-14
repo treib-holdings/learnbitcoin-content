@@ -1,1 +1,33 @@
-{}
+{
+  "term:bitcoin-core": {
+    "hide": ["term:lurking-wife-mode"]
+  },
+  "term:bitcoin-inheritance-planning": {
+    "pin": ["rabbit-hole:multisig-and-inheritance"]
+  },
+  "term:node": {
+    "pin": ["rabbit-hole:run-your-own-node"]
+  },
+  "rabbit-hole:time-warp": {
+    "pin": ["archive-topic:consensus-cleanup"]
+  },
+  "term:taproot": {
+    "pin": ["person:pieter-wuille"]
+  },
+  "rabbit-hole:how-taproot-works": {
+    "pin": ["person:pieter-wuille"]
+  },
+  "rabbit-hole:halvings": {
+    "pin": ["event:2012-11-28-first-halving-cuts-the-subsidy-to-25"]
+  },
+  "rabbit-hole:bitcoin-is-dead": {
+    "hide": ["person:sam-bankman-fried"]
+  },
+  "rabbit-hole:bitcoin-privacy": {
+    "hide": ["person:tim-ruffing"]
+  },
+  "rabbit-hole:multisig-and-inheritance": {
+    "pin": ["archive-topic:multisig"],
+    "hide": ["person:james-dangelo"]
+  }
+}
