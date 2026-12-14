@@ -3,11 +3,11 @@ title: "Privacidad"
 heading: "Esto es todo lo que sabemos de ti."
 description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo se guardan. Versión corta: casi nada, a menos que te suscribas al boletín."
 published: "2026-10-14"
-updated: "2026-11-26"
+updated: "2026-12-15"
 translationOf: "privacy"
-sourceHash: "56a29f7756a8"
-sourceCommit: "e3d43ec"
-sourceUpdated: "2026-11-26"
+sourceHash: "e5bfc6db535c"
+sourceCommit: "b32f98e"
+sourceUpdated: "2026-12-15"
 translation:
   method: "llm-draft"
 ---
@@ -75,7 +75,10 @@ esta semana" sin saber cuáles fueron las tuyas. El mismo script también
 reporta cada clic en un enlace que sale de este sitio, con la dirección
 a la que lleva el enlace. Una tarjeta "Hazlo" es uno de esos enlaces,
 así que un clic en ella se reporta con el paso y la página donde está
-la tarjeta, que van en su dirección. Con cada visita y cada clic el script envía también la
+la tarjeta, que van en su dirección. El script también reporta cada
+clic en una tarjeta que lleva a una página relacionada: la página donde
+está la tarjeta, la página a la que lleva y el lugar de la tarjeta en
+la página. Con cada visita y cada clic el script envía también la
 página o el sitio del que vienes, si tu navegador lo da, con una
 excepción: cuando el enlace de la billetera de práctica te trae de
 vuelta, la visita que se cuenta nombra la página y el paso, a veces
