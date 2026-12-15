@@ -26,6 +26,7 @@ ownWords:
 photo: { file: "jonas-nick.jpg", alt: "Jonas Nick, seen from the side, looking out over wooded hills.", credit: "bitcoin++ speaker profile", creditUrl: "https://btcpp.dev/whois/jonasnick" }
 archive: "jonas-nick"
 published: "2026-12-10"
+updated: "2026-12-15"
 reviewedAt: "2026-11-28"
 sources:
   - { label: "Pieter Wuille, Jonas Nick, Tim Ruffing - BIP 340, Schnorr Signatures for secp256k1", url: "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki" }
@@ -44,7 +45,8 @@ sources:
   - { label: "Jonas Nick, bitcoin-dev mailing list - mail of October 11, 2022: 'Yannick Seurin, Tim Ruffing, Elliott Jin, and I discovered an attack against the latest version of BIP MuSig2'", url: "https://www.learnbitcoin.com/archive/m/576db60c-b05b-5b9a-75e5-9610f3e04eda%40gmail.com" }
   - { label: "Jonas Nick, Tim Ruffing, Yannick Seurin - DahLIAS: Discrete Logarithm-Based Interactive Aggregate Signatures (Cryptology ePrint Archive 2025/692, received April 16, 2025)", url: "https://eprint.iacr.org/2025/692" }
   - { label: "Mikhail Kudinov, Jonas Nick - Hash-based Signature Schemes for Bitcoin (Cryptology ePrint Archive 2025/2203, received December 5, 2025)", url: "https://eprint.iacr.org/2025/2203" }
-  - { label: "Jonas Nick, nickler.ninja - BIP SHRINCS (August 26, 2026); the draft's header lists six authors and reads 'BIP: ?'", url: "https://nickler.ninja/blog/2026/08/26/bip-shrincs/" }
+  - { label: "Jonas Nick, nickler.ninja - BIP SHRINCS (August 26, 2026)", url: "https://nickler.ninja/blog/2026/08/26/bip-shrincs/" }
+  - { label: "The SHRINCS draft - its header: 'BIP: 363', six authors, 'Status: Draft', 'Assigned: 2026-12-15' (read December 15, 2026)", url: "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md" }
   - { label: "Bitcoin Core developers' IRC meeting of June 25, 2026, the meeting's log: 'I'm stepping down as a libsecp256k1 maintainer.'", url: "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-06-25_16_00.log.html" }
 ---
 
@@ -67,4 +69,4 @@ became BIP 327. In June 2026 Nick stepped down as a maintainer of
 libsecp256k1. Since December 2025 Nick has published on hash-based
 signatures, which a report with Mikhail Kudinov calls "a promising
 post-quantum alternative for Bitcoin", and is one of six authors of the
-SHRINCS draft, which has no BIP number.
+SHRINCS draft, numbered BIP 363 on December 15, 2026.
