@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-15"
 translationOf: "privacy"
-sourceHash: "e5bfc6db535c"
-sourceCommit: "b32f98e"
+sourceHash: "c53d385345cb"
+sourceCommit: "22c6b29"
 sourceUpdated: "2026-12-15"
 translation:
   method: "llm-draft"
@@ -78,7 +78,13 @@ así que un clic en ella se reporta con el paso y la página donde está
 la tarjeta, que van en su dirección. El script también reporta cada
 clic en una tarjeta que lleva a una página relacionada: la página donde
 está la tarjeta, la página a la que lleva y el lugar de la tarjeta en
-la página. Con cada visita y cada clic el script envía también la
+la página. La búsqueda del sitio funciona en tu navegador. El script sí
+reporta cada búsqueda: las palabras que buscaste cuando haces una pausa
+o abres un resultado, cuántos resultados encontraron y qué resultado
+abriste. Antes de enviarlas, las palabras se pasan a minúsculas y se
+cortan a 100 caracteres, y se quita todo lo que parezca una dirección
+de correo, una dirección web o una serie de seis o más dígitos.
+Con cada visita y cada clic el script envía también la
 página o el sitio del que vienes, si tu navegador lo da, con una
 excepción: cuando el enlace de la billetera de práctica te trae de
 vuelta, la visita que se cuenta nombra la página y el paso, a veces
