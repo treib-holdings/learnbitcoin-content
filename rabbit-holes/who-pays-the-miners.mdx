@@ -8,7 +8,7 @@ section: rabbit-hole
 category: hard-questions
 alsoIn: ["money"]
 featured: false
-tagline: "Sending bitcoin in 2026 typically cost about 420 sats, which is 21 cents with bitcoin at $50,000. Miners got more than 99% of their pay from new coins instead, and the new coins are cut in half about every four years. We counted the fees in every block since 2009 to see who pays now and what it would take later."
+tagline: "For every $1 in fees that Bitcoin's users paid the miners in 2026, the system paid them more than $150 in new coins. Those coins are cut in half about every four years. We counted the fees in every block since 2009 to see who pays now, and what it would take to replace the coins."
 order: 32
 estimatedMinutes: 16
 level: beginner
@@ -18,6 +18,7 @@ sources:
   - { label: "Satoshi Nakamoto - Bitcoin: A Peer-to-Peer Electronic Cash System (2008), section 6, Incentive: 'The incentive can also be funded with transaction fees.'", url: "https://www.learnbitcoin.com/bitcoin.pdf" }
   - { label: "satoshi, BitcoinTalk, February 14, 2010 - 'In a few decades when the reward gets too small, the transaction fee will become the main compensation for nodes.'", url: "https://bitcointalk.org/index.php?topic=48.msg329#msg329" }
   - { label: "Cambridge Centre for Alternative Finance, with Financial Innovation for Impact - Funding Bitcoin's Future: Paying for Security as the Block Subsidy Fades (October 2026, PDF, 63 pages): fees 0.67% of miner revenue in the 90 days to October 4, 2026; 104 blocks in a row in April 2024; no evidence of undercutting found on Bitcoin; price against halvings; the two views of Lightning", url: "https://www.jbs.cam.ac.uk/wp-content/uploads/2026/10/ccaf-2026-funding-bitcoins-future.pdf" }
+  - { label: "Cambridge Bitcoin Electricity Consumption Index, data feed - annualised estimate at the index's default 5 cents per kWh (read December 15, 2026: 136.52 TWh, range 77.62 to 199.58)", url: "https://ccaf.io/cbeci/api/data/stats/0.05" }
   - { label: "Miles Carlsten, Harry Kalodner, S. Matthew Weinberg and Arvind Narayanan - On the Instability of Bitcoin Without the Block Reward (ACM CCS 2016, PDF)", url: "https://www.cs.princeton.edu/~arvindn/publications/mining_CCS.pdf" }
   - { label: "Hasan Selcuk Kilic and Nail Akar - Capital Costs Protect the Network: Mining Gap Dynamics in Proof-of-Work Blockchains Under a Stochastic Mempool (arXiv 2610.22451, October 15, 2026)", url: "https://arxiv.org/abs/2610.22451" }
   - { label: "Peter Todd - Surprisingly, Tail Emission Is Not Inflationary (July 9, 2022)", url: "https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary" }
@@ -37,24 +38,24 @@ relatedTerms: [transaction-fee, block-subsidy, block-reward, halving-halvening, 
 hasInteractive: []
 ---
 
-> **Where you're going:** Bitcoin's miners are paid in two ways, with new coins and with fees. The new coins shrink on a fixed schedule, so over the decades the fees are meant to take over. This page looks at how far along that is. We counted the fees in all 980,310 blocks from the first one in 2009 to December 15, 2026, and then read 20 million transactions of 2026 to see who is paying. You need no background, and the numbers are in files you can check.
+> **Where you're going:** Bitcoin's miners live almost entirely on newly made coins, and those are being phased out on a fixed schedule. Users' fees are supposed to take over. Are they? People have argued about it for years, so we counted: the fees in all 980,310 blocks from 2009 to December 15, 2026, and who paid them, in 20 million transactions of 2026. You will see the one day when fees won, the 1% of transactions that pay more than a third of the bill, and how big a fee the future needs. No background required, and our counts are in files you can check.
 
-## About 420 sats
+## Twenty-one cents and a $130,000 power bill
 
-In 2026 a typical transaction that just moved bitcoin from one place to another cost its sender about 420 sats. A [sat](/glossary/satoshi-unit) is a hundred-millionth of a bitcoin, so if one bitcoin costs $50,000, that is 21 cents. It doesn't matter whether you send ten dollars or ten million. The fee goes by the size of the transaction as data, not by the amount.
+You can send somebody a thousand dollars in bitcoin, or ten million, and the fee is about the same. In 2026 it was typically around 420 sats. A [sat](/glossary/satoshi-unit) is a hundred-millionth of a bitcoin, so with bitcoin at $50,000 that is 21 cents. (The fee goes by the size of the transaction as data, not by the amount.) For pocket change, thousands of computers around the world will record your payment and keep the record.
 
-That is good news if you use Bitcoin. For a few hundred sats you can send money to anyone in the world, and thousands of computers will record the payment and keep the record.
+Now look at the other side of the deal. The people who write your payment into that record are the [miners](/glossary/miner), and their machines run day and night. About every ten minutes they add a new batch of payments, called a block. By the University of Cambridge's estimate, the electricity for those ten minutes costs about $130,000. All the fees in the block come to about $1,000.
 
-The people who write that record are the [miners](/glossary/miner). Their machines run day and night and use an enormous amount of electricity. A few hundred sats a transaction don't come close to paying for it, so somebody else must be.
+So the fees cover less than a hundredth of the power bill, before anyone has paid for a single machine. Somebody is paying the rest, and if you own any bitcoin, that includes you.
 
 ## Two kinds of pay
 
-About every ten minutes one miner wins the right to add the next block, a batch of a few thousand transactions, to Bitcoin's public record, the chain. (The [Mining](/rabbit-hole/mining) rabbit hole explains how the winner is found.) The winner puts one special transaction at the top of the block, which pays the miner. The pay has two parts:
+Miners compete for each block. One of them wins the right to add it, with a few thousand transactions inside, to Bitcoin's public record, the chain. (The [Mining](/rabbit-hole/mining) rabbit hole explains how the winner is found.) The winner puts one special transaction at the top of the block, which pays the miner. The pay has two parts:
 
 1. **New coins.** Bitcoin that did not exist before, 3.125 BTC per block since April 2024. This is the only way new bitcoin is made. The technical name is the [block subsidy](/glossary/block-subsidy).
 2. **Fees.** Whatever the transactions in that block offered to be included.
 
-The missing money comes from the new coins. This is how the two compare in the average block of 2026:
+The missing money comes from the new coins. With bitcoin at $50,000, those in one block are worth about $156,000. This is how the two compare in the average block of 2026:
 
 <figure>
   <img src="/diagrams/miner-pay-one-block.svg" alt="A single bar for the pay of an average Bitcoin block in 2026. New coins, 3.125 BTC, fill 99.35 percent of it. Fees, 0.0203 BTC, are a sliver at the right end, 0.65 percent. The average of 49,969 blocks, to block 980,309 on December 15, 2026." />
@@ -132,7 +133,7 @@ On April 20, 2024, block 840,000 brought the fourth halving. New coins fell from
 
 For 104 blocks in a row, the fees were larger than the new coins. In under 20 hours those blocks took 1,142 BTC in fees, more than all of 2026 up to December 15. By our count, April 20, 2024 (in UTC, the clock the record keeps) is the only day in Bitcoin's history when fees paid the miners more than new coins did. They were 75% of the pay.
 
-Blocks kept coming as usual. Researchers at the University of Cambridge, who looked at the same 104 blocks, also found the network working normally, with none of the trouble that theory had warned about. It is thin evidence: less than a day, with new coins still paid in every block. But it is the only test there has been.
+Blocks kept coming as usual. Researchers at Cambridge, who looked at the same 104 blocks, also found the network working normally, with none of the trouble that theory had warned about. It is thin evidence: less than a day, with new coins still paid in every block. But it is the only test there has been.
 
 A week later fees were back to about a tenth of the pay. In 2025 they were 1%, and in 2026 less than that.
 
@@ -210,6 +211,7 @@ You can also check on it yourself. Every block shows what its miner was paid. Ta
 - **Who pays** comes from every transaction in a sample of blocks: 4,997 blocks and 20,599,282 transactions of 2026, and 10,784 blocks and 23,829,556 transactions of 2016 to 2025. In each of those blocks the fees, added up one transaction at a time, equal what the miner claimed, except for one block of 2018 whose miner left 78 sats behind.
 - **The kinds** are read off the shape of each transaction, and each is counted once, in this order. Runes: an output that begins with the Runes marker. Other data notes: an inscription, or any other output that only carries data. Payouts: 20 or more outputs. Gathering up: ten or more coins in, one or two out. The rest is everything else. The chain doesn't say who sent a transaction or why. Some plain transactions belong to a token trade or prepare an inscription without showing it, so the plain count is, if anything, too high.
 - **Plain transactions per year** are the share found in the sample times the full count for the year, so they are rounded. One in fifty is enough for "about 100 million", not for the last digit.
+- **The power bill** is Cambridge's best estimate as read on December 15, 2026: 136.5 terawatt-hours a year, somewhere between 78 and 200, at five cents a kilowatt-hour, divided by 52,560 blocks. What miners really pay for power varies a lot, and machines, buildings and people come on top.
 - **What the chain doesn't show.** Some miners also take payment outside the chain to include a transaction. That is in none of these figures.
 - **The fee table** divides the new coins of each halving by 4,113 transactions, the average block of 2026, and rounds. The years of the halvings are estimates. $50,000 is a round number to do sums with, not a forecast.
 - **A check from outside.** Cambridge's report puts fees at 0.67% of miners' revenue for the 90 days to October 4, 2026, and counts the same 104 blocks in April 2024. Our count gives the same on both.
