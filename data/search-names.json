@@ -1,0 +1,7 @@
+{
+  "journey:what-bitcoin-actually-is": ["bitcoin"],
+  "term:lightning-network": ["lightning"],
+  "term:seed-phrase": ["seed", "seed words"],
+  "journey:be-your-own-bank": ["keys"],
+  "rabbit-hole:bitcoin-privacy": ["privacy"]
+}
