@@ -79,11 +79,11 @@ la tarjeta, que van en su dirección. El script también reporta cada
 clic en una tarjeta que lleva a una página relacionada: la página donde
 está la tarjeta, la página a la que lleva y el lugar de la tarjeta en
 la página. La búsqueda del sitio funciona en tu navegador. El script sí
-reporta cada búsqueda: las palabras que buscaste cuando haces una pausa
-o abres un resultado, cuántos resultados encontraron y qué resultado
-abriste. También reporta que se abrió la búsqueda desde una página, y
-si fue con el teclado, con el botón de búsqueda o con un cuadro de
-búsqueda. Antes de enviarlas, las palabras se pasan a minúsculas y se
+reporta cada búsqueda: las palabras que buscaste, una vez que te
+detienes en ellas o abres un resultado; cuántos resultados encontraron;
+y qué resultado abriste. También reporta que se abrió la búsqueda desde
+una página, y si fue con el teclado, con el botón de búsqueda o con un
+cuadro de búsqueda. Antes de enviarlas, las palabras se pasan a minúsculas y se
 cortan a 100 caracteres, y se quita todo lo que parezca una dirección
 de correo, una dirección web o una serie de seis o más dígitos.
 Con cada visita y cada clic el script envía también la
