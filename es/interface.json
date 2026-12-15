@@ -398,6 +398,7 @@
     "loading": "Cargando la búsqueda...",
     "failed": "La búsqueda no se pudo cargar. Los enlaces de abajo siguen funcionando.",
     "retry": "Intentar de nuevo",
+    "partly": "Algunos resultados no se cargaron.",
     "meanLead": "¿Quisiste decir",
     "meanTail": "?",
     "show": "Mostrar",

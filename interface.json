@@ -427,6 +427,7 @@
     "loading": "Loading search...",
     "failed": "Search could not load. The links below still work.",
     "retry": "Try again",
+    "partly": "Some results did not load.",
     "meanLead": "Did you mean",
     "meanTail": "?",
     "show": "Show",
