@@ -38,9 +38,9 @@ miner-pay-fees-above-new-coins.csv
 
 miner-pay-who-pays.csv and miner-pay-by-kind.csv
 
-  From every transaction in a sample of blocks. blocks_read says how many:
-  one block in ten for 2026, starting at 930,341, and one in fifty for
-  earlier years, starting at 391,150. The median is the middle fee of all
+  From every transaction in the blocks read. blocks_read says how many: all
+  blocks of 2026, 930,341 to 980,309, and one in fifty for earlier years,
+  starting at 391,150. The median is the middle fee of all
   transactions read in that year.
 
   without_token_or_note_percent is the share of "plain" transactions: the last
@@ -66,10 +66,10 @@ How to make them again
   For each height read the block's time, transaction count and weight, and the
   outputs of its first transaction. New coins are 50 BTC halved every 210,000
   blocks, rounded down to a whole sat. For the last two files read every
-  transaction of the sampled blocks with its fee, weight, inputs and outputs.
+  transaction of the blocks read with its fee, weight, inputs and outputs.
   As a check, the fees of each sampled block, added up one transaction at a
   time, should equal what its miner claimed above the new coins.
-  It does in every block we read but one: the miner of block 534,500 left 78
-  sats of fees unclaimed.
+  It does in every block we read but two: the miner of block 534,500 left 78
+  sats of fees unclaimed, and the miner of block 956,984 left 342,000.
 
 Licence: CC BY-SA 4.0, LearnBitcoin.com

@@ -38,7 +38,7 @@ relatedTerms: [transaction-fee, block-subsidy, block-reward, halving-halvening, 
 hasInteractive: []
 ---
 
-> **Where you're going:** Bitcoin's miners live almost entirely on newly made coins, and those are being phased out on a fixed schedule. Users' fees are supposed to take over. Are they? People have argued about it for years, so we counted: the fees in all 980,310 blocks from 2009 to December 15, 2026, and who paid them, in 20 million transactions of 2026. You will see the one day when fees won, the 1% of transactions that pay more than a third of the bill, and how big a fee the future needs. No background required, and our counts are in files you can check.
+> **Where you're going:** Bitcoin's miners live almost entirely on newly made coins, and those are being phased out on a fixed schedule. Users' fees are supposed to take over. Are they? People have argued about it for years, so we counted: the fees in all 980,310 blocks from 2009 to December 15, 2026, and who paid them, in all 205 million transactions of 2026. You will see the one day when fees won, the 1% of transactions that pay more than a third of the bill, and how big a fee the future needs. No background required, and our counts are in files you can check.
 
 ## Twenty-one cents and a $130,000 power bill
 
@@ -88,7 +88,7 @@ To see why, you have to look at what the transactions were. More than half of th
 
 Some Bitcoin transactions carry extra data. It can be a [short note](/glossary/opreturn), or a picture or text stored on the chain (an [inscription](/glossary/inscriptions)), or an instruction that moves a token, a separate asset that people issue and trade on top of Bitcoin. The big one in 2026 is a kind of token called Runes.
 
-We read one block in ten of 2026, and one in fifty of the ten years before, and set aside every transaction that carried a token or a note. What is left, which we will call plain transactions, shows no token and no note. Ordinary payments are in there, with withdrawals, deposits, and people moving savings to keys of their own.
+We read every transaction of 2026, and those in one block out of fifty for the ten years before, and set aside the ones that carried a token or a note. What is left, which we will call plain transactions, shows no token and no note. Ordinary payments are in there, with withdrawals, deposits, and people moving savings to keys of their own.
 
 <figure>
   <img src="/diagrams/miner-pay-by-year.svg" alt="Two bar charts over the same years, 2016 to 2026. Top, transactions a year in millions, with the plain ones, without a token or a note, in dark blue: 2016, 83 in all and 81 plain; 2017, 104 in all and 102 plain; 2018, 81 in all and 75 plain; 2019, 120 in all and 91 plain; 2020, 113 in all and 105 plain; 2021, 98 in all and 95 plain; 2022, 93 in all and 91 plain; 2023, 153 in all and 101 plain; 2024, 192 in all and 86 plain; 2025, 154 in all and 97 plain; 2026, 206 in all and 86 plain. Bottom, fees paid in the year in BTC: 2016, 22,556; 2017, 100,358; 2018, 25,699; 2019, 19,788; 2020, 26,310; 2021, 21,462; 2022, 5,375; 2023, 23,432; 2024, 15,192; 2025, 1,720; 2026, 1,015. The year 2026 runs to December 15." />
@@ -103,22 +103,22 @@ It also leaves out anyone who looked at the fee and stayed away, and there is a 
 
 ## Who pays today
 
-The fees of 2026 are spread very unevenly. The top 1% of transactions paid 38% of all the fees. The top 10% paid 69%. The cheaper half, ten million of the transactions we read, paid 3.4% between them.
+The fees of 2026 are spread very unevenly. The top 1% of transactions paid 38% of all the fees. The top 10% paid 69%. The cheaper half, more than a hundred million transactions, paid 3.4% between them.
 
 <figure>
-  <img src="/diagrams/miner-pay-who-pays.svg" alt="Five kinds of transaction in 2026, each with its share of all transactions and its share of all fees. Runes tokens: 55.6 percent of transactions, 8.1 percent of fees. Other data notes: 2.7 percent of transactions, 4.3 percent of fees. Gathering up coins: 0.9 percent of transactions, 19.7 percent of fees. Payouts to 20 or more: 0.6 percent of transactions, 7.2 percent of fees. Everything else: 40.2 percent of transactions, 60.7 percent of fees." />
+  <img src="/diagrams/miner-pay-who-pays.svg" alt="Five kinds of transaction in 2026, each with its share of all transactions and its share of all fees. Runes tokens: 55.5 percent of transactions, 8.0 percent of fees. Other data notes: 2.8 percent of transactions, 4.5 percent of fees. Gathering up coins: 0.9 percent of transactions, 19.9 percent of fees. Payouts to 20 or more: 0.6 percent of transactions, 7.2 percent of fees. Everything else: 40.3 percent of transactions, 60.5 percent of fees." />
   <figcaption>What the transactions of 2026 were doing, and what they paid.</figcaption>
 </figure>
 
-- **Runes** were 56% of all transactions and paid 8% of the fees, on average 72 sats each.
+- **Runes** were 55% of all transactions and paid 8% of the fees, on average 72 sats each.
 - **Other data notes**, inscriptions among them, were 3% of the transactions and paid 4% of the fees.
 - **Gathering up coins.** A wallet that has received many small amounts can sweep them into one, which makes later spending cheaper. Such a [consolidation](/glossary/consolidation-transaction) takes up a lot of room, so it pays more. Fewer than one transaction in a hundred was of this kind, and they paid a fifth of all fees.
 - **Payouts.** A business can pay 20 or more people in [one transaction](/glossary/batch-transaction). These are rare too, and paid 7%.
-- **Everything else** was 40% of the transactions and paid 61% of the fees.
+- **Everything else** was 40% of the transactions and paid 60% of the fees.
 
-The last three are the plain transactions. They were 42% of the count and paid 88% of the fees.
+The last three are the plain transactions. They were 42% of the count and paid 87% of the fees.
 
-Prices this low are fairly new. Most [nodes](/glossary/node), the computers that pass transactions along, ignore any transaction that offers less than a set minimum for its size. For years that minimum was one sat per unit of size. In the summer of 2025 miners began to accept transactions that paid less, and that September [Bitcoin Core](/glossary/bitcoin-core), the software most nodes run, lowered its default to a tenth of a sat in version 29.1. In our 2026 count, 53% of transactions paid less than one sat per unit. Together they brought in 4.5% of the fees.
+Prices this low are fairly new. Most [nodes](/glossary/node), the computers that pass transactions along, ignore any transaction that offers less than a set minimum for its size. For years that minimum was one sat per unit of size. In the summer of 2025 miners began to accept transactions that paid less, and that September [Bitcoin Core](/glossary/bitcoin-core), the software most nodes run, lowered its default to a tenth of a sat in version 29.1. In our 2026 count, 52% of transactions paid less than one sat per unit. Together they brought in 4.5% of the fees.
 
 ## The day the fees won
 
@@ -208,9 +208,9 @@ You can also check on it yourself. Every block shows what its miner was paid. Ta
 
 - **What we call fees** is what a block's miner claimed above the new coins. In three blocks the miner claimed less than the new coins allowed (124,724, 501,726 and 526,591). They are in the totals as they stand and take off 18.75 BTC.
 - **Years and days** follow the time stamped on each block, in UTC. 2026 runs to block 980,309, December 15, 18:17 UTC, so its totals will still grow.
-- **Who pays** comes from every transaction in a sample of blocks: 4,997 blocks and 20,599,282 transactions of 2026, and 10,784 blocks and 23,829,556 transactions of 2016 to 2025. In each of those blocks the fees, added up one transaction at a time, equal what the miner claimed, except for one block of 2018 whose miner left 78 sats behind.
+- **Who pays** comes from all 49,969 blocks and 205,523,976 transactions of 2026, and from a sample of 10,784 blocks and 23,829,556 transactions of 2016 to 2025. In each of those blocks the fees, added up one transaction at a time, equal what the miner claimed, except for two whose miners left 78 and 342,000 sats behind.
 - **The kinds** are read off the shape of each transaction, and each is counted once, in this order. Runes: an output that begins with the Runes marker. Other data notes: an inscription, or any other output that only carries data. Payouts: 20 or more outputs. Gathering up: ten or more coins in, one or two out. The rest is everything else. The chain doesn't say who sent a transaction or why. Some plain transactions belong to a token trade or prepare an inscription without showing it, so the plain count is, if anything, too high.
-- **Plain transactions per year** are the share found in the sample times the full count for the year, so they are rounded. One in fifty is enough for "about 100 million", not for the last digit.
+- **Plain transactions per year** are a full count for 2026. For the years before, they are the share found in the sample times the full count for the year, so they are rounded. One in fifty is enough for "about 100 million", not for the last digit.
 - **The power bill** is Cambridge's best estimate as read on December 15, 2026: 136.5 terawatt-hours a year, somewhere between 78 and 200, at five cents a kilowatt-hour, divided by 52,560 blocks. What miners really pay for power varies a lot, and machines, buildings and people come on top.
 - **What the chain doesn't show.** Some miners also take payment outside the chain to include a transaction. That is in none of these figures.
 - **The fee table** divides the new coins of each halving by 4,113 transactions, the average block of 2026, and rounds. The years of the halvings are estimates. $50,000 is a round number to do sums with, not a forecast.
