@@ -63,7 +63,13 @@ link that leaves this site, with the address the link leads to. A
 step and the page it stands on in its address. The script also
 reports each click on a card that leads to a related page: the page
 the card is on, the page it leads to, and the card's place on the
-page. With each page view and each
+page. The site's search runs in your browser. The script does report
+each search: the words you searched for once you pause on them or open
+a result, how many results they found and which result you opened.
+Before the words are sent they are put in lower case and cut to 100
+characters, and anything that looks like an email address, a web
+address or a run of six or more digits is taken out.
+With each page view and each
 click the script also sends the page or site you came from, if your
 browser gives one, with one exception: when the practice wallet's link
 brings you back, the page view that is counted names the page and
