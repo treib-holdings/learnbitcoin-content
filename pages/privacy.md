@@ -71,7 +71,10 @@ It also reports that search was opened from a page, and whether by the
 keyboard, the search button or a search box.
 Before the words are sent they are put in lower case and cut to 100
 characters, and anything that looks like an email address, a web
-address or a run of six or more digits is taken out.
+address or a run of six or more digits is taken out. If you type or
+paste a whole Bitcoin address, transaction ID or block hash, the report
+names its kind, not which one it was. A part of one, or one with spaces
+in it, is sent like any other words.
 With each page view and each
 click the script also sends the page or site you came from, if your
 browser gives one, with one exception: when the practice wallet's link
