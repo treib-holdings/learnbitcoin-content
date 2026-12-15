@@ -7,7 +7,7 @@ linkText:
   - "post-quantum"
 draft: false
 published: "2026-06-01"
-updated: "2026-12-14"
+updated: "2026-12-15"
 shortDefinition: "The set of protocol changes Bitcoin needs to stay secure against a sufficiently powerful quantum computer - concentrated in the signature schemes, not the hash function."
 keyTakeaways:
   - "Bitcoin's quantum exposure is in the signatures (ECDSA, Schnorr), not the hash function (SHA-256)"
@@ -23,6 +23,7 @@ sources:
   - { label: "Global Risk Institute - Quantum Threat Timeline Report 2024, executive summary (December 2024): experts gave likelihood ranges for a CRQC over 5 to 30 years; about 34% within a decade on an optimistic reading and about 19% on a pessimistic one", url: "https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf" }
   - { label: "Murch, for nine developers - Joint statement on post-quantum signature prioritization (bitcoin-dev list, December 3, 2026): post-quantum signatures as their top priority; proposals to be drafted by the end of January 2027; 'not aware of any concrete attacks'", url: "https://www.learnbitcoin.com/archive/t/2026/joint-statement-on-post-quantum-signature-prioritization#m-343216a0" }
   - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026, and replies 3 and 65): an output type like P2MR with SHRINCS as a cornerstone, a P-521 option, hybrids (since the edit, also with secp256k1) and a Tripwire; no stance on freezing or burning vulnerable coins", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "bitcoin/bips pull request 2407 - BIP 363: SHRINCS (opened December 10, 2026; read December 15, when it was still open): the comment 'Assigned 363' of December 15, 2026", url: "https://github.com/bitcoin/bips/pull/2407" }
   - { label: "James O'Beirne - Hashcover: safeguard ECC break with mimimal change (Delving Bitcoin, December 11, 2026; the post lists four other people to contact): called in the post a subset of the December 7 design; P2MR and SHRINCS signature checking, with today's signatures kept; no larger curve and no Tripwire", url: "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559" }
   - { label: "Maxim Orlovsky - Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54) (bitcoin-dev list, December 14, 2026): six draft BIPs; a different output type, P2ST; a 448-bit curve; today's signatures kept; no post-quantum signature in the first step, hash-based signatures in a second about six months later; no tripwire", url: "https://www.learnbitcoin.com/archive/t/2026/golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin#m-8e398306" }
   - { label: "Office of the National Cyber Director, NSA and CISA - Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" }
@@ -86,7 +87,7 @@ Never-spent P2PKH and P2WPKH addresses are quantum-safe today. The pubkey is has
 
 NIST finalized two post-quantum signature standards in August 2024 - [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) ([ML-DSA](/glossary/ml-dsa-dilithium), based on Dilithium) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) ([SLH-DSA](/glossary/slh-dsa-sphincs-plus), based on SPHINCS+). A third (Falcon, to become FN-DSA) is still in standardization.
 
-For Bitcoin specifically, the migration framework is [BIP-361](/glossary/bip-361) - a draft proposal that sunsets ECDSA and Schnorr spends over five years via a two-phase soft fork. The PQ signature scheme itself is deferred to a separate "TBD Post Quantum Signature BIP". The nearest thing is the [SHRINCS](/glossary/shrincs) draft of August 2026, which has no BIP number yet.
+For Bitcoin specifically, the migration framework is [BIP-361](/glossary/bip-361) - a draft proposal that sunsets ECDSA and Schnorr spends over five years via a two-phase soft fork. The PQ signature scheme itself is deferred to a separate "TBD Post Quantum Signature BIP". The nearest thing is the [SHRINCS](/glossary/shrincs) draft of August 2026, which was given the number BIP-363 on December 15, 2026. A number is not approval, and it is still a draft.
 
 One consequence worth naming: under BIP-361's Phase B, coins at legacy outputs can only move through a rescue protocol, and the BIP's example is a [BIP-32](/glossary/bip-32) hardened-derivation proof that a quantum attacker holding only the public key cannot produce. [Satoshi's](/glossary/satoshi-nakamoto) P2PK outputs predate BIP-32 (2012), and the BIP says no rescue protocol is currently believed possible for P2PK at all, pointing to a separate "Hourglass" proposal for those coins instead. Under BIP-361 alone, they are permanently locked. Whether that's a feature or a bug is the most charged part of the debate.
 
