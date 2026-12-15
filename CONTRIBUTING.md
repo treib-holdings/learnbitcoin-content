@@ -533,6 +533,40 @@ prints the cards and why each is there, and changes nothing. Each card's
 line gives its id after its title: copy the id from there when you pin
 or hide that card.
 
+## Other names for search
+
+The site's search finds a page by its title and by the other names its
+own file gives it (a glossary entry's `aliases`). Some words that people
+type are no page's title: "seed" is not the title of the entry on the
+seed phrase. `data/search-names.json` gives a page such a name.
+
+```json
+{
+  "term:seed-phrase": ["seed", "seed words"]
+}
+```
+
+- The key is the page's id, written as in "Pinning and hiding cards"
+  above. The list holds the names, in lower case.
+- A search for a name here is answered with that page. A glossary
+  entry, a rabbit hole, a Journey chapter, a person's page, a BIP page
+  or a timeline event whose own title is the words typed still answers
+  before it.
+- Give a name to one page only, and take the pairing from the page's
+  own title and text. A name is public as soon as it is pushed.
+- Do not use this file to give a person a name their profile does not
+  print.
+- A name with an at sign in it is left out, and so is a name that holds
+  a word the search never offers. The build says so in its log.
+- An id that matches no page is left out. The build says so in its log,
+  and it does not stop the deploy.
+- The file must be valid JSON. If it is not, the deploy stops and the
+  site stays as it was until the file is mended.
+- A name added here does not mark the page's Spanish translation as out
+  of date, as a change to the page's own file would.
+- A change takes effect with the next deploy, which a push to this repo
+  starts.
+
 ## Glossary link words
 
 On an English page the site links the first mention of a glossary term
