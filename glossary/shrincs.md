@@ -3,6 +3,8 @@ title: "SHRINCS"
 slug: shrincs
 linkText:
   - "SHRINCS"
+  - "BIP 363"
+  - "BIP-363"
 draft: false
 published: "2026-12-08"
 updated: "2026-12-15"

@@ -7,7 +7,7 @@ linkText:
   - "FIPS 205"
 draft: false
 published: "2026-06-01"
-updated: "2026-12-08"
+updated: "2026-12-15"
 shortDefinition: "The NIST-standardized hash-based post-quantum signature scheme - NIST's backup to ML-DSA, resting on fewer cryptographic assumptions but with much larger signatures."
 keyTakeaways:
   - "NIST-standardized hash-based PQ signature scheme (FIPS 205, August 2024)"
@@ -88,7 +88,7 @@ SLH-DSA is the second NIST-standardized PQ signature scheme and the canonical ha
 - An option for high-value or long-lifetime transactions where conservative security matters more than fees
 - A possible component in a [hybrid scheme](/glossary/hybrid-signature) - multiple signatures from different security assumptions on the same transaction
 
-[BIP-361's](/glossary/bip-361) "TBD Post Quantum Signature BIP" hasn't published yet, so the formal Bitcoin position on SLH-DSA is undetermined. The working assumption runs the other way from NIST's ordering: most Bitcoin post-quantum work has gone into hash-based schemes, and the SHRINCS draft BIP (first draft posted August 26, 2026) gets a semi-stateful hash-based signature down to 548 bytes, with a 5,777-byte stateless fallback, by keeping a little state in the wallet.
+[BIP-361's](/glossary/bip-361) "TBD Post Quantum Signature BIP" hasn't published yet, so the formal Bitcoin position on SLH-DSA is undetermined. The working assumption runs the other way from NIST's ordering: most Bitcoin post-quantum work has gone into hash-based schemes, and the [SHRINCS](/glossary/shrincs) draft (posted August 26, 2026; numbered BIP 363 that December) gets a semi-stateful hash-based signature down to 548 bytes, with a 5,777-byte stateless fallback, by keeping a little state in the wallet.
 
 In December 2026 that assumption became a proposal. The design ten Bitcoin contributors posted on December 7 makes SHRINCS its cornerstone, and SLH-DSA is inside it: the stateless half of SHRINCS runs SLH-DSA's own algorithms with a setting NIST did not standardize, which is how it gets to 5,777 bytes where SLH-DSA-SHA2-128s needs 7,856. The post says that path "matches FIPS 205 standardized algorithms, allowing post-quantum HSMs to sign Bitcoin transactions". One reply asked whether any hardware shipping today will accept a setting outside the standard.
 

@@ -63,6 +63,7 @@ BIP 341	bip-341
 BIP 342 (Tapscript)	bip-342-tapscript
 BIP 35 (mempool message)	bip-35-mempool-message
 BIP 361 (Post Quantum Migration)	bip-361
+BIP 363	shrincs
 BIP 37	bip-37
 BIP 39 (Mnemonic Seed)	bip-39
 BIP 42	bip-42
@@ -86,6 +87,7 @@ BIP-143	bip-143
 BIP-340	bip-340
 BIP-341	bip-341
 BIP-360	bip-360
+BIP-363	shrincs
 BIP-54	great-consensus-cleanup
 BIP-65	bip-65-opchecklocktimeverify
 BIP-8	bip-8
