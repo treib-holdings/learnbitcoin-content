@@ -66,6 +66,8 @@ the card is on, the page it leads to, and the card's place on the
 page. The site's search runs in your browser. The script does report
 each search: the words you searched for once you pause on them or open
 a result, how many results they found and which result you opened.
+It also reports that search was opened from a page, and whether by the
+keyboard, the search button or a search box.
 Before the words are sent they are put in lower case and cut to 100
 characters, and anything that looks like an email address, a web
 address or a run of six or more digits is taken out.
