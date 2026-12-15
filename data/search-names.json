@@ -3,5 +3,9 @@
   "term:lightning-network": ["lightning"],
   "term:seed-phrase": ["seed", "seed words"],
   "journey:be-your-own-bank": ["keys"],
-  "rabbit-hole:bitcoin-privacy": ["privacy"]
+  "rabbit-hole:bitcoin-privacy": ["privacy"],
+  "journey:es/que-es-bitcoin-en-realidad": ["bitcoin"],
+  "term:es/lightning-network": ["lightning"],
+  "rabbit-hole:es/privacidad-en-bitcoin": ["privacidad"],
+  "term:es/frase-semilla": ["semilla"]
 }
