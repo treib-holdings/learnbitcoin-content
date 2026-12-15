@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-15"
 translationOf: "privacy"
-sourceHash: "577ec55a717f"
-sourceCommit: "0f15095"
+sourceHash: "bdb45c8d658c"
+sourceCommit: "97d2fb4"
 sourceUpdated: "2026-12-15"
 translation:
   method: "llm-draft"
@@ -86,7 +86,11 @@ en la lista. También reporta que se abrió la búsqueda desde
 una página, y si fue con el teclado, con el botón de búsqueda o con un
 cuadro de búsqueda. Antes de enviarlas, las palabras se pasan a minúsculas y se
 cortan a 100 caracteres, y se quita todo lo que parezca una dirección
-de correo, una dirección web o una serie de seis o más dígitos.
+de correo, una dirección web o una serie de seis o más dígitos. Si
+escribes o pegas un dato completo, sea una dirección de Bitcoin, el
+identificador de una transacción (txid) o el hash de un bloque, el
+reporte dice de qué tipo es, no cuál es. Una parte, o uno escrito con
+espacios, se envía como cualquier otra palabra.
 Con cada visita y cada clic el script envía también la
 página o el sitio del que vienes, si tu navegador lo da, con una
 excepción: cuando el enlace de la billetera de práctica te trae de
