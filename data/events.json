@@ -8946,7 +8946,7 @@
     "id": "2026-08-26-is-one-of-six-authors-of-the-shrincs-draft",
     "date": "2026-08-26",
     "title": "Is one of six authors of the SHRINCS draft",
-    "line": "The draft builds on ideas its announcement credits to Nick and Mikhail Kudinov. Nick's blog: \"The draft BIP specifies only the cryptography.\" It has no number, and says: \"A security proof is TODO.\"",
+    "line": "The draft builds on ideas its announcement credits to Nick and Mikhail Kudinov. Nick's blog: \"The draft BIP specifies only the cryptography.\" It had no number, and said: \"A security proof is TODO.\"",
     "page": "/rabbit-hole/quantum-and-bitcoin",
     "importance": 3,
     "people": [
