@@ -1,0 +1,540 @@
+{
+  "year": 2026,
+  "published": "2026-12-15",
+  "title": "Naughty and Nice 2026",
+  "description": "Who did right by Bitcoin in 2026, and who behaved badly: 15 on the nice list, 4 on the naughty list, and a link to the record under every entry.",
+  "dek": "Who did right by Bitcoin this year, and who behaved badly. Every entry comes with a receipt.",
+  "intro": [
+    "It's December, and Santa isn't the only one keeping a list. We asked for nominations, read a year of advisories, court filings, release notes and blocks, and kept only what the record shows.",
+    "The rules were simple. It had to happen in 2026, or come out in 2026. Every entry rests on primary sources. They are linked beside it. Nice means people who did work, not companies shipping their product. Naughty means something the record shows somebody did, and where nothing has been decided we say who is saying it."
+  ],
+  "nice": {
+    "groups": [
+      {
+        "id": "queue",
+        "title": "Kept Bitcoin Core's queue moving",
+        "blurb": "Bitcoin Core merged about 1,430 pull requests from January through November. Somebody has to read every one. Here are the person who reviewed the most, the one who merged the most and the one who opened the most, by our count from GitHub's own data on December 1.",
+        "entries": [
+          {
+            "id": "sedited",
+            "name": "sedited",
+            "kicker": "Bitcoin Core maintainer",
+            "hook": "Reviewed more than 600 of the roughly 1,430 changes merged from January through November, more than anyone.",
+            "text": [
+              "Left a review on more than 600 of the roughly 1,430 pull requests merged into Bitcoin Core from January through November, more than anyone else, and merged about 440 of the 1,430, none of them sedited's own. Became a maintainer in January."
+            ],
+            "receipts": [
+              {
+                "label": "The maintainer key, January 9",
+                "url": "https://github.com/bitcoin/bitcoin/pull/34236"
+              },
+              {
+                "label": "The developers' meeting of January 8",
+                "url": "https://www.erisian.com.au/bitcoin-core-dev/log-2026-01-08.html"
+              }
+            ]
+          },
+          {
+            "id": "fanquake",
+            "name": "fanquake (Michael Ford)",
+            "kicker": "Bitcoin Core maintainer",
+            "hook": "Merged 618 pull requests and signed 10 of the 14 releases, January through November.",
+            "text": [
+              "Merged 618 of those pull requests, about 43 percent. Of the 14 Bitcoin Core releases whose pages appeared from January through November, signed the tag for 10 and published the page for 13."
+            ],
+            "receipts": [
+              {
+                "label": "Bitcoin Core's releases",
+                "url": "https://github.com/bitcoin/bitcoin/releases"
+              },
+              {
+                "label": "Brink, which funds Ford's work",
+                "url": "https://brink.dev/programs"
+              }
+            ]
+          },
+          {
+            "id": "maflcko",
+            "name": "maflcko",
+            "kicker": "Bitcoin Core developer",
+            "hook": "Opened the most, reviewed about 450, and runs the bot that keeps the review tally.",
+            "text": [
+              "Opened 198 of those pull requests, the most of anyone, and reviewed about 450 of the others. Also writes and runs DrahtBot, the bot that keeps the review tally on every pull request. Holds no merge key."
+            ],
+            "receipts": [
+              {
+                "label": "DrahtBot",
+                "url": "https://github.com/maflcko/DrahtBot"
+              },
+              {
+                "label": "Giving up the merge key, February 2023",
+                "url": "https://github.com/bitcoin/bitcoin/commit/fab17f08e24f"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reported",
+        "title": "Found a bug, or handled one, properly",
+        "blurb": "The quiet way: tell the maintainers, wait for the fix, publish afterwards. Two of these five are here for the other end of it: checking the reports and writing the fixes.",
+        "entries": [
+          {
+            "id": "gregory-sanders",
+            "name": "Gregory Sanders",
+            "kicker": "Bitcoin Core developer",
+            "hook": "Checked four vulnerability reports and took them to the security team, twice the same day.",
+            "text": [
+              "Four Bitcoin Core security advisories this year say Sanders validated the finding and took it to the security team, twice on the day it came in. Sanders also wrote one of the fixes."
+            ],
+            "receipts": [
+              {
+                "label": "Advisory of October 28: memory growth through TCP urgent data",
+                "url": "https://bitcoincore.org/en/2026/10/28/disclose-tcp-oom/"
+              },
+              {
+                "label": "Advisory of October 28: memory growth on paused peers",
+                "url": "https://bitcoincore.org/en/2026/10/28/disclose-fpausesend-oom/"
+              },
+              {
+                "label": "Advisory of October 28: undo file overflow",
+                "url": "https://bitcoincore.org/en/2026/10/28/disclose-undo-overflow/"
+              },
+              {
+                "label": "Advisory of November 20, with the fix Sanders wrote",
+                "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/"
+              }
+            ]
+          },
+          {
+            "id": "cory-fields",
+            "name": "Cory Fields",
+            "kicker": "MIT Digital Currency Initiative",
+            "hook": "Reported a high-severity bug privately in November 2024. It stayed private for eighteen months.",
+            "text": [
+              "On November 2, 2024 Fields privately reported, with a proof of concept and a proposed mitigation, that a crafted invalid block could make a Bitcoin Core node read memory it had already freed. A quiet fix shipped in April 2025. It stayed private until the last affected version reached end of life in April 2026, and the project disclosed it on May 5, 2026.",
+              "The same patience, with reports made in 2025 and disclosed this November: Niklas Goegge and Eugene Siegel."
+            ],
+            "receipts": [
+              {
+                "label": "Fields's bug, disclosed May 5",
+                "url": "https://bitcoincore.org/en/2026/05/05/disclose-cve-2024-52911/"
+              },
+              {
+                "label": "Goegge's, disclosed November 10",
+                "url": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/"
+              },
+              {
+                "label": "Siegel's, disclosed November 10",
+                "url": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/"
+              }
+            ]
+          },
+          {
+            "id": "matt-morehouse",
+            "name": "Matt Morehouse",
+            "kicker": "Lightning security researcher",
+            "hook": "Three Lightning bugs reported privately, published only after an agreed wait.",
+            "text": [
+              "By Morehouse's own advisories, reported two denial-of-service bugs in the Lightning implementation Eclair privately in March and a third in July, agreed a wait with the maintainers, and published in September. Started the smite fuzzer, verified another researcher's bug, and mentored another through triage and disclosure."
+            ],
+            "receipts": [
+              {
+                "label": "The first Eclair advisory",
+                "url": "https://lnfuzz.org/advisories/eclair-feature-parsing-dos/"
+              },
+              {
+                "label": "The third Eclair advisory",
+                "url": "https://lnfuzz.org/advisories/eclair-open-channel-race-dos/"
+              },
+              {
+                "label": "Fuzzing Lightning with smite",
+                "url": "https://morehouse.dev/lightning/fuzzing-lightning-with-smite/"
+              },
+              {
+                "label": "Lightning Labs' advisory of June 18, on the bug Morehouse verified",
+                "url": "https://security.lightning.engineering/2026/06/18/lnd-zero-timestamp-gossip-dos.html"
+              },
+              {
+                "label": "A researcher's own disclosure, May 16, with thanks to a mentor",
+                "url": "https://delvingbitcoin.org/t/vulnerability-disclosure-assertion-dos-in-core-lightning/2507"
+              }
+            ]
+          },
+          {
+            "id": "stutxo",
+            "name": "stutxo",
+            "kicker": "Security researcher",
+            "hook": "By Blockstream's account, reported a flaw under the Liquid sidechain and proposed two fixes.",
+            "text": [
+              "By Blockstream's own account, on August 2 stutxo reported a flaw in Elements, the software under the Liquid sidechain, and proposed two fixes. Blockstream shipped the narrower one. Five weeks later a flaw in that narrower fix was used to take about 4,000 BTC, and the hardened fix that followed uses the approach of stutxo's broader proposal. By the same account, no reviewer, stutxo included, flagged that second flaw before it was used."
+            ],
+            "receipts": [
+              {
+                "label": "Blockstream's incident assessment",
+                "url": "https://blog.liquid.net/liquid-network-security-incident-assessment/"
+              }
+            ]
+          },
+          {
+            "id": "antoine-poinsot",
+            "name": "Antoine Poinsot",
+            "kicker": "Bitcoin Core developer",
+            "hook": "Three security fixes merged in a day, under a new rule to fix and disclose fast.",
+            "text": [
+              "Opened the fixes for three reported bugs on October 26. All three were merged that day and shipped within two days. Four days earlier Poinsot had announced the project's new rule: a bug that is easy to find gets a fix in every maintained release, and an advisory along with the fixed releases."
+            ],
+            "receipts": [
+              {
+                "label": "The announcement",
+                "url": "https://groups.google.com/g/bitcoindev/c/70VSp_ARD5Q"
+              },
+              {
+                "label": "One of the three fixes",
+                "url": "https://github.com/bitcoin/bitcoin/pull/36665"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "commons",
+        "title": "Kept the commons running",
+        "blurb": "The work nobody notices until it stops.",
+        "entries": [
+          {
+            "id": "murch-and-jon-atack",
+            "name": "Mark \"Murch\" Erhardt and Jon Atack",
+            "kicker": "BIP editors",
+            "hook": "Did 203 of the 205 merges into the BIPs repository from January through November.",
+            "text": [
+              "Between them, did 203 of the 205 merges into the BIPs repository from January through November. Erhardt wrote to the developers' list in April of having been, for the first quarter of the year, the only editor contributing regularly."
+            ],
+            "receipts": [
+              {
+                "label": "Erhardt's note to the list",
+                "url": "https://groups.google.com/g/bitcoindev/c/zCmHEGbCADQ"
+              }
+            ]
+          },
+          {
+            "id": "bitcoin-optech",
+            "name": "The Bitcoin Optech writers and translators",
+            "kicker": "Weekly newsletter",
+            "hook": "Forty-eight newsletters from January through November, one every Friday, in four languages.",
+            "text": [
+              "One newsletter every Friday from January 2 to November 27: 48 of them. Three translators carried every one of them into another language: Copinmalin into French, Shigeyuki Azuchi into Japanese and Zhiwei Hu into Chinese."
+            ],
+            "receipts": [
+              {
+                "label": "The newsletter of November 27",
+                "url": "https://bitcoinops.org/en/newsletters/2026/11/27/"
+              },
+              {
+                "label": "Who writes it",
+                "url": "https://bitcoinops.org/en/about/"
+              }
+            ]
+          },
+          {
+            "id": "0xb10c",
+            "name": "0xB10C",
+            "kicker": "Bitcoin developer",
+            "hook": "Ran a public monitor through the August chain split, and published a timeline of it to the minute.",
+            "text": [
+              "Built what watching a fork would need into an open-source monitor in June and July, then ran it in public through the split of August 8, with more than 50 nodes of several implementations, and published a timeline to the minute."
+            ],
+            "receipts": [
+              {
+                "label": "The monitoring write-up",
+                "url": "https://b10c.me/projects/028-bip110-monitoring-livestream/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "paid",
+        "title": "Paid for somebody else's work",
+        "blurb": "Money given so that other people could build.",
+        "entries": [
+          {
+            "id": "opensats",
+            "name": "OpenSats",
+            "kicker": "Nonprofit",
+            "hook": "About $7.6 million to open-source developers in nine months.",
+            "text": [
+              "Paid out about $7.6 million to open-source developers from January through September, by its own statement: about $5.8 million from its general fund and about $1.8 million from its nostr fund, most of it out of gifts of earlier years. In August it opened a fund to repay the costs of people hunting vulnerabilities in Bitcoin software."
+            ],
+            "receipts": [
+              {
+                "label": "OpenSats, third quarter",
+                "url": "https://opensats.org/newsletter/2026-Q3"
+              },
+              {
+                "label": "Its financial statement",
+                "url": "https://opensats.org/docs/financials/2026-Q3.pdf"
+              }
+            ]
+          },
+          {
+            "id": "hrf-bitcoin-development-fund",
+            "name": "The Human Rights Foundation's Bitcoin Development Fund",
+            "kicker": "Nonprofit",
+            "hook": "Three grant rounds, 49 projects.",
+            "text": [
+              "Three grant rounds for 2026, 49 projects in all, from protocol work to payment apps and education."
+            ],
+            "receipts": [
+              {
+                "label": "The round of 26 projects",
+                "url": "https://hrf.org/latest/hrfs-bitcoin-development-fund-announces-support-for-26-projects-worldwide/"
+              },
+              {
+                "label": "The round of 16 projects",
+                "url": "https://hrf.org/latest/hrf-grants-500m-satoshis-to-16-freedom-tech-projects-worldwide/"
+              },
+              {
+                "label": "The round of seven projects",
+                "url": "https://hrf.org/latest/hrf-bitcoin-development-fund-supports-seven-freedom-tech-projects-worldwide/"
+              }
+            ]
+          },
+          {
+            "id": "btrust",
+            "name": "Btrust",
+            "kicker": "Nonprofit",
+            "hook": "Thirty-two developer grants, and $904,000 for education.",
+            "text": [
+              "Announced 32 developer grants across the four quarters of 2026 and $904,000 to five education programs. It began with the 500 BTC that Jack Dorsey and Jay-Z gave in 2021; the work of 2026 was choosing the people and backing them."
+            ],
+            "receipts": [
+              {
+                "label": "The fourth-quarter grants",
+                "url": "https://blog.btrust.tech/announcing-q4-2026-btrust-developer-grant-recipients/"
+              },
+              {
+                "label": "The education grants",
+                "url": "https://blog.btrust.tech/announcing-the-first-round-of-2026-bitcoin-developer-education-grant-recipients/"
+              },
+              {
+                "label": "About Btrust, and the gift of 2021",
+                "url": "https://www.btrust.tech/about"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pick",
+        "title": "The editor's pick",
+        "blurb": "One from the person who runs this site.",
+        "entries": [
+          {
+            "id": "pol-espinasa",
+            "name": "Pol Espinasa",
+            "kicker": "Bitcoin Core contributor",
+            "hook": "Groundwork for importing multisig wallets without the command line.",
+            "text": [
+              "On Sept. 17, Bitcoin Core merged his wallet descriptor import work. It lays the groundwork for importing multisig wallet setups through the graphical wallet instead of the command line."
+            ],
+            "receipts": [
+              {
+                "label": "The pull request",
+                "url": "https://github.com/bitcoin/bitcoin/pull/34861"
+              },
+              {
+                "label": "The multisig wizard it is part of",
+                "url": "https://github.com/bitcoin/bitcoin/issues/35645"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "naughty": {
+    "groups": [
+      {
+        "id": "took",
+        "title": "Took what wasn't theirs",
+        "blurb": "Nobody here has been named by a court. Each entry says what the record shows and who says it.",
+        "entries": [
+          {
+            "id": "binance-takers",
+            "name": "Whoever took the Binance coins",
+            "kicker": "The FBI says North Korea, which rejects it",
+            "hook": "On October 29, by Binance's own report of November 3, somebody who had got into its internal wallet signing service moved about $6.3 billion out of Binance wallets in under four hours, 18,270 BTC of it in a single Bitcoin block.",
+            "text": [
+              "On October 29, by Binance's own report of November 3, somebody who had got into its internal wallet signing service moved about $6.3 billion out of Binance wallets in under four hours, 18,270 BTC of it in a single Bitcoin block. Tracing firms count ten or eleven blockchains. The FBI says North Korea was responsible, and the Justice Department says members of the North Korean military took it. North Korea rejects that. Nobody has been named or charged, and Binance said within hours that it would bear the loss."
+            ],
+            "receipts": [
+              {
+                "label": "The FBI's alert, October 31 (archived copy)",
+                "url": "https://web.archive.org/web/20261031222116/https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack"
+              },
+              {
+                "label": "The Justice Department, November 12",
+                "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+              },
+              {
+                "label": "North Korea's denial (archived copy)",
+                "url": "https://web.archive.org/web/20261102233130/http://www.kcna.kp/en/article/detail/873496f71f6ab3e667a4271b5a4cf4c6"
+              },
+              {
+                "label": "Block 973,732",
+                "url": "https://mempool.space/block/00000000000000000001332dd90244852b5f3c0178c0acf76390001496b70f23"
+              },
+              {
+                "label": "TRM Labs' count, October 30",
+                "url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history"
+              },
+              {
+                "label": "Elliptic's count",
+                "url": "https://www.elliptic.co/insights/how-north-korea-is-laundering-the-6-4-billion-stolen-from-binance/"
+              }
+            ],
+            "named": [
+              "Binance, \"29 October 2026 Binance Security Incident: Initial Findings and Response Update\", November 3, 2026.",
+              "Binance, \"Security Incident Update\", October 30, 2026, where it says it will bear the loss.",
+              "Both sit on an exchange's own site, so they are named here and not linked."
+            ]
+          },
+          {
+            "id": "liquid-takers",
+            "name": "Whoever took the Liquid reserve",
+            "kicker": "They call themselves whitehats",
+            "hook": "The next day they sent back 3,400 BTC and kept 598.5.",
+            "text": [
+              "On September 6 they used a flaw in the software under the Liquid sidechain to create about 4,000 L-BTC with no bitcoin behind it, and turned it into 3,998.5 BTC within 36 minutes, about 3,996 of it out of the Federation's reserve. Four hours later they wrote on the chain that they were whitehats. The next day they sent back 3,400 BTC and kept 598.5. Two days after that they demanded that Blockstream pay 10 percent as a bounty. Blockstream refused, and calls it theft. On November 2 the Federation announced that the reserve had been fully restored. On November 28 the kept coins began to move. Nobody has been named."
+            ],
+            "receipts": [
+              {
+                "label": "The return transaction",
+                "url": "https://mempool.space/tx/a6d697a25266ce3c78774fd1d75f896b7af522ada209b0f6228ea497bc49a46d"
+              },
+              {
+                "label": "The takers' demand, on the chain",
+                "url": "https://mempool.space/tx/f7055f6c8dd00f404e48c12483ae740180f658db206733505bb27b015e579588"
+              },
+              {
+                "label": "Blockstream's answer, September 11",
+                "url": "https://x.com/Blockstream/status/2098281867908690394"
+              },
+              {
+                "label": "The Federation's announcement, November 2 (UTC)",
+                "url": "https://t.me/liquid/105"
+              },
+              {
+                "label": "The kept coins move, November 28",
+                "url": "https://mempool.space/tx/a8a98c4b1eb936c3a86d8a3aafd733e47c378919bc90ac8cde76faef7cad820c"
+              },
+              {
+                "label": "Blockstream's incident assessment",
+                "url": "https://blog.liquid.net/liquid-network-security-incident-assessment/"
+              }
+            ]
+          },
+          {
+            "id": "coldcard-seeds",
+            "name": "Whoever emptied the weak COLDCARD seeds",
+            "kicker": "Unknown",
+            "hook": "No device was touched: the keys were recomputed. Nobody has been named.",
+            "text": [
+              "Starting at 01:10 UTC on July 30 somebody who could regenerate the keys of recovery phrases made on affected COLDCARD firmware emptied about 1,200 addresses in six blocks within 41 minutes, 1,082.65 BTC by Galaxy Research's count, and more in later waves. No device was touched: the keys were recomputed. Nobody has been named.",
+              "The maker's first advisory is dated July 30. As first archived, at 01:56 UTC on July 31, about a day after the first block, it told owners of its newer models that they were \"not affected based on our early analysis\", and told owners of the Mk3 that they could make a new seed on those models. Copies archived at 03:29 and 04:28 UTC say the same. Max Guise of Block, which makes a competing wallet, had written in public at 01:49 UTC that the newer models were affected too. The copy archived at 07:30 UTC says so as well, with no line saying the page had changed. The first wording carried its own hedge (\"This advisory reflects our early analysis\"), it was corrected within hours, fixed firmware came on July 31, and no loss from a seed made on the newer models is on record."
+            ],
+            "receipts": [
+              {
+                "label": "Galaxy Research's count, July 31",
+                "url": "https://x.com/glxyresearch/status/2083181683067506899"
+              },
+              {
+                "label": "The advisory as first archived, July 31, 01:56 UTC",
+                "url": "https://web.archive.org/web/20260731015633/https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/"
+              },
+              {
+                "label": "The copy archived at 03:29 UTC",
+                "url": "https://web.archive.org/web/20260731032935/https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/"
+              },
+              {
+                "label": "The copy archived at 04:28 UTC",
+                "url": "https://web.archive.org/web/20260731042855/https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/"
+              },
+              {
+                "label": "The copy archived at 07:30 UTC",
+                "url": "https://web.archive.org/web/20260731073023/https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/"
+              },
+              {
+                "label": "Max Guise, July 31, 01:49 UTC",
+                "url": "https://x.com/max_guise/status/2083007180874379515"
+              },
+              {
+                "label": "Coinkite's report of November 23",
+                "url": "https://blog.coinkite.com/reports/coldcard-seed-generation-incident-postmortem-2026-11-23.pdf"
+              }
+            ]
+          },
+          {
+            "id": "wallet-implants",
+            "name": "Whoever fitted hidden spying parts into hardware wallets",
+            "kicker": "Unknown",
+            "hook": "Two makers found the parts in their own devices and published what they found.",
+            "text": [
+              "Somebody fitted hidden parts that capture the recovery words into hardware wallets. The devices reached their buyers through resellers and shops in Southeast Asia. Two makers found the parts in their own devices and published what they found. The police in Singapore have reported cases with losses and are investigating.",
+              "On October 9, in a single block, 111 bitcoin addresses were emptied into two addresses: 203 BTC. Most of those addresses were a few months old, and nine in ten had only ever been paid into once. Within seven hours two accounts that trace thefts posted lists of addresses, one with one of the two receiving addresses and the other with both, and the same day one of the makers said it was investigating reports of losses among buyers. The other maker says none of the owners of the three devices it identified has lost funds.",
+              "Nobody has been named. No maker and no authority has said that those two addresses are the thieves', or that bitcoin was taken: what ties the devices to that block is timing and pattern. The bitcoin has since been moved on."
+            ],
+            "receipts": [
+              {
+                "label": "Trezor, October 30",
+                "url": "https://trezor.io/blog/news/implant-reported-in-a-trezor-sold-by-cryptobilis"
+              },
+              {
+                "label": "Trezor, November 12",
+                "url": "https://trezor.io/blog/news/our-cryptobilis-investigation-what-we-found-and-what-weve-changed"
+              },
+              {
+                "label": "Ledger on X, October 9",
+                "url": "https://x.com/Ledger_Support/status/2108551100613714002"
+              },
+              {
+                "label": "Ledger on X, October 10: a part found",
+                "url": "https://x.com/Ledger_Support/status/2108968264055345381"
+              },
+              {
+                "label": "Ledger's lab on X, October 13: how the part works",
+                "url": "https://x.com/Ledger/status/2109896739985453358"
+              },
+              {
+                "label": "Singapore Police Force, October 28",
+                "url": "https://www.police.gov.sg/media-hub/news/2026/10/20261028_police_advisory_on_tampered_cryptocurrency_hardware_wallets"
+              },
+              {
+                "label": "Block 970,590",
+                "url": "https://mempool.space/block/00000000000000000001f9ba8dc91bdcde0c423ceea3173ce95c9fa018146c33"
+              }
+            ],
+            "credit": {
+              "handle": "buwaytress",
+              "where": "BitcoinTalk"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "method": [
+    "The rules were in the call for nominations, with one thing settled since: older conduct counts only where 2026 brought a sentence or the first public account of it. A primary source is a court filing, an authority's own notice, a person's or a company's own words, a post-mortem, a commit or a transaction on the chain. Where one sits on an exchange's own site, we name it and do not link it.",
+    "Nice means people who did work, not products. Naughty means something the record shows somebody did. Where nothing has been decided, the entry says who is saying it and who disputes it. Where nobody has been named, the entry is about whoever did it. Neither list is ranked.",
+    "The counts of pull requests, merges and releases are our own, made from GitHub's public data on December 1, 2026. No single page shows them, and the totals move a little as GitHub's own listing changes.",
+    "We opened every source ourselves. Each entry then got a second read that tried to knock it down, and what did not survive was changed or cut. Facts on the Bitcoin chain were checked against the Bitcoin Core node powering ChainQuery.",
+    "Where a person states their pronouns on a page of their own, we use them. Where they do not, we repeat the name. The editor's pick is in the editor's own words.",
+    "Every entry has a page of its own, and a card that shows when the page is shared. A card travels without its sources, so what a naughty entry's card says happened is cut from the entry itself, word for word. Every card carries the list's address."
+  ],
+  "disclosures": [
+    "Several people on the nice list stood on one side of this year's dispute over BIP 110. Each is here for what is described under the name, not for the side taken.",
+    "Some entries are connected. 0xB10C and Pol Espinasa hold OpenSats grants, and OpenSats is on the list too. Mark Erhardt is one of Optech's regular writers. The Human Rights Foundation gave OpenSats a grant in January 2026.",
+    "Bitcoin Optech's newsletter named this site's developer archive in its issue 432."
+  ]
+}
