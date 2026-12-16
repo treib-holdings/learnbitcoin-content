@@ -102,6 +102,13 @@ cookies travel with it. ChainQuery keeps ordinary web-server logs,
 sits behind Cloudflare as we do, and has its own
 [privacy policy](https://chainquery.com/privacy-policy).
 
+**Looking something up on ChainQuery.** If you type a Bitcoin address,
+a transaction ID or a block hash into search, it offers a link that
+looks it up on ChainQuery. What you typed goes there only when you
+press that link, as part of the address it opens, and ChainQuery then
+sees what it sees of the requests above. The report of that press
+names its kind, not which one it was.
+
 **Whatever you choose to send us.** If you email
 [hello@learnbitcoin.com](mailto:hello@learnbitcoin.com), we have your
 email and whatever you wrote. We read it. We delete what we no longer
