@@ -400,7 +400,23 @@
     "typeOptech": "Optech",
     "typeChainquery": "ChainQuery",
     "outNote": "Not written or checked by LearnBitcoin.",
-    "outCredits": "Credits"
+    "outCredits": "Credits",
+    "context": "This thread in context",
+    "whyLinksThread": "Links to this thread.",
+    "whyCitesThread": "Cites this thread.",
+    "contextDeck": "Pages on this site that explain its subject or cite it.",
+    "whyPlainThread": "On this thread's topic, in plain language.",
+    "whyPlainThreadBip": "On a BIP in this thread's subject, in plain language.",
+    "whyPlainBip": "What this BIP is about, in plain language.",
+    "whyPlainBipTopic": "On this BIP's topic, in plain language.",
+    "plainHead": "In plain language",
+    "twin": "The same thread on another list",
+    "twinMore": {
+      "one": "{list}, with {n} message that is not here",
+      "other": "{list}, with {n} messages that are not here"
+    },
+    "writers": "Profiles of people who wrote in this thread",
+    "bipTopics": "Threads on the same topic"
   },
   "find": {
     "title": "Search LearnBitcoin",
@@ -515,5 +531,8 @@
   "goTo": "Go to",
   "shelvesLabel": "Shelves",
   "languageMenu": "Language",
-  "notInThisLanguage": "This page is not in English yet. This link opens the start of the English pages."
+  "notInThisLanguage": "This page is not in English yet. This link opens the start of the English pages.",
+  "share": {
+    "school": "The Bitcoin School"
+  }
 }
