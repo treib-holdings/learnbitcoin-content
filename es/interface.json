@@ -486,5 +486,13 @@
   "goTo": "Ir a",
   "shelvesLabel": "Estantes",
   "languageMenu": "Idioma",
-  "notInThisLanguage": "Esta página todavía no está en español. Este enlace abre el inicio de las páginas en español."
+  "notInThisLanguage": "Esta página todavía no está en español. Este enlace abre el inicio de las páginas en español.",
+  "share": {
+    "rowLabel": "Comparte esta página",
+    "share": "Compartir",
+    "copy": "Copiar enlace",
+    "copied": "Copiado",
+    "notCopied": "No se copió",
+    "postOnX": "Publicar en X"
+  }
 }
