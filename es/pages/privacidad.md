@@ -6,7 +6,7 @@ published: "2026-10-14"
 updated: "2026-12-16"
 translationOf: "privacy"
 sourceHash: "ffaf3e5353d5"
-sourceCommit: "67e69f4"
+sourceCommit: "a38bbe4"
 sourceUpdated: "2026-12-16"
 translation:
   method: "llm-draft"
