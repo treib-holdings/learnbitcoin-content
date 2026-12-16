@@ -422,8 +422,8 @@
     "none": "No results for \"{q}\"",
     "noneIn": "No results for {q} in {year}",
     "underFilter": {
-      "one": "Nothing in the archive for {q} in {year}. Without the filter, Research has 1 result.",
-      "other": "Nothing in the archive for {q} in {year}. Without the filter, Research has {n} results."
+      "one": "No thread found for {q} in {year}. Without the filter, Research has 1 result.",
+      "other": "No thread found for {q} in {year}. Without the filter, Research has {n} results."
     },
     "loading": "Loading search...",
     "failed": "Search could not load. The links below still work.",

@@ -393,8 +393,8 @@
     "none": "Sin resultados para \"{q}\"",
     "noneIn": "Sin resultados para {q} en {year}",
     "underFilter": {
-      "one": "No hay nada en el archivo para {q} en {year}. Sin el filtro, Investigación tiene 1 resultado.",
-      "other": "No hay nada en el archivo para {q} en {year}. Sin el filtro, Investigación tiene {n} resultados."
+      "one": "No se encontró ningún hilo para {q} en {year}. Sin el filtro, Investigación tiene 1 resultado.",
+      "other": "No se encontró ningún hilo para {q} en {year}. Sin el filtro, Investigación tiene {n} resultados."
     },
     "loading": "Cargando la búsqueda...",
     "failed": "La búsqueda no se pudo cargar. Los enlaces de abajo siguen funcionando.",
