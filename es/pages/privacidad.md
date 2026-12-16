@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-16"
 translationOf: "privacy"
-sourceHash: "1b08ad44756f"
-sourceCommit: "d28a6a8"
+sourceHash: "ffaf3e5353d5"
+sourceCommit: "67e69f4"
 sourceUpdated: "2026-12-16"
 translation:
   method: "llm-draft"
@@ -125,7 +125,8 @@ de Bitcoin, un ID de transacción o el hash de un bloque, la búsqueda te
 ofrece un enlace para consultarlo en ChainQuery. Lo que escribiste va
 allí solo cuando pulsas ese enlace, como parte de la dirección que se
 abre, y ChainQuery ve entonces lo mismo que ve de las solicitudes de
-arriba. El reporte de ese clic dice de qué tipo es, no cuál es.
+arriba. El reporte de ese clic dice solo de qué tipo es lo que
+escribiste, no cuál es.
 
 **Lo que tú decidas mandarnos.** Si escribes a
 [hello@learnbitcoin.com](mailto:hello@learnbitcoin.com), tenemos tu
