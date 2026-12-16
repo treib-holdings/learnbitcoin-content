@@ -63,7 +63,9 @@ link that leaves this site, with the address the link leads to. A
 step and the page it stands on in its address. The script also
 reports each click on a card that leads to a related page: the page
 the card is on, the page it leads to, and the card's place on the
-page. The site's search runs in your browser. The script does report
+page. It also reports each use of a share button: which of the three
+it was, and the page it is on. The site's search runs in your browser.
+The script does report
 each search: the words you searched for once you pause on them or open
 a result, how many results they found, which group of results was on
 show, and which result you opened and its place in the list.
