@@ -45,6 +45,7 @@
   "term:transaction-finality": ["confirmations", "irreversible"],
   "term:whitepaper": ["bitcoin paper"],
   "term:lightning-network": ["lightning"],
+  "bip:370": ["psbt v2", "psbtv2", "psbt2"],
   "page:node": ["price", "bitcoin price", "how much is bitcoin", "how much is a bitcoin", "how much is bitcoin worth", "how much is a bitcoin worth"],
   "page:learn": ["beginners", "getting started"],
   "page:teach": ["teachers", "teaching", "classroom"],
