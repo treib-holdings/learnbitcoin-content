@@ -392,8 +392,8 @@
     },
     "none": "Sin resultados para \"{q}\"",
     "noneAll": {
-      "one": "Ningún resultado contiene todas estas palabras. 1 contiene algunas de ellas.",
-      "other": "Ningún resultado contiene todas estas palabras. {n} contienen algunas de ellas."
+      "one": "Ningún resultado contiene todas estas palabras. Hay 1 con algunas de ellas.",
+      "other": "Ningún resultado contiene todas estas palabras. Hay {n} con algunas de ellas."
     },
     "noneIn": "Sin resultados para {q} en {year}",
     "underFilter": {
