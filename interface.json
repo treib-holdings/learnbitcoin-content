@@ -533,6 +533,12 @@
   "languageMenu": "Language",
   "notInThisLanguage": "This page is not in English yet. This link opens the start of the English pages.",
   "share": {
-    "school": "The Bitcoin School"
+    "school": "The Bitcoin School",
+    "rowLabel": "Share this page",
+    "share": "Share",
+    "copy": "Copy link",
+    "copied": "Copied",
+    "notCopied": "Not copied",
+    "postOnX": "Post on X"
   }
 }
