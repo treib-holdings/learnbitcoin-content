@@ -456,6 +456,7 @@
     },
     "threadLine": "{lists}. {days}.",
     "threadLineBy": "{lists}. {days}. Started by {name}.",
+    "threadMailBy": "With mail by {name}.",
     "span": "{from} to {to}",
     "notInside": "Search finds threads by their subject, people and opening lines. It does not look inside messages yet.",
     "nearest": "The nearest title",
