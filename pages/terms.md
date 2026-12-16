@@ -3,7 +3,7 @@ title: "Terms"
 heading: "The deal, in plain English."
 description: "Terms of use for LearnBitcoin.com. Short version: read it, share it, do not blame us if you mess up."
 published: "2026-05-14"
-updated: "2026-10-11"
+updated: "2026-12-16"
 ---
 
 **Changed 2026-10-11:** we are adding an email newsletter, and the
@@ -28,6 +28,31 @@ for the recommended format.
 
 The site code is not currently open source. Maybe later. Reach out if
 you want to talk about it.
+
+## Credits
+
+What LearnBitcoin shows under the word "Elsewhere" comes from other
+sites. Each item names its source and its title, with its author and
+date where the source gives them, and links to the original on its own
+site.
+
+**Bitcoin Optech:** text is used under the MIT license. Copyright (c)
+2018 Bitcoin Optech contributors. The notice of that license, as
+[Bitcoin Optech publishes it](https://github.com/bitcoinops/bitcoinops.github.io/blob/master/LICENSE.txt):
+
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+
+We also keep a private copy of Bitcoin Optech's site, so that this
+record of Bitcoin's technical discussion is not lost if the site ever
+goes offline. We do not publish it.
+
+**ChainQuery:** [ChainQuery](https://chainquery.com) is a service we
+also run. Search shows the pages of ChainQuery with their own titles
+and descriptions.
 
 ## What this site is not
 
