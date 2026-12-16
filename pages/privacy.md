@@ -107,7 +107,7 @@ a transaction ID or a block hash into search, it offers a link that
 looks it up on ChainQuery. What you typed goes there only when you
 press that link, as part of the address it opens, and ChainQuery then
 sees what it sees of the requests above. The report of that press
-names its kind, not which one it was.
+names only the kind of thing you typed, not which one it was.
 
 **Whatever you choose to send us.** If you email
 [hello@learnbitcoin.com](mailto:hello@learnbitcoin.com), we have your
