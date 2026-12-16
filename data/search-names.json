@@ -38,6 +38,7 @@
   "term:mnemonic-password": ["passphrase", "25th word", "bip 39 passphrase"],
   "term:not-your-keys-not-your-coins": ["not your keys"],
   "term:satoshi-unit": ["sat", "sats"],
+  "term:satoshi-nakamoto": ["who created bitcoin", "who invented bitcoin", "who made bitcoin", "who founded bitcoin", "who started bitcoin", "who is behind bitcoin", "who built bitcoin", "who designed bitcoin", "who came up with bitcoin", "creator of bitcoin", "bitcoin creator", "inventor of bitcoin", "bitcoin inventor", "founder of bitcoin", "bitcoin founder", "who wrote the bitcoin paper", "who wrote the whitepaper", "who wrote the white paper", "who wrote the bitcoin whitepaper", "who wrote the bitcoin white paper", "author of the whitepaper", "author of the bitcoin whitepaper", "whitepaper author", "who is satoshi", "who was satoshi", "who's satoshi", "real satoshi", "satoshi identity"],
   "term:seed-phrase": ["seed", "seed words", "recovery phrase", "mnemonic phrase", "mnemonic", "12 words", "24 words"],
   "term:time-locked-contract": ["timelock"],
   "term:transaction-fee": ["fee", "network fee", "miner fee"],
@@ -56,5 +57,6 @@
   "term:es/clave-privada": ["llave privada"],
   "term:es/clave-publica": ["llave pública"],
   "term:es/passphrase": ["palabra 25"],
+  "term:es/satoshi-nakamoto": ["quién es satoshi", "quién fue satoshi", "quién creó bitcoin", "quién inventó bitcoin", "quién hizo bitcoin", "quién fundó bitcoin", "quién está detrás de bitcoin", "creador de bitcoin", "inventor de bitcoin", "fundador de bitcoin", "quién escribió el whitepaper", "quién escribió el libro blanco", "autor del whitepaper", "autor del libro blanco"],
   "term:es/satoshi-unidad": ["sats"]
 }
