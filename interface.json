@@ -396,7 +396,11 @@
       "other": "Uses this term {n} times."
     },
     "whyRelatedPage": "A related page.",
-    "whySendsHere": "Sends its readers here."
+    "whySendsHere": "Sends its readers here.",
+    "typeOptech": "Optech",
+    "typeChainquery": "ChainQuery",
+    "outNote": "Not written or checked by LearnBitcoin.",
+    "outCredits": "Credits"
   },
   "find": {
     "title": "Search LearnBitcoin",
@@ -488,7 +492,20 @@
     "movedLine": "Threads are now found by the site's search, with every other page.",
     "movedLink": "Open search",
     "closedTitle": "Search is switched off",
-    "closedLine": "Every page of the site can still be reached from the doors below."
+    "closedLine": "Every page of the site can still be reached from the doors below.",
+    "outTopic": "Topic",
+    "outNewsletter": "Newsletter, {date}",
+    "outCommand": "Bitcoin Core command",
+    "outRemoved": "Bitcoin Core command, removed in {version}",
+    "outReport": "Report",
+    "outList": "List of addresses",
+    "outStory": "Story",
+    "outNoteOptech": "Titles and excerpts from Bitcoin Optech are used under the MIT license. LearnBitcoin did not write or check them.",
+    "outNoteChainquery": "ChainQuery is a service we also run.",
+    "lookAddress": "Look up this address on ChainQuery",
+    "lookTransaction": "Look up this transaction ID on ChainQuery",
+    "lookBlock": "Look up this block on ChainQuery",
+    "lookNote": "ChainQuery is a service we also run. What you typed goes there only if you press this link."
   },
   "translatedBy": "Translated by {who}.",
   "notYetChecked": "Not yet checked by a second reader of this language.",

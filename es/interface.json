@@ -367,7 +367,11 @@
       "other": "Una página que usa este término {n} veces."
     },
     "whyRelatedPage": "Una página relacionada.",
-    "whySendsHere": "Una página que envía aquí a sus lectores."
+    "whySendsHere": "Una página que envía aquí a sus lectores.",
+    "typeOptech": "Optech",
+    "typeChainquery": "ChainQuery",
+    "outNote": "LearnBitcoin no lo escribió ni lo revisó.",
+    "outCredits": "Créditos (en inglés)"
   },
   "find": {
     "title": "Buscar en LearnBitcoin",
@@ -459,7 +463,20 @@
     "movedLine": "Ahora la búsqueda del sitio encuentra los hilos, junto con todas las demás páginas.",
     "movedLink": "Abrir la búsqueda",
     "closedTitle": "La búsqueda está desactivada",
-    "closedLine": "Todas las páginas del sitio siguen al alcance desde las puertas de abajo."
+    "closedLine": "Todas las páginas del sitio siguen al alcance desde las puertas de abajo.",
+    "outTopic": "Tema",
+    "outNewsletter": "Boletín, {date}",
+    "outCommand": "Comando de Bitcoin Core",
+    "outRemoved": "Comando de Bitcoin Core, eliminado en la versión {version}",
+    "outReport": "Informe",
+    "outList": "Lista de direcciones",
+    "outStory": "Relato",
+    "outNoteOptech": "Los títulos y extractos de Bitcoin Optech se usan con la licencia MIT. LearnBitcoin no los escribió ni los revisó.",
+    "outNoteChainquery": "ChainQuery es un servicio que también operamos.",
+    "lookAddress": "Buscar esta dirección en ChainQuery",
+    "lookTransaction": "Buscar este ID de transacción en ChainQuery",
+    "lookBlock": "Buscar este bloque en ChainQuery",
+    "lookNote": "ChainQuery es un servicio que también operamos. Lo que escribiste solo va allí si pulsas este enlace."
   },
   "translatedBy": "Traducción de {who}.",
   "notYetChecked": "Todavía no la ha revisado una segunda persona que lea español.",
