@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Re-weigh real transactions as if every input were spent from a P2MR-style output.
+LearnBitcoin.com, December 2026. It made pq-block-weight-2026.csv: every tenth block from 930,341 to 980,301, read from the
+Bitcoin Core node powering ChainQuery. One row per block and kind; weights are sums over that row's transactions, fees in sats.
+A block with no transactions but the miner's own has one row of zeros. Licence: CC BY-SA 4.0.
+
+Read-only: needs an esplora/electrs REST index on 127.0.0.1:3000 with /internal/block/<hash>/txs.
+usage: pq_weight.py START END STEP WORKERS OUT.jsonl      |      pq_weight.py selftest
+
+What is kept: version, locktime, the number of inputs and outputs, OP_RETURN outputs, the number of signatures and keys
+an input needs today (m and n read from its script; 1 of 1 where the script does not show more).
+What is changed: each input = outpoint 36 + empty scriptSig 1 + sequence 4 (x4) + witness [signatures, leaf script, control
+block of 33 bytes: one leaf beside it]; each other output = 43 bytes (8 + 1 + 34).
+Transactions are split into runes, inscription, note (another OP_RETURN), sweep (no token or note, 10 or more inputs and
+1 or 2 outputs) and plain (the rest). The hybrid leaves are two signatures and two keys side by side.
+What is lost: hash locks, time locks and annexes in script inputs. Key aggregation (MuSig2, FROST) reads as one key.
+Cases, as (signatures, keys) in bytes:"""
+import http.client, json, sys, time
+from multiprocessing import Pool
+CASE = {"secp256k1 leaf": ((64,), (32,)), "P-521 leaf": ((132,), (67,)), "P-521 + secp256k1 leaf": ((132, 64), (67, 32)),
+        "SHRINCS 548": ((548,), (48,)), "SHRINCS 548 + P-521": ((548, 132), (48, 67)), "SHRINCS 5777": ((5777,), (48,))}
+SHARED = ("SHRINCS 548", "SHRINCS 5777")
+ORD = "0063036f7264"; C = None
+vl = lambda n: 1 if n < 253 else 3
+push = lambda n: n + (1 if n < 76 else 2)
+def witness(sig, key, m, n, signed=True):
+    leaf = n * sum(push(k) + 1 for k in key) + (2 if n > 1 else 0)
+    s = (m * sum(vl(x) + x for x in sig) + (n - m) * len(sig)) if signed else n * len(sig)
+    return vl(n * len(sig) + 2) + s + vl(leaf) + leaf + 1 + 33
+def ms(script):                                    # m, n of a bare multisig script in hex
+    if len(script) > 6 and script.endswith("ae"):
+        a, b = int(script[:2], 16) - 80, int(script[-4:-2], 16) - 80
+        if 1 <= a <= b <= 20: return a, b
+def last_push(h):
+    b = bytes.fromhex(h); i = 0; x = b""
+    while i < len(b):
+        o = b[i]; i += 1
+        if o <= 75: k = o
+        elif o == 76 and i < len(b): k = b[i]; i += 1
+        elif o == 77 and i + 1 < len(b): k = b[i] + 256 * b[i + 1]; i += 2
+        else: x = b""; continue
+        x = b[i:i + k]; i += k
+    return x.hex()
+der = lambda x: 136 <= len(x) <= 146 and x[:2] == "30"
+def need(v):                                       # signatures and keys this input uses today
+    p = (v.get("prevout") or {}).get("scriptpubkey", ""); w = v.get("witness") or []; ss = v.get("scriptsig") or ""
+    if p.startswith("5120"):
+        if len(w) > 1 and w[-1][:2] == "50": w = w[:-1]
+        if len(w) < 2: return 1, 1
+        k = max(1, sum(len(x) in (128, 130) for x in w[:-2])); return k, max(k, w[-2].count("ac20") + w[-2].count("ba20") + (w[-2][:2] == "20"))
+    r = last_push(ss) if p.startswith("a914") and ss else ""
+    if p.startswith("0020") or r.startswith("0020"):
+        if not w: return 1, 1
+        q = ms(w[-1]); k = max(1, sum(map(der, w[:-1]))); return q or (k, k)
+    if r and not r.startswith("0014"): return ms(r) or (1, 1)
+    if ms(p): return ms(p)
+    return 1, 1
+def reweigh(t):
+    n = len(t["vin"]); outs = 0
+    for o in t["vout"]:
+        s = len(o["scriptpubkey"]) // 2; outs += (8 + vl(s) + s) if o["scriptpubkey"].startswith("6a") else 43
+    base = 4 * (8 + vl(n) + vl(len(t["vout"])) + outs) + 2; N = [need(v) for v in t["vin"]]; R = []
+    for sig, key in CASE.values(): R.append(base + sum(164 + witness(sig, key, m, k) for m, k in N))
+    for sig, key in (CASE[c] for c in SHARED):       # one set of signatures for the whole transaction, on the input that needs most
+        i = max(range(n), key=lambda j: N[j]); R.append(base + sum(164 + witness(sig, key, m, k, j == i) for j, (m, k) in enumerate(N)))
+    return R, sum(k > 1 for _, k in N)
+def get(p, js=True):
+    global C
+    for k in range(8):
+        try:
+            if C is None: C = http.client.HTTPConnection("127.0.0.1", 3000, timeout=180)
+            C.request("GET", p); r = C.getresponse(); d = r.read()
+            if r.status != 200: raise RuntimeError(r.status)
+            return json.loads(d) if js else d.decode()
+        except Exception as e: err = e; C = None; time.sleep(.5 * (k + 1))
+    raise err
+def kind(t):
+    o = t["vout"]
+    if any(v["scriptpubkey"].startswith("6a5d") for v in o): return "runes"
+    if any(ORD in w for v in t["vin"] for w in v.get("witness") or ()): return "inscription"
+    if any(v["scriptpubkey"].startswith("6a") for v in o): return "note"
+    return "sweep" if len(t["vin"]) >= 10 and len(o) <= 2 else "plain"
+def one(h):
+    bh = get(f"/block-height/{h}", False); b = get(f"/block/{bh}"); T = get(f"/internal/block/{bh}/txs"); R = {}
+    assert len(T) == b["tx_count"]
+    for t in T[1:]:
+        q, multi = reweigh(t); n = len(t["vin"]); r = R.setdefault(kind(t), [0] * (7 + len(CASE) + len(SHARED)))
+        for i, x in enumerate([1, n, len(t["vout"]), t["weight"], t["fee"], multi, n == 1] + q): r[i] += x
+    return h, b["timestamp"], b["weight"], b["tx_count"], R
+if __name__ == "__main__":
+    if sys.argv[1] == "selftest":
+        for nm, (m, k) in (("1 in, 2 out", (1, 1)), ("2-of-3, 1 in, 2 out", (2, 3))):
+            print(nm, {c: round((42 + 344 + 164 + witness(s, y, m, k)) / 4, 1) for c, (s, y) in CASE.items()})
+        s, y = CASE["SHRINCS 5777"]; one20 = 42 + 172 + 164 * 20
+        print("20 in, 1 out at 5777: each signed", (one20 + 20 * witness(s, y, 1, 1)) / 4, "one signature", (one20 + witness(s, y, 1, 1) + 19 * witness(s, y, 1, 1, False)) / 4); sys.exit()
+    A, Z, S, W = map(int, sys.argv[1:5]); hs = list(range(A, Z + 1, S)); t0 = time.time()
+    with Pool(W) as p, open(sys.argv[5], "w") as o:
+        for i, r in enumerate(p.imap_unordered(one, hs, chunksize=4), 1):
+            o.write(json.dumps(r) + "\n")
+            if i % 250 == 0: print(i, len(hs), round(time.time() - t0), flush=True)
+    print("DONE", len(hs), round(time.time() - t0), flush=True)
