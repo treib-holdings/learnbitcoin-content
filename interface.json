@@ -420,6 +420,10 @@
       "other": "{n} results for {q} in {year}"
     },
     "none": "No results for \"{q}\"",
+    "noneAll": {
+      "one": "No result holds all of these words. 1 holds some of them.",
+      "other": "No result holds all of these words. {n} hold some of them."
+    },
     "noneIn": "No results for {q} in {year}",
     "underFilter": {
       "one": "No thread found for {q} in {year}. Without the filter, Research has 1 result.",

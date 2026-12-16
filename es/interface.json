@@ -391,6 +391,10 @@
       "other": "{n} resultados para {q} en {year}"
     },
     "none": "Sin resultados para \"{q}\"",
+    "noneAll": {
+      "one": "Ningún resultado contiene todas estas palabras. 1 contiene algunas de ellas.",
+      "other": "Ningún resultado contiene todas estas palabras. {n} contienen algunas de ellas."
+    },
     "noneIn": "Sin resultados para {q} en {year}",
     "underFilter": {
       "one": "No se encontró ningún hilo para {q} en {year}. Sin el filtro, Investigación tiene 1 resultado.",
