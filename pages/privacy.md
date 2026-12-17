@@ -107,8 +107,8 @@ sits behind Cloudflare as we do, and has its own
 **Looking something up on ChainQuery.** If you type a Bitcoin address,
 a transaction ID or a block hash into search, it offers a link that
 looks it up on ChainQuery. What you typed goes there only when you
-press that link, as part of the address it opens, and ChainQuery then
-sees what it sees of the requests above. The report of that press
+press that link, as part of the web address it opens, and ChainQuery
+then sees what it sees of the requests above. The report of that press
 names only the kind of thing you typed, not which one it was.
 
 **Whatever you choose to send us.** If you email
