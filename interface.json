@@ -462,6 +462,20 @@
     "anyYear": "Any year",
     "filtersName": "Filters for the archive",
     "clearFilters": "Clear filters",
+    "whoLabel": "Who wrote",
+    "whoAny": "Any writer",
+    "whoResults": {
+      "one": "1 result for {q} with mail by {name}",
+      "other": "{n} results for {q} with mail by {name}"
+    },
+    "whoResultsIn": {
+      "one": "1 result for {q} in {year} with mail by {name}",
+      "other": "{n} results for {q} in {year} with mail by {name}"
+    },
+    "whoNone": {
+      "one": "Nothing in the archive for {q} with these filters. Without them, Research has 1 result.",
+      "other": "Nothing in the archive for {q} with these filters. Without them, Research has {n} results."
+    },
     "firstBip": "First, for a BIP number",
     "firstOpcode": "First, for an opcode",
     "firstRelease": "First, for a release",
