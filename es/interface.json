@@ -449,6 +449,18 @@
     "threadMailBy": "Con mensajes de {name}.",
     "span": "{from} al {to}",
     "notInside": "La búsqueda encuentra hilos por su asunto, sus participantes y sus primeras líneas. Todavía no busca dentro de los mensajes.",
+    "insideType": "Mensaje",
+    "insideHead": "Dentro de los mensajes",
+    "insideLoading": "Buscando dentro de los mensajes...",
+    "insideNone": "Ningún mensaje contiene todas estas palabras.",
+    "insideLine": "{name}, en {lists}.",
+    "insideMore": {
+      "one": "1 mensaje más",
+      "other": "{n} mensajes más"
+    },
+    "insidePhrase": "Primero van los mensajes que contienen la frase exacta. Solo se buscó en las mejores coincidencias, así que otros mensajes también pueden contenerla.",
+    "insideNote": "Aquí los hilos se encuentran por su asunto, sus participantes y sus primeras líneas. Presiona Investigación para buscar también dentro de los mensajes.",
+    "insideCover": "Dentro de los mensajes, la búsqueda solo encuentra palabras completas. Pon una frase exacta entre comillas dobles.",
     "nearest": "El título más parecido",
     "browse": "Otras formas de explorar",
     "notCovered": "Lo que la búsqueda no cubre",
