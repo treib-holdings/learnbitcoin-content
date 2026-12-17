@@ -9014,18 +9014,24 @@
     "id": "2026-09-10-asks-the-supreme-court-to-review-the-case",
     "date": "2026-09-10",
     "title": "Asks the Supreme Court to review the case",
-    "line": "A petition for a writ of certiorari is filed (No. 26-349). As of December 10, 2026 the court has not ruled on it; the government's response is due on December 16, 2026.",
+    "line": "A petition for a writ of certiorari is filed (No. 26-349). The government's brief, submitted on December 16, 2026, asks that it be denied. As of December 17, 2026 the court has not ruled on it.",
     "page": "/people/sam-bankman-fried",
     "importance": 3,
     "people": [
       "sam-bankman-fried"
     ],
     "source": {
-      "label": "Supreme Court of the United States - docket of No. 26-349, Samuel Bankman-Fried, Petitioner v. United States (read December 10, 2026, Washington time)",
+      "label": "Supreme Court of the United States - docket of No. 26-349, Samuel Bankman-Fried, Petitioner v. United States (read December 17, 2026, Washington time)",
       "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-349.html",
       "publisher": "the court's own docket"
     },
-    "support": []
+    "support": [
+      {
+        "label": "Bankman-Fried v. United States, No. 26-349 - brief for the United States in opposition (submitted December 16, 2026): 'The petition for a writ of certiorari should be denied.'",
+        "url": "https://www.supremecourt.gov/DocketPDF/26/26-349/437821/20261216150108530_26-349_Bankman-Fried_opp_final.pdf",
+        "publisher": "the government's brief"
+      }
+    ]
   },
   {
     "id": "2026-10-22-announces-a-change-to-bitcoin-core-s-security",
