@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-17"
 translationOf: "privacy"
-sourceHash: "f9e4a81a5f0f"
-sourceCommit: "5a90f05"
+sourceHash: "6afd40724f09"
+sourceCommit: "1a1d221"
 sourceUpdated: "2026-12-17"
 translation:
   method: "llm-draft"
@@ -66,7 +66,11 @@ legítimo.
 también está delante de todo el sitio y usa tu IP para bloquear
 abusos, limitar la frecuencia de los bots y servir páginas desde su
 caché. Guarda sus propios registros según su propia política de
-retención.
+retención. Cuando una búsqueda mira dentro de los mensajes de las
+listas de correo, tu navegador pide archivos pequeños y numerados que
+corresponden a tus palabras, al año o a la persona que hayas elegido
+y a los mensajes que te muestra, así que esos registros podrían
+mostrar buena parte de lo que buscaste.
 
 **Visitas agregadas por página, con Plausible.** Usamos [Plausible Analytics](https://plausible.io/data-policy),
 que no usa cookies, no toma la huella digital (fingerprint) de tu
