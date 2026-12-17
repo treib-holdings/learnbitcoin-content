@@ -420,12 +420,12 @@
     "whoLabel": "Quién escribió",
     "whoAny": "Cualquier autor",
     "whoResults": {
-      "one": "1 resultado para {q} con correo de {name}",
-      "other": "{n} resultados para {q} con correo de {name}"
+      "one": "1 resultado para {q} con mensajes de {name}",
+      "other": "{n} resultados para {q} con mensajes de {name}"
     },
     "whoResultsIn": {
-      "one": "1 resultado para {q} en {year} con correo de {name}",
-      "other": "{n} resultados para {q} en {year} con correo de {name}"
+      "one": "1 resultado para {q} en {year} con mensajes de {name}",
+      "other": "{n} resultados para {q} en {year} con mensajes de {name}"
     },
     "whoNone": {
       "one": "No hay nada en el archivo para {q} con estos filtros. Sin ellos, Investigación tiene 1 resultado.",
