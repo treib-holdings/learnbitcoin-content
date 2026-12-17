@@ -469,6 +469,166 @@
     }
   },
   {
+    "id": "2010-04-14-joins-the-bitcoin-forum",
+    "date": "2010-04-14",
+    "title": "Joins the Bitcoin forum",
+    "line": "\"I am a programmer by trade\", the first post says, \"interested in running Bitcoin on other platforms like iPhone\".",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - Saying hello, and have a few questions (April 14, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=109.msg911#msg911",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2010-04-19-posts-a-mac-version-of-bitcoin-for-testing",
+    "date": "2010-04-19",
+    "title": "Posts a Mac version of Bitcoin for testing",
+    "line": "Built from the project's own source, the graphical program only: \"the daemon/commandline mode isn't working yet\". Build instructions and an updated version follow on May 2.",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - Mac OS X universal build for testing (April 19, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=116.msg972#msg972",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - Mac OS X full build instructions and updated binary package (May 2, 2010, UTC)",
+        "url": "https://bitcointalk.org/index.php?topic=124.msg1042#msg1042",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-05-10-posts-a-version-that-mines-with-the-graphics",
+    "date": "2010-05-10",
+    "title": "Posts a version that mines with the graphics card",
+    "line": "For the Mac: \"It will use your GPU to generate bitcoins.\" Three days later: \"I have it working somewhat but it's really inefficient at the moment.\"",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - Updated Mac OS X binary which uses OpenCL (May 10, 2010, UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=124.msg1100#msg1100",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - Generating Bitcoins with your video card (OpenCL/CUDA) (May 10, 2010)",
+        "url": "https://bitcointalk.org/index.php?topic=133.msg1103#msg1103",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "laszlo, BitcoinTalk - post of May 13, 2010 in that thread",
+        "url": "https://bitcointalk.org/index.php?topic=133.msg1117#msg1117",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-05-18-offers-10-000-bitcoins-for-two-pizzas",
+    "date": "2010-05-18",
+    "title": "Offers 10,000 bitcoins for two pizzas",
+    "line": "\"I'll pay 10,000 bitcoins for a couple of pizzas..\" The reason, given on May 21: \"I just think it would be interesting if I could say that I paid for a pizza in bitcoins\".",
+    "page": "/glossary/bitcoin-pizza-day",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - Pizza for bitcoins? (May 18, 2010, UTC; the evening of May 17 in the United States)",
+      "url": "https://bitcointalk.org/index.php?topic=137.msg1141#msg1141",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - post of May 21, 2010 in that thread",
+        "url": "https://bitcointalk.org/index.php?topic=137.msg1184#msg1184",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-05-22-laszlo-hanyecz-trades-10-000-bitcoins-for-pizza",
+    "date": "2010-05-22",
+    "title": "Laszlo Hanyecz trades 10,000 bitcoins for pizza",
+    "line": "\"I just want to report that I successfully traded 10,000 bitcoins for pizza.\" The post ends: \"Thanks jercos!\" Another member answers: \"a great milestone reached\".",
+    "page": "/glossary/bitcoin-pizza-day",
+    "importance": 2,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - post of May 22, 2010 in the thread Pizza for bitcoins?",
+      "url": "https://bitcointalk.org/index.php?topic=137.msg1195#msg1195",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "sirius, BitcoinTalk - reply of the same day",
+        "url": "https://bitcointalk.org/index.php?topic=137.msg1196#msg1196",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-05-25-satoshi-adds-the-mac-build-instructions-to-the",
+    "date": "2010-05-25",
+    "title": "Satoshi adds the Mac build instructions to the code",
+    "line": "The commit reads: \"build-osx.txt build instructions and makefile.osx from Laszlo\". One of May 19 is titled \"Mac OS build fixes by laszlo\".",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "Bitcoin source code - commit by Satoshi Nakamoto, May 25, 2010 (UTC), with the file build-osx.txt",
+      "url": "https://github.com/bitcoin/bitcoin/commit/124baa4ccbf3ecb78eab7ecdd40105fb54ee0369",
+      "publisher": "Bitcoin source code, commit"
+    },
+    "support": [
+      {
+        "label": "Bitcoin source code - commit by Satoshi Nakamoto, May 19, 2010 (UTC): version 0.2.8",
+        "url": "https://github.com/bitcoin/bitcoin/commit/2d98de1b3ae2ade8b1e5493bc63c0c1d776deeb1",
+        "publisher": "the commit of May 19"
+      }
+    ]
+  },
+  {
+    "id": "2010-06-02-posts-a-patch-that-counts-mining-speed",
+    "date": "2010-06-02",
+    "title": "Posts a patch that counts mining speed",
+    "line": "\"I created a little performance counter for myself to use locally\", offered to Satoshi for the client. On June 21 Satoshi writes: \"I integrated the hashmeter idea into the SVN version.\"",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - post of June 2, 2010",
+      "url": "https://bitcointalk.org/index.php?topic=43.msg1327#msg1327",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto, BitcoinTalk - post of June 21, 2010 in that thread",
+        "url": "https://bitcointalk.org/index.php?topic=43.msg1648#msg1648",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2010-06-11-gavin-andresen-opens-the-bitcoin-faucet",
     "date": "2010-06-11",
     "title": "Gavin Andresen opens the Bitcoin Faucet",
@@ -502,6 +662,52 @@
     }
   },
   {
+    "id": "2010-06-26-satoshi-moves-a-test-version-to-laszlo-s-chat",
+    "date": "2010-06-26",
+    "title": "Satoshi moves a test version to Laszlo's chat network",
+    "line": "Bitcoin then found other nodes through a chat channel. Satoshi: \"Lets try using Laszlo's irc.lfnet.org instead of freenode.\" Hanyecz calls it \"a small network that me and a couple of guys run\".",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - post on the second test version of 0.3 (June 26, 2010, UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=199.msg1787#msg1787",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - post of June 26, 2010 on the network",
+        "url": "https://bitcointalk.org/index.php?topic=215.msg1790#msg1790",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-07-06-version-0-3-comes-out-with-the-mac-version",
+    "date": "2010-07-06",
+    "title": "Version 0.3 comes out with the Mac version",
+    "line": "Satoshi on July 4: \"Laszlo's build is going to be our first Mac release so please test it!\" The announcement of July 6 lists \"Mac OS X version (thanks to Laszlo)\".",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - Bitcoin 0.3 released! (July 6, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=238.msg2004#msg2004",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto, BitcoinTalk - post of July 4, 2010",
+        "url": "https://bitcointalk.org/index.php?topic=199.msg1947#msg1947",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2010-07-15-satoshi-adds-the-one-megabyte-block-size",
     "date": "2010-07-15",
     "title": "Satoshi adds the one-megabyte block size limit",
@@ -515,6 +721,29 @@
     },
     "people": [
       "satoshi-nakamoto"
+    ]
+  },
+  {
+    "id": "2010-08-04-stops-trading-bitcoins-for-pizza",
+    "date": "2010-08-04",
+    "title": "Stops trading bitcoins for pizza",
+    "line": "\"Thanks to everyone who bought me pizza already but I'm kind of holding off on doing any more of these for now.\" Since June 12 it had been \"an open offer\".",
+    "page": "/glossary/bitcoin-pizza-day",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - post of August 4, 2010 in the thread Pizza for bitcoins?",
+      "url": "https://bitcointalk.org/index.php?topic=137.msg7544#msg7544",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - post of June 12, 2010 in that thread",
+        "url": "https://bitcointalk.org/index.php?topic=137.msg1526#msg1526",
+        "publisher": "BitcoinTalk"
+      }
     ]
   },
   {
@@ -1079,6 +1308,29 @@
     ]
   },
   {
+    "id": "2011-05-22-explains-how-the-client-finds-other-nodes",
+    "date": "2011-05-22",
+    "title": "Explains how the client finds other nodes",
+    "line": "A commit of May 21, \"From laszlo\", spreads the client over 100 chat channels. The post says: \"I'm also the guy that bought the 10,000 bitcoin pizza in case anyone is wondering.\"",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - Re: New IRC bootstrapping using random channels (May 22, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=9240.msg135783#msg135783",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Bitcoin source code - commit by Jeff Garzik, May 21, 2011 (UTC)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/69a27a4ec68e7a2ea6e481b950d11f5aea42c814",
+        "publisher": "Bitcoin source code, commit"
+      }
+    ]
+  },
+  {
     "id": "2011-06-12-announces-the-developers-new-mailing-list",
     "date": "2011-06-12",
     "title": "Announces the developers' new mailing list",
@@ -1187,6 +1439,23 @@
         "publisher": "bitcoin.org"
       }
     ]
+  },
+  {
+    "id": "2011-09-15-argues-that-the-client-should-not-cut-off-other",
+    "date": "2011-09-15",
+    "title": "Argues that the client should not cut off other nodes",
+    "line": "On a plan to drop nodes that misbehave: \"I think the idea is good, in that we need a way to filter out things we consider bad, but I don't think it is the job of the bitcoin client.\"",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "Laszlo Hanyecz, bitcoin-development mailing list - mail of September 15, 2011, sent under the name solar",
+      "url": "https://www.learnbitcoin.com/archive/m/10E29726-4210-49BC-8C56-5798BC4E7869%40heliacal.net",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
   },
   {
     "id": "2011-09-19-amir-taaki-writes-bip-1",
@@ -2506,6 +2775,29 @@
         "label": "This site's Brain Wallets rabbit hole, which gives the six transactions",
         "url": "https://www.learnbitcoin.com/rabbit-hole/brain-wallets",
         "publisher": "LearnBitcoin"
+      }
+    ]
+  },
+  {
+    "id": "2014-02-14-looks-back-on-the-pizza-and-the-graphics-card",
+    "date": "2014-02-14",
+    "title": "Looks back on the pizza and the graphics-card miner",
+    "line": "\"I mean people can say I'm stupid, but it was a great deal at the time.\" And: \"As far as I know I was the first to release a GPU miner.\" Others may have done it in private, the second post adds.",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "laszlo, BitcoinTalk - post of February 14, 2014 on the pizza",
+      "url": "https://bitcointalk.org/index.php?topic=109.msg5141191#msg5141191",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "laszlo, BitcoinTalk - post of the same day on the miner",
+        "url": "https://bitcointalk.org/index.php?topic=109.msg5149151#msg5149151",
+        "publisher": "BitcoinTalk"
       }
     ]
   },
@@ -5798,6 +6090,23 @@
         "publisher": "the repository"
       }
     ]
+  },
+  {
+    "id": "2018-02-25-tells-of-buying-two-pizzas-over-lightning",
+    "date": "2018-02-25",
+    "title": "Tells of buying two pizzas over Lightning",
+    "line": "A friend takes the Lightning payment and has the pizza delivered; the driver hands it over for proof of payment. Any point over an on-chain payment? \"For what I described here, probably not.\"",
+    "page": "/people/laszlo-hanyecz",
+    "importance": 3,
+    "people": [
+      "laszlo-hanyecz"
+    ],
+    "source": {
+      "label": "Laszlo Hanyecz, lightning-dev mailing list - Pizza for (lightning) bitcoins? (February 25, 2018, UTC; the evening of February 24 in the United States)",
+      "url": "https://www.learnbitcoin.com/archive/lists/lightning-dev/t/2018/pizza-for-lightning-bitcoins",
+      "publisher": "lightning-dev mailing list"
+    },
+    "support": []
   },
   {
     "id": "2018-03-14-gets-a-new-coin-selection-algorithm-into",
