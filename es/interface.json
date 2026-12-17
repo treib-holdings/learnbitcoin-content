@@ -370,7 +370,7 @@
     "whySendsHere": "Una página que envía aquí a sus lectores.",
     "typeOptech": "Optech",
     "typeChainquery": "ChainQuery",
-    "outNote": "LearnBitcoin no lo escribió ni lo revisó.",
+    "outNote": "Contenido que LearnBitcoin no escribió ni revisó.",
     "outCredits": "Créditos (en inglés)"
   },
   "find": {
@@ -418,8 +418,8 @@
     "filtersName": "Filtros del archivo",
     "clearFilters": "Quitar filtros",
     "whoLabel": "Quién escribió",
-    "whoAny": "Cualquier autor",
-    "whoGroup": "Autores con diez mensajes o más",
+    "whoAny": "Cualquier persona",
+    "whoGroup": "Personas con diez mensajes o más",
     "whoResults": {
       "one": "1 resultado para {q} con mensajes de {name}",
       "other": "{n} resultados para {q} con mensajes de {name}"
@@ -486,12 +486,12 @@
     "outReport": "Informe",
     "outList": "Lista de direcciones",
     "outStory": "Relato",
-    "outNoteOptech": "Los títulos y extractos de Bitcoin Optech se usan con la licencia MIT. LearnBitcoin no los escribió ni los revisó.",
+    "outNoteOptech": "Los títulos y extractos de Bitcoin Optech se usan bajo la licencia MIT. LearnBitcoin no los escribió ni los revisó.",
     "outNoteChainquery": "ChainQuery es un servicio que también operamos.",
     "lookAddress": "Buscar esta dirección en ChainQuery",
     "lookTransaction": "Buscar este ID de transacción en ChainQuery",
     "lookBlock": "Buscar este bloque en ChainQuery",
-    "lookNote": "ChainQuery es un servicio que también operamos. Lo que escribiste solo va allí si pulsas este enlace."
+    "lookNote": "ChainQuery es un servicio que también operamos. Lo que escribiste solo va allí si haces clic en este enlace."
   },
   "translatedBy": "Traducción de {who}.",
   "notYetChecked": "Todavía no la ha revisado una segunda persona que lea español.",
@@ -503,7 +503,7 @@
   "languageMenu": "Idioma",
   "notInThisLanguage": "Esta página todavía no está en español. Este enlace abre el inicio de las páginas en español.",
   "share": {
-    "rowLabel": "Comparte esta página",
+    "rowLabel": "Compartir esta página",
     "share": "Compartir",
     "copy": "Copiar enlace",
     "copied": "Copiado",
