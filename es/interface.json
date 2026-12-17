@@ -419,6 +419,7 @@
     "clearFilters": "Quitar filtros",
     "whoLabel": "Quién escribió",
     "whoAny": "Cualquier autor",
+    "whoGroup": "Autores con diez mensajes o más",
     "whoResults": {
       "one": "1 resultado para {q} con mensajes de {name}",
       "other": "{n} resultados para {q} con mensajes de {name}"

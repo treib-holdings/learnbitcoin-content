@@ -464,6 +464,7 @@
     "clearFilters": "Clear filters",
     "whoLabel": "Who wrote",
     "whoAny": "Any writer",
+    "whoGroup": "Writers with ten messages or more",
     "whoResults": {
       "one": "1 result for {q} with mail by {name}",
       "other": "{n} results for {q} with mail by {name}"
