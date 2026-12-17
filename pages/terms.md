@@ -3,7 +3,7 @@ title: "Terms"
 heading: "The deal, in plain English."
 description: "Terms of use for LearnBitcoin.com. Short version: read it, share it, do not blame us if you mess up."
 published: "2026-05-14"
-updated: "2026-12-16"
+updated: "2026-12-17"
 ---
 
 **Changed 2026-10-11:** we are adding an email newsletter, and the
