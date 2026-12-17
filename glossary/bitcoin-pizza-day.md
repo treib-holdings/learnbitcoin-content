@@ -2,19 +2,24 @@
 title: "Bitcoin Pizza Day"
 slug: bitcoin-pizza-day
 draft: false
-updated: "2026-11-24"
-shortDefinition: "May 22, 2010-famously marking the first real-world BTC purchase (10,000 BTC for two pizzas)."
+updated: "2026-12-17"
+shortDefinition: "May 22, the day in 2010 when 10,000 BTC bought pizza, remembered as Bitcoin's first purchase of a real-world good."
 keyTakeaways:
-  - "Marks the first reported commercial transaction with BTC"
+  - "Marks the trade remembered as Bitcoin's first purchase of a real-world good"
   - "Highlights Bitcoin's early novelty and later astronomical appreciation"
   - "Celebrated as a lighthearted day of nostalgia in the crypto world"
 sources:
-  - label: "Jeremy 'jercos' Sturdivant on the pizza transaction (X, May 2026)"
+  - label: "jercos on the pizza transaction (X, May 2026)"
     url: "https://x.com/jercos/status/2058387155119202805"
   - label: "jercos grants LearnBitcoin permission to quote (X, May 2026)"
     url: "https://x.com/jercos/status/2058557130727477546"
   - { label: "Laszlo Hanyecz - Pizza for bitcoins? (Bitcoin Talk, May 18, 2010)", url: "https://bitcointalk.org/index.php?topic=137.0" }
-  - { label: "mempool.space - the 10,000 BTC pizza payment, block 57,043 (May 22, 2010)", url: "https://mempool.space/tx/a1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d" }
+  - { label: "Laszlo Hanyecz - 'I successfully traded 10,000 bitcoins for pizza.' (Bitcoin Talk, May 22, 2010)", url: "https://bitcointalk.org/index.php?topic=137.msg1195#msg1195" }
+  - { label: "Laszlo Hanyecz - the offer stays open, with the price of two pizzas (Bitcoin Talk, June 12, 2010), and its end (August 4, 2010)", url: "https://bitcointalk.org/index.php?topic=137.msg1526#msg1526" }
+  - { label: "Laszlo Hanyecz - a Mac version of Bitcoin that mines with the graphics card (Bitcoin Talk, May 10, 2010)", url: "https://bitcointalk.org/index.php?topic=124.msg1100#msg1100" }
+  - { label: "Laszlo Hanyecz - looking back: 'it was a great deal at the time.' (Bitcoin Talk, February 14, 2014)", url: "https://bitcointalk.org/index.php?topic=109.msg5141191#msg5141191" }
+  - { label: "Laszlo Hanyecz - looking back: 'As far as I know I was the first to release a GPU miner.' (Bitcoin Talk, February 14, 2014)", url: "https://bitcointalk.org/index.php?topic=109.msg5149151#msg5149151" }
+  - { label: "mempool.space - a payment of exactly 10,000 BTC in block 57,043 (May 22, 2010), from the address Laszlo Hanyecz had posted on the forum; neither of them has named it as the pizza payment in what we have read", url: "https://mempool.space/tx/a1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d" }
   - { label: "European Central Bank - Use of cash by companies in the euro area in 2026 (August 13, 2026), chart 1: 1% of companies that take payments at physical locations accept crypto-assets or stablecoins", url: "https://www.ecb.europa.eu/press/use-of-cash/html/ecb.uccea202608.en.html" }
 relatedTerms:
   - bitcoin-script
@@ -26,13 +31,13 @@ relatedTerms:
 liveWidget: ~
 ---
 
-On May 18, 2010, a programmer named Laszlo Hanyecz posted on the Bitcoin Talk forum offering 10,000 BTC to anyone who would order him two pizzas. On May 22, another forum user, Jeremy Sturdivant (known on Bitcoin Talk as "jercos"), took him up on it, called Papa John's, and had pizzas delivered to Laszlo's house in Florida. Laszlo sent jercos 10,000 BTC.
+On May 18, 2010, a programmer named Laszlo Hanyecz posted on the Bitcoin Talk forum offering 10,000 BTC for two pizzas, made or ordered by someone else and delivered. On May 22 Laszlo wrote: "I just want to report that I successfully traded 10,000 bitcoins for pizza." The post ended "Thanks jercos!"
 
-This is the **first known commercial transaction** in Bitcoin's history. At the BTC price of the time (roughly $0.004 per BTC), the pizzas cost about $41 total. At any BTC price you'd care to mention since 2017, those pizzas would be worth multiple lifetimes of pizza.
+It is remembered as **Bitcoin's first purchase of a real-world good**. Nobody in the thread that week called it a first; one member called it "a great milestone". On the day of the offer another member pointed out that 10,000 bitcoins would sell for $41. Laszlo put two pizzas at "about 25 dollars total, maybe 30" with a tip. At any BTC price you'd care to mention since 2017, those pizzas would be worth multiple lifetimes of pizza.
 
 ## The other side of the trade
 
-The story is usually told from Laszlo's perspective. The other party, jercos, who actually called the pizzeria and received the 10,000 BTC, was rarely heard from until May 2026. Jercos posted a short handheld video on X giving his own account of the trade, and gave LearnBitcoin permission to quote it here:
+The story is usually told from Laszlo's perspective. The other party, jercos, gave an account of it in May 2026. Jercos posted a short handheld video on X, and gave LearnBitcoin permission to quote it here:
 
 > My name is Jeremy, or jercos. I was the other party in the Bitcoin pizza transaction.
 >
@@ -52,17 +57,17 @@ The story is usually told from Laszlo's perspective. The other party, jercos, wh
 
 Two things stand out in his account:
 
-- **He saw Bitcoin (or something like it) as inevitable infrastructure** before there was reason to think it would be the one. He'd been paying attention to e-gold and Open Transactions for years. Bitcoin fit a pattern he was already watching for.
-- **He doesn't regret the spend, and the framing is the point.** Yes, he'd hold if he could go back. But the spirit of the experiment was to actually use it - "Just lock it away and never look at it again?" - and that spirit is what made the transaction historically meaningful in the first place.
+- **He saw Bitcoin (or something like it) as inevitable infrastructure** before there was reason to think it would be the one. He'd been paying attention to e-gold and Open Transactions. Bitcoin fit a pattern he was already watching for.
+- **He would hold if he could go back, but the framing is the point.** The spirit of the experiment was to actually use it - "Just lock it away and never look at it again?" - and that spirit is what made the transaction historically meaningful in the first place.
 
 ## How the story gets told
 
 The pizza day story is told two different ways:
 
 - **"Most expensive pizza ever"** - the conventional gag, retold every May 22. Worth a chuckle. Misses the point.
-- **"First proof that Bitcoin actually worked as money"** - the version Laszlo himself has consistently offered in interviews, and the version jercos's account corroborates. Without someone willing to actually spend BTC for goods, Bitcoin is just an interesting database. Laszlo and jercos did the experiment, on the open internet, for two pizzas. They paved the road that every later BTC payment uses.
+- **"First proof that Bitcoin actually worked as money"** - closer to what both of them have said. The day before the trade Laszlo wrote: "I just think it would be interesting if I could say that I paid for a pizza in bitcoins". Without someone willing to actually spend BTC for goods, Bitcoin is just an interesting database. Laszlo and jercos did the experiment, on the open internet, for two pizzas. They paved the road that every later BTC payment uses.
 
-Laszlo went on to be the first person to mine Bitcoin on a GPU (a major performance jump at the time) and made several more BTC-for-pizza trades through 2010. He's said publicly he doesn't regret it. Three weeks after the pizzas, Gavin Andresen announced a web page that gave five bitcoin to any visitor. The first reply, eighteen minutes later, was Laszlo's, and it was one word: "Awesome!" [The Bitcoin Faucet](/rabbit-hole/bitcoin-faucet-2010) tells that story.
+Twelve days before the pizzas, Laszlo had posted a version of Bitcoin that mined with a graphics card, and wrote in 2014: "As far as I know I was the first to release a GPU miner." The pizza offer stayed open until August 4, 2010. In the same 2014 thread Laszlo called the trade "a great deal at the time". Twenty days after the pizzas, Gavin Andresen announced a web page that gave five bitcoin to any visitor. The first reply, eighteen minutes later, was Laszlo's, and it was one word: "Awesome!" [The Bitcoin Faucet](/rabbit-hole/bitcoin-faucet-2010) tells that story.
 
 **May 22 is now Bitcoin Pizza Day** - celebrated with pizza-themed meetups, sat-denominated pizza promotions from Lightning-enabled vendors, and a recurring reminder of how far the network has come. Few shops take bitcoin even now: in a European Central Bank survey for 2026, 1 percent of euro-area companies that take payments in person accepted crypto-assets or stablecoins. Where one does, the thing Laszlo and jercos did experimentally in 2010 now takes 30 seconds and a QR code.
 
