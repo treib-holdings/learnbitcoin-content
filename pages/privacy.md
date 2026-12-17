@@ -52,7 +52,10 @@ is our legitimate interest.
 [Cloudflare](https://www.cloudflare.com/cloudflare-customer-dpa/)
 also sits in front of the whole site and uses your IP to block abuse,
 rate-limit bots, and serve cached pages. They keep their own logs per
-their own retention policy.
+their own retention policy. When a search looks inside mailing-list
+messages, your browser fetches small numbered files that go with your
+words, with any year or writer you picked and with the messages it
+shows, so those logs could show much of what you looked for.
 
 **Aggregate page views via Plausible.** We use [Plausible Analytics](https://plausible.io/data-policy),
 which is cookieless, does not fingerprint you, and does not build a
