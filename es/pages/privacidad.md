@@ -125,10 +125,10 @@ tiene su propia [política de privacidad](https://chainquery.com/privacy-policy)
 **Buscar algo en ChainQuery.** Si escribes en la búsqueda una dirección
 de Bitcoin, un ID de transacción o el hash de un bloque, la búsqueda te
 ofrece un enlace para consultarlo en ChainQuery. Lo que escribiste va
-allí solo cuando pulsas ese enlace, como parte de la dirección que se
-abre, y ChainQuery ve entonces lo mismo que ve de las solicitudes de
-arriba. El reporte de ese clic dice solo de qué tipo es lo que
-escribiste, no cuál es.
+allí solo cuando haces clic en ese enlace, como parte de la dirección
+web de la página que se abre, y ChainQuery ve entonces lo mismo que en
+las solicitudes descritas arriba. El reporte de ese clic dice solo de
+qué tipo es lo que escribiste, no cuál es.
 
 **Lo que tú decidas mandarnos.** Si escribes a
 [hello@learnbitcoin.com](mailto:hello@learnbitcoin.com), tenemos tu
