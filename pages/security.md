@@ -3,7 +3,7 @@ title: "Security"
 heading: "What we ship, what we don't, and where third parties grade us."
 description: "How LearnBitcoin secures the site - concrete config, independent grades, honest gaps. Verify it yourself."
 published: "2026-05-23"
-updated: "2026-11-26"
+updated: "2026-12-17"
 ---
 
 Short version: this site holds none of your money and none of your
@@ -51,7 +51,9 @@ third parties grade it, and where we know we still owe work.
 - **No cookies, no tracking pixels on this site.** Plausible is
   cookieless. The only browser storage we set is `lb_progress_v1`,
   which holds your reading progress, with the "Do it" steps marked
-  done, and never leaves your device.
+  done, and, if you turn on the reading trail, `lb_trail_v1`, which
+  holds its list of pages. Neither leaves your device, unless you pass
+  on a link to your trail.
   (Cloudflare sets its own `cf_clearance` / `__cf_bm` cookies for
   abuse mitigation; we do not read them.) The newsletter emails are
   the exception: they carry Buttondown's open-tracking image and
