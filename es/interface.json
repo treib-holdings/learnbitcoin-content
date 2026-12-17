@@ -510,5 +510,51 @@
     "notCopied": "No se copió",
     "postOnX": "Publicar en X",
     "school": "La escuela de Bitcoin"
+  },
+  "trail": {
+    "name": "Historial de lectura",
+    "offerRest": ": las últimas 20 páginas que abriste, guardadas solo en este navegador. Está desactivado hasta que lo actives.",
+    "title": "Sigue el hilo.",
+    "offer": "¿Guardar un historial de las páginas que lees? Se queda en este navegador.",
+    "start": "Empezar",
+    "keeps": "Guarda las últimas 20 páginas que abriste, cada una con su título y su dirección, en orden y sin horas. Guarda entradas del glosario, temas a fondo, capítulos del Recorrido, perfiles y páginas del archivo de las listas de correo, y ninguna otra página.",
+    "sentNowhere": "No se envía a ninguna parte. Puedes copiar un enlace a tu lista, y cualquiera que tenga ese enlace puede leerla.",
+    "sharedComputer": "En una computadora compartida, la siguiente persona puede leer la lista hasta que desactives el historial.",
+    "mayErase": "Algunos navegadores borran lo que un sitio guarda si pasa una semana sin que lo visites.",
+    "refused": "Este navegador no deja que el sitio guarde nada, así que el historial no puede empezar.",
+    "noscript": "Tu navegador guarda y muestra el historial, así que esta página necesita JavaScript.",
+    "closed": "Por ahora no se puede empezar aquí un historial nuevo.",
+    "started": "El historial está activado. Las páginas que abras desde ahora aparecerán aquí.",
+    "order": "Las páginas que abriste, la más reciente al final.",
+    "inLink": "En el enlace: {title}",
+    "notShared": "no se comparte",
+    "apartNote": "Las páginas marcadas \"no se comparte\" quedan fuera del enlace: las que llevan el nombre de Satoshi en el título o entre quienes escriben, y los hilos sobre una persona. También quedan fuera los hilos cuyo asunto el sitio no pone en sus imágenes de vista previa para compartir.",
+    "linkName": "Enlace a las páginas que marcaste",
+    "linkNote": "El enlace contiene las páginas que marcaste, después del signo #, así que abrirlo no envía la lista a ningún servidor. Cualquiera que tenga el enlace puede leer la lista, y también la app con la que lo envíes.",
+    "clear": "Vaciar la lista",
+    "stop": "Desactivar y borrar",
+    "cleared": "La lista está vacía. El historial sigue activado.",
+    "stopped": "El historial está desactivado y su lista se borró.",
+    "lineLabel": "Tu historial",
+    "linePages": {
+      "one": "1 página",
+      "other": "Las {n} páginas"
+    },
+    "byReader": "Una persona que lee el sitio reunió esta lista. LearnBitcoin no la eligió.",
+    "loading": "Cargando la lista...",
+    "pages": {
+      "one": "1 página",
+      "other": "{n} páginas"
+    },
+    "deck": "En el orden que eligió quien la reunió.",
+    "gone": {
+      "one": "1 página de esta lista no se muestra aquí.",
+      "other": "{n} páginas de esta lista no se muestran aquí."
+    },
+    "none": "Este enlace no contiene ninguna página que se pueda mostrar.",
+    "failed": "La lista no se pudo cargar. Recarga la página para intentarlo de nuevo.",
+    "own": "Guarda tu propio historial",
+    "description": "Páginas de LearnBitcoin reunidas por una persona que lee el sitio, para leerlas una tras otra.",
+    "imageAlt": "Follow the thread (sigue el hilo). Páginas de LearnBitcoin reunidas por una persona que lee el sitio."
   }
 }
