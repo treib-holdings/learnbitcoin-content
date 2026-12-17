@@ -183,6 +183,18 @@ such as the screens they open and the steps they finish; its statement
 lists every one, and says how to erase the note. The "Clear my reading
 progress" button does not touch it.
 
+**The reading trail.** The site can keep a list of the latest entries,
+rabbit holes, chapters, profiles and archive pages you opened here, 20
+at most, so that you can go back to one or pass the list on. It is off
+until you turn it on. The list holds each page's title and address,
+and no times. It stays in your browser (localStorage, key:
+`lb_trail_v1`) and is never sent to our server or to Plausible. One
+press empties it. Turning the trail off erases it, and so does
+clearing your browser's storage for this site. The "Clear my reading
+progress" button does not touch it. If you copy a link to your trail,
+the link holds the pages you picked, after a # sign. Opening it does
+not send us the list. Anyone who has the link can read it.
+
 ## The newsletter
 
 The newsletter is optional. If you never sign up, none of this applies
