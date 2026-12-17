@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-17"
 translationOf: "privacy"
-sourceHash: "0cfc66d733b5"
-sourceCommit: "3df1860"
+sourceHash: "f9e4a81a5f0f"
+sourceCommit: "5a90f05"
 sourceUpdated: "2026-12-17"
 translation:
   method: "llm-draft"
@@ -207,6 +207,20 @@ billetera misma y su propia nota de tus pasos, y cuenta unas pocas
 cosas que la gente hace ahí, como las pantallas que abre y los pasos
 que termina; su declaración las enumera todas, y dice cómo borrar la
 nota. El botón "Clear my reading progress" no la toca.
+
+**El historial de lectura.** El sitio puede guardar una lista de las
+últimas entradas, temas a fondo, capítulos, perfiles y páginas del
+archivo que abriste aquí, 20 como máximo, para que puedas volver a una
+de ellas o pasarle la lista a alguien. Está desactivado hasta que lo
+actives. La lista contiene el título y la dirección de cada página,
+sin horas. Se queda en tu navegador (localStorage, clave:
+`lb_trail_v1`) y nunca se envía a nuestro servidor ni a Plausible. Un
+solo botón la vacía. Desactivar el historial la borra, y borrar el
+almacenamiento de tu navegador para este sitio también. El botón
+"Clear my reading progress" no la toca. Si copias un enlace a tu
+historial, el enlace contiene las páginas que elegiste, después del
+signo #. Abrirlo no nos envía la lista. Cualquiera que tenga el enlace
+puede leerla.
 
 <h2 id="el-boletin">El boletín</h2>
 
