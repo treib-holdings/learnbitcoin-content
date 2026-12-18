@@ -504,7 +504,7 @@
       "other": "{n} more messages"
     },
     "insidePhrase": "Messages with the exact phrase come first. Only the best matches were checked for it, so other messages may have it too.",
-    "insideNoPhrase": "No message that was read has the exact phrase, and only the opening of each message is read. These messages have its words.",
+    "insideNoPhrase": "The exact phrase was not found. Only the opening of the best matches was checked for it. These messages have all of its words.",
     "insideNote": "Threads are found here by subject, people and opening lines. Press Research to look inside the messages too.",
     "insideCover": "Inside messages, search finds whole words only. Put an exact phrase in double quotes.",
     "nearest": "The nearest title",
@@ -572,7 +572,7 @@
   "trail": {
     "name": "Reading trail",
     "offerRest": ": the last 20 pages you opened, kept in this browser only. It is off until you turn it on.",
-    "offerOnRest": ": it is on in this browser, and keeps the last 20 pages opened here. Anyone at this browser can read the list. Its page turns it off.",
+    "offerOnRest": ": it is on in this browser and keeps the last 20 pages opened here. Anyone using this browser can read the list. You can turn it off on its page.",
     "title": "Follow the thread.",
     "offer": "Keep a trail of the pages you read? It stays in this browser.",
     "start": "Start",
@@ -587,7 +587,7 @@
     "order": "The pages you opened, the latest one last.",
     "inLink": "In the link: {title}",
     "notShared": "not shared",
-    "apartNote": "Pages marked \"not shared\" stay out of the link: those with Satoshi's name in the title or among the writers, and threads about a person. Threads whose subject the site keeps off its share-preview images stay out too.",
+    "apartNote": "Pages marked \"not shared\" stay out of the link: those with Satoshi's name in the title or among the writers, and threads about a person.",
     "linkName": "Link to the pages you ticked",
     "linkNote": "The link holds the pages you ticked, after the # sign, so opening it sends the list to no server. Anyone who has the link can read the list, and so can the app you send it with.",
     "clear": "Clear the list",
