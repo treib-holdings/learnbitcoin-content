@@ -504,6 +504,7 @@
       "other": "{n} more messages"
     },
     "insidePhrase": "Messages with the exact phrase come first. Only the best matches were checked for it, so other messages may have it too.",
+    "insideNoPhrase": "No message that was read has the exact phrase, and only the opening of each message is read. These messages have its words.",
     "insideNote": "Threads are found here by subject, people and opening lines. Press Research to look inside the messages too.",
     "insideCover": "Inside messages, search finds whole words only. Put an exact phrase in double quotes.",
     "nearest": "The nearest title",
@@ -571,6 +572,7 @@
   "trail": {
     "name": "Reading trail",
     "offerRest": ": the last 20 pages you opened, kept in this browser only. It is off until you turn it on.",
+    "offerOnRest": ": it is on in this browser, and keeps the last 20 pages opened here. Anyone at this browser can read the list. Its page turns it off.",
     "title": "Follow the thread.",
     "offer": "Keep a trail of the pages you read? It stays in this browser.",
     "start": "Start",
