@@ -7,7 +7,7 @@ linkText:
   - "hybrid signature scheme"
 draft: false
 published: "2026-12-08"
-updated: "2026-12-09"
+updated: "2026-12-18"
 shortDefinition: "Two signatures of different kinds on one spend, both required: usually a classical one and a post-quantum one. The coins stay safe as long as either kind holds. A hedge for a time when the old math may be in doubt and the new code is unproven."
 keyTakeaways:
   - "Both signatures must be valid, so a forger has to break both schemes. It is two locks on one door"
@@ -20,6 +20,7 @@ sources:
   - { label: "Olaoluwa Osuntokun - Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin (bitcoin-dev list, December 6, 2026): 'secure if the classical assumptions hold OR the post-quantum assumptions hold'; why a hybrid needs a classical half that is still trusted", url: "https://www.learnbitcoin.com/archive/t/2026/keeping-the-hybrid-dream-alive-w-a-bigger-curve-for-bitcoin#m-4c4f9f50" }
   - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026; first post edited 03:38 UTC on December 9, 2026, under its own note '2026-12-08: add a hybrid secp256k1 option to both leaf versions'), and the replies read on December 8 and 9: the hybrids in each leaf version; 'Why add a hybrid option to the SHRINCS leaf?'; replies 6, 12, 30 and 31 on pairing SHRINCS with secp256k1; reply 65, Antoine Poinsot on the edit; reply 77 on what is still not possible", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
   - { label: "Bitcoin Optech Newsletter #412 (July 3, 2026): concatenating two signatures is unforgeable if at least one scheme remains secure; whether tighter unified hybrids are worth their complexity", url: "https://bitcoinops.org/en/newsletters/2026/07/03/" }
+  - { label: "Pieter Wuille, for the group behind the December 7 design - Waystone: Bitcoin cryptography upgrade proposal (Delving Bitcoin, December 17, 2026; first post edited 23:56 UTC that day, read December 18, 2026): the supported key types: P-521, SHRINCS, a hybrid in which the SHRINCS signature also covers the P-521 one, and each of the three with secp256k1 added; 'Why have explicit hybridized key types?'", url: "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" }
 relatedTerms:
   - shrincs
   - hash-based-signature
@@ -67,6 +68,8 @@ Several replies on the first day asked for something the design left out: a hybr
 The post calls the new options hybrids, "additive with today's time-tested secp256k1", and does not spell out how they are checked. By the definition above, every signature in one would have to be valid. The P-521+secp256k1 option pairs two elliptic curves and has no post-quantum half. In the design that job stays with SHRINCS.
 
 Two things did not change. There is still no path on secp256k1 alone, and the post's section "Why no secp256k1?" stands as it was written. And secp256k1 comes only together with P-521, so the pairing those first replies asked for, SHRINCS with secp256k1 and nothing else, is still not offered. A reply some hours after the edit said so: adding SHRINCS "on top of secp256k1 alone, which several people asked for, still isn't possible". Poinsot had given the authors' view when he announced the edit: pairing secp256k1 with P-521 in the elliptic-curve leaf is, he wrote, "a far more practical way to continue using secp256k1 than only in combination with SHRINCS". That was where it stood on December 9.
+
+**The revision.** On December 17 the group revised the design and named it Waystone. The two kinds of leaf became one, in which each key is marked with its kind. The kinds are P-521 alone, SHRINCS alone, and a hybrid of the two, and each of the three can have a secp256k1 key and signature added. So the pairing asked for on the first day, SHRINCS with secp256k1 and nothing else, is now offered. A spend on secp256k1 alone is still not. In the hybrid of SHRINCS and P-521, the post says, the SHRINCS signature also covers the P-521 one, so that nobody else can alter the pair as long as SHRINCS signatures cannot be altered. It gives two reasons for building the combinations in, where a script could assemble them from separate keys: a built-in hybrid avoids that problem of altered signatures if the weaker kind is ever broken, and software written for today's scripts needs fewer changes.
 
 **One caution about the larger-curve thread.** Osuntokun's post starts from a rumor, which the post itself calls "speculation". Nobody in the thread confirms it, and this entry does not rely on it. The case for hybrids does not depend on it either.
 

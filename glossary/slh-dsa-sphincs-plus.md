@@ -7,7 +7,7 @@ linkText:
   - "FIPS 205"
 draft: false
 published: "2026-06-01"
-updated: "2026-12-15"
+updated: "2026-12-18"
 shortDefinition: "The NIST-standardized hash-based post-quantum signature scheme - NIST's backup to ML-DSA, resting on fewer cryptographic assumptions but with much larger signatures."
 keyTakeaways:
   - "NIST-standardized hash-based PQ signature scheme (FIPS 205, August 2024)"
@@ -24,6 +24,7 @@ sources:
   - { label: "Bitcoin-Dev mailing list - conduition, SHRINCS: an efficient hash-based signature scheme for Bitcoin (first draft) (August 26, 2026): first draft of a BIP specifying SHRINCS, a semi-stateful hash-based signature scheme for Bitcoin, posted on behalf of the SHRINCS working group", url: "https://www.learnbitcoin.com/archive/t/2026/shrincs-an-efficient-hash-based-signature-scheme-for-bitcoin-first-draft#m-36494bd1" }
   - { label: "SHRINCS draft BIP (text as of December 8, 2026), 'Relation to SLH-DSA': its stateless component uses the SLH-DSA algorithms of FIPS 205 with a parameter set that is not among those standardized; 5,777 bytes against 7,856 for SLH-DSA-SHA2-128s", url: "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md" }
   - { label: "Antoine Poinsot, for ten contributors - Design for a Bitcoin cryptography upgrade (Delving Bitcoin, December 7, 2026), and reply 16, read December 8: SHRINCS as a cornerstone; its stateless path 'matches FIPS 205 standardized algorithms, allowing post-quantum HSMs to sign Bitcoin transactions'; the question whether a shipping HSM can do so today", url: "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" }
+  - { label: "Pieter Wuille, for the group behind the December 7 design - Waystone: Bitcoin cryptography upgrade proposal (Delving Bitcoin, December 17, 2026; first post edited 23:56 UTC that day, read December 18, 2026): SHRINCS kept as the only post-quantum key type; backup SHRINCS branches no longer required", url: "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" }
 relatedTerms:
   - post-quantum-bitcoin
   - bip-361
@@ -90,7 +91,7 @@ SLH-DSA is the second NIST-standardized PQ signature scheme and the canonical ha
 
 [BIP-361's](/glossary/bip-361) "TBD Post Quantum Signature BIP" hasn't published yet, so the formal Bitcoin position on SLH-DSA is undetermined. The working assumption runs the other way from NIST's ordering: most Bitcoin post-quantum work has gone into hash-based schemes, and the [SHRINCS](/glossary/shrincs) draft (posted August 26, 2026; numbered BIP 363 that December) gets a semi-stateful hash-based signature down to 548 bytes, with a 5,777-byte stateless fallback, by keeping a little state in the wallet.
 
-In December 2026 that assumption became a proposal. The design ten Bitcoin contributors posted on December 7 makes SHRINCS its cornerstone, and SLH-DSA is inside it: the stateless half of SHRINCS runs SLH-DSA's own algorithms with a setting NIST did not standardize, which is how it gets to 5,777 bytes where SLH-DSA-SHA2-128s needs 7,856. The post says that path "matches FIPS 205 standardized algorithms, allowing post-quantum HSMs to sign Bitcoin transactions". One reply asked whether any hardware shipping today will accept a setting outside the standard.
+In December 2026 that assumption became a proposal. The design ten Bitcoin contributors posted on December 7 made SHRINCS its cornerstone, and SLH-DSA is inside it: the stateless half of SHRINCS runs SLH-DSA's own algorithms with a setting NIST did not standardize, which is how it gets to 5,777 bytes where SLH-DSA-SHA2-128s needs 7,856. The post says that path "matches FIPS 205 standardized algorithms, allowing post-quantum HSMs to sign Bitcoin transactions". One reply asked whether any hardware shipping today will accept a setting outside the standard. The group's revision of December 17, called Waystone, keeps SHRINCS as its only post-quantum signature but no longer requires wallets to include it.
 
 See the [Quantum and Bitcoin rabbit hole](/rabbit-hole/quantum-and-bitcoin) for the block-space trade-offs between the candidate schemes.
 
