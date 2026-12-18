@@ -14,7 +14,7 @@
   "rabbit-hole:casascius-physical-bitcoins": ["physical bitcoin", "physical coins"],
   "rabbit-hole:decentralization": ["who controls bitcoin", "who owns bitcoin", "who is in charge of bitcoin"],
   "rabbit-hole:energy": ["energy", "energy use", "energy consumption", "electricity", "electricity use"],
-  "rabbit-hole:halvings": ["next halving", "halving dates"],
+  "rabbit-hole:halvings": ["next halving", "halving dates", "cut in half"],
   "rabbit-hole:inflation-bug-postmortem": ["value overflow", "value overflow bug", "cve-2010-5139"],
   "rabbit-hole:key-space": ["guess a private key", "brute force"],
   "rabbit-hole:mt-gox-ftx-graveyard": ["exchange hacks", "exchange failures", "exchange collapses"],
