@@ -1837,12 +1837,12 @@
     },
     "support": [
       {
-        "label": "Gavin Andresen, Bitcoin Foundation blog - Bitcoin Core Maintainer: Wladimir van der Laan (April 7, 2014; Wayback Machine copy of May 11, 2014): 'Over the last 18 months I've filled two roles: \"lead developer\" for Bitcoin Core (the reference implementation), and \"Chief Scientist\" for the Foundation'",
+        "label": "Gavin Andresen, Bitcoin Foundation blog - post of April 7, 2014 naming the new Bitcoin Core maintainer (Wayback Machine copy of May 11, 2014): 'Over the last 18 months I've filled two roles: \"lead developer\" for Bitcoin Core (the reference implementation), and \"Chief Scientist\" for the Foundation'",
         "url": "https://web.archive.org/web/20140511084233/https://bitcoinfoundation.org/2014/04/07/bitcoin-core-maintainer-wladimir-van-der-laan/",
         "publisher": "his post of April 2014"
       },
       {
-        "label": "Gavin Andresen, BitcoinTalk - 'The Bitcoin Foundation does help pay for dev efforts; it pays me, Wladimir, and Cory Fields'",
+        "label": "Gavin Andresen, BitcoinTalk - 'The Bitcoin Foundation does help pay for dev efforts; it pays me', and two other developers the post names",
         "url": "https://bitcointalk.org/index.php?topic=631056.msg7025989#msg7025989",
         "publisher": "his post of 2014"
       }
@@ -3293,17 +3293,17 @@
     ]
   },
   {
-    "id": "2014-04-07-hands-the-maintainer-s-role-to-wladimir-van-der",
+    "id": "2014-04-07-gavin-andresen-hands-the-maintainer-s-role-to",
     "date": "2014-04-07",
-    "title": "Hands the maintainer's role to Wladimir van der Laan",
-    "line": "He writes that van der Laan \"has agreed to take over for me\" as Bitcoin Core's maintainer, and adds: \"I'm not going to disappear; I'll still be writing and reviewing code\".",
+    "title": "Gavin Andresen hands the maintainer's role to Mara van der Laan",
+    "line": "He writes that she \"has agreed to take over for me\" as Bitcoin Core's maintainer, and adds: \"I'm not going to disappear; I'll still be writing and reviewing code\".",
     "page": "/people/gavin-andresen",
     "importance": 3,
     "people": [
       "gavin-andresen"
     ],
     "source": {
-      "label": "Gavin Andresen, Bitcoin Foundation blog - Bitcoin Core Maintainer: Wladimir van der Laan (April 7, 2014; Wayback Machine copy of May 11, 2014)",
+      "label": "Gavin Andresen, Bitcoin Foundation blog - post of April 7, 2014 naming the new Bitcoin Core maintainer (Wayback Machine copy of May 11, 2014)",
       "url": "https://web.archive.org/web/20140511084233/https://bitcoinfoundation.org/2014/04/07/bitcoin-core-maintainer-wladimir-van-der-laan/",
       "publisher": "Bitcoin Foundation blog, archived copy"
     }
@@ -3554,7 +3554,7 @@
         "publisher": "the release notes"
       },
       {
-        "label": "bitcoin/bitcoin commit 20f3cd75 (Wladimir J. van der Laan, July 1, 2016) - wallet: Revert input selection post-pruning",
+        "label": "bitcoin/bitcoin commit 20f3cd75 (Mara van der Laan, July 1, 2016) - wallet: Revert input selection post-pruning",
         "url": "https://github.com/bitcoin/bitcoin/commit/20f3cd75f6af8f75de943fef43b4b7769746f732",
         "publisher": "the revert"
       }
@@ -3893,7 +3893,7 @@
     "id": "2015-04-22-joins-the-mit-media-lab-s-digital-currency",
     "date": "2015-04-22",
     "title": "Joins the MIT Media Lab's Digital Currency Initiative",
-    "line": "He joins \"to continue my work on the Bitcoin project\", writing that the Bitcoin Foundation \"wouldn't be able to raise the funds necessary to continue supporting Wladimir, Cory, and me\".",
+    "line": "He joins \"to continue my work on the Bitcoin project\", writing that the Bitcoin Foundation \"wouldn't be able to raise the funds necessary to continue supporting\" him and two other developers.",
     "page": "/people/gavin-andresen",
     "importance": 3,
     "people": [
@@ -5068,9 +5068,9 @@
         "publisher": "the developers' chat log"
       },
       {
-        "label": "Wladimir J. van der Laan, his own blog - Dazed and confused, but trying to continue (written May 6, 2016; it says of itself that it is a personal reflection and not an official statement for Bitcoin Core)",
+        "label": "Mara van der Laan, her own blog - Dazed and confused, but trying to continue (written May 6, 2016; it says of itself that it is a personal reflection and not an official statement for Bitcoin Core): 'the prudent thing to do was to revoke his ownership of the 'bitcoin' organization on github'",
         "url": "https://laanwj.github.io/2016/05/06/hostility-scams-and-moving-forward.html",
-        "publisher": "the lead maintainer's own account"
+        "publisher": "the maintainer's own account"
       }
     ]
   },
