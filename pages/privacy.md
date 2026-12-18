@@ -191,8 +191,11 @@ rabbit holes, chapters, profiles and archive pages you opened here, 20
 at most, so that you can go back to one or pass the list on. It is off
 until you turn it on. The list holds each page's title and address,
 and no times. It stays in your browser (localStorage, key:
-`lb_trail_v1`) and is never sent to our server or to Plausible. One
-press empties it. Turning the trail off erases it, and so does
+`lb_trail_v1`) and is never sent to our server or to Plausible. While
+the trail is on, your browser fetches one small extra script with each
+page, so Cloudflare's logs could show that a browser keeps a trail, but
+not which pages are in it. One press empties it. Turning the trail
+off erases it, and so does
 clearing your browser's storage for this site. The "Clear my reading
 progress" button does not touch it. If you copy a link to your trail,
 the link holds the pages you picked, after a # sign. Opening it does
