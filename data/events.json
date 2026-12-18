@@ -1003,6 +1003,34 @@
     ]
   },
   {
+    "id": "2010-12-14-joins-the-bitcoin-forum-as-casascius",
+    "date": "2010-12-14",
+    "title": "Joins the Bitcoin forum as casascius",
+    "line": "The earliest post that survives comes half an hour after the account was made. The About page of the Casascius blog dates the first encounter with Bitcoin to \"December 2010\".",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - profile: registered December 14, 2010",
+      "url": "https://bitcointalk.org/index.php?action=profile;u=2676",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "casascius, BitcoinTalk - post of December 14, 2010 (UTC)",
+        "url": "https://bitcointalk.org/index.php?topic=2210.msg29946#msg29946",
+        "publisher": "BitcoinTalk"
+      },
+      {
+        "label": "Mike Caldwell - About page of the Casascius blog (read December 17, 2026)",
+        "url": "https://casascius.wordpress.com/about/",
+        "publisher": "the Casascius blog"
+      }
+    ]
+  },
+  {
     "id": "2010-12-16-announces-his-mining-server-its-first-block",
     "date": "2010-12-16",
     "title": "Announces his mining server; its first block comes that morning",
@@ -1441,6 +1469,115 @@
     ]
   },
   {
+    "id": "2011-07-01-posts-the-bitcoin-address-utility",
+    "date": "2011-07-01",
+    "title": "Posts the Bitcoin Address Utility",
+    "line": "A program that makes and converts addresses and keys, given out as source only: \"You will have to compile it yourself. I don't want to look like a trojan scammer.\"",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - Bitcoin Address Utility I made (Visual C#, Source Only) (July 1, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=25141.msg312005#msg312005",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "casascius, GitHub - Bitcoin-Address-Utility, first commit August 3, 2011",
+        "url": "https://github.com/casascius/Bitcoin-Address-Utility",
+        "publisher": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "2011-07-14-hides-a-quarter-of-a-bitcoin-in-a-sentence",
+    "date": "2011-07-14",
+    "title": "Hides a quarter of a bitcoin in a sentence",
+    "line": "The post opens: \"This string contains 0.25 BTC hiding in plain sight.\" That sentence itself was the clue. The subject line now begins \"[CLAIMED!]\".",
+    "page": "/rabbit-hole/brain-wallets",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - the bounty post of July 14, 2011",
+      "url": "https://bitcointalk.org/index.php?topic=28877.msg363418#msg363418",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2011-08-19-mike-caldwell-announces-casascius-physical",
+    "date": "2011-08-19",
+    "title": "Mike Caldwell announces Casascius physical bitcoins",
+    "line": "\"Each coin has a private key embedded inside worth 1 BTC, covered by a custom Casascius hologram.\" Reading the key means tearing the hologram, which shows.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 2,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - Coming Very Soon, a real Bitcoin you can hold! (and is worth 1 BTC) (August 19, 2011, UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=38048.msg467209#msg467209",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "casascius, BitcoinTalk - post of the same day on the hologram",
+        "url": "https://bitcointalk.org/index.php?topic=38048.msg468209#msg468209",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2011-09-07-says-the-coins-short-key-is-proposed-as-a",
+    "date": "2011-09-07",
+    "title": "Says the coins' short key is proposed as a standard",
+    "line": "The key in a coin is 22 characters, and its SHA256 hash is the real key. \"I have proposed it as a standard\", the post says, for typo detection and for similar projects.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - post of September 7, 2011 (UTC) on the short key",
+      "url": "https://bitcointalk.org/index.php?topic=41892.msg510985#msg510985",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "casascius, BitcoinTalk - post of August 19, 2011 on the 22 characters",
+        "url": "https://bitcointalk.org/index.php?topic=38048.msg468480#msg468480",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2011-09-07-sends-out-the-first-orders",
+    "date": "2011-09-07",
+    "title": "Sends out the first orders",
+    "line": "\"I hit the post office about 2 hours ago, all orders paid prior to then have been shipped.\" The coins had been announced as in stock the day before.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - post of September 7, 2011",
+      "url": "https://bitcointalk.org/index.php?topic=41892.msg513177#msg513177",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "casascius, BitcoinTalk - CASASCIUS PHYSICAL BITCOIN - In Stock Now! (pic) (September 6, 2011; edited since)",
+        "url": "https://bitcointalk.org/index.php?topic=41892.msg509883#msg509883",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
     "id": "2011-09-15-argues-that-the-client-should-not-cut-off-other",
     "date": "2011-09-15",
     "title": "Argues that the client should not cut off other nodes",
@@ -1469,6 +1606,23 @@
       "url": "https://github.com/bitcoin/bips/blob/master/bip-0001.mediawiki",
       "publisher": "BIP-1"
     }
+  },
+  {
+    "id": "2011-10-26-tells-how-the-keys-are-made",
+    "date": "2011-10-26",
+    "title": "Tells how the keys are made",
+    "line": "\"Yeah, in short, I produced the private keys offline, printed them once, wiped the drive.\" On the misprint on the holograms: \"Didn't see it until it was too late.\"",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - post of October 26, 2011",
+      "url": "https://bitcointalk.org/index.php?topic=41892.msg594895#msg594895",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2012-01-02-backs-pay-to-script-hash-over-his-own-op-eval",
@@ -1592,6 +1746,23 @@
         "publisher": "the oldest commit under the name"
       }
     ]
+  },
+  {
+    "id": "2012-05-23-says-later-coins-carry-a-longer-key",
+    "date": "2012-05-23",
+    "title": "Says later coins carry a longer key",
+    "line": "\"I have switched all of my coins (other than the Series1) to 30-character keys\". Only the first 11,000 keys, the post says, were in the 22-character form.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - post of May 23, 2012",
+      "url": "https://bitcointalk.org/index.php?topic=81838.msg917906#msg917906",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2012-07-21-opens-the-pull-request-that-starts-the-move-to",
@@ -1767,6 +1938,34 @@
         "label": "slush, BitcoinTalk - post of January 10, 2013 with the chosen name",
         "url": "https://bitcointalk.org/index.php?topic=122438.msg1445685#msg1445685",
         "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2012-11-22-proposes-keys-locked-with-a-passphrase-now-bip",
+    "date": "2012-11-22",
+    "title": "Proposes keys locked with a passphrase, now BIP 38",
+    "line": "With the buyer's passphrase in the making, a coin is one \"that only you can redeem, without me knowing the passphrase\". Aaron Voisine joins as an author in April 2014.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - Passphrase-protected private key format BIP proposal (plus working code) (November 22, 2012, UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=127250.msg1350943#msg1350943",
+      "publisher": "BitcoinTalk"
+    },
+    "support": [
+      {
+        "label": "Mike Caldwell, Aaron Voisine - BIP 38, Passphrase-protected private key",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki",
+        "publisher": "BIPs repository"
+      },
+      {
+        "label": "BIPs repository - the history of the file: entered November 19, 2013 with one author; a second added April 13, 2014",
+        "url": "https://github.com/bitcoin/bips/commits/master/bip-0038.mediawiki",
+        "publisher": "its history"
       }
     ]
   },
@@ -2210,6 +2409,23 @@
     ]
   },
   {
+    "id": "2013-05-16-explains-two-factor-coins",
+    "date": "2013-05-16",
+    "title": "Explains two-factor coins",
+    "line": "They are \"protected by a passphrase that I, as the producer of the coin, do not know\". What it is for: \"to protect your funds from only one person: me.\"",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "Mike Caldwell, the Casascius blog - Suggestions for choosing the passphrase for your two-factor item (May 16, 2013)",
+      "url": "https://casascius.wordpress.com/2013/05/16/suggestions-for-choosing-the-passphrase-for-your-two-factor-item/",
+      "publisher": "the Casascius blog"
+    },
+    "support": []
+  },
+  {
     "id": "2013-05-19-asks-the-list-for-a-second-chain-to-try-new",
     "date": "2013-05-19",
     "title": "Asks the list for a second chain to try new features on",
@@ -2331,6 +2547,29 @@
         "label": "bitcoinbook/bitcoinbook commit a37c46d6 - the next commit, which creates the book file",
         "url": "https://github.com/bitcoinbook/bitcoinbook/commit/a37c46d62f35031e50861b225b5ee3607ba4cce4",
         "publisher": "the book's repository"
+      }
+    ]
+  },
+  {
+    "id": "2013-07-28-signs-a-list-of-the-addresses-made-for-the",
+    "date": "2013-07-28",
+    "title": "Signs a list of the addresses made for the coins",
+    "line": "The list on the Casascius site says: \"61,560 addresses are listed.\" They were made in advance, so the number is not a count of coins. The signature still checks out.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius.com - the signed list of addresses (signature dated July 28, 2013), as captured on September 15, 2013",
+      "url": "https://web.archive.org/web/20130915211225/https://www.casascius.com/fulllist.txt",
+      "publisher": "Internet Archive"
+    },
+    "support": [
+      {
+        "label": "casascius.com - the key it was signed with, archived copy",
+        "url": "https://web.archive.org/web/20250814163143/https://casascius.com/pgp.txt",
+        "publisher": "the signing key"
       }
     ]
   },
@@ -2546,6 +2785,29 @@
     "support": []
   },
   {
+    "id": "2013-10-25-writes-to-the-developers-about-bip-38",
+    "date": "2013-10-25",
+    "title": "Writes to the developers about BIP 38",
+    "line": "The mail calls it \"a proposal I wrote in late 2012\" and asks that its number stand. A second mail finds another developer's improvements \"of merit\".",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "Mike Caldwell, bitcoin-development mailing list - mail of October 25, 2013",
+      "url": "https://www.learnbitcoin.com/archive/m/B09A5DE3EF411243BB3328232CD25A5D998989775B%40MAILR023.mail.lan",
+      "publisher": "bitcoin-development mailing list"
+    },
+    "support": [
+      {
+        "label": "Mike Caldwell, bitcoin-development mailing list - second mail of that day, in reply to Gregory Maxwell",
+        "url": "https://www.learnbitcoin.com/archive/m/B09A5DE3EF411243BB3328232CD25A5D99898977D9%40MAILR023.mail.lan",
+        "publisher": "the second mail"
+      }
+    ]
+  },
+  {
     "id": "2013-10-a-fistful-of-bitcoins-shows-how-coins",
     "date": "2013-10",
     "title": "'A Fistful of Bitcoins' shows how coins can be traced",
@@ -2602,6 +2864,46 @@
       "label": "Christian Decker, bitcoin-development mailing list - mail of November 24, 2013 on network propagation speeds",
       "url": "https://www.learnbitcoin.com/archive/m/CALxbBHWwQXjjET%2B-GFTKNFPd_yWPjEWGvS-YwUPL%2Bz86J8sw0Q%40mail.gmail.com",
       "publisher": "bitcoin-development mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2013-11-27-stops-taking-new-orders",
+    "date": "2013-11-27",
+    "title": "Stops taking new orders",
+    "line": "On the forum the next day: \"FinCEN has reached out to me to say they believe I am a money transmitter (hence subject to KYC) despite my belief otherwise.\" FinCEN is a US Treasury bureau.",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius.com - the notice dated November 27, 2013, as captured on December 26, 2013",
+      "url": "https://web.archive.org/web/20131226201909/http://casascius.com/",
+      "publisher": "Internet Archive"
+    },
+    "support": [
+      {
+        "label": "casascius, BitcoinTalk - post of November 28, 2013",
+        "url": "https://bitcointalk.org/index.php?topic=244967.msg3749292#msg3749292",
+        "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2013-12-15-says-fincen-registration-is-done",
+    "date": "2013-12-15",
+    "title": "Says FinCEN registration is done",
+    "line": "\"I haven't made a big deal out of this, but I too have registered as an MSB with FinCEN.\" MSB stands for money services business. The post is the only source we have for it.",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - post of December 15, 2013 (UTC)",
+      "url": "https://bitcointalk.org/index.php?topic=368431.msg3972512#msg3972512",
+      "publisher": "BitcoinTalk"
     },
     "support": []
   },
@@ -2708,6 +3010,23 @@
         "publisher": "mempool.space"
       }
     ]
+  },
+  {
+    "id": "2014-01-12-plans-coins-with-no-bitcoin-in-them",
+    "date": "2014-01-12",
+    "title": "Plans coins with no bitcoin in them",
+    "line": "New coins \"will have usable (but empty) private keys and can be fully funded by the buyer\". They are \"essentially paper bitcoin wallets inside a coin container\".",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "Mike Caldwell, the Casascius blog - post of January 12, 2014",
+      "url": "https://casascius.wordpress.com/2014/01/12/resuming-some-sales/",
+      "publisher": "the Casascius blog"
+    },
+    "support": []
   },
   {
     "id": "2014-01-20-sends-a-final-call-for-bip-39-objections-follow",
@@ -5970,6 +6289,23 @@
         "publisher": "Reddit"
       }
     ]
+  },
+  {
+    "id": "2017-12-21-argues-against-the-new-bech32-address-form-as",
+    "date": "2017-12-21",
+    "title": "Argues against the new Bech32 address form as written",
+    "line": "The post's case is for the look of the older form: \"Bitcoin is succeeding not for being technically good alone, it's also got to remain compelling and salient and friendly and intuitive.\"",
+    "page": "/people/mike-caldwell",
+    "importance": 3,
+    "people": [
+      "mike-caldwell"
+    ],
+    "source": {
+      "label": "casascius, BitcoinTalk - Pieter and Greg, Bech32, please (December 21, 2017)",
+      "url": "https://bitcointalk.org/index.php?topic=2624630.msg26715461#msg26715461",
+      "publisher": "BitcoinTalk"
+    },
+    "support": []
   },
   {
     "id": "2017-12-bitcoin-futures-begin-trading-at-cme-and",
