@@ -8,7 +8,8 @@ linkText:
   - "Casascius physical bitcoins"
 draft: false
 published: "2026-12-12"
-shortDefinition: "Metal coins that each came loaded with real bitcoin: a private key on a card inside, sealed under a hologram. Mike Caldwell sold them from 2011 to 2013. Thousands have never been opened, which makes them a hard case for any plan to switch off the signatures Bitcoin uses today."
+updated: "2026-12-18"
+shortDefinition: "Metal coins sold loaded with real bitcoin: a private key on a card inside, sealed under a hologram. Mike Caldwell sold them from 2011 to 2013. Thousands have never been opened, which makes them a hard case for any plan to switch off the signatures Bitcoin uses today."
 keyTakeaways:
   - "Announced on the Bitcoin forum on August 19, 2011 by a member who posted as casascius, Mike Caldwell of Utah, and in stock on September 6, 2011"
   - "The bitcoin stays on the chain. The coin holds the private key to one address, sealed under a hologram that shows a honeycomb pattern once it is peeled"
@@ -23,7 +24,7 @@ sources:
   - { label: "The same site as saved on February 8, 2014: 'As of Nov 27, 2013, I suspended sales of items that contain digital bitcoins. Current items for sale do not contain bitcoins.'; and that a two-factor item's key must be decrypted with the buyer's passphrase before the funds can be redeemed", url: "https://web.archive.org/web/20140208014552/http://casascius.com/" }
   - { label: "casascius, BitcoinTalk - post of November 28, 2013: 'FinCEN has reached out to me to say they believe I am a money transmitter (hence subject to KYC) despite my belief otherwise'", url: "https://bitcointalk.org/index.php?topic=244967.msg3749292#msg3749292" }
   - { label: "Bitcoin Wiki - Mini private key format: designed for and first used in Casascius physical bitcoins; 30 characters, 22 on Series 1, a form it discourages for future use; the private key is the SHA256 hash of the string", url: "https://en.bitcoin.it/wiki/Mini_private_key_format" }
-  - { label: "BIP 38 - Passphrase-protected private key (Mike Caldwell and Aaron Voisine, assigned November 20, 2012): the motivation, on physical bitcoins and trust in their issuer", url: "https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki" }
+  - { label: "BIP 38 - Passphrase-protected private key (Mike Caldwell, November 2012; Aaron Voisine added as an author in April 2014): the motivation, on physical bitcoins and trust in their issuer", url: "https://github.com/bitcoin/bips/blob/master/bip-0038.mediawiki" }
   - { label: "bitcoin-dev mailing list - Post-quantum spend paths for physical bitcoins (Casascius minikeys), started December 6, 2026 (our archive): the collector's question, the objection of December 8, and our own count of the same day against a node at block 979,291", url: "https://www.learnbitcoin.com/archive/t/2026/post-quantum-spend-paths-for-physical-bitcoins-casascius-minikeys" }
 relatedTerms:
   - paper-wallet
@@ -45,7 +46,7 @@ The code is short so that it fits. A format was made for it, the minikey: 22 cha
 
 The coins came, among other pieces, as brass coins of one bitcoin, silver ones of ten, gold-plated ones of 25 and gold-plated bars of 100, with smaller ones later.
 
-**What a buyer had to trust.** The maker. On an ordinary coin the maker produced the key, so a buyer had to believe that no copy was kept. BIP 38, which Caldwell wrote with Aaron Voisine in 2012, says so plainly: "An issuer of physical bitcoins must be trustworthy and trusted. Even if trustworthy, users are rightful to be skeptical about a third party with theoretical access to take their funds." BIP 38 was written in part to answer that. It lets a buyer's own passphrase go into the making of a key, so that the maker alone cannot spend from it. The site offered a "two-factor" bar, whose key had to be decrypted with the buyer's passphrase before the bitcoin could be redeemed.
+**What a buyer had to trust.** The maker. On an ordinary coin the maker produced the key, so a buyer had to believe that no copy was kept. BIP 38, which Caldwell proposed in 2012, says so plainly: "An issuer of physical bitcoins must be trustworthy and trusted. Even if trustworthy, users are rightful to be skeptical about a third party with theoretical access to take their funds." BIP 38 was written in part to answer that. It lets a buyer's own passphrase go into the making of a key, so that the maker alone cannot spend from it. The site offered a "two-factor" bar, whose key had to be decrypted with the buyer's passphrase before the bitcoin could be redeemed.
 
 **Why the loaded coins stopped.** On November 28, 2013, Caldwell wrote on the forum that [FinCEN](/glossary/fincen), the US Treasury's financial crimes bureau, had been in touch: "FinCEN has reached out to me to say they believe I am a money transmitter (hence subject to KYC) despite my belief otherwise." The site came to say: "As of Nov 27, 2013, I suspended sales of items that contain digital bitcoins. Current items for sale do not contain bitcoins."
 
