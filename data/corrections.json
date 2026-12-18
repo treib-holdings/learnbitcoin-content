@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-18-casascius-physical-bitcoins",
+    "date": "2026-12-18",
+    "page": "/rabbit-hole/casascius-physical-bitcoins",
+    "title": "Casascius: A Bitcoin You Can Hold",
+    "wrong": "The page, and the glossary entry on the coins, said that Mike Caldwell and Aaron Voisine wrote BIP 38 together in 2012.",
+    "fixed": "Caldwell proposed it in November 2012, and it entered the BIPs repository in November 2013 with Caldwell as its one author. Voisine was added as an author in April 2014, after work on its text. Both pages now say so.",
+    "commit": "63a564e",
+    "source": "https://github.com/bitcoin/bips/commits/master/bip-0038.mediawiki"
+  },
+  {
     "id": "2026-12-17-bitcoin-pizza-day",
     "date": "2026-12-17",
     "page": "/glossary/bitcoin-pizza-day",
