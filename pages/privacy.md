@@ -193,8 +193,9 @@ until you turn it on. The list holds each page's title and address,
 and no times. It stays in your browser (localStorage, key:
 `lb_trail_v1`) and is never sent to our server or to Plausible. While
 the trail is on, your browser fetches one small extra script with each
-page, so Cloudflare's logs could show that a browser keeps a trail, but
-not which pages are in it. One press empties it. Turning the trail
+page. Cloudflare, which serves this site and sees every request for a
+page, could tell from that script that a browser keeps a trail. One
+press empties it. Turning the trail
 off erases it, and so does
 clearing your browser's storage for this site. The "Clear my reading
 progress" button does not touch it. If you copy a link to your trail,
