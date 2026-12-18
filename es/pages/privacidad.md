@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-17"
 translationOf: "privacy"
-sourceHash: "02ac47910007"
-sourceCommit: "fe463ef"
+sourceHash: "be21f43df6f5"
+sourceCommit: "ebea468"
 sourceUpdated: "2026-12-17"
 translation:
   method: "llm-draft"
@@ -220,9 +220,9 @@ actives. La lista contiene el título y la dirección de cada página,
 sin horas. Se queda en tu navegador (localStorage, clave:
 `lb_trail_v1`) y nunca se envía a nuestro servidor ni a Plausible.
 Mientras el historial está activado, tu navegador pide un pequeño
-script adicional con cada página, así que los registros de Cloudflare
-podrían mostrar que un navegador guarda un historial, pero no qué
-páginas contiene. Un solo botón la vacía. Desactivar el historial la
+script adicional con cada página. Cloudflare, que sirve este sitio y ve
+cada solicitud de una página, podría saber por ese script que un
+navegador guarda un historial. Un solo botón la vacía. Desactivar el historial la
 borra, y borrar el
 almacenamiento de tu navegador para este sitio también. El botón
 "Clear my reading progress" no la toca. Si copias un enlace a tu
