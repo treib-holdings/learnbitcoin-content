@@ -459,6 +459,7 @@
       "other": "{n} mensajes más"
     },
     "insidePhrase": "Primero van los mensajes que contienen la frase exacta. Solo se buscó en las mejores coincidencias, así que otros mensajes también pueden contenerla.",
+    "insideNoPhrase": "Ningún mensaje leído contiene la frase exacta, y de cada mensaje solo se lee el comienzo. Estos mensajes contienen sus palabras.",
     "insideNote": "Aquí los hilos se encuentran por su asunto, sus participantes y sus primeras líneas. Presiona Investigación para buscar también dentro de los mensajes.",
     "insideCover": "Dentro de los mensajes, la búsqueda solo encuentra palabras completas. Pon una frase exacta entre comillas dobles.",
     "nearest": "El título más parecido",
@@ -526,6 +527,7 @@
   "trail": {
     "name": "Historial de lectura",
     "offerRest": ": las últimas 20 páginas que abriste, guardadas solo en este navegador. Está desactivado hasta que lo actives.",
+    "offerOnRest": ": está activado en este navegador y guarda las últimas 20 páginas abiertas aquí. Cualquiera que use este navegador puede leer la lista. En su página se desactiva.",
     "title": "Sigue el hilo.",
     "offer": "¿Guardar un historial de las páginas que lees? Se queda en este navegador.",
     "start": "Empezar",
