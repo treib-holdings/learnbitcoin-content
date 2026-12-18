@@ -418,7 +418,7 @@
     "filtersName": "Filtros del archivo",
     "clearFilters": "Quitar filtros",
     "whoLabel": "Quién escribió",
-    "whoAny": "Cualquier persona",
+    "whoAny": "Cualquiera",
     "whoGroup": "Personas con diez mensajes o más",
     "whoResults": {
       "one": "1 resultado para {q} con mensajes de {name}",
@@ -459,7 +459,7 @@
       "other": "{n} mensajes más"
     },
     "insidePhrase": "Primero van los mensajes que contienen la frase exacta. Solo se buscó en las mejores coincidencias, así que otros mensajes también pueden contenerla.",
-    "insideNoPhrase": "Ningún mensaje leído contiene la frase exacta, y de cada mensaje solo se lee el comienzo. Estos mensajes contienen sus palabras.",
+    "insideNoPhrase": "No se encontró la frase exacta. Solo se buscó en el comienzo de las mejores coincidencias. Estos mensajes contienen todas sus palabras.",
     "insideNote": "Aquí los hilos se encuentran por su asunto, sus participantes y sus primeras líneas. Presiona Investigación para buscar también dentro de los mensajes.",
     "insideCover": "Dentro de los mensajes, la búsqueda solo encuentra palabras completas. Pon una frase exacta entre comillas dobles.",
     "nearest": "El título más parecido",
@@ -527,7 +527,7 @@
   "trail": {
     "name": "Historial de lectura",
     "offerRest": ": las últimas 20 páginas que abriste, guardadas solo en este navegador. Está desactivado hasta que lo actives.",
-    "offerOnRest": ": está activado en este navegador y guarda las últimas 20 páginas abiertas aquí. Cualquiera que use este navegador puede leer la lista. En su página se desactiva.",
+    "offerOnRest": ": está activado en este navegador y guarda las últimas 20 páginas abiertas aquí. Cualquiera que use este navegador puede leer la lista. Puedes desactivarlo en su página.",
     "title": "Sigue el hilo.",
     "offer": "¿Guardar un historial de las páginas que lees? Se queda en este navegador.",
     "start": "Empezar",
@@ -542,7 +542,7 @@
     "order": "Las páginas que abriste, la más reciente al final.",
     "inLink": "En el enlace: {title}",
     "notShared": "no se comparte",
-    "apartNote": "Las páginas marcadas \"no se comparte\" quedan fuera del enlace: las que llevan el nombre de Satoshi en el título o entre quienes escriben, y los hilos sobre una persona. También quedan fuera los hilos cuyo asunto el sitio no pone en sus imágenes de vista previa para compartir.",
+    "apartNote": "Las páginas marcadas \"no se comparte\" quedan fuera del enlace: las que llevan el nombre de Satoshi en el título o entre quienes escriben, y los hilos sobre una persona.",
     "linkName": "Enlace a las páginas que marcaste",
     "linkNote": "El enlace contiene las páginas que marcaste, después del signo #, así que abrirlo no envía la lista a ningún servidor. Cualquiera que tenga el enlace puede leer la lista, y también la app con la que lo envíes.",
     "clear": "Vaciar la lista",
