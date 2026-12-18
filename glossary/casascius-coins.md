@@ -11,7 +11,7 @@ published: "2026-12-12"
 updated: "2026-12-18"
 shortDefinition: "Metal coins sold loaded with real bitcoin: a private key on a card inside, sealed under a hologram. Mike Caldwell sold them from 2011 to 2013. Thousands have never been opened, which makes them a hard case for any plan to switch off the signatures Bitcoin uses today."
 keyTakeaways:
-  - "Announced on the Bitcoin forum on August 19, 2011 by a member who posted as casascius, Mike Caldwell of Utah, and in stock on September 6, 2011"
+  - "Announced on the Bitcoin forum on August 19, 2011 by a member who posted as casascius, Mike Caldwell, and in stock on September 6, 2011"
   - "The bitcoin stays on the chain. The coin holds the private key to one address, sealed under a hologram that shows a honeycomb pattern once it is peeled"
   - "The key is a short code in a format made for these coins, the minikey: 22 characters on the first coins, 30 on later ones. The private key is the SHA-256 hash of the code"
   - "Sales of coins that contain bitcoin were suspended on November 27, 2013. The next day Caldwell wrote that FinCEN believed this was money transmitting, a view Caldwell did not share"
@@ -38,7 +38,7 @@ relatedTerms:
 liveWidget: ~
 ---
 
-"I have decided to create some real physical Bitcoins." A member of the Bitcoin forum who posted as casascius wrote that on August 19, 2011, and described a brass coin worth one bitcoin. The member was Mike Caldwell, of Utah. By September 6 the coins were in stock, and for a little over two years Caldwell sold them, for bitcoin, from the Casascius site.
+"I have decided to create some real physical Bitcoins." A member of the Bitcoin forum who posted as casascius wrote that on August 19, 2011, and described a brass coin worth one bitcoin. The member was Mike Caldwell. By September 6 the coins were in stock, and for a little over two years Caldwell sold them, for bitcoin, from the Casascius site.
 
 **How one works.** The bitcoin is not in the metal. It sits on the chain like any other bitcoin, at an address made for that one coin. What the coin carries is the [private key](/glossary/private-key) to that address, printed on a small card set into the back and covered by a hologram sticker. Caldwell's site put the idea in two sentences: "The hologram leaves behind a honeycomb pattern if it is peeled. If the hologram is intact, the bitcoin is good." The first eight characters of the address show on the outside, so anyone can look up the balance without opening the coin. To spend the bitcoin you peel the hologram, read the code and type it into a wallet that accepts this kind of code. What is left is a keepsake.
 
