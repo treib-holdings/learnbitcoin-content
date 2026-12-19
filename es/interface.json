@@ -370,6 +370,7 @@
     "whySendsHere": "Una página que envía aquí a sus lectores.",
     "typeOptech": "Optech",
     "typeChainquery": "ChainQuery",
+    "typeLopp": "lopp.net",
     "outNote": "Contenido que LearnBitcoin no escribió ni revisó.",
     "outCredits": "Créditos (en inglés)"
   },
@@ -499,8 +500,10 @@
     "outReport": "Informe",
     "outList": "Lista de direcciones",
     "outStory": "Relato",
+    "outResources": "Lista de recursos",
     "outNoteOptech": "Los títulos y extractos de Bitcoin Optech se usan bajo la licencia MIT. LearnBitcoin no los escribió ni los revisó.",
     "outNoteChainquery": "ChainQuery es un servicio que también operamos.",
+    "outNoteLopp": "Listas de recursos de Jameson Lopp, de lopp.net, que marca sus páginas con la frase \"No copyright ever. No rights reserved.\" LearnBitcoin no las escribió ni las revisó, ni revisó los sitios que enumeran.",
     "lookAddress": "Buscar esta dirección en ChainQuery",
     "lookTransaction": "Buscar este ID de transacción en ChainQuery",
     "lookBlock": "Buscar este bloque en ChainQuery",
