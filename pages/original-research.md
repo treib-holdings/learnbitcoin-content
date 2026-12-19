@@ -5,9 +5,9 @@ description: "Bitcoin research by LearnBitcoin: counts made from the public reco
 ---
 
 These are the things we measured ourselves. Each is a count or a
-measurement of Bitcoin's public record, most of them made from our own
-full node, with the day and the block it stood at, how it was done, and
-the files behind it.
+measurement of Bitcoin's public record, most of them read from the
+Bitcoin Core node powering ChainQuery, our sister site, with the day and
+the block it stood at, how it was done, and the files behind it.
 
 Every one has a line to cite it by, and the data is free to reuse with
 credit. The full story of each is told on the page it links to.

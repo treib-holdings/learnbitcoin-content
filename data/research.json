@@ -21,7 +21,7 @@
       ],
       "finding": "A count, made again every week, of the bitcoin held at addresses whose public key can already be read from the chain, broken down by kind of address, balance, age and concentration. Each week's figure is published with the block it was counted at.",
       "measured": "Every week",
-      "method": "Counted from every unspent output of our own Bitcoin Core node. The report lists what the count leaves out.",
+      "method": "Counted from every unspent output held by the Bitcoin Core node powering ChainQuery. The report lists what the count leaves out.",
       "published": "2026-06-11",
       "links": [
         {
@@ -144,7 +144,7 @@
       "finding": "At all 483 difficulty retargets from block 2,016 to block 973,728, the first block of the new window was stamped earlier than the last block of the old one ten times. The worst was 18 minutes 47 seconds, at block 203,616 on October 16, 2012.",
       "measured": "November 2, 2026",
       "block": 973728,
-      "method": "The time stamps on both sides of every retarget, read from our own Bitcoin Core node, and a simulation that reproduces all 483 retargets exactly before it models an attack.",
+      "method": "The time stamps on both sides of every retarget, read from the Bitcoin Core node powering ChainQuery, and a simulation that reproduces all 483 retargets exactly before it models an attack.",
       "published": "2026-11-05",
       "files": [
         {
@@ -264,7 +264,7 @@
       },
       "finding": "2,545 blocks carry P2Pool's mark, the first on August 23, 2011. The most payouts in one block was 553, in block 236,962.",
       "measured": "November 11, 2026",
-      "method": "Every coinbase transaction with P2Pool's donation output, read from our own Bitcoin Core node.",
+      "method": "Every coinbase transaction with P2Pool's donation output, read from the Bitcoin Core node powering ChainQuery.",
       "published": "2026-11-11",
       "files": [
         {
@@ -283,7 +283,7 @@
       "finding": "The filmed lesson is dated from the chain to the evening of August 26, 2013, at block 254,412. Between that block and block 975,500 the hash rate grew 1.8 million times, and fees were under 1% of miner income at both.",
       "measured": "November 12, 2026",
       "block": 975500,
-      "method": "Six readings of the network taken at block 254,412 and again at block 975,500, from our own Bitcoin Core node.",
+      "method": "Six readings of the network taken at block 254,412 and again at block 975,500, from the Bitcoin Core node powering ChainQuery.",
       "published": "2026-11-19",
       "files": [
         {
