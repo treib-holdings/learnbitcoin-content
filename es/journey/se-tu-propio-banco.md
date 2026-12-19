@@ -2,15 +2,15 @@
 title: "Las claves: lo que tienes en realidad"
 slug: se-tu-propio-banco
 translationOf: be-your-own-bank
-sourceHash: "dd35d32e86d4"
-sourceCommit: "8a5e37a"
-sourceUpdated: "2026-11-18"
+sourceHash: "4cfc98a15888"
+sourceCommit: "190603c"
+sourceUpdated: "2026-12-19"
 translation:
   method: "llm-draft"
 draft: false
 status: live
 published: "2026-10-14"
-updated: "2026-11-18"
+updated: "2026-12-19"
 reviewedAt: "2026-11-16"
 order: 5
 goDeeper: ["mt-gox-ftx-graveyard", "brain-wallets", "seed-backup-strategies"]
@@ -75,6 +75,8 @@ Cuatro reglas.
 2. **Nunca se teclean en un sitio web, en un correo ni en un mensaje.** Trata como una estafa cualquier página que pida palabras de verdad, sin ninguna excepción. Las únicas palabras que vas a teclear alguna vez en una página web son las que creó la billetera de práctica de este sitio.
 3. **Nunca se dan, se muestran ni se leen en voz alta a nadie.** Ninguna empresa ni nadie que te ayude necesita tus palabras, ni siquiera tres de ellas. Quien te las pide intenta quitarte tus monedas, por muy amable u oficial que suene.
 4. **En más de un lugar.** Así, un solo incendio o un solo robo no se lleva la única copia. Quien encuentre el papel tiene las monedas, así que guárdalo donde una visita no pueda verlo, y no en un cuaderno que sacas a menudo.
+
+Si quieres una hoja para escribir las palabras, este sitio tiene [una para imprimir](/downloads/seed-backup-12-word.pdf) (PDF en inglés).
 
 Las palabras de verdad se teclean en un solo lugar: tu propia billetera, en su propia pantalla, cuando eres tú quien la configura o la trae de vuelta. Y no uses una página web como una billetera para bitcoin de verdad.
 
