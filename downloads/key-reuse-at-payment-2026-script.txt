@@ -1,0 +1,82 @@
+Was the public key already on chain when the address was paid?
+LearnBitcoin.com, December 19, 2026. Licence: CC BY-SA 4.0.
+
+This file goes with key-reuse-at-payment-2026.csv. It says what the table holds and how it was made, and ends with the
+script that read the blocks.
+
+THE TABLE
+One block in twenty from 976,600 (November 19, 2026) to 980,800 (December 19, 2026), read from the Bitcoin Core node
+powering ChainQuery: 199 blocks, 778,364 transactions. Blocks 978,481 to 978,739, the two days around the developers'
+joint statement of December 3, are left out so that "before" and "after" do not overlap it.
+One row per block and script type. No address is in the file.
+
+  height, time_utc      the block
+  script_type           p2pkh, p2sh, v0_p2wpkh, v0_p2wsh, or v1_p2tr
+  outputs, sats         outputs of that type created in the block, and their value
+  key_public_before_*   outputs paid to an address that an earlier block had already been spent from, so that its
+                        public key (for p2sh and v0_p2wsh: its script) was on chain before this block
+  key_public_same_block_*   the address was first spent from in this same block
+  key_hidden_*          no spend from the address up to and including this block
+  *_change_to_sender_*  the part of the column before it where the output's address is also the address of one of
+                        the same transaction's inputs
+For v1_p2tr only outputs and sats are filled: a Taproot output carries its key from the start.
+Outputs with no address (OP_RETURN, bare public keys, anchors) are not in the table.
+
+HOW IT WAS MADE
+1. The script below lists every output of each sampled block with its address, and marks change to the sender.
+2. Each address was looked up in ChainQuery's index of revealed keys (chainquery.com/reports/quantum-exposure), which
+   records the first block in which a spend showed an address's key. The index covers Bitcoin's chain only: a key shown
+   on another chain, or shared off chain, counts as hidden here. That step needs the index and is not part of this file.
+3. The rows were added up per block and type.
+
+WHAT THE TABLE CANNOT GIVE
+Counts by distinct address, and the share of the busiest addresses, need the addresses themselves. Those figures are in
+the post this file was published with.
+
+THE SCRIPT (step 1). Read-only; needs an esplora/electrs REST index on 127.0.0.1:3000 with /internal/block/<hash>/txs.
+usage: scan.py OUTDIR WORKERS 976600 978480 20 978740 980800 20
+
+#!/usr/bin/env python3
+"""Outputs of sampled blocks, one line per (block, address, type, change-to-self): count and sats.
+Read-only, electrs REST on 127.0.0.1:3000. usage: scan.py OUTDIR WORKERS START END STEP [START END STEP ...]"""
+import http.client, json, os, sys, time, gzip, collections
+from multiprocessing import Pool
+OUT, W = sys.argv[1], int(sys.argv[2]); R = [int(x) for x in sys.argv[3:]]
+HS = sorted({h for i in range(0, len(R), 3) for h in range(R[i], R[i+1] + 1, R[i+2])})
+C = None
+def get(p, js=True):
+    global C
+    for k in range(6):
+        try:
+            if C is None: C = http.client.HTTPConnection("127.0.0.1", 3000, timeout=240)
+            C.request("GET", p); r = C.getresponse(); d = r.read()
+            if r.status != 200: raise RuntimeError(f"{r.status} {p}")
+            return json.loads(d) if js else d.decode()
+        except Exception as e:
+            err = e; C = None; time.sleep(.5 * (k + 1))
+    raise err
+def block(h):
+    f = f"{OUT}/b{h}.tsv"
+    if os.path.exists(f): return h
+    bh = get(f"/block-height/{h}", False); hd = get(f"/block/{bh}"); txs = get(f"/internal/block/{bh}/txs")
+    assert hd["height"] == h and len(txs) == hd["tx_count"]
+    agg = collections.defaultdict(lambda: [0, 0]); other = collections.defaultdict(lambda: [0, 0])
+    for t in txs:
+        ins = {v["prevout"].get("scriptpubkey_address") for v in t["vin"] if v.get("prevout")}
+        for o in t["vout"]:
+            a = o.get("scriptpubkey_address"); ty = o["scriptpubkey_type"]
+            if a is None: x = other[ty]
+            else: x = agg[(a, ty, 1 if a in ins else 0)]
+            x[0] += 1; x[1] += o["value"]
+    with open(f + ".tmp", "w") as w:
+        w.write(f"#\t{h}\t{hd['timestamp']}\t{len(txs)}\t{json.dumps({k: v for k, v in other.items()})}\n")
+        for (a, ty, s), (n, v) in agg.items(): w.write(f"{h}\t{a}\t{ty}\t{s}\t{n}\t{v}\n")
+    os.rename(f + ".tmp", f); return h
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True); t0 = time.time()
+    with Pool(W) as p:
+        for i, h in enumerate(p.imap_unordered(block, HS), 1):
+            if i % 10 == 0 or i == len(HS): print(f"{i}/{len(HS)} {time.time()-t0:.0f}s", flush=True)
+    with gzip.open(f"{OUT}/all.tsv.gz", "wt") as g:
+        for h in HS: g.write(open(f"{OUT}/b{h}.tsv").read())
+    open(f"{OUT}/DONE", "w").write(str(len(HS))); print("DONE", flush=True)
