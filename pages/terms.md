@@ -50,6 +50,12 @@ site.
 also run. Search shows the pages of ChainQuery with their own titles
 and descriptions.
 
+**lopp.net:** Search also finds the Bitcoin and Lightning resource
+lists on lopp.net, kept by Jameson Lopp, by their headings and the
+titles of the links under them. Each result leads to that list on
+lopp.net. lopp.net marks its pages "No copyright ever. No rights
+reserved." Its repository is released under the Unlicense.
+
 ## What this site is not
 
 We teach. We do not advise. Specifically, **nothing on this site is**:
