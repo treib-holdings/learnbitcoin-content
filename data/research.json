@@ -319,6 +319,30 @@
         }
       ],
       "cite": "LearnBitcoin. \"Block space under larger signatures, on 2026's real transactions.\" Posted to Delving Bitcoin, December 16, 2026. Every tenth block from 930,341 to 980,301. https://delvingbitcoin.org/t/3559/43"
+    },
+    {
+      "id": "key-reuse-at-payment",
+      "title": "Was the key already public when the address was paid?",
+      "home": {
+        "href": "https://delvingbitcoin.org/t/3802/10",
+        "label": "Our note on Delving Bitcoin"
+      },
+      "finding": "About four in ten hashed addresses that were paid between November 19 and December 19, 2026 had already shown their public key in an earlier spend. Leaving out change to the sender, 45% to 47% of outputs went to such an address, before and after December 3 alike. By value that share fell from 74% to 30%.",
+      "measured": "December 2026",
+      "block": 980800,
+      "method": "One block in twenty from 976,600 to 980,800, 199 blocks. Each output's address was looked up in ChainQuery's index of revealed keys. The script that read the blocks is published with the data.",
+      "published": "2026-12-19",
+      "files": [
+        {
+          "file": "key-reuse-at-payment-2026.csv",
+          "what": "One row for each block and script type: outputs paid to addresses whose key was already public, made public in that block, or still hidden"
+        },
+        {
+          "file": "key-reuse-at-payment-2026-script.txt",
+          "what": "What the key reuse file holds, how it was made, and the script that read the blocks"
+        }
+      ],
+      "cite": "LearnBitcoin. \"Was the key already public when the address was paid?\" Posted to Delving Bitcoin, December 19, 2026. One block in twenty from 976,600 to 980,800. https://delvingbitcoin.org/t/3802/10"
     }
   ],
   "reports": {
