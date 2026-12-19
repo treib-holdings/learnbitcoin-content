@@ -2,7 +2,7 @@
 title: "Seed Backup Strategies"
 slug: seed-backup-strategies
 draft: false
-updated: "2026-11-17"
+updated: "2026-12-19"
 status: live
 published: "2026-05-28"
 section: rabbit-hole
@@ -23,6 +23,13 @@ sources:
   - { label: "BitBox - The pitfalls of multisig when using hardware wallets (December 3, 2019, archived copy): a multisig setup can end up less secure than an ordinary single-key wallet", url: "https://web.archive.org/web/20250719224348/https://blog.bitbox.swiss/en/the-pitfalls-of-multisig-when-using-hardware-wallets/" }
 relatedTerms: ["seed-phrase", "bip-39", "bip-32", "shamir-secret-sharing", "multisig", "inheritance-seed-backup", "hardware-seed-vault"]
 hasInteractive: []
+downloads:
+  - { label: "Seed words backup sheet, 12 words (PDF)", file: "downloads/seed-backup-12-word.pdf" }
+  - { label: "Seed words backup sheet, 18 words (PDF)", file: "downloads/seed-backup-18-word.pdf" }
+  - { label: "Seed words backup sheet, 20 words (PDF)", file: "downloads/seed-backup-20-word.pdf" }
+  - { label: "Seed words backup sheet, 24 words (PDF)", file: "downloads/seed-backup-24-word.pdf" }
+  - { label: "Passphrase record sheet (PDF)", file: "downloads/wallet-passphrase-record.pdf" }
+  - { label: "Shamir backup share cards, 20 and 33 words (PDF)", file: "downloads/shamirs-secret-sharing-backup.pdf" }
 ogImage: "/diagrams/og/seed-backup.jpg?v=2"
 ogImageAlt: "Four generations of Trezor hardware wallets in a row on light wood, oldest to newest: the two-button Model One, the touchscreen Model T, the Safe 3, and the larger touchscreen Safe 5. The hardware keeps changing; the seed backup you make today has to outlive all of it."
 ---
@@ -84,6 +91,8 @@ Paper backup best practices:
 - Multiple copies in physically separated locations.
 - Tamper-evident envelope if you want to know whether it has been seen.
 
+This site has printable sheets for it: [12 words](/downloads/seed-backup-12-word.pdf), [18 words](/downloads/seed-backup-18-word.pdf) and [24 words](/downloads/seed-backup-24-word.pdf). Each prints three cards to cut apart, one for each copy.
+
 For wallets under five figures, paper is reasonable. For more, you want metal.
 
 You can try a paper backup with nothing at stake. The step below shows you the 12 words of a practice wallet, has you write them down, and asks for three of them back to check your paper. Typing them into that page is safe for one reason only: they guard practice coins that are worth nothing. Never use those 12 words for real bitcoin. They have been on a web page.
@@ -139,6 +148,8 @@ Passphrase best practices:
 - Do not rely on remembering it. Human memory is a worse storage medium than steel. [Brain Wallets](/rabbit-hole/brain-wallets) has the record of what happened to people who kept the whole key in their heads.
 - Test recovery with the passphrase before depositing real funds.
 
+A passphrase has to be written exactly, capitals and spaces included. The [passphrase record sheet](/downloads/wallet-passphrase-record.pdf) has a box for each character.
+
 For high-value wallets, a passphrase is standard practice. For low-value wallets, it adds risk without much gain.
 
 ## 6. Shamir Secret Sharing (SLIP 39)
@@ -162,6 +173,8 @@ Use cases:
 - **Operational.** A business holds shares with key principals; M-of-N approves a spend.
 
 Hardware wallets that support SLIP-39 include Trezor and a few other devices (via different paths). Some software wallets support it; most do not.
+
+Shares are 20 words long, or 33 for a larger secret. The [share cards](/downloads/shamirs-secret-sharing-backup.pdf) have a page for each length. A 20-word backup that is a single share, which restores the wallet by itself, has [a sheet of its own](/downloads/seed-backup-20-word.pdf).
 
 Tradeoffs:
 - **Adds complexity.** More to back up, more to coordinate.

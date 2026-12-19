@@ -1,0 +1,390 @@
+{
+  "about": "Original research on LearnBitcoin: counts and measurements we made ourselves, each with the data to check it. Read by learnbitcoin-web (src/lib/research.mjs) for /research/original, the Data and Downloads list and the Cite this box. A study is listed only while its home page is live. Every figure here is in the page it names: change the page first, then this file.",
+  "studies": [
+    {
+      "id": "quantum-exposure",
+      "title": "Quantum exposure: the bitcoin whose public key is already known",
+      "with": "ChainQuery",
+      "home": {
+        "href": "https://chainquery.com/reports/quantum-exposure",
+        "label": "The quantum exposure report, on ChainQuery"
+      },
+      "explained": [
+        {
+          "href": "/rabbit-hole/quantum-and-bitcoin",
+          "label": "Quantum and Bitcoin"
+        },
+        {
+          "href": "/rabbit-hole/address-reuse",
+          "label": "Use It Once: Why Reusing a Bitcoin Address Is Dangerous"
+        }
+      ],
+      "finding": "A count, made again every week, of the bitcoin held at addresses whose public key can already be read from the chain, broken down by kind of address, balance, age and concentration. Each week's figure is published with the block it was counted at.",
+      "measured": "Every week",
+      "method": "Counted from every unspent output of our own Bitcoin Core node. The report lists what the count leaves out.",
+      "published": "2026-06-11",
+      "links": [
+        {
+          "href": "https://chainquery.com/reports/quantum-quarterly/baseline_2026.pdf",
+          "label": "The 2026 baseline report (PDF)"
+        }
+      ],
+      "citedBy": [
+        {
+          "who": "21Shares",
+          "date": "2026-12-03",
+          "url": "https://www.21shares.com/en-us/insights/bitcoin-quantum-computing"
+        },
+        {
+          "who": "PostQuantum.com",
+          "date": "2026-12-01",
+          "url": "https://postquantum.com/security-pqc/ethereum-bitcoin-post-quantum-deadlines/"
+        },
+        {
+          "who": "BitDevs NYC, Socratic Seminar 159",
+          "date": "2026-06-18",
+          "url": "https://bitdevs.org/2026-06-18-socratic-seminar-159"
+        }
+      ],
+      "cite": "ChainQuery. \"Bitcoin Quantum Exposure.\" ChainQuery.com, counted again every week: give the date and the block of the figure you use. https://chainquery.com/reports/quantum-exposure"
+    },
+    {
+      "id": "casascius-coins",
+      "title": "Casascius coins: how many are still sealed",
+      "home": {
+        "href": "/rabbit-hole/casascius-physical-bitcoins",
+        "label": "Casascius: A Bitcoin You Can Hold"
+      },
+      "finding": "Of the 27,834 Casascius coins and bars on the tracker's lists that were ever paid into, 16,906 had never been spent from when the chain stood at block 979,882. They held 33,203 BTC.",
+      "measured": "December 12, 2026",
+      "block": 979882,
+      "method": "All 61,560 addresses on the maker's own signed list, each followed on the chain to its first payment and its first spend.",
+      "published": "2026-12-12",
+      "files": [
+        {
+          "file": "casascius-coins-addresses.csv",
+          "what": "Every listed address that was ever paid into: the piece, its first payment, its first spend and its balance at block 979,882"
+        },
+        {
+          "file": "casascius-coins-by-denomination.csv",
+          "what": "Pieces listed, spent from and never spent from, by denomination"
+        },
+        {
+          "file": "casascius-coins-by-month.csv",
+          "what": "Pieces first paid into and first spent from, month by month, September 2011 to December 2026"
+        },
+        {
+          "file": "casascius-coins-days-2026.csv",
+          "what": "First spends day by day, September 1 to December 12, 2026"
+        },
+        {
+          "file": "casascius-coins-readme.txt",
+          "what": "What is in the Casascius files, where the addresses come from and how they were counted"
+        }
+      ],
+      "citedBy": [
+        {
+          "who": "CoinDesk",
+          "date": "2026-12-13",
+          "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
+        },
+        {
+          "who": "StalkChain",
+          "date": "2026-12-14",
+          "url": "https://stalkchain.com/news/casascius-coins-634-btc-31m-dormant-move"
+        }
+      ]
+    },
+    {
+      "id": "miner-pay",
+      "title": "Who pays the miners: the fees in every block since 2009",
+      "home": {
+        "href": "/rabbit-hole/who-pays-the-miners",
+        "label": "Who Pays the Miners?"
+      },
+      "finding": "In 351 of the 980,310 blocks from 2009 to December 15, 2026, the fees were larger than the new coins. In 2026 the top 1% of transactions paid 38% of all the fees, and the cheaper half paid 3.4%.",
+      "measured": "December 15, 2026",
+      "block": 980309,
+      "method": "The fees of every block from 0 to 980,309, taken as what the block's miner claimed less the new coins the rules allowed, and every one of the 205 million transactions of 2026.",
+      "published": "2026-12-17",
+      "files": [
+        {
+          "file": "miner-pay-by-year.csv",
+          "what": "Blocks, transactions, fees and new coins for each year, 2009 to December 15, 2026"
+        },
+        {
+          "file": "miner-pay-by-day.csv",
+          "what": "Blocks, transactions, fees and new coins for each day, 2009 to December 15, 2026"
+        },
+        {
+          "file": "miner-pay-fees-above-new-coins.csv",
+          "what": "The 351 blocks whose fees were larger than their new coins"
+        },
+        {
+          "file": "miner-pay-who-pays.csv",
+          "what": "How the fees are spread over the transactions, by year"
+        },
+        {
+          "file": "miner-pay-by-kind.csv",
+          "what": "The fees by kind of transaction, by year"
+        },
+        {
+          "file": "miner-pay-readme.txt",
+          "what": "What is in the miner pay files and what the count calls fees"
+        }
+      ]
+    },
+    {
+      "id": "time-warp-seams",
+      "title": "Time warp: every retarget seam in Bitcoin's history",
+      "home": {
+        "href": "/rabbit-hole/time-warp",
+        "label": "The Time Warp: How Lying About the Time Could Break Bitcoin's Difficulty"
+      },
+      "finding": "At all 483 difficulty retargets from block 2,016 to block 973,728, the first block of the new window was stamped earlier than the last block of the old one ten times. The worst was 18 minutes 47 seconds, at block 203,616 on October 16, 2012.",
+      "measured": "November 2, 2026",
+      "block": 973728,
+      "method": "The time stamps on both sides of every retarget, read from our own Bitcoin Core node, and a simulation that reproduces all 483 retargets exactly before it models an attack.",
+      "published": "2026-11-05",
+      "files": [
+        {
+          "file": "time-warp-seams.csv",
+          "what": "Every retarget seam on mainnet, blocks 2,016 to 973,728"
+        },
+        {
+          "file": "time-warp-simulation.csv",
+          "what": "The time warp simulation, window by window, with Bitcoin Core's retarget arithmetic"
+        }
+      ],
+      "citedBy": [
+        {
+          "who": "Bitcoin Optech Newsletter #434",
+          "date": "2026-12-04",
+          "url": "https://bitcoinops.org/en/newsletters/2026/12/04/"
+        }
+      ]
+    },
+    {
+      "id": "life-of-a-bitcoin",
+      "title": "The first bitcoin ever sent, followed by three rules",
+      "home": {
+        "href": "/rabbit-hole/life-of-a-bitcoin",
+        "label": "The Life of a Bitcoin"
+      },
+      "finding": "The 50 BTC of block 9, which made the first payment between two people, ends in three different places under three tracing rules. Followed by share, it lies in 129 pieces that hold about 43 of the 50 bitcoin, and 87,889 specks.",
+      "measured": "November 2026",
+      "method": "Three block rewards followed forward through every transaction by three stated rules: the biggest output, first in first out, and a share of everything.",
+      "published": "2026-12-03",
+      "files": [
+        {
+          "file": "life-of-a-bitcoin-paths.csv",
+          "what": "Every step of every path: three rewards by two rules, 1,015 steps"
+        },
+        {
+          "file": "life-of-a-bitcoin-cloud-by-year.csv",
+          "what": "The block 9 reward followed by share, at each year's end"
+        },
+        {
+          "file": "life-of-a-bitcoin-resting.csv",
+          "what": "The 129 outputs that hold at least a thousandth of a bitcoin of the block 9 reward"
+        },
+        {
+          "file": "life-of-a-bitcoin-readme.txt",
+          "what": "What is in the Life of a Bitcoin files, and the three rules, exactly"
+        }
+      ]
+    },
+    {
+      "id": "bitcoin-faucet-2010",
+      "title": "The 2010 Bitcoin Faucet, audited",
+      "home": {
+        "href": "/rabbit-hole/bitcoin-faucet-2010",
+        "label": "The Bitcoin Faucet: Five Bitcoin for Anyone Who Asked"
+      },
+      "finding": "The faucet took in 19,724 BTC in 2,696 payments, at least 9,643 of them from Gavin Andresen's own wallet. Of its 2,448 payouts of five bitcoin, 789 had never moved at block 976,691.",
+      "measured": "November 20, 2026",
+      "block": 976691,
+      "method": "Every payment into the faucet's two wallets and every payment out, blocks 40,000 to 216,500, checked against the 23 balances its own page and forum posts gave.",
+      "published": "2026-11-24",
+      "files": [
+        {
+          "file": "bitcoin-faucet-2010-five-btc.csv",
+          "what": "Every payout of 5 BTC, and whether it had been spent as of block 976,691"
+        },
+        {
+          "file": "bitcoin-faucet-2010-payments-in.csv",
+          "what": "Every payment into the faucet's wallets, with its source"
+        },
+        {
+          "file": "bitcoin-faucet-2010-months.csv",
+          "what": "The faucet month by month: payments in by source, payouts by size, fees"
+        },
+        {
+          "file": "bitcoin-faucet-2010-days.csv",
+          "what": "The faucet day by day: payouts on each of the 789 days it paid"
+        },
+        {
+          "file": "bitcoin-faucet-2010-checkpoints.csv",
+          "what": "The 23 moments when the faucet's page or a forum post gave its balance, beside the balance counted on the chain"
+        },
+        {
+          "file": "bitcoin-faucet-2010-readme.txt",
+          "what": "What is in the faucet files, column by column"
+        }
+      ]
+    },
+    {
+      "id": "brain-wallets",
+      "title": "Brain wallets: how fast a guessed phrase is emptied",
+      "home": {
+        "href": "/rabbit-hole/brain-wallets",
+        "label": "Brain Wallets: Why a Passphrase You Made Up Is a Key Someone Can Guess"
+      },
+      "finding": "For 39 brain wallet addresses we read every payment, 1,150 in all. All 112 that arrived in 2025 and 2026 were spent in the block that confirmed them.",
+      "measured": "November 9, 2026",
+      "method": "32 passphrases and their 64 addresses, and the full payment history of the 39 addresses whose history could be read.",
+      "published": "2026-11-12",
+      "files": [
+        {
+          "file": "brain-wallets-phrases.csv",
+          "what": "32 passphrases and their 64 addresses: payments in, BTC received and balances"
+        },
+        {
+          "file": "brain-wallets-deposits.csv",
+          "what": "Every payment to 39 of those addresses, with the block that confirmed it and the block that spent it, 1,150 rows"
+        }
+      ]
+    },
+    {
+      "id": "p2pool-coinbases",
+      "title": "P2Pool: every block the pool ever found",
+      "home": {
+        "href": "/glossary/p2pool",
+        "label": "P2Pool, in the glossary"
+      },
+      "finding": "2,545 blocks carry P2Pool's mark, the first on August 23, 2011. The most payouts in one block was 553, in block 236,962.",
+      "measured": "November 11, 2026",
+      "method": "Every coinbase transaction with P2Pool's donation output, read from our own Bitcoin Core node.",
+      "published": "2026-11-11",
+      "files": [
+        {
+          "file": "p2pool-coinbases.csv",
+          "what": "The coinbase transaction of every P2Pool block, 2,545 rows: outputs, payouts, size and smallest payout for each block"
+        }
+      ]
+    },
+    {
+      "id": "crash-course-2013",
+      "title": "The network on one evening in 2013, and now",
+      "home": {
+        "href": "/rabbit-hole/crash-course-2013",
+        "label": "The Crash Course: Andreas Antonopoulos's 2013 Bitcoin Lesson, Retold"
+      },
+      "finding": "The filmed lesson is dated from the chain to the evening of August 26, 2013, at block 254,412. Between that block and block 975,500 the hash rate grew 1.8 million times, and fees were under 1% of miner income at both.",
+      "measured": "November 12, 2026",
+      "block": 975500,
+      "method": "Six readings of the network taken at block 254,412 and again at block 975,500, from our own Bitcoin Core node.",
+      "published": "2026-11-19",
+      "files": [
+        {
+          "file": "crash-course-2013-then-and-now.csv",
+          "what": "Readings at block 254,412 and block 975,500 and for the day before each"
+        },
+        {
+          "file": "crash-course-2013-hashrate.csv",
+          "what": "The 31 difficulty periods that began in 2013: difficulty, average time between blocks, hash rate"
+        }
+      ]
+    },
+    {
+      "id": "pq-block-weight",
+      "title": "Block space under larger signatures, on 2026's real transactions",
+      "home": {
+        "href": "https://delvingbitcoin.org/t/3559/43",
+        "label": "Our note on Delving Bitcoin"
+      },
+      "finding": "Plain payments and sweeps used 57% of the block weight limit in 2026. Weighed again as if every input were spent from a P2MR-style output, the same transactions take 59% with today's signatures, 72% with P-521, 123% with a 548-byte SHRINCS signature and 787% with a 5,777-byte one.",
+      "measured": "December 2026",
+      "block": 980301,
+      "method": "Every tenth block from 930,341 to 980,301, 4,997 blocks, re-weighed transaction by transaction. The script is published with the data.",
+      "published": "2026-12-16",
+      "files": [
+        {
+          "file": "pq-block-weight-2026.csv",
+          "what": "One row for each block and kind of transaction: weight today and under six signature cases"
+        },
+        {
+          "file": "pq-block-weight-2026-script.txt",
+          "what": "The script that made the post-quantum block weight file, with what it keeps, changes and loses"
+        }
+      ],
+      "cite": "LearnBitcoin. \"Block space under larger signatures, on 2026's real transactions.\" Posted to Delving Bitcoin, December 16, 2026. Every tenth block from 930,341 to 980,301. https://delvingbitcoin.org/t/3559/43"
+    }
+  ],
+  "reports": {
+    "with": "ChainQuery",
+    "about": "Live reports from the same node, on ChainQuery, our sister site. Each is recounted on a schedule, so cite the date you read it.",
+    "list": [
+      {
+        "href": "https://chainquery.com/reports/distribution",
+        "label": "Distribution",
+        "what": "How the supply is spread across addresses, by balance. Weekly."
+      },
+      {
+        "href": "https://chainquery.com/reports/utxo-repartition",
+        "label": "Unspent outputs by type",
+        "what": "Every unspent output by kind, with the multisig rules in use. Weekly."
+      },
+      {
+        "href": "https://chainquery.com/reports/hodl-waves",
+        "label": "HODL waves",
+        "what": "Every unspent output by age, with the bitcoin in each age band."
+      },
+      {
+        "href": "https://chainquery.com/reports/cdd",
+        "label": "Coin days destroyed",
+        "what": "How long each day's spent coins had sat still, over the whole history."
+      },
+      {
+        "href": "https://chainquery.com/reports/coin-velocity",
+        "label": "Coin velocity",
+        "what": "Ninety days of coin days destroyed, over the supply."
+      },
+      {
+        "href": "https://chainquery.com/reports/supply",
+        "label": "Supply",
+        "what": "Coins issued, percent mined, the block subsidy and yearly issuance."
+      },
+      {
+        "href": "https://chainquery.com/reports/halvings",
+        "label": "Halvings",
+        "what": "Past and projected halvings, with the supply curve."
+      },
+      {
+        "href": "https://chainquery.com/reports/difficulty",
+        "label": "Difficulty",
+        "what": "Mining difficulty, the current period and the estimated next change."
+      },
+      {
+        "href": "https://chainquery.com/reports/fee-pressure",
+        "label": "Fee pressure",
+        "what": "Fee tiers and the backlog of waiting transactions, live."
+      },
+      {
+        "href": "https://chainquery.com/reports/mempool",
+        "label": "Mempool",
+        "what": "Waiting transactions by fee rate, with fee estimates, live."
+      }
+    ]
+  },
+  "unlisted": [
+    {
+      "file": "bitcoin-whitepaper.pdf",
+      "why": "The same file as /bitcoin.pdf, which is the one we list. Kept for the links that already lead here."
+    },
+    {
+      "file": "privacy-checklist.pdf",
+      "why": "An older sheet. bitcoin-privacy-best-practices.pdf covers the same ground and is the one the privacy chapter offers. Kept for the links that already lead here."
+    }
+  ]
+}

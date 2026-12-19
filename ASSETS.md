@@ -350,3 +350,18 @@ Some widgets accept props. For example, `UnitsVisualization` takes a `unit` and 
 ```
 
 When a widget is new to you, check the `.svelte` source in the web repo for the `export let` declarations to see what it accepts.
+
+## Printable sheets (PDF)
+
+Sheets a reader prints and fills in by hand. They live in `downloads/` and are served at `/downloads/<file>`. Each is one US Letter page (or two) whose live area also fits A4, with the site's own fonts embedded, drawn by `_scratch/research-hub-2026-12-19/printables/make_sheets.py` (HTML printed by Chromium; `make_sheets.py <web repo> <out folder>`). Change the words in that script and draw again: never edit a PDF by hand. A sheet is listed under "Data and downloads" on `/research` only while a live page links it, so each has a home chapter.
+
+| File | What | Home |
+|---|---|---|
+| `seed-backup-12-word.pdf`, `seed-backup-18-word.pdf`, `seed-backup-24-word.pdf` | Three cut-apart cards for one seed phrase: numbered lines, the three rules, date and copy number. The 12-word sheet also has "Before any coins go in". | [rabbit-holes/seed-backup-strategies section 3](rabbit-holes/seed-backup-strategies.mdx); the 12-word sheet also from [journey/be-your-own-bank](journey/be-your-own-bank.md) |
+| `seed-backup-20-word.pdf` | The same for a 20-word backup that is a single SLIP 39 share. | seed-backup-strategies section 6 |
+| `shamirs-secret-sharing-backup.pdf` | SLIP 39 share cards: page 1 for 20-word shares (three cards), page 2 for 33-word shares (two cards), each with "Share _ of _" and how many rebuild the wallet. | seed-backup-strategies section 6 |
+| `wallet-passphrase-record.pdf` | Three cut-apart cards with 50 boxes, one character each, a mark for spaces and a character count. | seed-backup-strategies section 5 |
+| `bitcoin-letter-of-instructions.pdf` | A two-page letter to fill in for one chosen person: the rules for them, what is held, the wallet, where each thing is kept (never what it is), who to ask, and notes for the writer. Its words follow the chapter. | [rabbit-holes/multisig-and-inheritance "The practical half"](rabbit-holes/multisig-and-inheritance.mdx) |
+| `multisig-set-up-record-cover-sheet.pdf` | A cover sheet to staple to a multisig wallet's printed set-up record: the rule, which device is which key, the first receive address, the checks of step 6. It does not replace the record. | multisig-and-inheritance "What to back up" |
+
+The sheets before December 19, 2026 (12, 18 and 24 words, Shamir, passphrase) came over from the old site; these replace them at the same addresses. `privacy-checklist.pdf` and `bitcoin-whitepaper.pdf` stay in `downloads/` for old links and are listed nowhere on purpose (`unlisted` in `data/research.json`).

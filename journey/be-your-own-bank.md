@@ -4,7 +4,7 @@ slug: be-your-own-bank
 draft: false
 status: live
 published: "2026-05-15"
-updated: "2026-11-18"
+updated: "2026-12-19"
 reviewedAt: "2026-11-16"
 order: 5
 goDeeper: ["mt-gox-ftx-graveyard", "brain-wallets", "seed-backup-strategies"]
@@ -70,6 +70,8 @@ Four rules.
 2. **Never typed into a website, an email or a message.** Treat any page that asks for real words as a scam, with no exception. The only words you ever type into a web page are the ones this site's practice wallet made.
 3. **Never given, shown or read out to anyone.** No company and no helper needs your words, not even three of them. Someone who asks is trying to take your coins, however kind or official they sound.
 4. **In more than one place.** Then one fire or one burglary does not take the only copy. Whoever finds the paper has the coins, so keep it out of a visitor's sight, and not in a notebook you take out often.
+
+If you would like a sheet to write the words on, this site has [one to print](/downloads/seed-backup-12-word.pdf).
 
 Real words go into one place only: your own wallet, on its own screen, when you set it up or bring it back yourself. And do not use a web page as a wallet for real bitcoin.
 
