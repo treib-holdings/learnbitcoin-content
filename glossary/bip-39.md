@@ -53,7 +53,7 @@ Most wallets offer 12 or 24. Both are far beyond guessing, provided the wallet m
 
 ## The word list
 
-The English list has 2,048 words, from "abandon" to "zoo", and it is public: [the list on GitHub](https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt). Anyone can read it. What protects a wallet is which words it drew, and in what order.
+The English list has 2,048 words, from "abandon" to "zoo", and it is public: [the list on GitHub](https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt). Anyone can read it. What protects a wallet is which words it drew, and in what order. [The BIP 39 word list](/bip39-word-list) on this site shows all 2,048, numbered, with a box to look a word up.
 
 The authors set three rules for a good list. Typing the first four letters must be enough to identify a word, so a word can be written or stamped as four letters and still read back. Similar pairs such as "build" and "built" or "woman" and "women" are left out. And the list is sorted, so software can search it quickly. Words run from three letters to eight; a three-letter word such as "zoo" is simply complete.
 

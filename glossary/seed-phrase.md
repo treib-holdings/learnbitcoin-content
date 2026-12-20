@@ -55,7 +55,7 @@ It goes by several names. Wallets say recovery phrase, seed words or mnemonic; t
 
 ## How a seed phrase works
 
-It starts with a random number the wallet makes: 128 bits for 12 words, 256 bits for 24. BIP 39 adds a short checksum to the end, cuts the bits into pieces of 11, and looks each piece up in a fixed list of 2,048 words (2,048 is 2^11, so every word stands for one 11-bit number). The BIP 39 entry covers the word list and the checksum in detail.
+It starts with a random number the wallet makes: 128 bits for 12 words, 256 bits for 24. BIP 39 adds a short checksum to the end, cuts the bits into pieces of 11, and looks each piece up in a fixed list of 2,048 words (2,048 is 2^11, so every word stands for one 11-bit number). The BIP 39 entry covers the word list and the checksum in detail. All 2,048 words are on one page: [the BIP 39 word list](/bip39-word-list).
 
 To open the wallet, software runs the words through a deliberately slow function, PBKDF2 with 2,048 rounds of HMAC-SHA512, and gets a 512-bit seed. [BIP 32](/glossary/bip-32) turns that seed into a master key and then into a tree of child keys, one for each address. Nothing in the chain is random after the first step. The same words always give the same keys, on any wallet that follows both standards.
 
