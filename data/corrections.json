@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-20-burn-address",
+    "date": "2026-12-20",
+    "page": "/glossary/burn-address",
+    "title": "Burn Address",
+    "wrong": "The entry said a burn address is one whose private key is 'provably unknown', called some of them 'mathematically-impossible addresses' and gave the SHA-256 of the word burn as a way to make one. It put lost bitcoin at 3 to 4 million BTC as 'best estimates', credited to Glassnode and Chainalysis with no source. It also said that sidechains had made people burn BTC to start them, and that governments occasionally destroy seized coins by sending them to a burn address.",
+    "fixed": "No key is known for a burn address, and that is not proof that none exists: in the words of a Bitcoin Core developer, such addresses 'technically have a private key'. The entry now says so, and says that an OP_RETURN output is the provable way to destroy coins. Its examples are now the eater address, the all-zero address and the address Counterparty's developers set up in January 2014, each with a source. Published estimates of lost bitcoin run from about 1.4 million to 3.8 million BTC, most of them by a rule about how long coins have sat still. We found no case of a government sending seized bitcoin to a burn address, and that line is gone.",
+    "commit": "fdf0357",
+    "source": "https://bitcoin.stackexchange.com/a/55131"
+  },
+  {
     "id": "2026-12-18-casascius-physical-bitcoins",
     "date": "2026-12-18",
     "page": "/rabbit-hole/casascius-physical-bitcoins",
