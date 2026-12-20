@@ -1,5 +1,6 @@
 ---
 title: "GUI Miner"
+searchTitle: "GUI Miner (GUIMiner): Early Bitcoin Mining Software"
 slug: gui-miner
 draft: false
 shortDefinition: "An older front-end application for CPU/GPU mining in Bitcoin's early era, now obsolete with ASICs dominant."

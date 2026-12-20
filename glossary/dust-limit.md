@@ -1,5 +1,6 @@
 ---
 title: "Dust Limit"
+searchTitle: "Bitcoin Dust Limit: Why Nodes Reject Tiny Outputs"
 slug: dust-limit
 draft: false
 updated: "2026-10-22"

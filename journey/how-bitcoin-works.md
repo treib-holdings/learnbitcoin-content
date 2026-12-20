@@ -1,5 +1,7 @@
 ---
 title: "How a Payment Works"
+searchTitle: "How Does Bitcoin Work? One Payment, Start to Final"
+searchDescription: "Follow one Bitcoin payment from the tap to final. You send one yourself with practice coins, see what it spent, and watch it become final."
 slug: how-bitcoin-works
 draft: false
 status: live

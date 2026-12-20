@@ -1,5 +1,6 @@
 ---
 title: "BIP 30"
+searchTitle: "BIP 30: The Duplicate Transactions Rule, Explained"
 slug: bip-30
 draft: false
 updated: "2026-10-09"

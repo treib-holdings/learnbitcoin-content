@@ -1,5 +1,7 @@
 ---
 title: "Keys: What You Actually Hold"
+searchTitle: "Bitcoin Keys and the 12 Words: What You Actually Hold"
+searchDescription: "What the 12 words are, the four rules for keeping them, and the two main ways people hold bitcoin, practiced with a wallet whose coins are worth nothing."
 slug: be-your-own-bank
 draft: false
 status: live

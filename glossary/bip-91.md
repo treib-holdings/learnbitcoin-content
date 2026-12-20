@@ -1,5 +1,6 @@
 ---
 title: "BIP 91"
+searchTitle: "BIP 91: Reduced Threshold SegWit MASF, Explained"
 slug: bip-91
 draft: false
 updated: "2026-10-10"

@@ -1,5 +1,6 @@
 ---
 title: "Double Spend"
+searchTitle: "Double Spend: The Problem Bitcoin Was Designed to Solve"
 slug: double-spend
 draft: false
 updated: "2026-10-09"

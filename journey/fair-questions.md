@@ -1,5 +1,7 @@
 ---
 title: "Fair Questions"
+searchTitle: "Is Bitcoin a Scam? Fair Questions, Straight Answers"
+searchDescription: "Is it a scam? Who runs it? Can it be shut down? Straight answers to the questions a careful person asks about Bitcoin, with sources you can check."
 slug: fair-questions
 draft: false
 status: live

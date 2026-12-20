@@ -1,5 +1,6 @@
 ---
 title: "BIP 75 (Payment Protocol Enhancements)"
+searchTitle: "BIP 75: Out of Band Address Exchange, Explained"
 slug: bip-75-payment-protocol-enhancements
 draft: false
 shortDefinition: "Extended BIP 70 with identity verification and communication improvements, but never achieved widespread use."

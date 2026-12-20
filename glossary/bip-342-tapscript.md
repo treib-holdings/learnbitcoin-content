@@ -1,5 +1,6 @@
 ---
 title: "BIP 342 (Tapscript)"
+searchTitle: "BIP 342: Validation of Taproot Scripts (Tapscript)"
 slug: bip-342-tapscript
 draft: false
 updated: "2026-09-17"

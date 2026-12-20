@@ -1,5 +1,6 @@
 ---
 title: "Pruning Mode"
+searchTitle: "Pruning Mode: A Bitcoin Full Node on a Small Disk"
 slug: pruning-mode
 draft: false
 updated: "2026-10-10"

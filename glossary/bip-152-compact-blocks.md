@@ -1,5 +1,6 @@
 ---
 title: "BIP 152 (Compact Blocks)"
+searchTitle: "BIP 152: Compact Block Relay, Explained"
 slug: bip-152-compact-blocks
 draft: false
 shortDefinition: "A method allowing nodes to propagate newly mined blocks using short transaction IDs, reducing bandwidth use."

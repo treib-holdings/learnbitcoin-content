@@ -1,5 +1,6 @@
 ---
 title: "BIP 300 (Drivechains)"
+searchTitle: "BIP 300: Hashrate Escrows (Drivechains), Explained"
 slug: bip-300-drivechains
 draft: false
 shortDefinition: "Proposes a mechanism called 'drivechains'-merge-mined, two-way-pegged sidechains for extending Bitcoin functionality."

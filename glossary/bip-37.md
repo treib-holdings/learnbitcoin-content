@@ -1,5 +1,6 @@
 ---
 title: "BIP 37"
+searchTitle: "BIP 37: Connection Bloom Filtering, Explained"
 slug: bip-37
 draft: false
 shortDefinition: "Introduced Bloom filters for lightweight wallets, later criticized for privacy leaks and mostly replaced by BIP 157/158."

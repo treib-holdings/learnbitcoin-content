@@ -1,5 +1,6 @@
 ---
 title: "Hardware Wallet"
+searchTitle: "What Is a Hardware Wallet? Keys Kept Off Your Computer"
 slug: hardware-wallet
 draft: false
 updated: "2026-11-17"

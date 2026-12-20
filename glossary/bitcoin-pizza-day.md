@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin Pizza Day"
+searchTitle: "Bitcoin Pizza Day: 10,000 BTC for Pizza on May 22, 2010"
 slug: bitcoin-pizza-day
 draft: false
 updated: "2026-12-17"

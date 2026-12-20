@@ -1,5 +1,7 @@
 ---
 title: "Why It Was Made"
+searchTitle: "Why Bitcoin Was Created: What Happens to a Dollar"
+searchDescription: "What happens to a dollar over time, who decides, and the different rule Bitcoin follows: the problem Bitcoin was made to solve, and what its answer costs."
 slug: why-money-is-broken
 draft: false
 status: live

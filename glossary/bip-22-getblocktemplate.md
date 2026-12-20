@@ -1,5 +1,6 @@
 ---
 title: "BIP 22 (getblocktemplate)"
+searchTitle: "BIP 22: getblocktemplate, Explained"
 slug: bip-22-getblocktemplate
 draft: false
 shortDefinition: "A proposal for an RPC method giving miners raw block data to assemble their own candidate blocks instead of relying on getwork."

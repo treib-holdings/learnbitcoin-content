@@ -1,5 +1,6 @@
 ---
 title: "What Happened in 1971 (The Nixon Shock)"
+searchTitle: "What Happened in 1971? The Nixon Shock, Explained"
 slug: what-happened-in-1971
 linkText:
   - "gold window"

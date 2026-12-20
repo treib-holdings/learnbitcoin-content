@@ -1,5 +1,6 @@
 ---
 title: "BIP 155 (Addr v2)"
+searchTitle: "BIP 155: The addrv2 Message, Explained"
 slug: bip-155-addr-v2
 draft: false
 shortDefinition: "Extended the network address format to support longer addresses (e.g., Tor v3) in P2P messages."

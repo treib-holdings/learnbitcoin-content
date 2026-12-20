@@ -1,5 +1,6 @@
 ---
 title: "BIP 102 (2MB Block Size)"
+searchTitle: "BIP 102: Block Size Increase to 2 MB, Explained"
 slug: bip-102-2mb-block-size
 draft: false
 shortDefinition: "A short-lived proposal to increase Bitcoin's block size to 2 MB, reflecting earlier scaling contention."

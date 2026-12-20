@@ -1,5 +1,6 @@
 ---
 title: "BIP 42"
+searchTitle: "BIP 42: A Finite Monetary Supply for Bitcoin, Explained"
 slug: bip-42
 draft: false
 updated: "2026-10-09"

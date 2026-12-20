@@ -1,5 +1,6 @@
 ---
 title: "BIP 69"
+searchTitle: "BIP 69: Lexicographical Indexing of Inputs and Outputs"
 slug: bip-69
 draft: false
 shortDefinition: "Recommends a canonical ordering of inputs and outputs to reduce malleability and enhance privacy, though it's not mandatory."

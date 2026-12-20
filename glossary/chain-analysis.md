@@ -1,5 +1,6 @@
 ---
 title: "Chain Analysis"
+searchTitle: "Chain Analysis: How Bitcoin Transactions Are Traced"
 slug: chain-analysis
 draft: false
 updated: "2026-10-15"

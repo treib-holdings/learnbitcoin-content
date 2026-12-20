@@ -1,5 +1,6 @@
 ---
 title: "BIP 68 (Relative Locktime)"
+searchTitle: "BIP 68: Relative Lock-Time by Sequence Number, Explained"
 slug: bip-68-relative-locktime
 draft: false
 shortDefinition: "Enables transactions to define time locks based on the age of inputs, used alongside OP_CHECKSEQUENCEVERIFY."

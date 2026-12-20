@@ -1,5 +1,6 @@
 ---
 title: "BIP 339 (WTXID Relay)"
+searchTitle: "BIP 339: WTXID-Based Transaction Relay, Explained"
 slug: bip-339-wtxid-relay
 draft: false
 shortDefinition: "P2P negotiation for wtxid-based transaction relay, replacing txid-based INV messages and closing a witness-malleability relay gap."

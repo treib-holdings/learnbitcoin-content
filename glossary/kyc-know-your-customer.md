@@ -1,5 +1,6 @@
 ---
 title: "KYC (Know Your Customer)"
+searchTitle: "KYC (Know Your Customer) in Bitcoin: What It Means"
 slug: kyc-know-your-customer
 draft: false
 updated: "2026-11-17"

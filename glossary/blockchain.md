@@ -1,5 +1,6 @@
 ---
 title: "Blockchain"
+searchTitle: "What Is a Blockchain? Bitcoin's Chain of Blocks, Explained"
 slug: blockchain
 draft: false
 updated: "2026-10-09"

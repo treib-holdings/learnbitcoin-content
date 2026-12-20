@@ -644,6 +644,45 @@ of its English source, and the same step fails if the two differ. The
 three ids are permanent; the words a page shows for them are interface
 words (`levels` in `interface.json` and in each language's own).
 
+## Search titles
+
+A page's `title` is written for a reader who is already on the site:
+"Seed Phrase", "Halvings", "The Mempool". In a search engine's results
+that is a label, and it does not say what the page answers. So a glossary
+entry, a rabbit hole or a Journey chapter may carry two optional
+frontmatter fields, in any language:
+
+- **`searchTitle`** - the line a results page shows as the page's title.
+  Say what the reader typed and what the page gives: "What Is a Seed
+  Phrase? The 12 or 24 Words Behind a Wallet". 60 characters at most, so
+  it is printed uncut. Do not add the site's name: the build adds
+  "| LearnBitcoin" where the two still fit (45 characters or fewer).
+- **`searchDescription`** - the one or two sentences under that title.
+  Say what the page covers, in plain words, 70 to 160 characters. Leave
+  it out where the short definition or the tagline already does that.
+
+Nothing on the page changes. The heading stays `title`, the deck stays
+the tagline or the short definition, and the share card, the site's own
+search and the cards on other pages keep using those. The two fields go
+into the page's `<title>`, its meta description and the matching
+`og:` and `twitter:` tags.
+
+Rules: they follow the same style rules as everything else (ASCII, no
+price talk, nothing the page does not say). A title must be true of the
+page: a number or a date in it has to stand in the text. Where a rabbit
+hole and a glossary entry cover the same thing, give the search title to
+the rabbit hole and leave the entry's label alone, so the two do not
+compete for one search. Adding or changing these fields is not a
+"meaningful edit": do not bump `updated` for it.
+
+Example:
+
+```yaml
+title: "Seed Phrase"
+searchTitle: "What Is a Seed Phrase? The 12 or 24 Words Behind a Wallet"
+searchDescription: "A seed phrase is 12 or 24 words that back up a whole Bitcoin wallet. How it works, why it is the one thing to protect, and how to store it."
+```
+
 ## Publishing dates
 
 Journey chapters and rabbit holes carry three ISO-date frontmatter

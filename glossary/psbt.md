@@ -1,5 +1,6 @@
 ---
 title: "PSBT (Partially Signed Bitcoin Transaction)"
+searchTitle: "PSBT Explained: Partially Signed Bitcoin Transactions"
 slug: psbt
 draft: false
 updated: "2026-11-17"

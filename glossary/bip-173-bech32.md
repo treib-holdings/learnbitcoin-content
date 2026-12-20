@@ -1,5 +1,6 @@
 ---
 title: "BIP 173 (Bech32)"
+searchTitle: "BIP 173: Bech32 Addresses for Native SegWit, Explained"
 slug: bip-173-bech32
 draft: false
 updated: "2026-11-13"

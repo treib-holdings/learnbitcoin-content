@@ -1,5 +1,6 @@
 ---
 title: "NAV (Net Asset Value)"
+searchTitle: "NAV (Net Asset Value): How a Bitcoin ETF Is Valued"
 slug: nav-net-asset-value
 linkText:
   - "NAV"

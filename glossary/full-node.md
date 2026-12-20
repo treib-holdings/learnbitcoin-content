@@ -1,5 +1,6 @@
 ---
 title: "Full Node"
+searchTitle: "Full Node: What It Checks and Why It Matters"
 slug: full-node
 draft: false
 updated: "2026-11-17"

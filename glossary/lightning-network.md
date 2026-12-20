@@ -1,5 +1,6 @@
 ---
 title: "Lightning Network"
+searchTitle: "Lightning Network Explained: Bitcoin Payments Off-Chain"
 slug: lightning-network
 draft: false
 updated: "2026-11-17"

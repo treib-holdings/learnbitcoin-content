@@ -1,5 +1,6 @@
 ---
 title: "BIP 85"
+searchTitle: "BIP 85: Deterministic Entropy From BIP 32 Keychains"
 slug: bip-85
 draft: false
 updated: "2026-08-03"

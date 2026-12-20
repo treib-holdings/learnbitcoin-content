@@ -1,5 +1,6 @@
 ---
 title: "Transaction"
+searchTitle: "Bitcoin Transactions Explained: Inputs, Outputs, Signatures"
 slug: transaction
 draft: false
 updated: "2026-10-13"

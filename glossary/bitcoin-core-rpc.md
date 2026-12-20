@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin Core RPC"
+searchTitle: "Bitcoin Core RPC: Talking to a Node Over JSON-RPC"
 slug: bitcoin-core-rpc
 draft: false
 updated: "2026-10-02"

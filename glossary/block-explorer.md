@@ -1,5 +1,6 @@
 ---
 title: "Block Explorer"
+searchTitle: "What Is a Block Explorer? Looking Up Bitcoin Transactions"
 slug: block-explorer
 draft: false
 updated: "2026-10-13"

@@ -1,5 +1,6 @@
 ---
 title: "BOLT 11"
+searchTitle: "BOLT 11: The Lightning Invoice Format, Explained"
 slug: bolt-11
 draft: false
 updated: "2026-10-09"

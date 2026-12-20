@@ -1,5 +1,6 @@
 ---
 title: "BIP 66"
+searchTitle: "BIP 66: Strict DER Signatures, Explained"
 slug: bip-66
 draft: false
 updated: "2026-11-17"

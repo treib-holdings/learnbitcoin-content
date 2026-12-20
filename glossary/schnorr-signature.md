@@ -1,5 +1,6 @@
 ---
 title: "Schnorr Signature"
+searchTitle: "Schnorr Signatures in Bitcoin, Explained"
 slug: schnorr-signature
 draft: false
 updated: "2026-10-15"

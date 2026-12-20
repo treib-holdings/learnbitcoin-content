@@ -1,5 +1,6 @@
 ---
 title: "Multisig"
+searchTitle: "Multisig Explained: Bitcoin Wallets That Need Several Keys"
 slug: multisig
 draft: false
 updated: "2026-11-17"

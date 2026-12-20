@@ -1,5 +1,6 @@
 ---
 title: "BIP 47 (Payment Codes)"
+searchTitle: "BIP 47: Reusable Payment Codes, Explained"
 slug: bip-47-payment-codes
 draft: false
 shortDefinition: "A system for reusable payment codes, aiming to improve privacy and avoid static address reuse."

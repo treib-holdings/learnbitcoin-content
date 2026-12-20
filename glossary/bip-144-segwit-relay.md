@@ -1,5 +1,6 @@
 ---
 title: "BIP 144 (SegWit Relay)"
+searchTitle: "BIP 144: Segregated Witness Peer Services, Explained"
 slug: bip-144-segwit-relay
 draft: false
 shortDefinition: "Defines new P2P message types (e.g., witnessTx) for relaying SegWit data across the network."

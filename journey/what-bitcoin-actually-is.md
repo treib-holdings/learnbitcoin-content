@@ -1,5 +1,7 @@
 ---
 title: "What Bitcoin Is"
+searchTitle: "What Is Bitcoin? Plain Words, Nothing to Buy"
+searchDescription: "What Bitcoin is, who runs it and how you hold it, in plain words. You try it yourself with practice coins that are worth nothing."
 slug: what-bitcoin-actually-is
 draft: false
 status: live

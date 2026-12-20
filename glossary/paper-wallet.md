@@ -1,5 +1,6 @@
 ---
 title: "Paper Wallet"
+searchTitle: "Paper Wallet: A Bitcoin Key on Paper and Its Risks"
 slug: paper-wallet
 draft: false
 updated: "2026-11-12"

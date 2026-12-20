@@ -1,5 +1,6 @@
 ---
 title: "BIP 148 (UASF)"
+searchTitle: "BIP 148: Mandatory Activation of SegWit (UASF), Explained"
 slug: bip-148-uasf
 draft: false
 updated: "2026-10-10"

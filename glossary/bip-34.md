@@ -1,5 +1,6 @@
 ---
 title: "BIP 34"
+searchTitle: "BIP 34: Block v2 and Height in Coinbase, Explained"
 slug: bip-34
 draft: false
 shortDefinition: "Mandates that coinbase transactions explicitly include the block height, standardizing block referencing."

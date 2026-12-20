@@ -1,5 +1,6 @@
 ---
 title: "Creation / Redemption (Cash vs In-Kind)"
+searchTitle: "ETF Creation and Redemption: Cash vs In-Kind, Explained"
 slug: creation-redemption
 linkText:
   - "creation/redemption"

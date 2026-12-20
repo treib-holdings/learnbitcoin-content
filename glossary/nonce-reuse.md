@@ -1,5 +1,6 @@
 ---
 title: "Nonce Reuse"
+searchTitle: "Nonce Reuse: The Signing Bug That Reveals a Private Key"
 slug: nonce-reuse
 draft: false
 published: "2026-10-12"

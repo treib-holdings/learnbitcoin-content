@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin Knots"
+searchTitle: "What Is Bitcoin Knots? How It Differs From Bitcoin Core"
 slug: bitcoin-knots
 draft: false
 updated: "2026-10-10"

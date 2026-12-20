@@ -1,5 +1,6 @@
 ---
 title: "BIP 65 (OP_CHECKLOCKTIMEVERIFY)"
+searchTitle: "BIP 65: OP_CHECKLOCKTIMEVERIFY (CLTV), Explained"
 slug: bip-65-opchecklocktimeverify
 linkText:
   - "BIP 65 (OP_CHECKLOCKTIMEVERIFY)"

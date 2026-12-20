@@ -1,5 +1,7 @@
 ---
 title: "If You Decide to Hold Some"
+searchTitle: "Getting Your First Bitcoin: Two Careful Ways to Start"
+searchDescription: "An optional chapter: a wallet of your own for real bitcoin, and two careful ways to put a little into it. Nobody paid to be named."
 slug: using-bitcoin
 draft: false
 status: live

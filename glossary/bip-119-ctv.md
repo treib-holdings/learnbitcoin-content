@@ -1,5 +1,6 @@
 ---
 title: "BIP 119 (CTV)"
+searchTitle: "BIP 119: CHECKTEMPLATEVERIFY (CTV), Explained"
 slug: bip-119-ctv
 draft: false
 shortDefinition: "Proposes a new opcode CHECKTEMPLATEVERIFY for covenant-like controls on how funds can be spent in the future."

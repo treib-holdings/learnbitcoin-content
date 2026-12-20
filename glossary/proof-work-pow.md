@@ -1,5 +1,6 @@
 ---
 title: "Proof-of-Work (PoW)"
+searchTitle: "Proof of Work: How Mining Secures Bitcoin"
 slug: proof-work-pow
 draft: false
 updated: "2026-10-13"

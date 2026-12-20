@@ -1,5 +1,6 @@
 ---
 title: "BIP 35 (mempool message)"
+searchTitle: "BIP 35: The mempool Message, Explained"
 slug: bip-35-mempool-message
 draft: false
 shortDefinition: "Provided a way for peers to request the node's mempool transactions, though it's rarely used in modern Bitcoin Core."

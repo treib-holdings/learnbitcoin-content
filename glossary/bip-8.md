@@ -1,5 +1,6 @@
 ---
 title: "BIP-8 (Version Bits with Lock-in by Height)"
+searchTitle: "BIP 8: Version Bits With Lock-in by Height, Explained"
 slug: bip-8
 linkText:
   - "BIP-8"

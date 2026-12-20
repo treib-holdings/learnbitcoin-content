@@ -1,5 +1,6 @@
 ---
 title: "Satoshi Nakamoto"
+searchTitle: "Who Is Satoshi Nakamoto? Bitcoin's Unknown Creator"
 slug: satoshi-nakamoto
 draft: false
 updated: "2026-11-28"

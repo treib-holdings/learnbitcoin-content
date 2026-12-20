@@ -1,5 +1,6 @@
 ---
 title: "BIP 31 (pong message)"
+searchTitle: "BIP 31: The Pong Message, Explained"
 slug: bip-31-pong-message
 draft: false
 shortDefinition: "Introduced the 'pong' reply to a 'ping' on Bitcoin's P2P network, ensuring both nodes stay responsive."

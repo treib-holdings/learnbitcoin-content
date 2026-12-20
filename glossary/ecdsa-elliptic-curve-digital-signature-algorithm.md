@@ -1,5 +1,6 @@
 ---
 title: "ECDSA (Elliptic Curve Digital Signature Algorithm)"
+searchTitle: "ECDSA Explained: Bitcoin's Original Signature Scheme"
 slug: ecdsa-elliptic-curve-digital-signature-algorithm
 draft: false
 updated: "2026-10-15"

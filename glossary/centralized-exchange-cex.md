@@ -1,5 +1,6 @@
 ---
 title: "Centralized Exchange (CEX)"
+searchTitle: "Centralized Exchange (CEX): What It Is and the Risks"
 slug: centralized-exchange-cex
 draft: false
 updated: "2026-10-12"

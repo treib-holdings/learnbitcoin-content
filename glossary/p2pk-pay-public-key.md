@@ -1,5 +1,6 @@
 ---
 title: "P2PK (Pay to Public Key)"
+searchTitle: "P2PK (Pay to Public Key), Explained"
 slug: p2pk-pay-public-key
 draft: false
 updated: "2026-10-15"

@@ -1,5 +1,6 @@
 ---
 title: "Replace-by-Fee (RBF)"
+searchTitle: "Replace-by-Fee (RBF) Explained: Raising a Bitcoin Fee"
 slug: replace-fee-rbf
 draft: false
 updated: "2026-10-21"

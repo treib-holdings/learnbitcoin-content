@@ -1,5 +1,6 @@
 ---
 title: "SegWit (Segregated Witness, BIP 141)"
+searchTitle: "SegWit Explained: Segregated Witness (BIP 141)"
 slug: segwit-segregated-witness-bip-141
 draft: false
 updated: "2026-10-13"

@@ -1,5 +1,6 @@
 ---
 title: "BIP 9 (VersionBits)"
+searchTitle: "BIP 9: Version Bits With Timeout and Delay, Explained"
 slug: bip-9-versionbits
 updated: "2026-10-10"
 draft: false

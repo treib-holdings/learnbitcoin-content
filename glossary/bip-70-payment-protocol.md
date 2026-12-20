@@ -1,5 +1,6 @@
 ---
 title: "BIP 70 (Payment Protocol)"
+searchTitle: "BIP 70: The Payment Protocol, Explained"
 slug: bip-70-payment-protocol
 draft: false
 shortDefinition: "Specified a protocol for merchant payment requests, now largely deprecated over security and privacy issues."

@@ -1,5 +1,6 @@
 ---
 title: "FTX"
+searchTitle: "FTX: The Exchange That Collapsed With $8 Billion Missing"
 slug: ftx
 linkText:
   - "FTX"

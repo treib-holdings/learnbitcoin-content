@@ -1,5 +1,6 @@
 ---
 title: "BIP 32 (HD Wallets)"
+searchTitle: "BIP 32: Hierarchical Deterministic (HD) Wallets, Explained"
 slug: bip-32
 draft: false
 updated: "2026-10-13"

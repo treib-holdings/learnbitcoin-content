@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin Script"
+searchTitle: "Bitcoin Script Explained: How Spending Conditions Work"
 slug: bitcoin-script
 draft: false
 shortDefinition: "The built-in scripting language defining spending conditions (e.g., single-sig, multisig) in Bitcoin transactions."

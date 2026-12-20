@@ -1,5 +1,6 @@
 ---
 title: "BIP 101 (Increase Block Size)"
+searchTitle: "BIP 101: Increase Maximum Block Size, Explained"
 slug: bip-101-increase-block-size
 draft: false
 shortDefinition: "Gavin Andresen's never-activated 2015 proposal to lift Bitcoin's block size cap to 8 MB and double it every two years."

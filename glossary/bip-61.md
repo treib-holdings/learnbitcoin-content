@@ -1,5 +1,6 @@
 ---
 title: "BIP 61"
+searchTitle: "BIP 61: The Reject P2P Message, Explained"
 slug: bip-61
 draft: false
 shortDefinition: "Specified the reject message protocol for invalid transactions or blocks, later removed in newer Bitcoin Core versions."

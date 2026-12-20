@@ -1,5 +1,6 @@
 ---
 title: "BIP 125 (Replace-by-Fee)"
+searchTitle: "BIP 125: Opt-in Full Replace-by-Fee Signaling, Explained"
 slug: bip-125-replace-fee
 draft: false
 updated: "2026-10-09"

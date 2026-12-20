@@ -1,5 +1,6 @@
 ---
 title: "Whitepaper"
+searchTitle: "The Bitcoin Whitepaper: Satoshi Nakamoto's 2008 Paper"
 slug: whitepaper
 draft: false
 updated: "2026-11-17"

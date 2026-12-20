@@ -1,5 +1,6 @@
 ---
 title: "Mt. Gox"
+searchTitle: "Mt. Gox: The 2014 Collapse and the Missing 850,000 BTC"
 slug: mt-gox
 linkText:
   - "Mt. Gox"

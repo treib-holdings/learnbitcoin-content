@@ -1,5 +1,6 @@
 ---
 title: "Difficulty"
+searchTitle: "Bitcoin Difficulty: What It Is and How It Adjusts"
 slug: difficulty
 draft: false
 updated: "2026-11-05"

@@ -1,5 +1,6 @@
 ---
 title: "BIP 44"
+searchTitle: "BIP 44: Multi-Account Hierarchy for HD Wallets, Explained"
 slug: bip-44
 draft: false
 updated: "2026-10-15"

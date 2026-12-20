@@ -1,5 +1,6 @@
 ---
 title: "BIP 50"
+searchTitle: "BIP 50: The March 2013 Chain Fork Post-Mortem"
 slug: bip-50
 draft: false
 shortDefinition: "The postmortem of the March 2013 chain fork, when Bitcoin 0.8 and older versions disagreed about a valid block and the network was split for nearly eight hours."

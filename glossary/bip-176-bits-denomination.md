@@ -1,5 +1,6 @@
 ---
 title: "BIP 176 (Bits Denomination)"
+searchTitle: "BIP 176: Bits Denomination, Explained"
 slug: bip-176-bits-denomination
 draft: false
 shortDefinition: "Proposed using 'bits' (1 uBTC) as a user-friendly unit for smaller denominations of Bitcoin."
