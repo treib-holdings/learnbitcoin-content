@@ -6,6 +6,7 @@ slug: bitcoin-units
 draft: false
 status: live
 published: "2026-05-15"
+updated: "2026-12-20"
 section: rabbit-hole
 category: money
 tagline: "BTC, sats, mBTC, uBTC, Finney. Which unit to use, when, and why there are so many of them."
@@ -63,7 +64,7 @@ Working from biggest to smallest:
 
 <UnitsVisualization client:visible unit="btc" showLabel={false} />
 
-The base unit. Equals 100,000,000 satoshis. Used for market prices ("BTC is at $87,000"), large transfers ("I bought 0.5 BTC"), and any discussion where the amount is bigger than a few hundred dollars. There will never be more than 21 million of these in existence (see [the Supply Schedule rabbit hole](/rabbit-hole/supply)).
+The base unit. Equals 100,000,000 satoshis. Used for market prices (a quoted price is the price of 1 BTC), large transfers ("I bought 0.5 BTC"), and any discussion where the amount is bigger than a few hundred dollars. There will never be more than 21 million of these in existence (see [the Supply Schedule rabbit hole](/rabbit-hole/supply)).
 
 ### dBTC (deci-Bitcoin) - mostly unused
 
@@ -113,11 +114,11 @@ One ten-millionth of a BTC, or 10 sats. Like the 10^-5 slot, this one exists but
 
 One hundred-millionth of a BTC. The atomic unit; you cannot transact in less on the main chain. Named after Satoshi Nakamoto.
 
-Sats have become the de-facto standard small unit in 2020s Bitcoin culture. "Stacking sats" is the common phrase for accumulating Bitcoin. Fees are typically quoted in sat/vByte. Lightning balances are often shown in sats. If BTC keeps appreciating, eventually most user-facing displays will probably default to sats.
+Sats have become the de-facto standard small unit in 2020s Bitcoin culture. "Stacking sats" is the common phrase for accumulating Bitcoin. Fees are typically quoted in sat/vByte. Lightning balances are often shown in sats.
 
 ## 5. The Units Table
 
-When 1 BTC equals $1,000,000 (a milestone many expect within the next decade or two), the smaller units start to be more like familiar everyday amounts. Here's the alignment:
+The table below uses a made-up round price to show how the units relate. If 1 BTC were priced at $1,000,000, the smaller units would line up with familiar everyday amounts. It is an illustration, not a forecast:
 
 | Name | Symbol | Fraction of BTC | Value at $1M/BTC |
 |---|---|---|---|
@@ -131,7 +132,7 @@ When 1 BTC equals $1,000,000 (a milestone many expect within the next decade or 
 | (unnamed) | - | 0.0000001 | $0.10 |
 | Satoshi | sat | 0.00000001 | $0.01 |
 
-At that price point: 1 sat = 1 cent, 1 bit = 1 dollar, 1 mBTC = 1,000 dollars. The naming starts to feel intuitive in a way it doesn't today. Some people argue this is when "the world will start pricing in sats" - which is plausible but not predictable.
+At that price, 1 sat = 1 cent, 1 bit = 1 dollar and 1 mBTC = 1,000 dollars. Nobody knows whether bitcoin will ever trade there. The table is useful anyway: it shows why an amount that looks strange in BTC can look ordinary in sats.
 
 ## 6. Why 8 Decimals?
 

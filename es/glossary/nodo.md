@@ -3,7 +3,7 @@ title: "Nodo"
 slug: nodo
 draft: false
 published: "2026-10-14"
-updated: "2026-11-17"
+updated: "2026-12-20"
 shortDefinition: "Una computadora que corre software de Bitcoin para validar y retransmitir bloques y transacciones, haciendo cumplir las reglas de consenso de la red."
 keyTakeaways:
   - "Valida transacciones y bloques según el consenso"
@@ -18,8 +18,8 @@ sources:
   - { label: "Bitcoin Core 31 - validation.cpp (a block whose coinbase pays more than the subsidy plus fees is invalid: bad-cb-amount)", url: "https://github.com/bitcoin/bitcoin/blob/31.x/src/validation.cpp" }
   - { label: "Bitcoin Core 32.1 - kernel/chainparams.cpp (mainnet disk guidelines: m_assumed_blockchain_size 897 and m_assumed_chain_state_size 14, in GB)", url: "https://github.com/bitcoin/bitcoin/blob/v32.1/src/kernel/chainparams.cpp" }
   - { label: "Bitcoin Core 32.1 - qt/intro.cpp (the setup screen adds the two figures and says at least 911 GB of data will be stored)", url: "https://github.com/bitcoin/bitcoin/blob/v32.1/src/qt/intro.cpp" }
-  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable nodes)", url: "https://btcnodes.io/api/v1/snapshots/" }
-  - { label: "BTC Nodes API - snapshot of November 16, 2026, 22:24 UTC (19,439 nodes, each checked against block 970,000 to be on Bitcoin's main chain; newest block 976,189)", url: "https://btcnodes.io/api/v1/snapshots/1794867852/" }
+  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable addresses)", url: "https://btcnodes.io/api/v1/snapshots/" }
+  - { label: "BTC Nodes API - snapshot of November 16, 2026, 22:24 UTC (19,439 entries, each one address and port: 8,637 Tor, 4,715 I2P, 5,481 IPv4 and 606 IPv6; each checked against block 970,000 to be on Bitcoin's main chain; newest block 976,189)", url: "https://btcnodes.io/api/v1/snapshots/1794867852/" }
   - { label: "Luke Dashjr - Bitcoin node count history chart and its data file (listening plus estimated non-listening nodes: 100,236 at 00:00 UTC on November 16, 2026; the series it labels RDTS and BLAKE2b stood at 3,712 and 5,256 nodes)", url: "https://luke.dashjr.org/programs/bitcoin/files/charts/historical.html" }
   - { label: "Luke Dashjr - Bitcoin node software chart (its per-version list puts about 7,900 nodes on Knots builds that enforce BIP-110, about 5,000 of them on 29.4.1 or 29.4.2, on October 10, 2026)", url: "https://luke.dashjr.org/programs/bitcoin/files/charts/software.html" }
   - { label: "Bitcoin Knots - official site (names Luke Dashjr as lead maintainer)", url: "https://bitcoinknots.org/" }
@@ -62,6 +62,6 @@ En la práctica hay dos tipos de nodo:
 
 Los nodos son la forma en que Bitcoin hace cumplir sus reglas. Los mineros proponen bloques; los nodos los aceptan o los rechazan. Un minero que produce un bloque inválido (demasiado subsidio, una firma inválida, una transacción malformada) ve cómo todos los nodos honestos de la red ignoran su bloque. Ese es el razonamiento detrás del dicho popular de que a Bitcoin lo gobiernan los nodos, no los mineros. El hashrate (el poder de cómputo de la red) decide qué historia válida gana; los nodos deciden qué significa *válida*.
 
-BTC Nodes, una reconstrucción independiente del rastreador de Bitnodes, contó unos 19,000 nodos públicamente alcanzables el 16 de noviembre de 2026. Solo cuenta los nodos que ha comprobado que están en la cadena principal de Bitcoin. Muchos más no aceptan conexiones entrantes, así que un rastreador no puede llegar a ellos para contarlos. El contador de Luke Dashjr añade una estimación de esos nodos y situó el total en unos 100,000 el 16 de noviembre de 2026. Dashjr mantiene Bitcoin Knots, y su total incluye varios miles de nodos Knots en versiones que han abandonado la cadena principal. Que las reglas se hagan cumplir de forma distribuida es la verdadera columna vertebral del modelo de seguridad de Bitcoin.
+BTC Nodes, una reconstrucción independiente del rastreador de Bitnodes, contó unas 19,000 direcciones alcanzables el 16 de noviembre de 2026, más de dos tercios de ellas en Tor o I2P. Cuenta direcciones, así que un nodo que escucha en varias redes aparece una vez por cada una. Solo cuenta las que ha comprobado que están en la cadena principal de Bitcoin. Muchos más no aceptan conexiones entrantes, así que un rastreador no puede llegar a ellos para contarlos. El contador de Luke Dashjr añade una estimación de esos nodos y situó el total en unos 100,000 el 16 de noviembre de 2026. Dashjr mantiene Bitcoin Knots, y su total incluye varios miles de nodos Knots en versiones que han abandonado la cadena principal. Que las reglas se hagan cumplir de forma distribuida es la verdadera columna vertebral del modelo de seguridad de Bitcoin.
 
 Consulta [Nodo completo](/es/glosario/nodo-completo) para ver cómo es correr uno en la práctica, y el capítulo [Adónde ir después](/es/recorrido/soberania) para saber por qué querrías hacerlo.

@@ -3,7 +3,7 @@ title: "Full Node"
 searchTitle: "Full Node: What It Checks and Why It Matters"
 slug: full-node
 draft: false
-updated: "2026-11-17"
+updated: "2026-12-20"
 shortDefinition: "A Bitcoin client that downloads and validates all blocks/transactions, enforcing the rules independently."
 keyTakeaways:
   - "Downloads and validates the entire blockchain; keeping all of it is optional"
@@ -18,7 +18,7 @@ sources:
   - { label: "Bitcoin Core 32.1 - doc/reduce-traffic.md (default settings can use a lot of traffic, much of it old blocks served to nodes that are syncing; an upload target or -listen=0 reduces it)", url: "https://github.com/bitcoin/bitcoin/blob/v32.1/doc/reduce-traffic.md" }
   - { label: "Bitcoin Wiki - Full node (being an archival node is not necessary to being a full node; a pruned node is still fully validating)", url: "https://en.bitcoin.it/wiki/Full_node" }
   - { label: "Bitcoin Wiki - Clearing Up Misconceptions About Full Nodes (lists as a myth that the number of nodes is what matters: the only node that matters is the one you use)", url: "https://en.bitcoin.it/wiki/Clearing_Up_Misconceptions_About_Full_Nodes" }
-  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable nodes)", url: "https://btcnodes.io/api/v1/snapshots/" }
+  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable addresses)", url: "https://btcnodes.io/api/v1/snapshots/" }
   - { label: "Bitcoin Core - About (a direct descendant of the original Bitcoin client released by Satoshi Nakamoto)", url: "https://bitcoincore.org/en/about/" }
   - { label: "Luke Dashjr - Bitcoin node software chart, listening nodes plus his estimate of non-listening ones (on October 10, 2026: Bitcoin Core 87%, Bitcoin Knots 13%)", url: "https://luke.dashjr.org/programs/bitcoin/files/charts/software.html" }
   - { label: "Bitcoin Knots README (development generally takes place in Bitcoin Core and is merged into Knots for each release)", url: "https://github.com/bitcoinknots/bitcoin" }
@@ -61,6 +61,6 @@ Why bother running a full node, when wallets can connect to public servers? Thre
 2. **You enforce the rules for yourself.** Your node rejects any block or payment that breaks them, whatever miners or other nodes accept. Counting nodes matters less than it sounds: in the Bitcoin Wiki's words, "the only node that matters is the one you use."
 3. **You opt out of metadata leakage.** Querying a public server for "is this transaction confirmed yet?" tells that server which addresses you care about. Your own node sees only the global chain, never your specific interest.
 
-BTC Nodes, an independent rebuild of the Bitnodes crawler, counted about 19,000 publicly reachable nodes on November 16, 2026, and many more run behind home routers and firewalls without accepting inbound connections. Yours can be one of them.
+BTC Nodes, an independent rebuild of the Bitnodes crawler, counted about 19,000 reachable addresses on November 16, 2026. That is a count of addresses, and a node that listens on several networks is counted once for each. Many more nodes run behind home routers and firewalls without accepting inbound connections. Yours can be one of them.
 
 See [Run Your Own Node](/rabbit-hole/run-your-own-node) for the full walkthrough.

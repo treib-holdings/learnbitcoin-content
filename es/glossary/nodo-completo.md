@@ -3,7 +3,7 @@ title: "Nodo completo"
 slug: nodo-completo
 draft: false
 published: "2026-10-14"
-updated: "2026-11-17"
+updated: "2026-12-20"
 shortDefinition: "Un cliente de Bitcoin que descarga y valida todos los bloques y transacciones, y hace cumplir las reglas por su cuenta."
 keyTakeaways:
   - "Descarga y valida la cadena de bloques completa; guardarla entera es opcional"
@@ -22,7 +22,7 @@ sources:
   - { label: "Bitcoin Core 32.1 - doc/reduce-traffic.md (default settings can use a lot of traffic, much of it old blocks served to nodes that are syncing; an upload target or -listen=0 reduces it)", url: "https://github.com/bitcoin/bitcoin/blob/v32.1/doc/reduce-traffic.md" }
   - { label: "Bitcoin Wiki - Full node (being an archival node is not necessary to being a full node; a pruned node is still fully validating)", url: "https://en.bitcoin.it/wiki/Full_node" }
   - { label: "Bitcoin Wiki - Clearing Up Misconceptions About Full Nodes (lists as a myth that the number of nodes is what matters: the only node that matters is the one you use)", url: "https://en.bitcoin.it/wiki/Clearing_Up_Misconceptions_About_Full_Nodes" }
-  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable nodes)", url: "https://btcnodes.io/api/v1/snapshots/" }
+  - { label: "BTC Nodes API - snapshots from a crawler rebuilt from the Bitnodes code and run by Rodrigo Martinez, who also holds the bitnodes.io domain; not affiliated with the original Bitnodes project (23 snapshots on November 16, 2026 UTC, between 17,827 and 19,925 reachable addresses)", url: "https://btcnodes.io/api/v1/snapshots/" }
   - { label: "Bitcoin Core - About (a direct descendant of the original Bitcoin client released by Satoshi Nakamoto)", url: "https://bitcoincore.org/en/about/" }
   - { label: "Luke Dashjr - Bitcoin node software chart, listening nodes plus his estimate of non-listening ones (on October 10, 2026: Bitcoin Core 87%, Bitcoin Knots 13%)", url: "https://luke.dashjr.org/programs/bitcoin/files/charts/software.html" }
   - { label: "Bitcoin Knots README (development generally takes place in Bitcoin Core and is merged into Knots for each release)", url: "https://github.com/bitcoinknots/bitcoin" }
@@ -71,6 +71,6 @@ El software suele ser [Bitcoin Core](/es/glosario/bitcoin-core), descendiente di
 2. **Haces cumplir las reglas para ti.** Tu nodo rechaza cualquier bloque o pago que las rompa, acepten lo que acepten los mineros u otros nodos. Contar nodos importa menos de lo que parece: en palabras de la Bitcoin Wiki, "the only node that matters is the one you use" (el único nodo que importa es el que usas).
 3. **Evitas la fuga de metadatos.** Preguntarle a un servidor público "¿ya se confirmó esta transacción?" le dice a ese servidor qué direcciones te importan. Tu propio nodo ve solo la cadena global, nunca tu interés particular.
 
-BTC Nodes, una reconstrucción independiente del rastreador de Bitnodes, contó unos 19,000 nodos públicamente alcanzables el 16 de noviembre de 2026, y muchos más corren detrás de routers domésticos y firewalls sin aceptar conexiones entrantes. El tuyo puede ser uno de ellos.
+BTC Nodes, una reconstrucción independiente del rastreador de Bitnodes, contó unas 19,000 direcciones alcanzables el 16 de noviembre de 2026. Cuenta direcciones, así que un nodo que escucha en varias redes aparece una vez por cada una. Muchos más nodos corren detrás de routers domésticos y firewalls sin aceptar conexiones entrantes. El tuyo puede ser uno de ellos.
 
 Para la guía completa, paso a paso, lee [Corre tu propio nodo (en inglés)](/rabbit-hole/run-your-own-node).
