@@ -1,5 +1,24 @@
 [
   {
+    "id": "2026-12-20-bitcoin-units",
+    "date": "2026-12-20",
+    "page": "/rabbit-hole/bitcoin-units",
+    "title": "Bitcoin Units",
+    "wrong": "The page introduced its table of units at a price of $1,000,000 for one bitcoin as 'a milestone many expect within the next decade or two', and said that if the price kept rising most displays would probably default to sats.",
+    "fixed": "The site makes no price forecasts. The table is now introduced as an illustration at a made-up round price, and both forecasts are gone, along with an example price quote of $87,000.",
+    "commit": "fe0c42d"
+  },
+  {
+    "id": "2026-12-20-node",
+    "date": "2026-12-20",
+    "page": "/glossary/node",
+    "title": "Node",
+    "wrong": "The entry, and the Full Node entry, said that the BTC Nodes crawler counted about 19,000 publicly reachable nodes on November 16, 2026.",
+    "fixed": "The crawler counts addresses, one entry for each address and port, so a node that listens on several networks is counted once for each. Its snapshot of 22:24 UTC that day has 19,439 entries: 8,637 Tor, 4,715 I2P, 5,481 IPv4 and 606 IPv6. Both entries and their Spanish versions now say addresses.",
+    "commit": "fe0c42d",
+    "source": "https://btcnodes.io/api/v1/snapshots/1794867852/"
+  },
+  {
     "id": "2026-12-20-burn-address",
     "date": "2026-12-20",
     "page": "/glossary/burn-address",
