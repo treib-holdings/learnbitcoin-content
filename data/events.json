@@ -1336,6 +1336,29 @@
     ]
   },
   {
+    "id": "2011-05-07-starts-a-qt-interface-for-bitcoin",
+    "date": "2011-05-07",
+    "title": "Starts a Qt interface for Bitcoin",
+    "line": "The first commit says only \"initial commit\". Eight days later, her first pull request to Bitcoin's code: \"To be able to make an external GUI, I am working on modularizing bitcoin into a library.\"",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin commit aaa1c3c4 - initial commit (May 7, 2011, 20:13 UTC), the oldest commit in the history that GitHub ties to the account laanwj",
+      "url": "https://github.com/bitcoin/bitcoin/commit/aaa1c3c4001d4931299d674ef4146d8201dae634",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin pull request 225 - Make bitcoin include files modular / Qt4 compat, by laanwj (opened and merged May 15, 2011)",
+        "url": "https://github.com/bitcoin/bitcoin/pull/225",
+        "publisher": "her first pull request"
+      }
+    ]
+  },
+  {
     "id": "2011-05-22-explains-how-the-client-finds-other-nodes",
     "date": "2011-05-22",
     "title": "Explains how the client finds other nodes",
@@ -1608,6 +1631,29 @@
     }
   },
   {
+    "id": "2011-09-26-the-qt-interface-is-merged-into-bitcoin-s-code",
+    "date": "2011-09-26",
+    "title": "The Qt interface is merged into Bitcoin's code",
+    "line": "Her pull request, \"Qt GUI\", was opened on September 18: \"All qt-related source files and resources are added under src/qt\". Gavin Andresen merges it. The older interface stays in the code for now.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 521 - Qt GUI, by laanwj (opened September 18, 2011; merged September 26, 2011)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/521",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "BitcoinTalk - Bitcoin-Qt, the future Bitcoin client GUI (June 11, 2011), the topic the pull request names as its discussion on the forum",
+        "url": "https://bitcointalk.org/index.php?topic=15276.0",
+        "publisher": "the forum topic it names"
+      }
+    ]
+  },
+  {
     "id": "2011-10-26-tells-how-the-keys-are-made",
     "date": "2011-10-26",
     "title": "Tells how the keys are made",
@@ -1621,6 +1667,23 @@
       "label": "casascius, BitcoinTalk - post of October 26, 2011",
       "url": "https://bitcointalk.org/index.php?topic=41892.msg594895#msg594895",
       "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2011-11-21-version-0-5-0-ships-as-bitcoin-qt",
+    "date": "2011-11-21",
+    "title": "Version 0.5.0 ships as Bitcoin-Qt",
+    "line": "From the release notes, the project's text: \"The major change for this release is a completely new graphical that uses the Qt user interface toolkit.\" The missing word is the notes' own.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Bitcoin release notes - Bitcoin-Qt version 0.5.0 (November 21, 2011)",
+      "url": "https://bitcoin.org/en/release/v0.5.0",
+      "publisher": "the release notes"
     },
     "support": []
   },
@@ -3298,9 +3361,10 @@
     "title": "Gavin Andresen hands the maintainer's role to Mara van der Laan",
     "line": "He writes that she \"has agreed to take over for me\" as Bitcoin Core's maintainer, and adds: \"I'm not going to disappear; I'll still be writing and reviewing code\".",
     "page": "/people/gavin-andresen",
-    "importance": 3,
+    "importance": 2,
     "people": [
-      "gavin-andresen"
+      "gavin-andresen",
+      "mara-van-der-laan"
     ],
     "source": {
       "label": "Gavin Andresen, Bitcoin Foundation blog - post of April 7, 2014 naming the new Bitcoin Core maintainer (Wayback Machine copy of May 11, 2014)",
@@ -3468,6 +3532,23 @@
       "url": "https://www.theguardian.com/technology/2014/jun/16/bitcoin-currency-destroyed-51-attack-ghash-io",
       "publisher": "The Guardian"
     }
+  },
+  {
+    "id": "2014-06-17-announces-bitcoin-core-0-9-2-to-the-developers",
+    "date": "2014-06-17",
+    "title": "Announces Bitcoin Core 0.9.2 to the developers' list",
+    "line": "\"Bitcoin Core version 0.9.2 is now available\", her mail says. In our archive 43 of her mails have \"released\" in the subject, from this one to April 25, 2022; some are replies in a thread.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - [ann] Bitcoin Core version 0.9.2 has been released (June 17, 2014)",
+      "url": "https://www.learnbitcoin.com/archive/m/CA%2Bs%2BGJBVqyKTU0Ugu0U9YpEofD9zu92Jk7y19EQJ5qyp4Ho5VQ%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
   },
   {
     "id": "2014-06-19-explains-why-pools-do-not-let-miners-build",
@@ -3940,6 +4021,23 @@
     "support": []
   },
   {
+    "id": "2015-05-07-writes-that-she-is-weakly-against-a-block-size",
+    "date": "2015-05-07",
+    "title": "Writes that she is \"weakly against\" a block size increase",
+    "line": "\"I'm weakly against a block size increase in the near future.\" For true scaling, \"the community needs to work on non-centralized 'level 2' protocols for transactions\", such as Lightning.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - Block Size Increase (May 7, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/20150507112042.GB30564%40amethyst.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2015-05-13-proposes-normalized-transaction-ids",
     "date": "2015-05-13",
     "title": "Proposes normalized transaction IDs",
@@ -4136,6 +4234,40 @@
         "publisher": "the first post of his series that May"
       }
     ]
+  },
+  {
+    "id": "2015-06-24-makes-a-separate-key-for-signing-releases",
+    "date": "2015-06-24",
+    "title": "Makes a separate key for signing releases",
+    "line": "\"Starting with 0.11.0rc3, SHA256SUMS.asc will be signed with the following key\", her mail says of the file that lists a release's checksums. The key she had been using stays for signing commits.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - mail of June 24, 2015 on the new signing key",
+      "url": "https://www.learnbitcoin.com/archive/m/20150624114727.GA867%40amethyst.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
+  },
+  {
+    "id": "2015-06-27-says-she-will-not-merge-a-controversial-hard",
+    "date": "2015-06-27",
+    "title": "Says she will not merge a controversial hard fork",
+    "line": "\"To me, the consensus rules are more like rules of physics than laws.\" And: \"I'll jump ship before being forced to merge an even remotely controversial hardfork.\"",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - The need for larger blocks (June 27, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/20150627074259.GA25420%40amethyst.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
   },
   {
     "id": "2015-07-04-miners-build-on-an-invalid-block-during",
@@ -4634,6 +4766,23 @@
     ]
   },
   {
+    "id": "2015-12-08-answers-the-capacity-plan-sounds-good-to-me",
+    "date": "2015-12-08",
+    "title": "Answers the capacity plan: \"Sounds good to me.\"",
+    "line": "Gregory Maxwell had proposed raising capacity, segregated witness first. She replies: \"Thanks for writing this up.\" And, under his summary of the plan: \"Sounds good to me.\"",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - Capacity increases for the Bitcoin system (December 8, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/20151208110752.GA31180%40amethyst.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2015-12-14-checklocktimeverify-takes-effect-at-block-388",
     "date": "2015-12-14",
     "title": "CHECKLOCKTIMEVERIFY takes effect at block 388,381",
@@ -5103,6 +5252,23 @@
     ]
   },
   {
+    "id": "2016-05-06-writes-on-the-removal-of-gavin-andresen-s",
+    "date": "2016-05-06",
+    "title": "Writes on the removal of Gavin Andresen's access",
+    "line": "After Andresen's blog post, she writes, \"the prudent thing to do was to revoke his ownership of the 'bitcoin' organization on github\". And: \"in a way this was only the final straw.\"",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, her blog - Dazed and confused, but trying to continue (written May 6, 2016; it says of itself that it is a personal reflection and not an official statement for Bitcoin Core)",
+      "url": "https://laanwj.github.io/2016/05/06/hostility-scams-and-moving-forward.html",
+      "publisher": "her blog"
+    },
+    "support": []
+  },
+  {
     "id": "2016-05-11-argues-against-changing-the-rules-over",
     "date": "2016-05-11",
     "title": "Argues against changing the rules over AsicBoost",
@@ -5133,6 +5299,23 @@
       "label": "MemoryDealers (Roger Ver), BitcoinTalk - post of June 3, 2016, 01:32 UTC, in the thread 'Roger Ver and blocksize'",
       "url": "https://bitcointalk.org/index.php?topic=1496097.msg15063239#msg15063239",
       "publisher": "BitcoinTalk"
+    },
+    "support": []
+  },
+  {
+    "id": "2016-06-24-merges-segregated-witness-into-bitcoin-core",
+    "date": "2016-06-24",
+    "title": "Merges segregated witness into Bitcoin Core",
+    "line": "The pull request, \"Segregated witness rebased\", is Pieter Wuille's. She reviews it, \"ACK f852813\", and merges it the same day.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 8149 - Segregated witness rebased, by sipa (opened June 6, 2016; merged June 24, 2016 by laanwj)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/8149",
+      "publisher": "Bitcoin's code repository"
     },
     "support": []
   },
@@ -5326,6 +5509,23 @@
         "publisher": "Reddit"
       }
     ]
+  },
+  {
+    "id": "2016-10-27-announces-0-13-1-with-segwit-s-activation",
+    "date": "2016-10-27",
+    "title": "Announces 0.13.1, with SegWit's activation parameters",
+    "line": "Her mail calls it \"a new minor version release, including activation parameters for the segwit softfork\". The notes that follow it are the project's text.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - Bitcoin Core 0.13.1 released (October 27, 2016)",
+      "url": "https://www.learnbitcoin.com/archive/m/20161027184235.GA30297%40amethyst.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
   },
   {
     "id": "2016-10-31-his-thesis-on-coin-selection-proposes-branch",
@@ -6735,6 +6935,34 @@
     }
   },
   {
+    "id": "2019-02-18-proposes-longer-node-addresses-later-bip-155",
+    "date": "2019-02-18",
+    "title": "Proposes longer node addresses, later BIP 155",
+    "line": "\"This document proposes a new P2P message to gossip longer node addresses over the P2P network\", for Tor v3, I2P and others. Merged as BIP 155 on July 23, 2019, it ships in version 0.21.0.",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - the addrv2 proposal (February 18, 2019)",
+      "url": "https://www.learnbitcoin.com/archive/m/20190218075632.byec6ka7cat3rbiz%40aurora.visucore.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "BIP 155 - addrv2 message; pull request 766 to the BIPs repository, merged July 23, 2019",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0155.mediawiki",
+        "publisher": "the BIP"
+      },
+      {
+        "label": "Mara van der Laan, developers' mailing list - Bitcoin Core 0.21.0 released (January 14, 2021)",
+        "url": "https://www.learnbitcoin.com/archive/m/ytQAmQfHpGOeao8JSMSk2dnnKkuYmJI35IMqNq2P2qt6C0j6LV610A1_2kNVPFCGyWSu-E80ffYd9Dy8S3F2l_l9XtwP1YGAqRFcGX-oo9I%3D%40protonmail.com",
+        "publisher": "the release that shipped it"
+      }
+    ]
+  },
+  {
     "id": "2019-03-06-proposes-the-great-consensus-cleanup",
     "date": "2019-03-06",
     "title": "Proposes the Great Consensus Cleanup",
@@ -7236,6 +7464,40 @@
     ]
   },
   {
+    "id": "2021-01-20-has-the-white-paper-removed-from-bitcoincore",
+    "date": "2021-01-20",
+    "title": "Has the white paper removed from bitcoincore.org",
+    "line": "Her pull request, \"Remove bitcoin.pdf\", says: \"The licensing status of this file is unclear.\" And the site \"is about Bitcoin Core (a specific implementation), not about Bitcoin in general\".",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin-core/bitcoincore.org pull request 740 - Remove bitcoin.pdf, by laanwj (opened and merged January 20, 2021)",
+      "url": "https://github.com/bitcoin-core/bitcoincore.org/pull/740",
+      "publisher": "the site's repository"
+    },
+    "support": []
+  },
+  {
+    "id": "2021-01-21-sets-out-a-plan-to-hand-on-her-duties",
+    "date": "2021-01-21",
+    "title": "Sets out a plan to hand on her duties",
+    "line": "On her blog: \"I realize I am myself somewhat of a centralized bottleneck.\" She does \"not intend to stop contributing\", but would \"like to remove myself from the critical path\".",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, her blog - The widening gyre (written January 21, 2021)",
+      "url": "https://laanwj.github.io/2021/01/21/decentralize.html",
+      "publisher": "her blog"
+    },
+    "support": []
+  },
+  {
     "id": "2021-02-19-weighs-in-on-how-taproot-should-activate",
     "date": "2021-02-19",
     "title": "Weighs in on how Taproot should activate",
@@ -7548,6 +7810,29 @@
         "label": "Jonas Nick, Tim Ruffing, Elliott Jin - BIP 327, MuSig2 for BIP340-compatible Multi-Signatures (merged March 27, 2023)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki",
         "publisher": "BIP 327"
+      }
+    ]
+  },
+  {
+    "id": "2022-04-25-announces-23-0-her-last-release-mail-in-our",
+    "date": "2022-04-25",
+    "title": "Announces 23.0, her last release mail in our archive",
+    "line": "Her last merge in Bitcoin Core's code follows on July 7, 2022: \"Merge bitcoin/bitcoin#25552: add glozow builder key\".",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, developers' mailing list - Bitcoin Core 23.0 released (April 25, 2022)",
+      "url": "https://www.learnbitcoin.com/archive/m/bSU52BYw_GNNtz8SSzFYUA8vbD0VRXKrjg8OwxZF17pIGfq02tbT-jPdKGKoyHirkG7nXz9mx2yaxRd7jQTwOPWnCSAwqIPpdGuIVpds9qo%3D%40protonmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit 5ab6a942 - Merge bitcoin/bitcoin#25552: add glozow builder key (July 7, 2022)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/5ab6a942764bf6577ae311f2551153dde3d4830c",
+        "publisher": "her last merge"
       }
     ]
   },
@@ -7917,6 +8202,29 @@
         "label": "Tim Ruffing, bitcoin-dev mailing list - mail of October 11, 2023 on two updates to BIP 324, signed 'Dhruv, Tim, and Pieter'",
         "url": "https://www.learnbitcoin.com/archive/m/1c32b9c17a7a3ad6646994335c69155b65ac4f8f.camel%40timruffing.de",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2023-02-07-opens-the-pull-request-that-removes-her-trusted",
+    "date": "2023-02-07",
+    "title": "Opens the pull request that removes her trusted key",
+    "line": "Her pull request, \"Remove laanwj from trusted-keys\", takes her key off the list the project checks merges against. Merged on February 16. Her GitHub profile today reads \"former bitcoin maintainer\".",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 27054 - Remove laanwj from trusted-keys, by laanwj (opened February 7, 2023; merged February 16, 2023)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/27054",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": [
+      {
+        "label": "GitHub profile laanwj (read December 18, 2026)",
+        "url": "https://github.com/laanwj",
+        "publisher": "her GitHub profile"
       }
     ]
   },
@@ -8355,6 +8663,23 @@
         "publisher": "hijackingbitcoin.com"
       }
     ]
+  },
+  {
+    "id": "2024-03-19-writes-that-she-might-become-more-active-in",
+    "date": "2024-03-19",
+    "title": "Writes that she might become more active in Bitcoin again",
+    "line": "Her post is about a court ruling she heard. \"Now that this is over, I might become more active in bitcoin development again. No promises though.\"",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "Mara van der Laan, her blog - Finally (written March 19, 2024)",
+      "url": "https://laanwj.github.io/2024/03/19/finally.html",
+      "publisher": "her blog"
+    },
+    "support": []
   },
   {
     "id": "2024-03-24-antoine-poinsot-reopens-the-great-consensus",
@@ -9271,6 +9596,29 @@
       "url": "https://mempool.space/block/000000000000000000007e95c9885d9eb2d67a3b7027d678376bb487323004ca",
       "publisher": "mempool.space, block 939,999"
     }
+  },
+  {
+    "id": "2026-03-14-attests-a-build-of-version-31-0rc1",
+    "date": "2026-03-14",
+    "title": "Attests a build of version 31.0rc1",
+    "line": "The newest of her build attestations in the project's records. Her newest change to Bitcoin Core's code is dated December 7, 2025: \"guix: Apply SSA generation patch to maintain determinism\".",
+    "page": "/people/mara-van-der-laan",
+    "importance": 3,
+    "people": [
+      "mara-van-der-laan"
+    ],
+    "source": {
+      "label": "bitcoin-core/guix.sigs - commits by laanwj, the newest for 31.0rc1 on March 14, 2026 (read December 18, 2026)",
+      "url": "https://github.com/bitcoin-core/guix.sigs/commits?author=laanwj",
+      "publisher": "the project's build records"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin commit fb0e6edf - guix: Apply SSA generation patch to maintain determinism (December 7, 2025)",
+        "url": "https://github.com/bitcoin/bitcoin/commit/fb0e6edfe88145fea6d96feb24ab45d3f43438ed",
+        "publisher": "her newest change"
+      }
+    ]
   },
   {
     "id": "2026-04-13-thanks-the-author-of-an-eltoo-demonstration-on",
