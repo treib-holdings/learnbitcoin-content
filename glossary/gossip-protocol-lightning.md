@@ -26,6 +26,7 @@ relatedTerms:
   - churn-lightning
   - core-lightning-c-lightning
   - lightning-channel
+  - graph-pruning
   - lightning-gossip-pruning
   - lightning-network
   - lightning-network-daemon-lnd
@@ -72,7 +73,7 @@ An announced channel is very public. In the words of BOLT 7, the announcement "t
 
 ## Keeping the map current
 
-Nodes watch the blockchain for funding outputs being spent. Once a spend has 72 confirmations, the channel is treated as closed and removed from the map. Channels whose owners have gone quiet are handled by age: if the latest `channel_update` from either side is more than two weeks old, a node may drop the channel. The entry on [gossip pruning](/glossary/lightning-gossip-pruning) has more.
+Nodes watch the blockchain for funding outputs being spent. Once a spend has 72 confirmations, the channel is treated as closed and removed from the map. Channels whose owners have gone quiet are handled by age: if the latest `channel_update` from either side is more than two weeks old, a node may drop the channel. The entry on [graph pruning](/glossary/graph-pruning) has more.
 
 ## Questions people ask
 
