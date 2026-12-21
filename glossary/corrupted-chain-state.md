@@ -2,7 +2,7 @@
 title: "Corrupted Chain State"
 slug: corrupted-chain-state
 draft: false
-updated: "2026-10-09"
+updated: "2026-12-21"
 shortDefinition: "A node's local blockchain data becomes invalid or inconsistent, often requiring a re-index or full sync."
 keyTakeaways:
   - "Results from hardware, file system, or software issues"
@@ -44,6 +44,6 @@ The fix ladder, easiest first:
 
 - **`-reindex-chainstate`.** Wipes the chainstate (the UTXO set) and rebuilds it from the block files already on disk, keeping the block index. This cleans most corruption in the chainstate database. The option does the wiping itself, so there is no need to delete `chainstate/` by hand first. A [pruned node](/glossary/pruning-mode) can't use this option and has to use `-reindex`.
 - **`-reindex`.** Wipes and rebuilds the block index, the chainstate and any optional indexes such as `txindex`, by re-reading and re-validating every block file. Takes longer (hours). On an unpruned node it doesn't require re-downloading; on a pruned node it means downloading the whole chain again.
-- **Delete and resync from scratch.** Delete `blocks/`, `chainstate/` and `indexes/` and start fresh. This is the last resort, because it means a full initial block download. In Jameson Lopp's December 2025 test, Bitcoin Core 30.0 took about 12 hours to sync while checking every signature. He used a well-equipped 2018 desktop with a fast SSD and downloaded the blocks from another node on his local network, so a slower computer or internet connection will take longer.
+- **Delete and resync from scratch.** Delete `blocks/`, `chainstate/` and `indexes/` and start fresh. This is the last resort, because it means a full initial block download. In Jameson Lopp's December 2025 test, Bitcoin Core 30.0 took about 12 hours to sync while checking every signature. He used a computer that was high-end in 2018, with a fast SSD, and downloaded the blocks from another node on his local network, so a slower computer or internet connection will take longer.
 
 Prevention is mostly operational: run on reliable hardware (an SSD with power-loss protection, ECC RAM if you're paranoid), use an uninterruptible power supply, keep plenty of disk space free, don't run nodes on networked filesystems or macOS exFAT drives, and back up the wallet (not the chain state - the chain state is reproducible from the network).
