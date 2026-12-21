@@ -3,7 +3,7 @@ title: "Terms"
 heading: "The deal, in plain English."
 description: "Terms of use for LearnBitcoin.com. Short version: read it, share it, do not blame us if you mess up."
 published: "2026-05-14"
-updated: "2026-12-20"
+updated: "2026-12-22"
 ---
 
 **Changed 2026-10-11:** we are adding an email newsletter, and the
@@ -55,6 +55,15 @@ lists on lopp.net, kept by Jameson Lopp, by their headings and the
 titles of the links under them. Each result leads to that list on
 lopp.net. lopp.net marks its pages "No copyright ever. No rights
 reserved." Its repository is released under the Unlicense.
+
+**Delving Bitcoin:** Search also finds the topics of
+[Delving Bitcoin](https://delvingbitcoin.org), a forum on Bitcoin's
+protocol, by their titles and opening lines. Each result names who
+opened the topic and when, and leads to it on the forum. The posts
+belong to their authors and are not under this site's license. The
+opening lines stand as posted, cut short. LearnBitcoin is not part of
+the forum. If a topic is yours and you want its lines taken out,
+[write to us](#takedown-or-correction).
 
 ## What this site is not
 
