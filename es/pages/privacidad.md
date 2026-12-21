@@ -67,7 +67,8 @@ también está delante de todo el sitio y usa tu IP para bloquear
 abusos, limitar la frecuencia de los bots y servir páginas desde su
 caché. Guarda sus propios registros según su propia política de
 retención. Cuando una búsqueda mira dentro de los mensajes de las
-listas de correo o dentro de los boletines de Bitcoin Optech, tu
+listas de correo, de las reuniones de desarrolladores o de los
+boletines de Bitcoin Optech, tu
 navegador pide archivos pequeños y numerados que corresponden a tus
 palabras, al año o a la persona que hayas elegido y a los mensajes o
 apartados de boletín que te muestra, así que esos registros podrían
