@@ -3,7 +3,7 @@ title: "Lightning Network"
 searchTitle: "Lightning Network Explained: Bitcoin Payments Off-Chain"
 slug: lightning-network
 draft: false
-updated: "2026-11-17"
+updated: "2026-12-21"
 shortDefinition: "A layer-2 system on top of Bitcoin enabling fast, low-fee payments through off-chain channels, settling on-chain only when necessary."
 keyTakeaways:
   - "Solves high on-chain fees and slow confirmations for everyday payments"
@@ -13,7 +13,7 @@ sources:
   - { label: "BOLT #12 - Negotiation Protocol for Lightning Payments (offers)", url: "https://github.com/lightning/bolts/blob/master/12-offer-encoding.md" }
   - { label: "BOLTs PR #798 - Offers (merged September 2024)", url: "https://github.com/lightning/bolts/pull/798" }
   - { label: "Bitcoin Optech - Offers (topic page and implementation history)", url: "https://bitcoinops.org/en/topics/offers/" }
-  - { label: "LND 0.22.0 release notes (in development) - first BOLT 12 code", url: "https://github.com/lightningnetwork/lnd/blob/master/docs/release-notes/release-notes-0.22.0.md" }
+  - { label: "LND - release notes for v0.22.0-beta (released December 18, 2026): a node can now receive BOLT 12 offers; receive is off by default and is turned on with protocol.bolt12-offers and db.use-native-sql", url: "https://github.com/lightningnetwork/lnd/blob/v0.22.0-beta/docs/release-notes/release-notes-0.22.0.md" }
   - { label: "LNDK - standalone daemon that adds BOLT 12 offers to LND (experimental)", url: "https://github.com/lndk-org/lndk" }
   - { label: "Joseph Poon and Thaddeus Dryja - The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments (January 14, 2016): the design is conditional on a signature change that addresses malleability", url: "https://lightning.network/lightning-network-paper.pdf" }
   - { label: "BIP 141 - Segregated Witness: fixes transaction malleability, which lets chains of unconfirmed transactions be built without trust, as the Lightning Network needs", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
@@ -96,6 +96,6 @@ Lightning is how Bitcoin scales without putting every payment on the base layer.
 
 **A note on BOLT-12 offers.** The legacy invoice format is [BOLT-11](/glossary/bolt-11) - single-use, point-in-time payment requests. BOLT-12 ("offers") is the modern successor. An offer is reusable, because each payer's wallet uses it to request a fresh invoice over Lightning, and blinded paths let the recipient keep its node hidden. It was merged into the Lightning specification in September 2024, without the built-in recurring payments of earlier drafts.
 
-As of November 2026 Core Lightning, eclair and LDK support offers natively. LND's released versions do not, though work has started in its development branch, and the separate LNDK project, still experimental, adds offers to an LND node.
+As of November 2026 Core Lightning, eclair and LDK support offers natively. LND's version 0.22.0, released December 18, 2026, can receive payments to offers, with the feature off by default, and the separate LNDK project, still experimental, adds offers to an LND node.
 
 See [Lightning Channel](/glossary/lightning-channel) for the building block, and [Lightning routing](/rabbit-hole/lightning-routing) for how a payment finds its way.
