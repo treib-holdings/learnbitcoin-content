@@ -2897,6 +2897,23 @@
     }
   },
   {
+    "id": "2013-11-05-sends-his-earliest-mail-in-our-archive",
+    "date": "2013-11-05",
+    "title": "Sends his earliest mail in our archive",
+    "line": "On selfish mining he asks \"why any rational miner would collude to earn slightly higher short term profits at the expense of then wiping out the value of all their bitcoins in the long term\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - reply in the thread on raising the selfish mining threshold (November 5, 2013)",
+      "url": "https://www.learnbitcoin.com/archive/m/527947FA.8070508%40gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2013-11-06-announces-a-relay-network-for-miners-and",
     "date": "2013-11-06",
     "title": "Announces a relay network for miners and merchants",
@@ -3452,6 +3469,29 @@
     ]
   },
   {
+    "id": "2014-05-07-announces-statoshi",
+    "date": "2014-05-07",
+    "title": "Announces Statoshi",
+    "line": "\"I've created a Bitcoin Core fork that outputs statistics to StatsD\", he tells the list, to see what a node is doing. Ten days earlier he wrote of running a full node \"for over a year now\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - Announcing the Statoshi fork (May 7, 2014)",
+      "url": "https://www.learnbitcoin.com/archive/m/536A8592.8010009%40gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, his blog - Peeking Under the Hood of a Running Bitcoin Node (April 27, 2014)",
+        "url": "https://blog.lopp.net/peeking-under-the-hood-of-a-running-bitcoin-node/",
+        "publisher": "his post of April 27"
+      }
+    ]
+  },
+  {
     "id": "2014-05-08-publishes-what-is-bitcoin-after-a-talk-at",
     "date": "2014-05-08",
     "title": "Publishes \"What is Bitcoin?\", after a talk at Harvard",
@@ -3494,6 +3534,29 @@
         "label": "SatoshiLabs - news page dated June 14, 2013, as captured on November 13, 2014",
         "url": "http://web.archive.org/web/20141113103448/http://satoshilabs.com/news/2013-06-14-trezor-pre-sales-launched/",
         "publisher": "the company's own page"
+      }
+    ]
+  },
+  {
+    "id": "2014-05-11-opens-statoshi-info-to-the-public",
+    "date": "2014-05-11",
+    "title": "Opens statoshi.info to the public",
+    "line": "\"I went ahead and set up a public Statoshi instance and threw a nicer interface on top of it.\" In June 2015 he adds accounts \"so that devs can create, save, and share their own dashboards\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - mail of May 11, 2014 on the public instance",
+      "url": "https://www.learnbitcoin.com/archive/m/536FAFEA.5050404%40gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, developers' mailing list - mail of June 24, 2015 on accounts",
+        "url": "https://www.learnbitcoin.com/archive/m/558B06C1.1040409%40gmail.com",
+        "publisher": "his mail of June 2015"
       }
     ]
   },
@@ -3806,6 +3869,23 @@
     ]
   },
   {
+    "id": "2014-12-21-opens-his-oldest-pull-request-to-bitcoin-core",
+    "date": "2014-12-21",
+    "title": "Opens his oldest pull request to Bitcoin Core",
+    "line": "It removes a dead setting: \"Since the parameter is no longer functional, I propose removing it to prevent confusion.\" Merged the next day. GitHub lists 18 pull requests of his to the project.",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin pull request 5523 - remove max orphan blocks config, by jlopp (opened December 21, 2014; merged December 22, 2014)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/5523",
+      "publisher": "Bitcoin's code repository"
+    },
+    "support": []
+  },
+  {
     "id": "2014-12-28-announces-bitcoin-xt-a-patch-set-on-bitcoin",
     "date": "2014-12-28",
     "title": "Announces Bitcoin XT, a patch set on Bitcoin Core",
@@ -4092,6 +4172,23 @@
         "publisher": "his mail of June 1"
       }
     ]
+  },
+  {
+    "id": "2015-06-01-writes-that-bitcoin-is-inherently-a-political",
+    "date": "2015-06-01",
+    "title": "Writes that Bitcoin \"is inherently a political phenomenon\"",
+    "line": "In the argument over the block size: \"We must ALL be in consensus about just what Bitcoin actually is and what its goals should be.\" And: \"Bitcoin is inherently a political phenomenon\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - Proposed alternatives to the 20MB step (June 1, 2015)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_cjDdRoJCpi6XxkxDcVQErriutRhMMdxosSD9MbgQ5eEA%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
   },
   {
     "id": "2015-06-05-begins-to-sign-his-own-builds-of-bitcoin-core",
@@ -4937,6 +5034,34 @@
         "label": "bitcoin/bips commit 1c5c1492 - BIP 0001: Change BIP editor to Luke Dashjr (written January 6, 2016; merged January 8)",
         "url": "https://github.com/bitcoin/bips/commit/1c5c149220ef9b0de95b9bed380a00abf61722f1",
         "publisher": "the BIPs repository"
+      }
+    ]
+  },
+  {
+    "id": "2016-01-08-says-bitgo-will-support-segwit",
+    "date": "2016-01-08",
+    "title": "Says BitGo will support SegWit",
+    "line": "As an engineer at BitGo: \"BitGo also intends to support SegWit transactions as soon as possible.\" A year later: \"if we want to see SegWit safely deployed in 2017 it will need to be as a soft fork\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - reply in the thread SegWit testnet is live (January 8, 2016)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_cgR%3Dpbkpg-%2Bw%3DTWUtEqWZB0FHPfu9%2BqzivfyF0%3D3w0UQ%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, his blog - SegWit: The Swiftest Safe Path Forward (January 20, 2017)",
+        "url": "https://blog.lopp.net/segwit--the-swiftest-safe-path-forward/",
+        "publisher": "his essay of January 2017"
+      },
+      {
+        "label": "Jameson Lopp, developers' mailing list - mail of June 24, 2015; its signature names BitGo, Inc",
+        "url": "https://www.learnbitcoin.com/archive/m/558B06C1.1040409%40gmail.com",
+        "publisher": "his signature of 2015"
       }
     ]
   },
@@ -6021,6 +6146,23 @@
     ]
   },
   {
+    "id": "2017-06-14-writes-that-bitcoin-is-not-a-democracy",
+    "date": "2017-06-14",
+    "title": "Writes that \"Bitcoin is not a democracy\"",
+    "line": "\"Bitcoin is not a democracy\", he writes. If miners veto the new rules, \"users may choose to circumvent said veto by refusing to accept blocks that do not show readiness for enforcing the new rules\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - reply on a miner-activated upgrade proposal (June 14, 2017)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_fdZG50HHb3iOePrzuOwU55tAqP80u3--xXEDWBKL7%3Djg%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": []
+  },
+  {
     "id": "2017-06-20-reviews-the-pull-request-that-brings-his",
     "date": "2017-06-20",
     "title": "Reviews the pull request that brings his algorithm to Bitcoin Core",
@@ -6208,6 +6350,23 @@
         "publisher": "the BIPs repository"
       }
     ]
+  },
+  {
+    "id": "2017-08-17-puts-his-site-with-its-bitcoin-resource-lists",
+    "date": "2017-08-17",
+    "title": "Puts his site, with its Bitcoin resource lists, on GitHub",
+    "line": "GitHub describes the repository as \"Personal web site of Jameson Lopp\". It holds his page of Bitcoin resources from the day it was created. When he began the lists, he does not say.",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "GitHub - jlopp/lopp.net, created August 17, 2017; the Bitcoin page is in a commit of the same day",
+      "url": "https://github.com/jlopp/lopp.net",
+      "publisher": "his site's repository"
+    },
+    "support": []
   },
   {
     "id": "2017-08-18-proposes-the-psbt-format-now-bip-174",
@@ -6521,6 +6680,44 @@
     }
   },
   {
+    "id": "2018-moves-from-bitgo-to-casa",
+    "date": "2018",
+    "title": "Moves from BitGo to Casa",
+    "line": "His site says \"Software Engineer at BitGo, Inc.\" on February 2, 2018 and \"Infrastructure Engineer at Casa\" on March 28. A later copy says \"CTO at Casa\"; today, \"Co-founder & Chief Security Officer\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "lopp.net as the Internet Archive captured it on March 28, 2018",
+      "url": "https://web.archive.org/web/20180328171753/https://www.lopp.net/",
+      "publisher": "Internet Archive"
+    },
+    "support": [
+      {
+        "label": "lopp.net as captured on February 2, 2018",
+        "url": "https://web.archive.org/web/20180202231001/https://www.lopp.net/",
+        "publisher": "the copy of February 2018"
+      },
+      {
+        "label": "lopp.net as captured on January 7, 2019",
+        "url": "https://web.archive.org/web/20190107161413/https://www.lopp.net/",
+        "publisher": "the copy of 2019"
+      },
+      {
+        "label": "lopp.net (read December 20, 2026)",
+        "url": "https://www.lopp.net/",
+        "publisher": "his site today"
+      },
+      {
+        "label": "Casa - home page: 'Founded in 2018' (read December 20, 2026)",
+        "url": "https://casa.io/",
+        "publisher": "Casa's page"
+      }
+    ]
+  },
+  {
     "id": "2018-01-19-tells-the-list-he-has-resigned-from-blockstream",
     "date": "2018-01-19",
     "title": "Tells the list he has resigned from Blockstream",
@@ -6800,6 +6997,29 @@
     ]
   },
   {
+    "id": "2018-07-14-starts-testing-metal-backups-of-seed-words",
+    "date": "2018-07-14",
+    "title": "Starts testing metal backups of seed words",
+    "line": "\"This is a recurring series\", says the first post, which puts metal devices for storing a wallet's seed words under stress. His index lists five more rounds, the last on August 27, 2022.",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, his blog - Metal Bitcoin Seed Storage Stress Test (July 14, 2018)",
+      "url": "https://blog.lopp.net/metal-bitcoin-seed-storage-stress-test/",
+      "publisher": "his blog"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp - index of his articles (read December 20, 2026)",
+        "url": "https://www.lopp.net/articles",
+        "publisher": "his index of articles"
+      }
+    ]
+  },
+  {
     "id": "2018-07-27-examines-a-hardware-wallet-that-makes-keys-from",
     "date": "2018-07-27",
     "title": "Examines a hardware wallet that makes keys from a passphrase",
@@ -6821,6 +7041,23 @@
         "publisher": "BitcoinTalk"
       }
     ]
+  },
+  {
+    "id": "2018-07-28-publishes-his-account-of-being-swatted",
+    "date": "2018-07-28",
+    "title": "Publishes his account of being swatted",
+    "line": "He dates it to October 16, 2017. The post offers a reward for finding who did it and argues: \"I don't think it should be possible for someone to deploy lethal force with no risk to themselves.\"",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, his blog - Reflections Upon a SWATting (July 28, 2018)",
+      "url": "https://blog.lopp.net/reflections-upon-a-swatting/",
+      "publisher": "his blog"
+    },
+    "support": []
   },
   {
     "id": "2018-08-20-opens-a-thread-on-fixing-the-time-warp-attack",
@@ -6918,6 +7155,29 @@
         "label": "u/MemoryDealers (Roger Ver), Reddit r/btc - post of November 17, 2018",
         "url": "https://www.reddit.com/r/btc/comments/9xtyrb/",
         "publisher": "Reddit"
+      }
+    ]
+  },
+  {
+    "id": "2018-12-01-runs-his-first-test-of-how-fast-node-software",
+    "date": "2018-12-01",
+    "title": "Runs his first test of how fast node software syncs",
+    "line": "He later wrote: \"I started running an annual comprehensive comparison of various implementations\". In the 2025 test Bitcoin Core 30.0 took his machine \"12 hours 7 minutes\" to check the whole chain.",
+    "page": "/glossary/corrupted-chain-state",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp - index of his articles: Bitcoin Full Validation Sync Performance, December 1, 2018 (read December 20, 2026)",
+      "url": "https://www.lopp.net/articles",
+      "publisher": "his index of articles"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, his blog - 2025 Bitcoin Node Performance Tests (December 30, 2025)",
+        "url": "https://blog.lopp.net/2025-bitcoin-node-performance-tests/",
+        "publisher": "his test of 2025"
       }
     ]
   },
@@ -8734,6 +8994,29 @@
     ]
   },
   {
+    "id": "2024-03-31-opens-the-discussion-on-testnet-s-future",
+    "date": "2024-03-31",
+    "title": "Opens the discussion on testnet's future",
+    "line": "\"I'd like to open a discussion about testnet3 to put out some feelers on potential changes to it.\" On May 4 he tells how he set off storms of blocks there: \"we can easily top 20,000 blocks per day!\"",
+    "page": "/rabbit-hole/time-warp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - The Future of Bitcoin Testnet (March 31, 2024)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_eXjbRFROuJU0b336vPVy5Q2RJvhcx64NSNPH-3fDCUfw%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, his blog - Griefing Bitcoin's Testnet (May 4, 2024)",
+        "url": "https://blog.lopp.net/griefing-bitcoin-testnet/",
+        "publisher": "his post of May 4"
+      }
+    ]
+  },
+  {
     "id": "2024-04-02-asks-whether-it-is-time-to-update-bip-2",
     "date": "2024-04-02",
     "title": "Asks whether it is time to update BIP 2",
@@ -9086,6 +9369,29 @@
     }
   },
   {
+    "id": "2025-03-16-publishes-against-allowing-quantum-recovery-of",
+    "date": "2025-03-16",
+    "title": "Publishes Against Allowing Quantum Recovery of Bitcoin",
+    "line": "His question: should exposed coins be \"left open to be swept by anyone with a sufficiently powerful quantum computer OR should they be permanently locked?\" He calls the threat \"far from a crisis\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - Against Allowing Quantum Recovery of Bitcoin (March 16, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_cF%3DUKVa7CitXReMq8nA_4RadCF%3D%3DkU4YG%2B0GYN97P6hQ%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "Jameson Lopp, his blog - the same essay; the blog marks it modified on December 7, 2026",
+        "url": "https://blog.lopp.net/against-quantum-recovery-of-bitcoin/",
+        "publisher": "the essay on his blog"
+      }
+    ]
+  },
+  {
     "id": "2025-03-26-antoine-poinsot-shares-the-bip-draft-that",
     "date": "2025-03-26",
     "title": "Antoine Poinsot shares the BIP draft that becomes BIP 54",
@@ -9316,6 +9622,34 @@
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2025-07-12-jameson-lopp-proposes-a-post-quantum-migration",
+    "date": "2025-07-12",
+    "title": "Jameson Lopp proposes a post-quantum migration, later BIP 361",
+    "line": "It sets \"a pre-announced sunset of legacy ECDSA/Schnorr signatures\". Merged as BIP 361 on April 14, 2026, a six-author draft; from April 17 it limits old spends by \"a quantum-safe rescue protocol\".",
+    "page": "/glossary/bip-361",
+    "importance": 2,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, developers' mailing list - A Post Quantum Migration Proposal (July 12, 2025)",
+      "url": "https://www.learnbitcoin.com/archive/m/CADL_X_fpv-aXBxX%2BeJ_EVTirkAJGyPRUNqOCYdz5um8zu6ma5Q%40mail.gmail.com",
+      "publisher": "the developers' mailing list"
+    },
+    "support": [
+      {
+        "label": "BIP 361 - Post Quantum Migration and Legacy Signature Sunset (read December 20, 2026)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
+        "publisher": "the BIP"
+      },
+      {
+        "label": "bitcoin/bips pull request 1895, by jlopp (opened July 15, 2025; merged April 14, 2026)",
+        "url": "https://github.com/bitcoin/bips/pull/1895",
+        "publisher": "its pull request"
+      }
+    ]
   },
   {
     "id": "2025-07-23-posts-taproot-restricted-to-its-script-path-is",
@@ -9819,6 +10153,23 @@
     ]
   },
   {
+    "id": "2026-07-01-looks-back-on-his-two-sides-of-the-block-size",
+    "date": "2026-07-01",
+    "title": "Looks back on his two sides of the block size fight",
+    "line": "\"In 2015 I was solidly a big blocker\", he writes. \"Then in 2016 I changed my mind as I learned more about SegWit and learned how difficult it was to index the (relatively small) blockchain\".",
+    "page": "/people/jameson-lopp",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, his blog - Reflections Upon Bitcoin's Block Size Debate (July 1, 2026)",
+      "url": "https://blog.lopp.net/reflections-upon-bitcoins-block-size-debate/",
+      "publisher": "his blog"
+    },
+    "support": []
+  },
+  {
     "id": "2026-07-24-opens-the-bip-54-code-for-bitcoin-core-without",
     "date": "2026-07-24",
     "title": "Opens the BIP 54 code for Bitcoin Core, without activation",
@@ -10025,6 +10376,23 @@
         "publisher": "the government's brief"
       }
     ]
+  },
+  {
+    "id": "2026-09-17-explains-bip-361-s-five-years",
+    "date": "2026-09-17",
+    "title": "Explains BIP 361's five years",
+    "line": "\"No one is claiming that BIP-361 should be activated today or even soon\", he writes; it is \"a contingency plan\". And: \"We settled on a five year migration timeframe for BIP-361\".",
+    "page": "/glossary/bip-361",
+    "importance": 3,
+    "people": [
+      "jameson-lopp"
+    ],
+    "source": {
+      "label": "Jameson Lopp, his blog - Bitcoin's Quantum Migration Debate (September 17, 2026)",
+      "url": "https://blog.lopp.net/bitcoin-quantum-migration-debate/",
+      "publisher": "his blog"
+    },
+    "support": []
   },
   {
     "id": "2026-10-22-announces-a-change-to-bitcoin-core-s-security",
