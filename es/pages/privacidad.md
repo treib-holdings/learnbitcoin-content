@@ -67,9 +67,10 @@ también está delante de todo el sitio y usa tu IP para bloquear
 abusos, limitar la frecuencia de los bots y servir páginas desde su
 caché. Guarda sus propios registros según su propia política de
 retención. Cuando una búsqueda mira dentro de los mensajes de las
-listas de correo, tu navegador pide archivos pequeños y numerados que
-corresponden a tus palabras, al año o a la persona que hayas elegido
-y a los mensajes que te muestra, así que esos registros podrían
+listas de correo o dentro de los boletines de Bitcoin Optech, tu
+navegador pide archivos pequeños y numerados que corresponden a tus
+palabras, al año o a la persona que hayas elegido y a los mensajes o
+apartados de boletín que te muestra, así que esos registros podrían
 mostrar buena parte de lo que buscaste.
 
 **Visitas agregadas por página, con Plausible.** Usamos [Plausible Analytics](https://plausible.io/data-policy),
