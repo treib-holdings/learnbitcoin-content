@@ -73,7 +73,7 @@ Announcing the first release on January 8, 2009, Satoshi Nakamoto wrote that coi
 
 ## How it is paid and enforced
 
-The subsidy is paid through the [coinbase transaction](/glossary/coinbase-transaction), a special transaction at the start of each block that has no inputs and pays the miner whatever the rules allow. If a miner tries to pay themselves more than the subsidy plus the fees collected, every other node on the network rejects the block. Bitcoin Core's name for that error is `bad-cb-amount`, "coinbase pays too much". The 21 million cap is enforced this way, one block at a time, by every full node on Earth.
+The subsidy is paid through the [coinbase transaction](/glossary/coinbase-transaction), a special transaction at the start of each block that spends no earlier coin (its one input points at nothing) and pays the miner whatever the rules allow. If a miner tries to pay themselves more than the subsidy plus the fees collected, every other node on the network rejects the block. Bitcoin Core's name for that error is `bad-cb-amount`, "coinbase pays too much". The 21 million cap is enforced this way, one block at a time, by every full node on Earth.
 
 The rule is a ceiling: a miner may claim less, and unclaimed coins are never created. The miner of block 501,726, in December 2017, claimed none of its 12.5 BTC subsidy.
 
