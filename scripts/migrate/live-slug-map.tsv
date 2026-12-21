@@ -502,6 +502,7 @@ Peg-Guard	peg-guard
 Peg-in	peg
 Peg-out	peg-out
 Penalty Transaction	penalty-transaction
+PGP	pgp
 Poisson Process	poisson-process
 Ponzi scheme	ponzi-scheme
 Ponzi schemes	ponzi-scheme
@@ -513,6 +514,7 @@ post-quantum	post-quantum-bitcoin
 post-quantum Bitcoin	post-quantum-bitcoin
 post-quantum migration	post-quantum-bitcoin
 premium/discount	premium-discount-to-nav
+Pretty Good Privacy	pgp
 Price Discovery	price-discovery
 Price Floor (BTC)	price-floor-btc
 Price Slippage	price-slippage
