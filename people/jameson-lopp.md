@@ -20,7 +20,7 @@ ownWords:
   - { title: "A Post Quantum Migration Proposal", date: "2025-07-12", where: "the developers' mailing list", url: "https://www.learnbitcoin.com/archive/m/CADL_X_fpv-aXBxX%2BeJ_EVTirkAJGyPRUNqOCYdz5um8zu6ma5Q%40mail.gmail.com" }
   - { title: "Reflections Upon Bitcoin's Block Size Debate", date: "2026-07-01", where: "his blog", url: "https://blog.lopp.net/reflections-upon-bitcoins-block-size-debate/" }
   - { title: "Bitcoin's Quantum Migration Debate", date: "2026-09-17", where: "his blog", url: "https://blog.lopp.net/bitcoin-quantum-migration-debate/" }
-photo: null
+photo: { file: "jameson-lopp.jpg", alt: "Jameson Lopp in May 2025.", credit: "Gage Skidmore", creditUrl: "https://commons.wikimedia.org/wiki/File:Jameson_Lopp_by_Gage_Skidmore.jpg", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/", note: "Cropped." }
 archive: "jameson-lopp"
 published: "2026-12-21"
 reviewedAt: "2026-12-20"
