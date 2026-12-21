@@ -5,8 +5,8 @@ description: "Qué datos recopila LearnBitcoin, quién los ve y cuánto tiempo s
 published: "2026-10-14"
 updated: "2026-12-21"
 translationOf: "privacy"
-sourceHash: "3598b7e5ba0c"
-sourceCommit: "37ac9ba"
+sourceHash: "088c605281f5"
+sourceCommit: "d3cf790"
 sourceUpdated: "2026-12-21"
 translation:
   method: "llm-draft"
