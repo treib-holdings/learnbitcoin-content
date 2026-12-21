@@ -371,6 +371,8 @@
     "typeOptech": "Optech",
     "typeChainquery": "ChainQuery",
     "typeLopp": "lopp.net",
+    "typeDelving": "Delving Bitcoin",
+    "typeStackexchange": "Bitcoin Stack Exchange",
     "outNote": "Contenido que LearnBitcoin no escribió ni revisó.",
     "outCredits": "Créditos (en inglés)"
   },
@@ -506,6 +508,18 @@
     "outNoteOptech": "Los títulos y extractos de Bitcoin Optech se usan bajo la licencia MIT. LearnBitcoin no los escribió ni los revisó.",
     "outNoteChainquery": "ChainQuery es un servicio que también operamos.",
     "outNoteLopp": "Listas de recursos de Jameson Lopp, de lopp.net, que marca sus páginas con la frase \"No copyright ever. No rights reserved.\" LearnBitcoin tampoco las escribió ni las revisó, ni revisó los sitios que enumeran.",
+    "outDelving": "Tema de {name}, {date}",
+    "outNoteDelving": "Los temas del foro Delving Bitcoin muestran sus primeras líneas tal como se publicaron. Las publicaciones son de sus autores.",
+    "outQuestion": "Pregunta",
+    "outAsked": "Pregunta de",
+    "outAnswered": "Respuesta de",
+    "outFromAnswer": "De la respuesta:",
+    "outMoreQuestions": {
+      "one": "1 pregunta más",
+      "other": "{n} preguntas más"
+    },
+    "outNoteQuestions": "Las publicaciones son de sus autores, que las licencian como se indica. LearnBitcoin no las escribió ni las revisó.",
+    "outNoteStack": "Bitcoin Stack Exchange se consulta cuando eliges \"En otros sitios\" o cuando hay pocos resultados.",
     "lookAddress": "Buscar esta dirección en ChainQuery",
     "lookTransaction": "Buscar este ID de transacción en ChainQuery",
     "lookBlock": "Buscar este bloque en ChainQuery",
