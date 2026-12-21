@@ -2,7 +2,7 @@
 title: "Lightning Network Daemon (lnd)"
 slug: lightning-network-daemon-lnd
 draft: false
-updated: "2026-10-10"
+updated: "2026-12-21"
 shortDefinition: "A leading LN software implementation by Lightning Labs, alongside Core Lightning (Blockstream), Eclair (ACINQ), and LDK."
 keyTakeaways:
   - "One of the most widely used LN node implementations"
@@ -24,7 +24,7 @@ sources:
   - { label: "LDK rust-lightning README - LDK is a generic library for building a Lightning node", url: "https://github.com/lightningdevkit/rust-lightning" }
   - { label: "LND docs - Macaroons: delegated, restricted credentials such as readonly.macaroon", url: "https://github.com/lightningnetwork/lnd/blob/master/docs/macaroons.md" }
   - { label: "LNDK README - experimental daemon that adds BOLT 12 to LND from outside it, using LDK", url: "https://github.com/lndk-org/lndk" }
-  - { label: "lnd 0.22.0 release notes (in development, October 2026) - initial BOLT 12 offer, invoice request and invoice codecs", url: "https://github.com/lightningnetwork/lnd/blob/master/docs/release-notes/release-notes-0.22.0.md" }
+  - { label: "LND - release notes for v0.22.0-beta (released December 18, 2026): a node can now receive BOLT 12 offers; receive is off by default and is turned on with protocol.bolt12-offers and db.use-native-sql", url: "https://github.com/lightningnetwork/lnd/blob/v0.22.0-beta/docs/release-notes/release-notes-0.22.0.md" }
 relatedTerms:
   - bolt
   - bolt-11
@@ -53,6 +53,6 @@ LND specifics:
 - **APIs.** REST and gRPC interfaces make integration straightforward for wallets and services.
 - **Watchtower support.** LND can run a watchtower for others, or hand a tower encrypted penalty transactions for its own channels, so a cheating channel partner can still be punished while you're offline.
 - **Macaroon-based auth.** Fine-grained capability tokens for delegated access (e.g., letting a wallet query balance but not spend).
-- **One notable caveat:** as of October 2026, LND does not natively support [BOLT-12 offers](/glossary/lightning-invoice). The LNDK shim project enables BOLT-12 alongside an LND deployment, but native support is still in progress.
+- **One notable caveat:** until December 2026, LND did not natively support [BOLT-12 offers](/glossary/lightning-invoice). Its version 0.22.0, released December 18, 2026, can receive payments to offers, with the feature off by default. The separate LNDK project, still experimental, adds offers to an LND node.
 
 [CLN](/glossary/core-lightning-c-lightning), by contrast, has had BOLT-12 offers switched on by default since December 2024.

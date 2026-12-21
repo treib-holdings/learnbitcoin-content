@@ -9,7 +9,7 @@ keyTakeaways:
   - "Often uses multisig or LN escrows for trust minimization"
   - "Can be anonymity-friendly but poses regulatory challenges"
 sources:
-  - { label: "FinCEN - FIN-2019-G001 (May 9, 2019), section 5.1: peer-to-peer trading platforms let buyers and sellers find each other; where the platform is only a forum, the two settle between their own wallets", url: "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" }
+  - { label: "FinCEN - FIN-2019-G001 (May 9, 2019), section 5.1: peer-to-peer trading platforms let buyers and sellers find each other; where the platform is only a forum, the two settle between their own wallets", url: "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" }
   - { label: "Bitcoin Wiki - Contract, example 2: escrow and dispute mediation: for a trade with somebody the buyer does not know or trust, buyer, merchant and mediator each provide a key to a 2-of-3 multisig, so a third party decides only if something goes wrong", url: "https://en.bitcoin.it/wiki/Contract" }
   - { label: "US Federal Trade Commission - What To Know About Cryptocurrency and Scams: scams often start on social media or a dating app, or with an unexpected text, email or call; cryptocurrency payments typically are not reversible", url: "https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams" }
 relatedTerms:

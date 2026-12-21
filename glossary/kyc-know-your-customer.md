@@ -11,7 +11,7 @@ keyTakeaways:
   - "Spurs demand for decentralized or non-KYC alternatives"
 sources:
   - { label: "FinCEN - FIN-2013-G001, Application of FinCEN's Regulations to Persons Administering, Exchanging, or Using Virtual Currencies (2013-03-18)", url: "https://www.fincen.gov/sites/default/files/shared/FIN-2013-G001.pdf" }
-  - { label: "FinCEN - FIN-2019-G001, Application of FinCEN's Regulations to Certain Business Models Involving Convertible Virtual Currencies (2019-05-09)", url: "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" }
+  - { label: "FinCEN - FIN-2019-G001, Application of FinCEN's Regulations to Certain Business Models Involving Convertible Virtual Currencies (2019-05-09)", url: "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf" }
   - { label: "eCFR - 31 CFR 1022.210, Anti-money laundering programs for money services businesses (accessed 2026-10-13)", url: "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-B/section-1022.210" }
   - { label: "EUR-Lex - Directive (EU) 2018/843 (AMLD5), bringing virtual currency exchange and custodian wallet providers under EU anti-money laundering rules (2018-05-30)", url: "https://eur-lex.europa.eu/eli/dir/2018/843/oj" }
   - { label: "U.S. Department of the Treasury - Treasury Sanctions Notorious Virtual Currency Mixer Tornado Cash (2022-08-08)", url: "https://home.treasury.gov/news/press-releases/jy0916" }
