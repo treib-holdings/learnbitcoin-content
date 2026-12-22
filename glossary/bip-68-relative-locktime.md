@@ -12,12 +12,10 @@ sources: []
 relatedTerms:
   - absolute-locktime
   - bip-bitcoin-improvement-proposal
-  - bip-65-opchecklocktimeverify
-  - bitcoin-script
   - checklocktimeverify-cltv
+  - bitcoin-script
   - checksequenceverify-csv
   - locktime
-  - nlocktime
   - nsequence
   - time-locked-contract
 sameAs:
@@ -29,7 +27,7 @@ liveWidget: ~
 
 [BIP-68](https://github.com/bitcoin/bips/blob/master/bip-0068.mediawiki) (together with BIPs 112 and 113) introduced **relative locktimes** to Bitcoin. Activated as a [soft fork](/glossary/soft-fork) in July 2016, it lets transactions delay spending based on the *age* of the inputs they consume, rather than an absolute block height or wall-clock time.
 
-The contrast with [absolute locktime](/glossary/absolute-locktime) ([BIP-65](/glossary/bip-65-opchecklocktimeverify)):
+The contrast with [absolute locktime](/glossary/absolute-locktime) ([BIP-65](/glossary/checklocktimeverify-cltv)):
 
 - **Absolute:** "this output can be spent after block 900,000" or "after Jan 1 2027." A specific moment in time or chain history.
 - **Relative:** "this output can be spent 144 blocks (~1 day) after it was confirmed" or "30 days after being included on-chain." A duration measured from input maturity.

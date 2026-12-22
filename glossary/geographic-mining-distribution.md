@@ -31,7 +31,6 @@ relatedTerms:
   - mining-colocation
   - retail-mining
   - hash-rate
-  - pooled-mining
   - mining-pool
   - curtailment
   - stranded-energy

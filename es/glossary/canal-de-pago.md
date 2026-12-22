@@ -46,7 +46,7 @@ Las piezas mínimas de un canal de pago:
 
 1. **Una salida [multisig](/es/glosario/multisig) 2 de 2** que bloquea los fondos de ambas partes, creada por una sola [transacción](/es/glosario/transaccion) de financiamiento on-chain.
 2. **Transacciones de compromiso** (commitment transactions): transacciones firmadas pero no transmitidas, cada una de las cuales representa el reparto actual del saldo. Cada nueva transferencia crea un nuevo compromiso que reemplaza al anterior.
-3. **Un mecanismo de revocación** para que transmitir un compromiso viejo que te favorezca tenga castigo: en Lightning, la parte engañada puede reclamar el saldo completo del canal con una [transacción de penalización (en inglés)](/glossary/penalty-transaction). Sin esto, cualquiera podría hacer trampa volviendo a un estado que le conviniera más.
+3. **Un mecanismo de revocación** para que transmitir un compromiso viejo que te favorezca tenga castigo: en Lightning, la parte engañada puede reclamar el saldo completo del canal con una [transacción de penalización (en inglés)](/glossary/lightning-network-penalty). Sin esto, cualquiera podría hacer trampa volviendo a un estado que le conviniera más.
 4. **Un mecanismo de tiempo límite** para que ninguna de las partes pueda quedar como rehén para siempre si la otra se desconecta.
 
 La implementación de Lightning usa [HTLCs](/es/glosario/htlc) para los pagos condicionales y una clave de revocación nueva para cada compromiso, que se entrega una vez firmado el estado siguiente, para que todo esto funcione sin necesidad de confiar en la otra parte. Consulta [Canal Lightning](/es/glosario/canal-lightning) para los detalles propios de Lightning.

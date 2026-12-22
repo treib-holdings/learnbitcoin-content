@@ -36,7 +36,7 @@ relatedTerms:
   - fee-sniping
   - full-rbf
   - input-transaction-input
-  - nlocktime
+  - locktime
   - nsequence
   - output-transaction-output
   - replace-fee-rbf

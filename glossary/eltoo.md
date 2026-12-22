@@ -34,7 +34,6 @@ relatedTerms:
   - lightning-channel-splicing
   - lightning-network
   - payment-channel
-  - penalty-transaction
   - lightning-network-penalty
   - sighash
   - soft-fork

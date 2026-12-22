@@ -10,15 +10,13 @@ keyTakeaways:
 sources: []
 relatedTerms:
   - absolute-locktime
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - bip-113
-  - checklocktimeverify-cltv
   - checksequenceverify-csv
-  - delayed-justice-transaction
+  - lightning-network-penalty
   - locktime
   - mtp-median-time-past
-  - nlocktime
   - time-locked-contract
   - transaction
 liveWidget: ~

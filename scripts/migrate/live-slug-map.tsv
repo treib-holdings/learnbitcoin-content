@@ -72,8 +72,8 @@ BIP 47 (Payment Codes)	bip-47-payment-codes
 BIP 50	bip-50
 BIP 54	great-consensus-cleanup
 BIP 61	bip-61
-BIP 65	bip-65-opchecklocktimeverify
-BIP 65 (OP_CHECKLOCKTIMEVERIFY)	bip-65-opchecklocktimeverify
+BIP 65	checklocktimeverify-cltv
+BIP 65 (OP_CHECKLOCKTIMEVERIFY)	checklocktimeverify-cltv
 BIP 66	bip-66
 BIP 68 (Relative Locktime)	bip-68-relative-locktime
 BIP 69	bip-69
@@ -89,7 +89,7 @@ BIP-341	bip-341
 BIP-360	bip-360
 BIP-363	shrincs
 BIP-54	great-consensus-cleanup
-BIP-65	bip-65-opchecklocktimeverify
+BIP-65	checklocktimeverify-cltv
 BIP-8	bip-8
 Bitcoin ATM	bitcoin-atm
 Bitcoin Bond	bitcoin-bond
@@ -214,7 +214,6 @@ decentralized coinbase payout protocol	decentralized-coinbase-payout-protocol
 decentralized coinbase payout protocols	decentralized-coinbase-payout-protocol
 Decentralized Exchange (DEX)	decentralized-exchange-dex
 Dedicated IP (for Nodes)	dedicated-ip-nodes
-Delayed Justice Transaction	delayed-justice-transaction
 demand response	demand-response
 demand-response	demand-response
 Deployment Threshold (Soft Fork)	deployment-threshold-soft-fork
@@ -367,7 +366,6 @@ Lightning Anchor Commitment	lightning-anchor-commitment
 Lightning Channel	lightning-channel
 Lightning Channel Capacity	lightning-channel-capacity
 Lightning Channel Splicing	lightning-channel-splicing
-Lightning Gossip Pruning	lightning-gossip-pruning
 Lightning Invoice	lightning-invoice
 Lightning Network	lightning-network
 Lightning Network Daemon (lnd)	lightning-network-daemon-lnd
@@ -442,7 +440,7 @@ NAV	nav-net-asset-value
 Neutrino	neutrino
 New Directions in Cryptography	new-directions-in-cryptography
 New York Agreement	new-york-agreement-nya
-nLocktime	nlocktime
+nLocktime	locktime
 Node	node
 Node Autoban	node-autoban
 Node Headcount	node-headcount
@@ -496,7 +494,7 @@ Peer Management	peer-management
 Peg-Guard	peg-guard
 Peg-in	peg
 Peg-out	peg-out
-Penalty Transaction	penalty-transaction
+Penalty Transaction	lightning-network-penalty
 PGP	pgp
 Poisson Process	poisson-process
 Ponzi scheme	ponzi-scheme
@@ -504,7 +502,7 @@ Ponzi schemes	ponzi-scheme
 Ponzi structure	ponzi-scheme
 Ponzi structures	ponzi-scheme
 Pool Hopping	pool-hopping
-Pooled Mining	pooled-mining
+Pooled Mining	mining-pool
 post-quantum	post-quantum-bitcoin
 post-quantum Bitcoin	post-quantum-bitcoin
 post-quantum migration	post-quantum-bitcoin

@@ -9,12 +9,10 @@ keyTakeaways:
   - "Enables escrow and time-delayed payment features"
 sources: []
 relatedTerms:
-  - bip-65-opchecklocktimeverify
-  - bip-68-relative-locktime
   - checklocktimeverify-cltv
+  - bip-68-relative-locktime
   - checksequenceverify-csv
   - locktime
-  - nlocktime
   - nsequence
   - time-locked-contract
 liveWidget: ~
@@ -24,7 +22,7 @@ Absolute locktime means a transaction or script becomes spendable only after a s
 
 Bitcoin implements absolute locktime two ways:
 
-- **The transaction-level [`nLockTime`](/glossary/nlocktime) field.** Prevents the entire transaction from being mined before the threshold. Useful when you've pre-signed a transaction but want to delay its eligibility.
+- **The transaction-level [`nLockTime`](/glossary/locktime) field.** Prevents the entire transaction from being mined before the threshold. Useful when you've pre-signed a transaction but want to delay its eligibility.
 - **The script-level `OP_CHECKLOCKTIMEVERIFY` (CLTV) opcode**, defined in [BIP-65](https://github.com/bitcoin/bips/blob/master/bip-0065.mediawiki). Lets a [Bitcoin Script](/glossary/bitcoin-script) require that the spending transaction's locktime is at least some value, baked into the locking script of the UTXO itself.
 
 The distinction from **relative** locktime (via `nSequence` and [`OP_CHECKSEQUENCEVERIFY`](/glossary/checksequenceverify-csv) / CSV) is what "after" is anchored to:

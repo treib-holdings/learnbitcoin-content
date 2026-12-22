@@ -38,7 +38,7 @@ How MTP fixes it: by taking the median of the *previous* 11 blocks' timestamps, 
 Where MTP is used:
 
 - **Every block's own timestamp.** A block must be stamped later than the MTP of the eleven blocks before it, or nodes reject it as `time-too-old`. This floor is in Satoshi's 2009 code; see [block timestamp rules](/glossary/block-timestamp-rules).
-- **[BIP-113](/glossary/bip-113) locktimes.** Time-based [`nLockTime`](/glossary/nlocktime) and [CLTV](/glossary/checklocktimeverify-cltv) evaluations use MTP as the reference, not the current block's timestamp.
+- **[BIP-113](/glossary/bip-113) locktimes.** Time-based [`nLockTime`](/glossary/locktime) and [CLTV](/glossary/checklocktimeverify-cltv) evaluations use MTP as the reference, not the current block's timestamp.
 - **[BIP-68](/glossary/bip-68-relative-locktime) relative locktimes** and [CSV](/glossary/checksequenceverify-csv).
 
 For most users, MTP is invisible. For protocol designers building time-locked constructions, it's the precise notion of "time" Bitcoin actually uses internally. Treating block timestamps as raw real-time gives wrong answers; treating MTP as real-time gives essentially correct ones.

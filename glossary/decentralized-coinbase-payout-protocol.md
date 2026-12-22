@@ -23,7 +23,6 @@ relatedTerms:
   - payout-settlement-griefing
   - rich-list-attack
   - mining-pool
-  - pooled-mining
   - coinbase-transaction
   - payment-channel
   - atomic-swap

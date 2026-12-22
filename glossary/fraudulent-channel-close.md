@@ -16,7 +16,7 @@ relatedTerms:
   - lightning-network
   - lightning-network-daemon-lnd
   - lightning-node
-  - penalty-transaction
+  - lightning-network-penalty
 liveWidget: ~
 ---
 
@@ -27,7 +27,7 @@ How it works (and why it usually fails):
 1. **The cheater holds an old [commitment transaction](/glossary/lightning-channel)** that gave them more BTC than they currently deserve. (E.g., the channel started 50/50, they later paid the counterparty 0.3 BTC, but they still have the old 50/50 commitment transaction signed and ready to broadcast.)
 2. **They broadcast the old commitment** during a moment when they think the counterparty might be offline.
 3. **The honest counterparty's [watchtower](/glossary/lightning-network-penalty)** (or their own monitoring) detects the broadcast.
-4. **The counterparty broadcasts a [penalty transaction](/glossary/penalty-transaction)** using their stored revocation key, which claims the *entire* channel balance - including what the cheater thought they'd just stolen.
+4. **The counterparty broadcasts a [penalty transaction](/glossary/lightning-network-penalty)** using their stored revocation key, which claims the *entire* channel balance - including what the cheater thought they'd just stolen.
 5. **The cheater loses everything in the channel.** Net effect: they tried to steal 0.3 BTC and lost 1 BTC (the whole channel).
 
 Why the deterrent works:

@@ -9,11 +9,10 @@ keyTakeaways:
   - "Debated due to concerns about restricting coin fungibility"
 sources: []
 relatedTerms:
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - bip-119-ctv
   - bitcoin-script
-  - checklocktimeverify-cltv
   - checksequenceverify-csv
   - covenants
   - op-code-operation-code

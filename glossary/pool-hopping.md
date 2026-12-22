@@ -13,7 +13,6 @@ relatedTerms:
   - miner
   - mining
   - mining-pool
-  - pooled-mining
 liveWidget: ~
 ---
 

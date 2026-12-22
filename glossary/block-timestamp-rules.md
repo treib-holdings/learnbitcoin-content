@@ -33,7 +33,6 @@ relatedTerms:
   - locktime
   - miner
   - mtp-median-time-past
-  - nlocktime
   - node
   - time-warp-attack
 liveWidget: ~

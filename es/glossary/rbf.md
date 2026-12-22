@@ -23,7 +23,7 @@ relatedTerms:
   - absolute-fee
   - accelerator
   - bip-125-replace-fee
-  - delayed-justice-transaction
+  - lightning-network-penalty
   - fee-bumping
   - fee-estimation
   - fee-floor

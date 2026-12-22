@@ -23,7 +23,6 @@ relatedTerms:
   - mining-software
   - mining-subsidy
   - pool-hopping
-  - pooled-mining
   - retail-mining
   - revenue-ths
 sameAs:

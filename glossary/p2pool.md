@@ -29,7 +29,6 @@ sources:
 relatedTerms:
   - decentralized-coinbase-payout-protocol
   - mining-pool
-  - pooled-mining
   - pool-hopping
   - coinbase-transaction
   - rich-list-attack

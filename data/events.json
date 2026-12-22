@@ -3780,7 +3780,7 @@
     "date": "2014-10-01",
     "title": "Proposes CHECKLOCKTIMEVERIFY",
     "line": "Todd posts \"a reference implementation and BIP draft for a new opcode, CHECKLOCKTIMEVERIFY\". BIP 65 lets an output \"be made unspendable until some point in the future\"; it thanks Gregory Maxwell.",
-    "page": "/glossary/bip-65-opchecklocktimeverify",
+    "page": "/glossary/checklocktimeverify-cltv",
     "importance": 3,
     "people": [
       "peter-todd"
@@ -4949,7 +4949,7 @@
     "date": "2015-12-14",
     "title": "CHECKLOCKTIMEVERIFY takes effect at block 388,381",
     "line": "The opcode was merged in June. In September Todd wrote \"It's time to deploy BIP65 CHECKLOCKTIMEVERIFY.\"; the deployment was merged in October and Bitcoin Core 0.11.2 shipped it in November.",
-    "page": "/glossary/bip-65-opchecklocktimeverify",
+    "page": "/glossary/checklocktimeverify-cltv",
     "importance": 3,
     "people": [
       "peter-todd"

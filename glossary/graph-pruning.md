@@ -33,7 +33,6 @@ relatedTerms:
   - lightning-invoice
   - pruning-mode
   - gossip-protocol-lightning
-  - lightning-gossip-pruning
   - lightning-routing
   - lightning-channel
   - lightning-network-daemon-lnd

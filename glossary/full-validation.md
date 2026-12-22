@@ -28,7 +28,7 @@ What gets validated:
 - **Merkle root commitment.** The header's Merkle root actually corresponds to the transactions in the block.
 - **Every transaction.** Inputs reference valid [UTXOs](/glossary/utxo-unspent-transaction-output) that haven't been spent. Signatures verify against the locking scripts. Output values don't exceed input values (no inflation bug). [Block subsidy](/glossary/block-subsidy) doesn't exceed the protocol-defined amount for that height.
 - **Script execution.** Every spending script executes to true under Bitcoin's scripting rules.
-- **Soft-fork rules.** [SegWit](/glossary/segwit-segregated-witness-bip-141), [Taproot](/glossary/taproot), [CLTV](/glossary/bip-65-opchecklocktimeverify), [CSV](/glossary/checksequenceverify-csv), and others all enforced.
+- **Soft-fork rules.** [SegWit](/glossary/segwit-segregated-witness-bip-141), [Taproot](/glossary/taproot), [CLTV](/glossary/checklocktimeverify-cltv), [CSV](/glossary/checksequenceverify-csv), and others all enforced.
 
 Why this matters more than it sounds:
 

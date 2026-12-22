@@ -19,7 +19,7 @@ relatedTerms:
   - bip-9-versionbits
   - p2sh
   - bip-22-getblocktemplate
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - segwit-segregated-witness-bip-141
   - bip-173-bech32

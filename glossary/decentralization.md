@@ -42,7 +42,6 @@ relatedTerms:
   - node-headcount
   - miner
   - mining-pool
-  - pooled-mining
   - geographic-mining-distribution
   - bitcoin-governance
   - bitcoin-core

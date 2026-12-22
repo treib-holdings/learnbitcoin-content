@@ -31,17 +31,15 @@ sources:
   - { label: "LearnBitcoin - Lightning Routing (rabbit hole): a payment that cannot complete before its timeout fails and the sender's funds are returned", url: "https://www.learnbitcoin.com/rabbit-hole/lightning-routing" }
 relatedTerms:
   - absolute-locktime
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - bip-113
-  - checklocktimeverify-cltv
   - checksequenceverify-csv
   - locktime
   - mtp-median-time-past
-  - nlocktime
   - nsequence
   - htlc-hashed-time-locked-contract
-  - penalty-transaction
+  - lightning-network-penalty
   - atomic-swap
   - bitcoin-vault
   - fidelity-bond
@@ -74,7 +72,7 @@ The two opcodes close it. They put the rule in the coin's script, so every trans
 
 A Lightning payment in flight is an HTLC, and its deadline is absolute. The specification calls it `cltv_expiry` and says the protocol "only supports an expiry in blocks". Depending on whose copy of the channel's transaction reaches the chain, the deadline is checked in the script, by `<cltv_expiry> OP_CHECKLOCKTIMEVERIFY`, or by the lock time of a separate HTLC-timeout transaction. Both name the same block height. If the payment secret has not been shown by then, the money can go back to the side that offered it.
 
-The second lock is relative. When a node closes a channel by itself, the outputs that pay that node are delayed by `to_self_delay` blocks, enforced with `OP_CHECKSEQUENCEVERIFY`. BOLT 3 gives the reason: "To allow an opportunity for penalty transactions, in case of a revoked commitment transaction". A node that publishes an old, cancelled balance leaves its partner that many blocks to take the funds with a [penalty transaction](/glossary/penalty-transaction).
+The second lock is relative. When a node closes a channel by itself, the outputs that pay that node are delayed by `to_self_delay` blocks, enforced with `OP_CHECKSEQUENCEVERIFY`. BOLT 3 gives the reason: "To allow an opportunity for penalty transactions, in case of a revoked commitment transaction". A node that publishes an old, cancelled balance leaves its partner that many blocks to take the funds with a [penalty transaction](/glossary/lightning-network-penalty).
 
 ## Other contracts built on timelocks
 

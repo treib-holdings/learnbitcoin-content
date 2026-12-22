@@ -18,7 +18,6 @@ relatedTerms:
   - decentralized-coinbase-payout-protocol
   - p2pool
   - mining-pool
-  - pooled-mining
   - coinbase-transaction
   - griefing-attack
   - anti-sybil-mechanism

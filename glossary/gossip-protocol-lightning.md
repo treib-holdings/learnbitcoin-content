@@ -27,7 +27,6 @@ relatedTerms:
   - core-lightning-c-lightning
   - lightning-channel
   - graph-pruning
-  - lightning-gossip-pruning
   - lightning-network
   - lightning-network-daemon-lnd
   - lightning-node

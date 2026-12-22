@@ -30,7 +30,7 @@ relatedTerms:
   - fraudulent-channel-close
   - htlc-hashed-time-locked-contract
   - merkle-proof
-  - penalty-transaction
+  - lightning-network-penalty
   - spv-simplified-payment-verification
   - full-node
   - full-validation

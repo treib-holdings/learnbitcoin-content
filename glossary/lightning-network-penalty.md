@@ -3,6 +3,9 @@ title: "Lightning Network Penalty"
 searchTitle: "Lightning Penalty (LN-Penalty): How Channels Punish Cheating"
 searchDescription: "Publish an old Lightning channel state and your partner can take the whole channel with a penalty transaction. How revocation keys and watchtowers work."
 slug: lightning-network-penalty
+linkText:
+  - "Lightning Network Penalty"
+  - "Penalty Transaction"
 draft: false
 updated: "2026-12-21"
 shortDefinition: "The rule that keeps Lightning channels honest: publish an old, cancelled channel state and your partner can take all the money in the channel."
@@ -31,7 +34,6 @@ relatedTerms:
   - lightning-channel
   - lightning-network
   - static-channel-backup-scb
-  - penalty-transaction
   - eltoo
   - checksequenceverify-csv
   - payment-channel
@@ -39,7 +41,7 @@ relatedTerms:
 liveWidget: ~
 ---
 
-The Lightning Network penalty is the rule that keeps payment channels honest. If one side of a channel publishes an old balance that both sides have since cancelled, the other side can take all the money in the channel. Developers call the design LN-Penalty, and the transaction that carries out the punishment is the [penalty transaction](/glossary/penalty-transaction), also known as a justice transaction or a breach remedy transaction.
+The Lightning Network penalty is the rule that keeps payment channels honest. If one side of a channel publishes an old balance that both sides have since cancelled, the other side can take all the money in the channel. Developers call the design LN-Penalty, and the transaction that carries out the punishment is the penalty transaction, also known as a justice transaction or a breach remedy transaction.
 
 ## Why a channel needs a penalty
 

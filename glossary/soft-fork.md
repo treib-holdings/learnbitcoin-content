@@ -40,7 +40,7 @@ This is the *backwards-compatible* way to evolve Bitcoin's protocol. It contrast
 Notable Bitcoin soft forks:
 
 - **[BIP-16 (P2SH)](/glossary/p2sh)** - 2012. Added [P2SH](/glossary/p2sh) outputs, the script type behind addresses that start with 3.
-- **[BIP-65 (CLTV)](/glossary/bip-65-opchecklocktimeverify)** - 2015. Added `OP_CHECKLOCKTIMEVERIFY` for [absolute locktimes](/glossary/absolute-locktime) in scripts.
+- **[BIP-65 (CLTV)](/glossary/checklocktimeverify-cltv)** - 2015. Added `OP_CHECKLOCKTIMEVERIFY` for [absolute locktimes](/glossary/absolute-locktime) in scripts.
 - **[BIP-68/112/113 (CSV)](/glossary/checksequenceverify-csv)** - 2016. Added relative locktimes.
 - **[BIP-141 (SegWit)](/glossary/segwit-segregated-witness-bip-141)** - 2017. The big one; moved signature data into a separate witness, fixed third-party malleability, and raised effective block capacity to roughly 1.6 to 2 MB under a new 4 million weight-unit limit.
 - **[BIP-340/341/342 (Taproot)](/glossary/taproot)** - 2021. Added [Schnorr signatures](/glossary/schnorr-signature), Taproot, and Tapscript.

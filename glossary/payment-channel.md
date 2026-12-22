@@ -36,7 +36,7 @@ The minimum building blocks for a payment channel:
 
 1. **A 2-of-2 [multisig](/glossary/multisig) output** locking both parties' funds, created by one on-chain funding [transaction](/glossary/transaction).
 2. **Commitment transactions** - signed but unbroadcast transactions that each represent the current balance allocation. Each new transfer creates a new commitment that supersedes the previous one.
-3. **A revocation mechanism** so that broadcasting an old commitment that favors you is punished: in Lightning, the cheated party can claim the channel's entire balance with a [penalty transaction](/glossary/penalty-transaction). Without this, parties could cheat by reverting to a state they liked better.
+3. **A revocation mechanism** so that broadcasting an old commitment that favors you is punished: in Lightning, the cheated party can claim the channel's entire balance with a [penalty transaction](/glossary/lightning-network-penalty). Without this, parties could cheat by reverting to a state they liked better.
 4. **A timeout mechanism** so that no party can be permanently held hostage if the other goes offline.
 
 The Lightning implementation uses [HTLCs](/glossary/htlc-hashed-time-locked-contract) for conditional payments and a fresh revocation key for every commitment, handed over once the next state is signed, to make this trustless. See [Lightning Channel](/glossary/lightning-channel) for the Lightning-flavored details.

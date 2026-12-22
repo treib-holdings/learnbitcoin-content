@@ -30,6 +30,6 @@ Why this matters for users:
 - **[Confirmation count](/glossary/double-spend) matters more than wall-clock time.** For settlement security, the question is "how many blocks have been mined on top of my transaction," not "how many minutes have passed."
 - **You can compute probabilities.** Given the network's current hash rate, you can calculate the probability of a block appearing in the next N minutes, of N blocks in 1 hour, of zero blocks in 1 hour, etc. All standard exponential-distribution math.
 
-For miners, the Poisson nature of block discovery is the source of revenue variance - and the reason [pooled mining](/glossary/pooled-mining) is so popular. Solo mining means your revenue is one big lump every N months with a giant variance window. Pooled mining smooths the Poisson distribution into a steadier income stream.
+For miners, the Poisson nature of block discovery is the source of revenue variance - and the reason [pooled mining](/glossary/mining-pool) is so popular. Solo mining means your revenue is one big lump every N months with a giant variance window. Pooled mining smooths the Poisson distribution into a steadier income stream.
 
 A "Poisson process" is the technical name for "random independent events at a constant rate." Bitcoin is the most famous real-world example of one.

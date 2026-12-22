@@ -29,11 +29,10 @@ relatedTerms:
   - hash-rate-derivative
   - mining-algorithm
   - mining-colocation
-  - pooled-mining
+  - mining-pool
   - revenue-ths
   - rug-pull
   - ponzi-scheme
-  - mining-pool
 liveWidget: ~
 ---
 
@@ -64,7 +63,7 @@ By November 2014 the daily fees were larger than the daily payouts. That month t
 
 ## What the case shows
 
-A Hashlet buyer owned no machine. What they had was a balance in a web account, and when customers asked where their hashing power was being used, the answer they got was false. In ordinary [pooled mining](/glossary/pooled-mining) the miner owns the hardware and the pool measures the work it sends in.
+A Hashlet buyer owned no machine. What they had was a balance in a web account, and when customers asked where their hashing power was being used, the answer they got was false. In ordinary [pooled mining](/glossary/mining-pool) the miner owns the hardware and the pool measures the work it sends in.
 
 GAW Miners was not the only case of its kind. In July 2020 a programmer for BitClub Network pleaded guilty in a federal case in New Jersey. Prosecutors described a scheme that sold shares of purported mining pools from 2014 to 2019, and he confirmed that it took at least $722 million worth of bitcoin from investors. [Rug Pull](/glossary/rug-pull) covers the wider family.
 

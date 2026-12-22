@@ -43,7 +43,6 @@ relatedTerms:
   - mining-algorithm
   - mining-colocation
   - mining-subsidy
-  - pooled-mining
   - retail-mining
   - block-subsidy
   - transaction-fee
@@ -106,7 +105,7 @@ A miner whose income per terahash falls below its power cost for a few hours may
 ## What to watch out for
 
 - **Units.** Published figures are often per petahash per second (PH/s), a thousand times larger. Cambridge also writes its December 2024 figure as $54.3 per PH per day.
-- **It is an average.** The formula gives expected income. Blocks are found at random, which is why most miners join a [pool](/glossary/pooled-mining) that smooths the payments out.
+- **It is an average.** The formula gives expected income. Blocks are found at random, which is why most miners join a [pool](/glossary/mining-pool) that smooths the payments out.
 - **It is not profit.** Hardware and maintenance come on top of electricity.
 
 ## Questions people ask

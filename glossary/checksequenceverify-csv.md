@@ -10,16 +10,14 @@ keyTakeaways:
 sources: []
 relatedTerms:
   - absolute-locktime
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - bip-113
   - bip-119-ctv
   - bitcoin-script
-  - checklocktimeverify-cltv
   - checktemplateverify-ctv
   - covenants
   - locktime
-  - nlocktime
   - nsequence
   - time-locked-contract
 liveWidget: ~

@@ -3,6 +3,11 @@ title: "CheckLockTimeVerify (CLTV)"
 searchTitle: "CheckLockTimeVerify (CLTV): How a Bitcoin Timelock Works"
 searchDescription: "CLTV is the Bitcoin opcode that keeps a coin unspendable until a set block height or date. How it works, and how it differs from nLockTime and CSV."
 slug: checklocktimeverify-cltv
+linkText:
+  - "CheckLockTimeVerify (CLTV)"
+  - "BIP 65 (OP_CHECKLOCKTIMEVERIFY)"
+  - "BIP 65"
+  - "BIP-65"
 draft: false
 updated: "2026-12-21"
 shortDefinition: "A Bitcoin Script instruction (OP_CHECKLOCKTIMEVERIFY) that keeps a coin from being spent until a chosen block height or date has been reached."
@@ -28,7 +33,6 @@ sources:
   - { label: "LearnBitcoin - Lightning Routing (rabbit hole): a payment that cannot complete before its timeout fails and the sender's funds are returned", url: "https://www.learnbitcoin.com/rabbit-hole/lightning-routing" }
 relatedTerms:
   - absolute-locktime
-  - bip-65-opchecklocktimeverify
   - bip-68-relative-locktime
   - bip-113
   - bip-119-ctv
@@ -37,7 +41,6 @@ relatedTerms:
   - checktemplateverify-ctv
   - covenants
   - locktime
-  - nlocktime
   - nsequence
   - time-locked-contract
   - htlc-hashed-time-locked-contract
@@ -45,6 +48,9 @@ relatedTerms:
   - op-code-operation-code
   - soft-fork
   - mtp-median-time-past
+sameAs:
+  - "https://github.com/bitcoin/bips/blob/master/bip-0065.mediawiki"
+  - "https://en.bitcoin.it/wiki/BIP_0065"
 liveWidget: ~
 ---
 

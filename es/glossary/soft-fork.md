@@ -51,7 +51,7 @@ Es la forma *compatible hacia atrás* de hacer evolucionar el protocolo Bitcoin.
 Soft forks destacados de Bitcoin:
 
 - **[BIP 16 (P2SH)](/es/glosario/p2sh)**: 2012. Añadió las salidas P2SH, el tipo de script detrás de las direcciones que empiezan con 3.
-- **[BIP 65 (CLTV) (en inglés)](/glossary/bip-65-opchecklocktimeverify)**: 2015. Añadió `OP_CHECKLOCKTIMEVERIFY` para los [bloqueos de tiempo absolutos (en inglés)](/glossary/absolute-locktime) en los scripts.
+- **[BIP 65 (CLTV) (en inglés)](/glossary/checklocktimeverify-cltv)**: 2015. Añadió `OP_CHECKLOCKTIMEVERIFY` para los [bloqueos de tiempo absolutos (en inglés)](/glossary/absolute-locktime) en los scripts.
 - **[BIP 68/112/113 (CSV) (en inglés)](/glossary/checksequenceverify-csv)**: 2016. Añadió los bloqueos de tiempo relativos.
 - **[BIP 141 (SegWit)](/es/glosario/segwit)**: 2017. El grande: movió los datos de firma a un testigo (witness) separado, corrigió la maleabilidad por terceros y elevó la capacidad efectiva del bloque a entre 1.6 y 2 MB, aproximadamente, bajo un nuevo límite de 4 millones de unidades de peso.
 - **[BIP 340/341/342 (Taproot)](/es/glosario/taproot)**: 2021. Añadió las [firmas Schnorr](/es/glosario/firma-schnorr), Taproot y Tapscript.

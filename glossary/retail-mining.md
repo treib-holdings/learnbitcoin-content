@@ -41,7 +41,6 @@ relatedTerms:
   - mining-rig
   - mining-software
   - revenue-ths
-  - pooled-mining
   - hash-rate
   - difficulty
   - miner
@@ -78,7 +77,7 @@ What makes retail mining viable in 2026 for some operators:
 
 ## Solo mining and the odds
 
-Home mining and solo mining are different things. Solo mining means mining without a [pool](/glossary/pooled-mining): in the words of the Bitcoin.org developer guide, the miner "attempts to generate new blocks on his own" and keeps the whole reward. It typically runs its own node and asks it for block data with [`getblocktemplate`](https://chainquery.com/rpc/getblocktemplate). Most miners join a pool instead, for small and steady payments.
+Home mining and solo mining are different things. Solo mining means mining without a [pool](/glossary/mining-pool): in the words of the Bitcoin.org developer guide, the miner "attempts to generate new blocks on his own" and keeps the whole reward. It typically runs its own node and asks it for block data with [`getblocktemplate`](https://chainquery.com/rpc/getblocktemplate). Most miners join a pool instead, for small and steady payments.
 
 A solo miner's chance of finding any one block is its share of the network's hash rate. On December 21, 2026, `getmininginfo` estimated the network at about 796 EH/s, or 796 million TH/s. A miner with 200 TH/s had 200 chances in 796 million, about 1 in 4 million per block. At 144 blocks a day that is one block in about 76 years on average, and with 1 TH/s about 15,000 years.
 

@@ -12,13 +12,12 @@ sources: []
 relatedTerms:
   - adapter-signature
   - p2sh
-  - bip-65-opchecklocktimeverify
+  - checklocktimeverify-cltv
   - bip-68-relative-locktime
   - bip-113
   - bip-119-ctv
   - bip-342-tapscript
   - bitcoin-pizza-day
-  - checklocktimeverify-cltv
   - checksequenceverify-csv
   - checktemplateverify-ctv
   - covenants
