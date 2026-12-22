@@ -73,7 +73,9 @@ and answers belong to the people who wrote them, who license them under
 marked on each result. They are not under this site's license. Each
 result names who asked and who answered, and when, links to their
 profiles where they still have one, and leads to the question or to the
-answer it names. LearnBitcoin is not part of Stack Exchange. If a post is yours and you want it taken out,
+answer it names. An excerpt is taken from the text of an answer,
+shortened and otherwise unchanged. LearnBitcoin is not part of Stack
+Exchange. If a post is yours and you want it taken out,
 [write to us](#takedown-or-correction).
 
 ## What this site is not
