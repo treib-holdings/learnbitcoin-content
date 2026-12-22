@@ -2122,7 +2122,7 @@
     "page": "/glossary/bitcoin-pizza-day",
     "title": "Bitcoin Pizza Day",
     "wrong": "The entry said Laszlo Hanyecz posted his offer of 10,000 BTC for two pizzas on May 22, 2010.",
-    "fixed": "Laszlo Hanyecz posted the offer on the Bitcoin Talk forum on May 18, 2010. Four days later, on May 22, Jeremy Sturdivant (jercos on the forum) took him up on it and had two pizzas delivered.",
+    "fixed": "Laszlo Hanyecz posted the offer on the Bitcoin Talk forum on May 18, 2010. Four days later, on May 22, Hanyecz reported the trade and thanked jercos.",
     "commit": "94e823a",
     "source": "https://bitcointalk.org/index.php?topic=137.0"
   },
@@ -3877,7 +3877,7 @@
     "page": "/glossary/bitcoin-pizza-day",
     "title": "Bitcoin Pizza Day",
     "wrong": "The entry said 'a user in the UK' took up Laszlo Hanyecz's offer and ordered the two pizzas.",
-    "fixed": "It now names the buyer as Jeremy Sturdivant, known on Bitcoin Talk as jercos, and adds jercos's own account of the trade, quoted with his permission.",
+    "fixed": "It now names the buyer as jercos, and adds jercos's own account of the trade, quoted with his permission.",
     "commit": "de44095",
     "source": "https://bitcointalk.org/index.php?topic=137.0"
   }
