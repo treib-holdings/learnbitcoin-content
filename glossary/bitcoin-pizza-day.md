@@ -4,11 +4,11 @@ searchTitle: "Bitcoin Pizza Day: 10,000 BTC for Pizza on May 22, 2010"
 searchDescription: "On May 22, 2010, Laszlo Hanyecz traded 10,000 BTC for two pizzas. Who was involved, what the coins were worth that week, and what the chain shows."
 slug: bitcoin-pizza-day
 draft: false
-updated: "2026-12-21"
+updated: "2026-12-22"
 shortDefinition: "May 22, the day in 2010 when 10,000 BTC bought pizza, remembered as Bitcoin's first purchase of a real-world good."
 keyTakeaways:
   - "Marks the trade remembered as Bitcoin's first purchase of a real-world good"
-  - "On May 22, 2010, Laszlo Hanyecz reported trading 10,000 BTC for two pizzas; the other party was a forum member, jercos"
+  - "On May 22, 2010, Laszlo Hanyecz reported trading 10,000 BTC for two pizzas; the other party was jercos"
   - "On the day of the offer a forum member put 10,000 BTC at $41; Laszlo put the two pizzas at about $25 to $30"
   - "Kept every May 22 as a lighthearted anniversary"
 sources:
@@ -84,7 +84,7 @@ May 22. On that day in 2010 Laszlo Hanyecz told the Bitcoin Talk forum he had tr
 
 ### Who bought the Bitcoin pizza?
 
-Laszlo Hanyecz paid the 10,000 BTC. The other party was jercos, a forum member Laszlo thanked by name in his report.
+Laszlo Hanyecz paid the 10,000 BTC. The other party was jercos, whom Laszlo thanked by name in his report.
 
 ### How much were 10,000 BTC worth then?
 

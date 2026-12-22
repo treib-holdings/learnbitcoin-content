@@ -18,7 +18,7 @@ sources:
   - { label: "BIP 141 - Segregated Witness: signature data is no longer part of the txid", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
   - { label: "BIP 9 deployments table - csv (BIPs 68, 112, 113) from May 2016, then segwit, active since block 481,824", url: "https://github.com/bitcoin/bips/blob/master/bip-0009/assignments.mediawiki" }
   - { label: "mempool.space - block 481,824, mined August 24, 2017", url: "https://mempool.space/block/0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893" }
-  - { label: "Christian Decker and Roger Wattenhofer - Bitcoin Transaction Malleability and MtGox (ETH Zurich, March 2014): no widespread malleability attacks; at most about 386 BTC taken", url: "https://arxiv.org/abs/1403.6676" }
+  - { label: "Christian Decker and Roger Wattenhofer - Bitcoin Transaction Malleability and MtGox (ETH Zurich, March 2014): no widespread malleability attacks; at most about 386 BTC could have been taken", url: "https://arxiv.org/abs/1403.6676" }
 relatedTerms:
   - bip-bitcoin-improvement-proposal
   - bitcoin-core

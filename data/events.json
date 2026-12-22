@@ -759,7 +759,7 @@
     "id": "2010-07-15-satoshi-adds-the-one-megabyte-block-size",
     "date": "2010-07-15",
     "title": "Satoshi adds the one-megabyte block size limit",
-    "line": "",
+    "line": "The commit sets MAX_BLOCK_SIZE to 1,000,000 bytes for blocks the software itself builds. Nodes begin to refuse larger ones in September 2010.",
     "page": "/rabbit-hole/block-size-war",
     "importance": 2,
     "source": {
@@ -767,6 +767,13 @@
       "url": "https://github.com/bitcoin/bitcoin/commit/a30b56ebe76ffff9f9cc8a6667186179413c6349",
       "publisher": "Bitcoin source code, commit"
     },
+    "support": [
+      {
+        "label": "Bitcoin source repository, commit by s_nakamoto of September 7, 2010 (GitHub copy of the original SVN history): above block 79,400, a block larger than MAX_BLOCK_SIZE is refused",
+        "url": "https://github.com/bitcoin/bitcoin/commit/f1e1fb4bdef878c8fc1564fa418d44e7541a7e83",
+        "publisher": "Bitcoin source code, commit"
+      }
+    ],
     "people": [
       "satoshi-nakamoto"
     ]
@@ -1155,7 +1162,14 @@
       "label": "U.S. Attorney's Office, Southern District of New York (Department of Justice), press release of May 29, 2015; Wayback Machine capture of January 5, 2021 - Ross Ulbricht, A/K/A \"Dread Pirate Roberts,\" Sentenced In Manhattan Federal Court To Life In Prison",
       "url": "https://web.archive.org/web/20210105173631/https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison",
       "publisher": "US Department of Justice, archive copy"
-    }
+    },
+    "support": [
+      {
+        "label": "U.S. Attorney's Office, Southern District of New York (Department of Justice), press release of October 25, 2013 - 'The only form of payment accepted on Silk Road was Bitcoins'",
+        "url": "https://www.justice.gov/archive/usao/nys/pressreleases/October13/SilkRoadSeizurePR.php",
+        "publisher": "US Department of Justice"
+      }
+    ]
   },
   {
     "id": "2011-02-08-writes-a-faster-signature-check-for-bitcoin-s",
@@ -5260,8 +5274,8 @@
     "page": "/rabbit-hole/block-size-war",
     "importance": 2,
     "source": {
-      "label": "Bitcoin Roundtable, Medium (Wayback Machine capture of February 20, 2016, 20:41 UTC) - Bitcoin Roundtable Consensus",
-      "url": "https://web.archive.org/web/20160220204109/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
+      "label": "Bitcoin Roundtable, Medium (Wayback Machine capture of February 20, 2016, 23:34 UTC) - Bitcoin Roundtable Consensus",
+      "url": "https://web.archive.org/web/20160220233442/https://medium.com/@bitcoinroundtable/bitcoin-roundtable-consensus-266d475a61ff",
       "publisher": "Bitcoin Roundtable statement, archive copy"
     }
   },

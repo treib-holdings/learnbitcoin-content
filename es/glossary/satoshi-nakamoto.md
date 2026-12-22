@@ -3,7 +3,7 @@ title: "Satoshi Nakamoto"
 slug: satoshi-nakamoto
 draft: false
 published: "2026-10-14"
-updated: "2026-11-28"
+updated: "2026-12-22"
 shortDefinition: "El creador seudónimo de Bitcoin, que publicó el whitepaper en 2008, minó los primeros bloques y desapareció en 2011."
 keyTakeaways:
   - "Inventó el diseño descentralizado de Bitcoin, basado en la prueba de trabajo"
@@ -40,4 +40,4 @@ El investigador Sergio Lerner estima que Satoshi minó cerca de 1.1 millones de 
 
 Se han propuesto muchos candidatos. Ninguno se ha confirmado de forma definitiva. Puede que la identidad no se conozca nunca, y eso es una virtud, no un defecto: Bitcoin funciona porque nadie lo controla, y un fundador desconocido garantiza eso mejor que cualquier fundador al que se pudiera citar ante un tribunal, amenazar o cooptar.
 
-El primer colaborador de Satoshi, Hal Finney, fue la primera persona aparte de Satoshi en correr Bitcoin, el destinatario de la primera transacción de bitcoin y el autor del famoso [tuit "Running bitcoin" (en inglés)](/glossary/hal-finneys-running-bitcoin) (corriendo bitcoin) del 10 de enero de 2009, hoy grabado en la cultura de Bitcoin.
+El primer colaborador de Satoshi, Hal Finney, fue, según su propio relato, la primera persona aparte de Satoshi en correr Bitcoin y el destinatario de la primera transacción de bitcoin, y es el autor del famoso [tuit "Running bitcoin" (en inglés)](/glossary/hal-finneys-running-bitcoin) (corriendo bitcoin) del 10 de enero de 2009, hoy grabado en la cultura de Bitcoin.

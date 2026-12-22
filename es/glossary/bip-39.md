@@ -7,6 +7,7 @@ sourceCommit: "0dfe0c8"
 sourceUpdated: "2026-10-13"
 translation: { method: "llm-draft" }
 draft: false
+updated: "2026-12-22"
 published: "2026-10-14"
 shortDefinition: "El estándar de 2013 para codificar la semilla de una billetera como 12 a 24 palabras en inglés, con una passphrase opcional como protección adicional."
 keyTakeaways:
@@ -31,7 +32,7 @@ sameAs:
 liveWidget: bip39Words
 ---
 
-El BIP 39, escrito por Marek Palatinus, Pavol Rusnak, Aaron Voisine y Sean Bowe en septiembre de 2013, define cómo una billetera de Bitcoin codifica su semilla como una secuencia de 12 a 24 palabras comunes del inglés. Es el estándar más común de frase semilla (también llamada frase de recuperación), aunque no el único: Electrum genera a propósito su propio formato de semilla.
+El BIP 39, publicado por primera vez en septiembre de 2013 y atribuido hoy a Marek Palatinus, Pavol Rusnak, Aaron Voisine y Sean Bowe, define cómo una billetera de Bitcoin codifica su semilla como una secuencia de 12 a 24 palabras comunes del inglés. Es el estándar más común de frase semilla (también llamada frase de recuperación), aunque no el único: Electrum genera a propósito su propio formato de semilla.
 
 La matemática:
 

@@ -4,6 +4,7 @@ slug: coingrinder
 aliases:
   - "CoinGrinder"
 draft: false
+updated: "2026-12-22"
 published: "2026-10-15"
 shortDefinition: "Un algoritmo de selección de monedas de Bitcoin Core, agregado en la versión 27.0 en 2024, que busca el conjunto de entradas con el menor peso total para que las transacciones construidas en periodos de comisiones altas cuesten lo menos posible."
 keyTakeaways:
@@ -39,6 +40,6 @@ Eso lo convierte en el complemento de [Branch and Bound](/es/glosario/branch-and
 
 La búsqueda en sí es otro recorrido en profundidad, acotado, sobre las monedas, esta vez ordenadas por valor efectivo, de mayor a menor y con preferencia por las monedas más livianas en caso de empate, y la poda descarta cualquier rama que no pueda superar la solución más liviana encontrada hasta el momento. Como Branch and Bound, tiene un presupuesto de intentos y se retira sin hacer ruido, dejando que los otros algoritmos de la billetera produzcan una alternativa. La billetera compara después cada candidato con su métrica de desperdicio y se queda con el más barato.
 
-El algoritmo lo escribió Mark "Murch" Erhardt, cuya tesis de 2016 ya había reformado una vez la selección de monedas de Core, y llegó en la versión 27.0 en abril de 2024, tras una revisión que empezó a mediados de 2023, cuando los picos de comisiones que los Ordinals provocaron ese año habían mostrado exactamente el problema que vino a resolver. Está condicionado a la tasa de comisión: Core lo corre solo cuando la tasa de comisión de la transacción supera el triple de la estimación de tasa de comisión a largo plazo de la billetera (la opción `-consolidatefeerate`, 10 sat/vB por defecto, es decir, de 30 sat/vB en adelante), porque minimizar el peso de las entradas con comisiones ordinarias significaría no gastar nunca las monedas pequeñas y dejar que se acumulen como [polvo](/es/glosario/polvo).
+El algoritmo lo escribió Mark "Murch" Erhardt, cuya tesis de 2016 ya había reformado una vez la selección de monedas de Core, y llegó en la versión 27.0 en abril de 2024, tras una revisión que empezó a mediados de 2023. Está condicionado a la tasa de comisión: Core lo corre solo cuando la tasa de comisión de la transacción supera el triple de la estimación de tasa de comisión a largo plazo de la billetera (la opción `-consolidatefeerate`, 10 sat/vB por defecto, es decir, de 30 sat/vB en adelante), porque minimizar el peso de las entradas con comisiones ordinarias significaría no gastar nunca las monedas pequeñas y dejar que se acumulen como [polvo](/es/glosario/polvo).
 
 Ese último punto es la lección para el usuario. CoinGrinder te protege de pagar de más durante un pico de comisiones, pero lo hace ignorando tus monedas pequeñas. Esas todavía hay que barrerlas en algún momento, y el momento de hacerlo es una [consolidación (en inglés)](/glossary/consolidation-transaction) durante una semana barata, cuando gastar una docena de entradas no cuesta casi nada.

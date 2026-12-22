@@ -4,7 +4,7 @@ searchTitle: "BIP 148: Mandatory Activation of SegWit (UASF), Explained"
 searchDescription: "BIP 148 was the 2017 user-activated soft fork: from August 1, its nodes would reject blocks that did not signal for SegWit. What a UASF is and what happened."
 slug: bip-148-uasf
 draft: false
-updated: "2026-12-21"
+updated: "2026-12-22"
 shortDefinition: "The 2017 user-activated soft fork (UASF): from August 1, nodes running it would reject any block that did not signal for SegWit."
 keyTakeaways:
   - "A UASF is a soft fork that nodes start enforcing on a date set in advance, however few miners have signaled"
@@ -13,7 +13,7 @@ keyTakeaways:
   - "Bitcoin did not split over it; Bitcoin Cash left the same day through a separate hard fork"
   - "Supporters see it as proof that nodes, not miners, have the final say on the rules"
 sources:
-  - { label: "BIP 148 - Mandatory activation of segwit deployment, by Shaolin Fry (assigned March 12, 2017): from midnight August 1, 2017, by median time past, blocks that do not signal for SegWit on bit 1 are rejected, until SegWit locks in; it hopes miners will activate SegWit before then", url: "https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki" }
+  - { label: "BIP 148 - Mandatory activation of segwit deployment, by Shaolin Fry (header date March 12, 2017): from midnight August 1, 2017, by median time past, blocks that do not signal for SegWit on bit 1 are rejected, until SegWit locks in; it hopes miners will activate SegWit before then", url: "https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki" }
   - { label: "BIP 141 - Segregated Witness, deployment (BIP-9 bit 1, signaling from November 15, 2016)", url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki" }
   - { label: "BIP 9 - Version bits (threshold 1,916 of 2,016 blocks, 95%)", url: "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" }
   - { label: "Bitcoin Magazine - BIP91: The SegWit Activation Kludge That Should Keep Bitcoin Whole (Aaron van Wirdum, June 16, 2017): only some 30 percent of hash power signals for SegWit; SegWit2x pairs SegWit with a hard fork to 2 MB; if BIP148 lacks majority hash power support, the chain could split in two", url: "https://bitcoinmagazine.com/technical/bip91-segwit-activation-kludge-should-keep-bitcoin-whole" }
@@ -90,7 +90,7 @@ That prospect divided people who all wanted SegWit. Greg Maxwell, credited in th
 
 ## What it proved
 
-What it proved is disputed. Its supporters, its author among them, hold that nodes, not miners, have the final say on Bitcoin's rules: miners can refuse to signal, but they can't make nodes accept blocks those nodes reject. The SegWit2x organizers credited their own agreement instead, writing that it broke the deadlock.
+What it proved is disputed. Its supporters hold that nodes, not miners, have the final say on Bitcoin's rules: miners can refuse to signal, but they can't make nodes accept blocks those nodes reject. The SegWit2x organizers credited their own agreement instead, writing that it broke the deadlock.
 
 [BIP 8](/glossary/bip-8), by the same author with Luke Dashjr, later made the flag day a setting called `lockinontimeout`, which was argued over again before Taproot's activation in 2021.
 
@@ -102,7 +102,7 @@ UASF stands for user-activated soft fork. It is a soft fork that nodes begin to 
 
 ### What was BIP 148?
 
-A proposal by the pseudonymous developer Shaolin Fry, given its number on March 12, 2017. From August 1, nodes running it would reject any block that did not signal for SegWit. The aim was to activate SegWit's existing deployment before it expired that November.
+A proposal by the pseudonymous developer Shaolin Fry, first posted on March 12, 2017 and merged as BIP 148 on March 20. From August 1, nodes running it would reject any block that did not signal for SegWit. The aim was to activate SegWit's existing deployment before it expired that November.
 
 ### What happened on August 1, 2017?
 

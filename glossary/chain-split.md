@@ -13,7 +13,7 @@ keyTakeaways:
   - "Coins held before a lasting split exist on both chains, under the same keys"
   - "While a split is unresolved, confirmations on the chain that loses disappear"
 sources:
-  - { label: "BIP 50 - March 2013 Chain Fork Post-Mortem (Gavin Andresen, 2013; 0.8 swapped Berkeley DB for LevelDB, older nodes hit the BDB lock limit, the 0.8 chain held about 60% of the hash power, and BTCGuild and Slush downgraded to 0.7 to end the split)", url: "https://github.com/bitcoin/bips/blob/master/bip-0050.mediawiki" }
+  - { label: "BIP 50 - March 2013 Chain Fork Post-Mortem (Gavin Andresen, 2013; 0.8 swapped Berkeley DB for LevelDB, older nodes hit the BDB lock limit, the 0.8 chain held about 60% of the hash power, and, by the BIP's account, BTCGuild and Slush downgraded to 0.7; the chat log shows Slush's pool ran a patched 0.8)", url: "https://github.com/bitcoin/bips/blob/master/bip-0050.mediawiki" }
   - { label: "bitcoin.org - 11/12 March 2013 Chain Fork Information (the notice as updated May 16, 2013)", url: "https://bitcoin.org/en/alert/2013-03-11-chain-fork" }
   - { label: "mempool.space - block 225,455 (06:20 UTC, March 12, 2013), where the chain every version could follow overtook the abandoned 25-block chain", url: "https://mempool.space/block/000000000000016924f85069603be8164578eedf113f44d60bf0438cba047c7f" }
   - { label: "Bitcoin Cash - UAHF technical specification (GitHub, 2017; activation at Unix time 1501590000, August 1, 2017, 12:20 UTC; the fork block must exceed 1 MB; blocks of at least 8 MB; signature digest revised for a non-SegWit deployment)", url: "https://github.com/bitcoincashorg/bitcoincash.org/blob/master/spec/uahf-technical-spec.md" }

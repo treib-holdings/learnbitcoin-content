@@ -4,7 +4,7 @@ searchTitle: "The March 2013 Bitcoin Fork: Two Chains, Hour by Hour"
 slug: 2013-chain-fork
 draft: false
 published: "2026-10-01"
-updated: "2026-11-24"
+updated: "2026-12-22"
 status: live
 section: rabbit-hole
 category: history
@@ -270,7 +270,7 @@ Everyone still on old software was told to upgrade or to add one line to a confi
 
 On May 15 the temporary rule expired. Nothing visible happened, because nothing forces a miner to produce a block that old nodes cannot handle. BIP-50 dates the point at which unpatched nodes were actually left behind to August 16, 2013, when block 252,451 "was accepted by the main network, forking unpatched nodes off the network." That block had 1,486 transactions; parsing it gives 5,172 distinct transaction ids by the 0.8.1 measure, over both the temporary rule and the old bound.
 
-Whether any of this should be called a hard fork is disputed by the people who would know. Wuille called the May change one in March 2013, in advance. In 2020, talking about 0.8 having dropped the old limit in the first place, he hedged: "It is debatable whether it is a hard fork given that the old code was actually inconsistent with itself all the time." Maxwell has made the same point, that an old node might or might not get stuck depending on its database. Jameson Lopp tested it in 2022 by syncing old versions from scratch and found them stalling at different heights, some well past August 2013. Because the limit differed from machine to machine, there is no single date on which it stopped applying.
+Whether any of this should be called a hard fork is disputed by the people who would know. Wuille called the May change one in March 2013, in advance. In 2020, talking about 0.8 having dropped the old limit in the first place, he hedged: "It is debatable whether it is a hard fork given that the old code was actually inconsistent with itself all the time." Jameson Lopp tested it in 2022 by syncing old versions from scratch and found them stalling at different heights, some well past August 2013. Because the limit differed from machine to machine, there is no single date on which it stopped applying.
 
 ## What the standard retelling gets wrong
 

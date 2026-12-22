@@ -8,6 +8,7 @@ sourceUpdated: "2026-10-22"
 translation:
   method: "llm-draft"
 draft: false
+updated: "2026-12-22"
 published: "2026-10-22"
 status: live
 section: rabbit-hole
@@ -43,7 +44,7 @@ sources:
   - { label: "Bitcoin Core PR #23065 - Persistent option for lockunspent (23.0)", url: "https://github.com/bitcoin/bitcoin/pull/23065" }
   - { label: "Bitcoin Core PR #14582 - Avoid partial spends by default when fee-neutral (0.21.0)", url: "https://github.com/bitcoin/bitcoin/pull/14582" }
   - { label: "Bitcoin Core PR #13756 - The avoid_reuse wallet flag (0.19.0.1)", url: "https://github.com/bitcoin/bitcoin/pull/13756" }
-  - { label: "Bitcoin Core 0.17.0 release notes (Branch and Bound; shuffled inputs)", url: "https://bitcoincore.org/en/releases/0.17.0/" }
+  - { label: "Bitcoin Core 0.17.0 release notes (the change list has 'Coin Selection with Murch's algorithm'; shuffled inputs)", url: "https://bitcoincore.org/en/releases/0.17.0/" }
   - { label: "Bitcoin Core 0.21.0 release notes (partial spend avoidance by default; the Branch and Bound zero-waste exit)", url: "https://bitcoincore.org/en/releases/0.21.0/" }
   - { label: "Bitcoin Core 23.0 release notes (April 25, 2022)", url: "https://bitcoincore.org/en/releases/23.0/" }
   - { label: "Bitcoin Core 24.0.1 release notes (change output amounts are now randomized)", url: "https://bitcoincore.org/en/releases/24.0.1/" }
@@ -111,7 +112,7 @@ El [polvo (dust)](/es/glosario/polvo) es donde el primer costo convierte una mon
 
 ## La tesis que cambió la billetera
 
-Mark Erhardt, que firma como Murch, presentó "An Evaluation of Coin Selection Strategies" (una evaluación de estrategias de selección de monedas) en el Instituto Tecnológico de Karlsruhe el 31 de octubre de 2016. El conjunto de datos era el historial de una billetera real: 36,256 pagos de un servicio de billetera web, 24,388 entrantes y 11,860 salientes, solo montos y orden. Lo reprodujo con nueve políticas de selección, diez corridas cada una, y contó lo que costaba cada una.
+Mark Erhardt, que firma como Murch, escribió "An Evaluation of Coin Selection Strategies" (una evaluación de estrategias de selección de monedas) en el Instituto Tecnológico de Karlsruhe, fechada el 31 de octubre de 2016. El conjunto de datos era el historial de una billetera real: 36,256 pagos de un servicio de billetera web, 24,388 entrantes y 11,860 salientes, solo montos y orden. Lo reprodujo con nueve políticas de selección, diez corridas cada una, y contó lo que costaba cada una.
 
 Los resultados no fueron amables con Bitcoin Core. Su política de entonces encontró una coincidencia exacta, un pago que no necesitaba cambio, en 67 de los 11,860 pagos salientes: el 0.57 por ciento. La búsqueda que él diseñó, [Branch and Bound](/es/glosario/branch-and-bound), encontró 3,614, el 30.47 por ciento. En sus dos variantes, que diferían en cuán pequeña toleraban una salida de cambio, mantuvo el [conjunto de monedas de la billetera (en inglés)](/glossary/utxo-pool) entre un 35 y un 37 por ciento más pequeño en promedio y resultó entre un 6.4 y un 6.7 por ciento más barata en total que la política más barata contra la que se probó. La tesis también traía una advertencia que los autores de la billetera citarían siete años después: la política que gastaba menos monedas en promedio hizo crecer un conjunto "fifteen times as large as Bitcoin Core's" (quince veces más grande que el de Bitcoin Core).
 
@@ -134,7 +135,7 @@ Desde la 27.0 (abril de 2024), la billetera de Bitcoin Core corre hasta cuatro a
 
 **Single Random Draw** (sorteo aleatorio simple) baraja las monedas y las va sumando hasta que el total cubre el pago, sus comisiones y un piso de cambio de 50,000 sats, así que siempre crea cambio y nunca crea cambio diminuto. Se agregó como tercer candidato en la 23.0, y Optech informó el resultado del autor: "In simulations based on about 8,000 payments, the PR author found that the addition of the SRD algorithm reduced overall transaction fees by 6% and increased the occurrence of changeless transactions from 5.4% to 9.0%" (en simulaciones basadas en unos 8,000 pagos, el autor del PR encontró que agregar el algoritmo SRD redujo las comisiones totales un 6 por ciento y aumentó la frecuencia de transacciones sin cambio del 5.4 al 9.0 por ciento).
 
-**[CoinGrinder](/es/glosario/coingrinder)** busca el conjunto de entradas más liviano, el de menos bytes, siempre con cambio, y solo corre cuando la tasa de comisión supera el triple de la tasa a largo plazo de la billetera, 30 sat/vB por defecto. Erhardt lo escribió después de que los picos de comisiones de 2023 produjeran transacciones como una que describió "with 856 inputs at 46 s/vB" (con 856 entradas a 46 sat/vB) que pagó 0.036 BTC de comisión "when the wallet contained a single input with sufficient funds" (cuando la billetera tenía una sola entrada con fondos suficientes). Salió en la 27.0 en abril de 2024.
+**[CoinGrinder](/es/glosario/coingrinder)** busca el conjunto de entradas más liviano, el de menos bytes, siempre con cambio, y solo corre cuando la tasa de comisión supera el triple de la tasa a largo plazo de la billetera, 30 sat/vB por defecto. Erhardt lo escribió para casos como uno que describió, de 2020, "with 856 inputs at 46 s/vB" (con 856 entradas a 46 sat/vB) que pagó 0.036 BTC de comisión "when the wallet contained a single input with sufficient funds" (cuando la billetera tenía una sola entrada con fondos suficientes). Salió en la 27.0 en abril de 2024.
 
 **El juez** es la [métrica de desperdicio](/es/glosario/metrica-de-desperdicio), que decide entre los candidatos desde la 23.0 (abril de 2022). Para cada candidato, la billetera toma el tamaño de las entradas en vbytes multiplicado por la diferencia entre la tasa de comisión actual y una tasa a largo plazo (10 sat/vB por defecto, la opción `-consolidatefeerate`), y suma el costo del cambio si el candidato crea cambio, o el excedente que se le tira al minero si no lo crea. Gana la más baja; un empate se lo lleva el candidato con más entradas. La tasa a largo plazo es donde la billetera cambia entre consolidar y ahorrar: por debajo de 10 sat/vB cada entrada adicional baja la puntuación, por encima cada entrada adicional la sube. Las entradas se comparan contra la tasa a largo plazo; el gasto futuro de una salida de cambio se valora a la tasa de descarte.
 

@@ -4,7 +4,7 @@ searchTitle: "The Time Warp Attack on Bitcoin's Difficulty, Explained"
 slug: time-warp
 draft: false
 published: "2026-11-05"
-updated: "2026-11-10"
+updated: "2026-12-22"
 status: live
 section: rabbit-hole
 category: how-it-works
@@ -226,7 +226,7 @@ Antoine Poinsot revived the cleanup on Delving Bitcoin on March 24, 2024, and he
 
 Corallo's draft let the first block of a window sit up to ten minutes before the block preceding it, the rule testnet4 enforces. On testnet4 some pool software stamped blocks from its own clock instead of the template, so BIP-54's authors chose two hours as a precaution, the same as the ceiling on future stamps, which means a miner stamping the current time can never break the rule. In Wuille's simulation of a sustained attack, the extra slack lets blocks come about three seconds faster: 599.9997 seconds apart with the ten-minute rule, 596.7211 with two hours. Mainnet's worst seam, the 2012 one, would have failed the ten-minute rule, one more reason for the margin. BIP-54 leaves the arithmetic alone, so the off-by-one stays.
 
-As of November 2026, BIP-54 is marked Complete (version 1.0.0, May 22, 2026). Besides the two timestamp rules, it carries three unrelated fixes: a cap on signature operations for blocks built to validate slowly, a ban on 64-byte transactions, and a coinbase rule that retires an old duplicate-transaction check. Bitcoin Inquisition, a version of Bitcoin Core built to try out proposed rule changes, has enforced all of it on [signet](/glossary/signet) since block 291,168, stamped February 12, 2026. Bitcoin Core has built block templates, the draft blocks it hands to miners, that respect the time warp rule since 29.0 (April 2025) and the negative-window rule since 32.1 (October 28, 2026), so miners using it would not break either rule by accident. The rules themselves, without mainnet activation, sit in Bitcoin Core pull request #35793, which is open and needs updating against current code. Nobody has proposed when or how to activate them; that step runs through the [slow, public process](/rabbit-hole/bip-process) Bitcoin uses for every rule change.
+As of November 2026, BIP-54 is marked Complete (version 1.0.0, May 22, 2026). Besides the two timestamp rules, it carries three unrelated fixes: a cap on signature operations for blocks built to validate slowly, a ban on 64-byte transactions, and a coinbase rule that retires an old duplicate-transaction check. Bitcoin Inquisition, a version of Bitcoin Core built to try out proposed rule changes, has enforced all of it on [signet](/glossary/signet) since block 291,168, stamped February 12, 2026. Bitcoin Core has built block templates, the draft blocks it hands to miners, that respect the time warp rule since 29.0 (April 2025) and the negative-window rule since 32.1 (October 27, 2026), so miners using it would not break either rule by accident. The rules themselves, without mainnet activation, sit in Bitcoin Core pull request #35793, which is open and needs updating against current code. Nobody has proposed when or how to activate them; that step runs through the [slow, public process](/rabbit-hole/bip-process) Bitcoin uses for every rule change.
 
 ## What this buys us
 

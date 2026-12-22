@@ -13,7 +13,7 @@ keyTakeaways:
   - "Most nodes run Bitcoin Core, so any other client has to match its consensus behavior exactly"
 sources:
   - { label: "Bitcoin Knots - official site (names Luke Dashjr as lead maintainer)", url: "https://bitcoinknots.org/" }
-  - { label: "Bitcoin Knots README (development generally takes place in Bitcoin Core and is merged into Knots for each release)", url: "https://github.com/bitcoinknots/bitcoin" }
+  - { label: "Bitcoin Knots README as it stood from September 3, 2025 (development generally takes place as part of Bitcoin Core and is merged into Knots for each release)", url: "https://github.com/bitcoinknots/bitcoin/blob/40ef015e02111ac9fa4ea7fb2fde4c6a6c39f06c/README.md" }
   - { label: "Bitcoin Knots 29.3.knots20260507 source, policy.h (Knots-only relay settings such as -rejectparasites and -datacarrierfullcount, both on by default)", url: "https://github.com/bitcoinknots/bitcoin/blob/v29.3.knots20260507/src/policy/policy.h" }
   - { label: "Bitcoin Knots v29.3.knots20260507 release notes (May 8, 2026) - this version does not support BIP-110", url: "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.3.knots20260507" }
   - { label: "Bitcoin Knots v29.3.knots20260508 release notes (May 9, 2026) - this version applies BIP-110 (RDTS) after the user confirms", url: "https://github.com/bitcoinknots/bitcoin/releases/tag/v29.3.knots20260508" }

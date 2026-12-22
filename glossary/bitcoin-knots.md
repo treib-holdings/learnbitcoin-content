@@ -11,7 +11,7 @@ keyTakeaways:
   - "Releases from May 9, 2026 on enforce BIP-110; nodes running them left Bitcoin's main chain on August 8, 2026, and Knots 29.4.1 (September 2, 2026) is a hard fork that gives that chain a BLAKE2b proof of work"
 sources:
   - { label: "Bitcoin Knots - official site (names Luke Dashjr as lead maintainer; lists 29.4.2.knots20260508 as the latest version on October 10, 2026)", url: "https://bitcoinknots.org/" }
-  - { label: "Bitcoin Knots README (development generally takes place in Bitcoin Core and is merged into Knots for each release; changes not suited to Core can be proposed to Knots)", url: "https://github.com/bitcoinknots/bitcoin" }
+  - { label: "Bitcoin Knots README as it stood from September 3, 2025 (development generally takes place as part of Bitcoin Core and is merged into Knots for each release)", url: "https://github.com/bitcoinknots/bitcoin/blob/40ef015e02111ac9fa4ea7fb2fde4c6a6c39f06c/README.md" }
   - { label: "Bitcoin Knots 29.3.knots20260507 source, policy.h (default data-carrier limit of 83 bytes, applied by default to all known data-carrier methods)", url: "https://github.com/bitcoinknots/bitcoin/blob/v29.3.knots20260507/src/policy/policy.h" }
   - { label: "Bitcoin Knots 29.3.knots20260507 source, script.cpp (counts the bytes inside an OP_FALSE OP_IF envelope as data carried outside an OP_RETURN output)", url: "https://github.com/bitcoinknots/bitcoin/blob/v29.3.knots20260507/src/script/script.cpp" }
   - { label: "Bitcoin Knots 29.3.knots20260507 source, mempool_options.h (-acceptnonstddatacarrier, which allows data carried outside OP_RETURN outputs, is off by default)", url: "https://github.com/bitcoinknots/bitcoin/blob/v29.3.knots20260507/src/kernel/mempool_options.h" }

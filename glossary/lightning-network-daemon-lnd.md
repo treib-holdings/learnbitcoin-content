@@ -16,7 +16,7 @@ sources:
   - { label: "lnd v0.1-alpha release on GitHub (January 2017)", url: "https://github.com/lightningnetwork/lnd/releases/tag/v0.1-alpha" }
   - { label: "lnd README - designed to be developer friendly, with two primary RPC interfaces, an HTTP REST API and a gRPC service", url: "https://github.com/lightningnetwork/lnd" }
   - { label: "lnd docs - Installation: lnd is written in Go", url: "https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md" }
-  - { label: "Zabka, Foerster, Schmid and Decker - Node Classification and Geographical Analysis of the Lightning Network: about 87% LND, 11% C-Lightning, 2% Eclair among public nodes, March 2018 to January 2020 (2021)", url: "https://eprints.cs.univie.ac.at/6512/1/icdcn21-31.pdf" }
+  - { label: "Zabka, Foerster, Schmid and Decker - Node Classification and Geographical Analysis of the Lightning Cryptocurrency Network: about 87% LND, 11% C-Lightning, 2% Eclair among public nodes, March 2018 to January 2020 (2021)", url: "https://eprints.cs.univie.ac.at/6512/1/icdcn21-31.pdf" }
   - { label: "Umbrel App Store - Lightning Node app, powered by LND", url: "https://apps.umbrel.com/app/lightning" }
   - { label: "RaspiBlitz docs - Core Lightning FAQ: LND and CLN can run in parallel on a RaspiBlitz", url: "https://docs.raspiblitz.org/docs/faq/cl" }
   - { label: "Core Lightning README - lightweight implementation in C, developed and maintained by Blockstream", url: "https://github.com/ElementsProject/lightning" }

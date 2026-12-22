@@ -3,7 +3,7 @@ title: "BIP 125 (Replace-by-Fee)"
 searchTitle: "BIP 125: Opt-in Full Replace-by-Fee Signaling, Explained"
 slug: bip-125-replace-fee
 draft: false
-updated: "2026-10-09"
+updated: "2026-12-22"
 shortDefinition: "Allows a sender to replace an unconfirmed transaction with a higher-fee version, accelerating confirmation."
 keyTakeaways:
   - "Enables fee bumping on unconfirmed transactions"
@@ -42,7 +42,7 @@ The five rules BIP 125 sets for a replacement:
 
 Bitcoin Core no longer follows this list to the letter. Full RBF dropped the signaling rule, and since Bitcoin Core 31.0 (April 2026) a replacement is accepted only if it leaves the mempool's fee ordering strictly better (its "feerate diagram"). For a single transaction with no unconfirmed relatives, that check comes down to a higher fee and a higher feerate than the original.
 
-This was opt-in RBF, the default behavior in Bitcoin Core 0.12 (2016) through 27.x (versions 24 to 27 offered full RBF only as an off-by-default option). The opt-in compromise was a 2016 concession: merchants who wanted to keep accepting zero-conf payments could refuse to honor RBF-flagged transactions, while users who wanted fee-bumping ability could opt in.
+This was opt-in RBF, the default behavior in Bitcoin Core 0.12 (2016) through 27.x (versions 24 to 27 offered full RBF only as an off-by-default option). The opt-in compromise, merged in November 2015, was a concession: merchants who wanted to keep accepting zero-conf payments could refuse to honor RBF-flagged transactions, while users who wanted fee-bumping ability could opt in.
 
 In 2024, Bitcoin Core 28.0 changed the default to full RBF: every unconfirmed transaction is replaceable regardless of the `nSequence` signal. The reasoning that finally won: zero-conf was never actually secure (see [race attack](/glossary/race-attack)), so the opt-in compromise was protecting a security model that didn't exist. Merchants who relied on zero-conf migrated to Lightning or started requiring confirmations.
 

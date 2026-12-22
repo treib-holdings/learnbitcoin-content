@@ -31,7 +31,7 @@ sources:
   - { label: "ArtForz - BitcoinTalk, Possible way to make a very profitable 50 plus ish attack for pools? (September 12, 2011): the seam attack explained with a toy chain; this was done on the GeistGeld chain yesterday/today, so it is not a theoretical problem", url: "https://bitcointalk.org/index.php?topic=43692.msg521772#msg521772" }
   - { label: "Gavin Andresen - bitcoin-dev, Difficulty adjustment / time issues (September 13, 2011): links the exploit against the low-difficulty alternative chains; Bitcoin should be overlapping the ranges of block timestamps it uses for difficulty adjustments", url: "https://www.learnbitcoin.com/archive/t/2011/difficulty-adjustment-time-issues#m-2c460da4" }
   - { label: "Gregory Maxwell - bitcoin-dev, Getting around to fixing the timewarp attack (August 20, 2018): a demonstration of timewarp was put early in the testnet3 chain so people could test mitigations against it", url: "https://www.learnbitcoin.com/archive/t/2018/getting-around-to-fixing-the-timewarp-attack#m-546f8f55" }
-  - { label: "Antoine Poinsot - bitcoin-dev, BIP 54 active on Bitcoin Inquisition (February 13, 2026): enforced on the default signet since block 291,168", url: "https://www.learnbitcoin.com/archive/t/2026/bip-54-active-on-bitcoin-inquisition#m-c0f5b4af" }
+  - { label: "Antoine Poinsot - bitcoin-dev, BIP 54 active on Bitcoin Inquisition (February 13, 2026): active on Bitcoin Inquisition since block 291,168", url: "https://www.learnbitcoin.com/archive/t/2026/bip-54-active-on-bitcoin-inquisition#m-c0f5b4af" }
 relatedTerms:
   - bip-113
   - block-header

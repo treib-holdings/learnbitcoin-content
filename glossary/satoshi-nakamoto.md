@@ -3,7 +3,7 @@ title: "Satoshi Nakamoto"
 searchTitle: "Who Is Satoshi Nakamoto? Bitcoin's Unknown Creator"
 slug: satoshi-nakamoto
 draft: false
-updated: "2026-11-28"
+updated: "2026-12-22"
 shortDefinition: "The pseudonymous creator of Bitcoin who published the whitepaper in 2008, mined early blocks, and disappeared in 2011."
 keyTakeaways:
   - "Invented Bitcoin's proof-of-work based, decentralized design"
@@ -34,4 +34,4 @@ Researcher Sergio Lerner estimates that Satoshi mined close to 1.1 million BTC i
 
 Many candidates have been proposed. None have been definitively confirmed. The identity may never be known, and that's a feature: Bitcoin works because no one controls it, and an unknown founder is a stronger guarantee of that than any founder who could be subpoenaed, threatened, or co-opted.
 
-Satoshi's earliest collaborator [Hal Finney](/glossary/hal-finneys-running-bitcoin) was the first person besides Satoshi to run Bitcoin, the recipient of the first BTC transaction, and the author of the famous "Running bitcoin" tweet on January 10, 2009 - now etched into Bitcoin culture.
+Satoshi's earliest collaborator [Hal Finney](/glossary/hal-finneys-running-bitcoin) was, by his own account, the first person besides Satoshi to run Bitcoin and the recipient of the first BTC transaction, and he is the author of the famous "Running bitcoin" tweet on January 10, 2009 - now etched into Bitcoin culture.

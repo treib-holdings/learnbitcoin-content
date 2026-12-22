@@ -2,7 +2,7 @@
 title: "BIP 9 (VersionBits)"
 searchTitle: "BIP 9: Version Bits With Timeout and Delay, Explained"
 slug: bip-9-versionbits
-updated: "2026-10-10"
+updated: "2026-12-22"
 draft: false
 shortDefinition: "A signaling method allowing miners to indicate support for soft-fork proposals in block headers before reaching activation thresholds."
 keyTakeaways:
@@ -19,7 +19,7 @@ sources:
   - { label: "Mike Belshe - Segwit2x Final Steps (bitcoin-segwit2x list, November 8, 2017, archived): SegWit had only 30% support among miners in May 2017; the organizers say Segwit2x broke the deadlock", url: "https://www.learnbitcoin.com/archive/lists/segwit2x/t/2017/segwit2x-final-steps#m-e7b6eb8c" }
   - { label: "BIP 148 - Mandatory activation of segwit deployment (from August 1, 2017, blocks that do not signal for SegWit are rejected)", url: "https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki" }
   - { label: "BIP 91 - Reduced threshold Segwit MASF (activates the existing SegWit deployment with less than 95% of hash power by rejecting blocks that do not signal for it)", url: "https://github.com/bitcoin/bips/blob/master/bip-0091.mediawiki" }
-  - { label: "BIP 8 - Version bits with lock-in by height, by Shaolin Fry and Luke Dashjr (assigned February 1, 2017): an alternative to BIP 9 whose deployments can be set to require signaling in their final period", url: "https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki" }
+  - { label: "BIP 8 - Version bits with lock-in by height, by Shaolin Fry and Luke Dashjr (header date February 1, 2017): an alternative to BIP 9 whose deployments can be set to require signaling in their final period", url: "https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki" }
   - { label: "Braiins - Anniversary of the BIP148 UASF (August 1, 2020), a retrospective that celebrates it: says the UASF put Bitcoin's future in the hands of users, not miners, and that miners are not paid to decide the rules", url: "https://braiins.com/blog/3-year-anniversary-bip148-uasf" }
 relatedTerms:
   - bip-bitcoin-improvement-proposal
@@ -44,7 +44,7 @@ The mechanism:
 3. If 95% of blocks in a 2,016-block retarget period signal, the soft fork "locks in" for the next retarget period and then activates.
 4. If the deployment window ends without reaching threshold, the proposal expires.
 
-This worked cleanly for its first deployment, the CSV soft fork of 2016 ([BIP-68](/glossary/bip-68-relative-locktime), BIP-112 and BIP-113). It famously broke down during the [SegWit](/glossary/segwit-segregated-witness-bip-141) activation in 2017. Signaling opened on November 15, 2016, but in May and early June 2017 only about 30 percent of blocks signaled for SegWit, far short of the 95 percent it needed. That deadlock led to alternative activation methods: the [BIP-8](/glossary/bip-8) proposal of February 2017, [BIP-148 (UASF)](/glossary/bip-148-uasf) and [BIP-91](/glossary/bip-91). Taproot in 2021 used neither BIP-8 nor a flag day. It used Speedy Trial, a modified BIP-9 deployment with a 90 percent threshold, a short signaling window and a minimum activation height, which would simply have failed if miners had not signaled.
+This worked cleanly for its first deployment, the CSV soft fork of 2016 ([BIP-68](/glossary/bip-68-relative-locktime), BIP-112 and BIP-113). It famously broke down during the [SegWit](/glossary/segwit-segregated-witness-bip-141) activation in 2017. Signaling opened on November 15, 2016, but in May and early June 2017 only about 30 percent of blocks signaled for SegWit, far short of the 95 percent it needed. Alternative activation methods were proposed while it lasted: the [BIP-8](/glossary/bip-8) proposal of February 2017, [BIP-148 (UASF)](/glossary/bip-148-uasf) and [BIP-91](/glossary/bip-91). Taproot in 2021 used neither BIP-8 nor a flag day. It used Speedy Trial, a modified BIP-9 deployment with a 90 percent threshold, a short signaling window and a minimum activation height, which would simply have failed if miners had not signaled.
 
 BIP-148's supporters took a lesson from the SegWit fight: miners signal readiness, but they don't decide the rules. The SegWit2x organizers gave the credit to their own deal instead. Either way, BIP-9 worked smoothly for upgrades nobody opposed and had no clean answer for contested ones. BIP-8 adds an option to make signaling mandatory at the end of a deployment. Speedy Trial took a different path for Taproot: miners could still have stalled it, but only for about three months.
 

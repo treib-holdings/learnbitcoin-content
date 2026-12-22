@@ -5,7 +5,7 @@ linkText:
   - "Bitcoin SV"
 draft: false
 published: "2026-06-29"
-updated: "2026-07-07"
+updated: "2026-12-22"
 shortDefinition: "A 2018 hard fork of Bitcoin Cash - a fork of a fork - led by Craig Wright and Calvin Ayre under the 'Satoshi's Vision' banner. Known for very large blocks, a hash war with Bitcoin Cash, exchange delistings, and Wright's discredited claim to be Satoshi Nakamoto."
 keyTakeaways:
   - "BSV split from Bitcoin Cash on November 15, 2018, which puts it two forks removed from Bitcoin itself"
@@ -27,7 +27,7 @@ liveWidget: ~
 
 Bitcoin SV ("SV" stands for "Satoshi's Vision") is a hard fork of [Bitcoin Cash](/glossary/bitcoin-cash), which is itself a hard fork of Bitcoin. It split off on November 15, 2018, which puts it two forks away from the original chain.
 
-The split came out of a fight inside Bitcoin Cash over its direction. One side, around Roger Ver and Bitmain's Jihan Wu, backed the existing Bitcoin Cash client. The other, led by Craig Wright, chief scientist at the blockchain firm nChain, and the billionaire Calvin Ayre, wanted far larger blocks and a different technical path, which they branded "Satoshi's Vision." When the two could not agree, they split, and then fought a "hash war." Each side poured mining power into its own chain to prove dominance, and Wright's camp threatened outright attacks on the rival chain, trying to win by force rather than by letting users choose.
+The split came out of a fight inside Bitcoin Cash over its direction. One side backed the existing Bitcoin Cash client. The other, led by Craig Wright, chief scientist at the blockchain firm nChain, and the billionaire Calvin Ayre, wanted far larger blocks and a different technical path, which they branded "Satoshi's Vision." When the two could not agree, they split, and then fought a "hash war." Each side poured mining power into its own chain to prove dominance, and Wright's camp threatened outright attacks on the rival chain, trying to win by force rather than by letting users choose.
 
 BSV's defining bet is enormous blocks. Where Bitcoin keeps blocks small on purpose to keep [full nodes](/glossary/full-node) cheap to run, BSV stripped out practical limits in pursuit of gigabyte-scale blocks and cheap on-chain data storage.
 

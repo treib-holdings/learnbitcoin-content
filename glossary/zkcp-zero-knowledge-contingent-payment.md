@@ -2,19 +2,21 @@
 title: "ZKCP (Zero-Knowledge Contingent Payment)"
 slug: zkcp-zero-knowledge-contingent-payment
 draft: false
+updated: "2026-12-22"
 shortDefinition: "A protocol letting a buyer pay for secret data only if it's correct, using zero-knowledge proofs to ensure fairness."
 keyTakeaways:
   - "Leverages zero-knowledge proofs so data validity is provable before reveal"
   - "Prevents seller cheating (fake data) or buyer cheating (not paying after receiving data)"
   - "An example of advanced contract logic possible on top of Bitcoin"
-sources: []
+sources:
+  - { label: "Gregory Maxwell - The first successful Zero-Knowledge Contingent Payment (bitcoincore.org, February 26, 2016): 'I first proposed the ZKCP protocol in 2011'; 'I purchased a solution to a 16x16 Sudoku puzzle for 0.10 BTC from Sean Bowe'", url: "https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/" }
 relatedTerms:
   - hash-puzzle
   - htlc-hashed-time-locked-contract
 liveWidget: ~
 ---
 
-A **Zero-Knowledge Contingent Payment** (ZKCP) is a Bitcoin-native protocol for trustlessly trading digital data for BTC. The mechanism, designed by Greg Maxwell in 2016 and demonstrated by Sean Bowe selling a zk-SNARK puzzle solution for 0.4 BTC the same year, lets a buyer pay for secret information only if the seller can cryptographically prove they have valid information.
+A **Zero-Knowledge Contingent Payment** (ZKCP) is a Bitcoin-native protocol for trustlessly trading digital data for BTC. The mechanism, proposed by Greg Maxwell in 2011 and first carried out in February 2016, when Maxwell bought a Sudoku solution from Sean Bowe for 0.10 BTC, lets a buyer pay for secret information only if the seller can cryptographically prove they have valid information.
 
 How ZKCP works at a high level:
 

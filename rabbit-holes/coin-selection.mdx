@@ -2,6 +2,7 @@
 title: "Which Coins Does Your Wallet Spend?"
 slug: coin-selection
 draft: false
+updated: "2026-12-22"
 published: "2026-10-22"
 status: live
 section: rabbit-hole
@@ -37,7 +38,7 @@ sources:
   - { label: "Bitcoin Core PR #23065 - Persistent option for lockunspent (23.0)", url: "https://github.com/bitcoin/bitcoin/pull/23065" }
   - { label: "Bitcoin Core PR #14582 - Avoid partial spends by default when fee-neutral (0.21.0)", url: "https://github.com/bitcoin/bitcoin/pull/14582" }
   - { label: "Bitcoin Core PR #13756 - The avoid_reuse wallet flag (0.19.0.1)", url: "https://github.com/bitcoin/bitcoin/pull/13756" }
-  - { label: "Bitcoin Core 0.17.0 release notes (Branch and Bound; shuffled inputs)", url: "https://bitcoincore.org/en/releases/0.17.0/" }
+  - { label: "Bitcoin Core 0.17.0 release notes (the change list has 'Coin Selection with Murch's algorithm'; shuffled inputs)", url: "https://bitcoincore.org/en/releases/0.17.0/" }
   - { label: "Bitcoin Core 0.21.0 release notes (partial spend avoidance by default; the Branch and Bound zero-waste exit)", url: "https://bitcoincore.org/en/releases/0.21.0/" }
   - { label: "Bitcoin Core 23.0 release notes (April 25, 2022)", url: "https://bitcoincore.org/en/releases/23.0/" }
   - { label: "Bitcoin Core 24.0.1 release notes (change output amounts are now randomized)", url: "https://bitcoincore.org/en/releases/24.0.1/" }
@@ -105,7 +106,7 @@ For half a day on April 20, 2024, the day of the halving, the median block fee r
 
 ## The thesis that changed the wallet
 
-Mark Erhardt, who writes as Murch, submitted "An Evaluation of Coin Selection Strategies" at the Karlsruhe Institute of Technology on October 31, 2016. The data set was one real wallet's history: 36,256 payments from a web wallet service, 24,388 in and 11,860 out, values and order only. He replayed it through nine selection policies, ten runs each, and counted what each one cost.
+Mark Erhardt, who writes as Murch, wrote "An Evaluation of Coin Selection Strategies" at the Karlsruhe Institute of Technology, dated October 31, 2016. The data set was one real wallet's history: 36,256 payments from a web wallet service, 24,388 in and 11,860 out, values and order only. He replayed it through nine selection policies, ten runs each, and counted what each one cost.
 
 The receipts were not kind to Bitcoin Core. Its policy at the time found an exact match, a payment that needed no change, on 67 of the 11,860 outgoing payments: 0.57 percent. The search he designed, [Branch and Bound](/glossary/branch-and-bound-bnb), found 3,614, or 30.47 percent. In its two variants, which differed in how small a change output they tolerated, it kept the wallet's [pool of coins](/glossary/utxo-pool) 35 to 37 percent smaller on average and came in 6.4 to 6.7 percent cheaper in total than the cheapest policy it was tested against. The thesis also carried a warning the wallet's authors would quote seven years later: the policy that spent the fewest coins on average grew a pool "fifteen times as large as Bitcoin Core's".
 
@@ -128,7 +129,7 @@ Since 27.0 (April 2024) Bitcoin Core's wallet has run up to four selection algor
 
 **Single Random Draw** shuffles the coins and adds them until the total covers the payment, its fees, and a 50,000-sat change floor, so it always makes change and never makes tiny change. It was added as a third candidate in 23.0, and Optech reported the author's result: "In simulations based on about 8,000 payments, the PR author found that the addition of the SRD algorithm reduced overall transaction fees by 6% and increased the occurrence of changeless transactions from 5.4% to 9.0%."
 
-**[CoinGrinder](/glossary/coingrinder)** searches for the lightest input set, the fewest bytes, always with change, and runs only when the fee rate is above three times the wallet's long-term rate, 30 sat/vB by default. Erhardt wrote it after the 2023 fee spikes produced transactions like one he described "with 856 inputs at 46 s/vB" that paid 0.036 BTC in fees "when the wallet contained a single input with sufficient funds". It shipped in 27.0 in April 2024.
+**[CoinGrinder](/glossary/coingrinder)** searches for the lightest input set, the fewest bytes, always with change, and runs only when the fee rate is above three times the wallet's long-term rate, 30 sat/vB by default. Erhardt wrote it for cases like one he described, from 2020, "with 856 inputs at 46 s/vB" that paid 0.036 BTC in fees "when the wallet contained a single input with sufficient funds". It shipped in 27.0 in April 2024.
 
 **The judge** is the [waste metric](/glossary/waste-metric), which has decided between the candidates since 23.0 (April 2022). For every candidate the wallet takes the size of the inputs in vbytes times the difference between the current fee rate and a long-term fee rate (10 sat/vB by default, the `-consolidatefeerate` setting), and adds the cost of change if the candidate makes change, or the excess thrown to the miner if it does not. Lowest wins; a tie goes to the candidate with more inputs. The long-term rate is where the wallet switches between consolidating and economizing: below 10 sat/vB every extra input lowers the score, above it every extra input raises it. Inputs are compared against the long-term rate; the future spend of a change output is priced at the discard rate.
 

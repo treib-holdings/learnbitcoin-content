@@ -2,7 +2,7 @@
 title: "Interactive Multi-Sig"
 slug: interactive-multi-sig
 draft: false
-updated: "2026-10-09"
+updated: "2026-12-22"
 shortDefinition: "A signing model requiring all cosigners to collaborate in real time before producing a valid multi-signature transaction."
 keyTakeaways:
   - "Requires simultaneous or sequential online presence of cosigners"
@@ -37,7 +37,7 @@ What interactive multisig costs:
 
 - **Coordination overhead.** Cosigners need to be online simultaneously (or at least in coordinated communication rounds). For multi-time-zone teams or human signers, this is operational friction.
 - **State management.** Aggregated signing protocols are stateful. Cosigners must track nonces across rounds carefully. State loss can break the signing session or, in the worst case, leak keys.
-- **Higher implementation complexity.** Classical multisig is mature and battle-tested. MuSig2 is newer (BIP 327 standardized 2023) and the implementation surface is more sensitive to bugs.
+- **Higher implementation complexity.** Classical multisig is mature and battle-tested. MuSig2 is newer (BIP 327, in the BIPs repository since 2023) and the implementation surface is more sensitive to bugs.
 
 Production status as of 2026:
 

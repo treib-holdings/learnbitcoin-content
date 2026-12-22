@@ -3,7 +3,7 @@ title: "BIP 91"
 searchTitle: "BIP 91: Reduced Threshold SegWit MASF, Explained"
 slug: bip-91
 draft: false
-updated: "2026-10-10"
+updated: "2026-12-22"
 shortDefinition: "A signaling coordination method during the SegWit activation phase of 2017's scaling debates."
 keyTakeaways:
   - "Soft-fork coordination tool for SegWit signaling"
@@ -48,7 +48,7 @@ What this actually achieved:
 
 - **SegWit signaling before the deadline.** BIP-91 went live about nine days before BIP-148's August 1 deadline. Every block from then until SegWit locked in signaled for it, which also met BIP-148's rule, so the split the UASF had threatened never came. SegWit locked in on August 9 and activated at block 481,824 on August 24, 2017.
 - **It made the two plans compatible.** The SegWit2x miners kept their 80% trigger, and BIP-148's supporters saw SegWit signaling in place before August 1.
-- **The "SegWit2x" hard-fork half of the agreement was abandoned** on November 8, 2017. Its organizers wrote that they had not built enough consensus for the 2MB block-size increase. The "2x" never happened.
+- **The "SegWit2x" hard-fork half of the agreement was suspended** on November 8, 2017. Its organizers wrote that they had not built enough consensus for the 2MB block-size increase. The "2x" never happened.
 
 BIP-91 is a small technical document with outsized historical importance. It's the bridge between a stalemate and a successful upgrade.
 

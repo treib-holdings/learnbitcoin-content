@@ -4,7 +4,7 @@ searchTitle: "The BIP Process: How Bitcoin Improvement Proposals Work"
 slug: bip-process
 draft: false
 published: "2026-07-14"
-updated: "2026-10-10"
+updated: "2026-12-22"
 status: live
 section: rabbit-hole
 category: who-decides
@@ -103,7 +103,7 @@ The workhorse is [BIP-9](/glossary/bip-9-versionbits), version bits. Miners set 
 
 It became a veto anyway, exactly once. During the [block size war](/rabbit-hole/block-size-war), most blocks did not signal for SegWit. Signaling opened in November 2016, and in May and early June 2017 only about 30 percent of blocks signaled for it, far short of the 95 percent it needed. [BIP-148](/glossary/bip-148-uasf), a user-activated soft fork, set a flag day: from August 1, 2017, its nodes would reject blocks that did not signal. The miners behind the SegWit2x agreement took a different route, [BIP-91](/glossary/bip-91), a separate deployment with an 80 percent threshold that was built to be compatible with BIP-148. Signaling for it took off on July 17 and it locked in on July 21. From July 23, about nine days before the flag day, every block signaled for SegWit until it locked in on August 9. SegWit activated on August 24. UASF supporters credit the flag day for that outcome, and the SegWit2x organizers credit their agreement. The whole fight took two of the ugliest years in Bitcoin's history.
 
-The scar tissue from that fight shaped everything since. [BIP-8](/glossary/bip-8) generalized the UASF idea into a reusable mechanism: deployment windows measured in block heights, and a flag called lockinontimeout, LOT for short, which when set to true makes signaling mandatory in the final period so the fork cannot be stalled to death. When Taproot came up for activation in early 2021, the community agreed on nearly everything except that flag, and the LOT=true versus LOT=false argument threatened to become its own small war.
+The scar tissue from that fight shaped everything since. [BIP-8](/glossary/bip-8), first drafted in February 2017 while the fight was still on, is the general form of the UASF idea: deployment windows measured in block heights, and a flag called lockinontimeout, LOT for short, which when set to true makes signaling mandatory in the final period so the fork cannot be stalled to death. When Taproot came up for activation in early 2021, the community agreed on nearly everything except that flag, and the LOT=true versus LOT=false argument threatened to become its own small war.
 
 What ended the standoff was a deliberate change of question. [Speedy Trial](/glossary/speedy-trial), proposed by Russell O'Connor and written up by David Harding in March 2021, said: stop arguing about the guarantee and run a short experiment. Three months of signaling at a 90 percent threshold. Succeed fast or fail fast, and if it fails, debate the stronger mechanisms with data in hand. Miners reached the threshold in June 2021, about six weeks in, and Taproot activated that November at block 709,632. The five-month gap between lock-in and activation was deliberate: a fixed activation height gave node operators time to upgrade no matter how quickly miners signaled.
 

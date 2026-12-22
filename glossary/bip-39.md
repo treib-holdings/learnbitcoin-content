@@ -4,7 +4,7 @@ searchTitle: "BIP 39 Explained: Mnemonic Seed Words and the Word List"
 searchDescription: "BIP 39 turns a wallet's secret into 12 to 24 words from a list of 2,048. How the words, the checksum and the optional passphrase work."
 slug: bip-39
 draft: false
-updated: "2026-12-20"
+updated: "2026-12-22"
 shortDefinition: "The 2013 standard that writes a wallet's random seed as 12 to 24 words from a fixed list of 2,048, with a checksum and an optional passphrase."
 keyTakeaways:
   - "Encodes 128-256 bits of entropy as 12-24 words from a 2048-word list"
@@ -35,7 +35,7 @@ sameAs:
 liveWidget: bip39Words
 ---
 
-BIP 39 is the Bitcoin Improvement Proposal that defines the [seed phrase](/glossary/seed-phrase) most wallets show you: 12 to 24 words from a fixed list of 2,048, and the recipe that turns those words into the seed a wallet's keys are made from. Marek Palatinus, Pavol Rusnak, Aaron Voisine and Sean Bowe wrote it, and it was assigned its number on September 10, 2013. It is the most common seed phrase standard, though not the only one: Electrum deliberately makes its own kind of seed.
+BIP 39 is the Bitcoin Improvement Proposal that defines the [seed phrase](/glossary/seed-phrase) most wallets show you: 12 to 24 words from a fixed list of 2,048, and the recipe that turns those words into the seed a wallet's keys are made from. Its header lists Marek Palatinus, Pavol Rusnak, Aaron Voisine and Sean Bowe as authors, and the draft was first posted on September 10, 2013. It is the most common seed phrase standard, though not the only one: Electrum deliberately makes its own kind of seed.
 
 ## From random bits to words
 
