@@ -32,7 +32,7 @@ relatedTerms:
 liveWidget: ~
 translationOf: payment-channel
 sourceHash: "24c1331e13c2"
-sourceCommit: "38d6b9b"
+sourceCommit: "bb01fac"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

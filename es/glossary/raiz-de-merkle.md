@@ -36,7 +36,7 @@ relatedTerms:
 liveWidget: ~
 translationOf: merkle-root
 sourceHash: "5463019d74a1"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

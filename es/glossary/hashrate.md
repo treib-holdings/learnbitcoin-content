@@ -34,7 +34,7 @@ sameAs:
 liveWidget: ~
 translationOf: hash-rate
 sourceHash: "7631d3445534"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-11-19"
 translation:
   method: "llm-draft"

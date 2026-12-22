@@ -40,7 +40,7 @@ sameAs:
 liveWidget: ~
 translationOf: mining
 sourceHash: "8ad160092f61"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-10-09"
 translation:
   method: "llm-draft"

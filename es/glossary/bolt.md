@@ -28,7 +28,7 @@ sameAs:
 liveWidget: ~
 translationOf: bolt
 sourceHash: "2e5832cbe107"
-sourceCommit: "844e5f5"
+sourceCommit: "8452abc"
 sourceUpdated: "2026-10-10"
 translation:
   method: "llm-draft"

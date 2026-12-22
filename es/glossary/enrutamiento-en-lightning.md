@@ -44,7 +44,7 @@ relatedTerms:
 liveWidget: ~
 translationOf: lightning-routing
 sourceHash: "88b6d4b581f5"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 translation:
   method: "llm-draft"
 ---

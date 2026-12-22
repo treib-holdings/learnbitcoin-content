@@ -38,7 +38,7 @@ sameAs:
 liveWidget: ~
 translationOf: soft-fork
 sourceHash: "0aa9149aa8f3"
-sourceCommit: "38d6b9b"
+sourceCommit: "bb01fac"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

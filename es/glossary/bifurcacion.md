@@ -43,7 +43,7 @@ sameAs:
 liveWidget: ~
 translationOf: fork
 sourceHash: "98107eca8a81"
-sourceCommit: "38d6b9b"
+sourceCommit: "bb01fac"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

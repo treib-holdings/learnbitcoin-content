@@ -49,7 +49,7 @@ sameAs:
 liveWidget: ~
 translationOf: difficulty-retargeting
 sourceHash: "1edc8a5ce5d3"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-11-05"
 translation:
   method: "llm-draft"

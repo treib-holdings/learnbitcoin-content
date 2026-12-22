@@ -34,7 +34,7 @@ sameAs:
 liveWidget: ~
 translationOf: lightning-channel-capacity
 sourceHash: "2bd9e6e29b86"
-sourceCommit: "2d92001"
+sourceCommit: "699cb99"
 sourceUpdated: "2026-12-22"
 translation:
   method: "llm-draft"

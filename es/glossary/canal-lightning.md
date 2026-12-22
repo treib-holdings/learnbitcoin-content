@@ -52,7 +52,7 @@ sameAs:
 liveWidget: ~
 translationOf: lightning-channel
 sourceHash: "546bd0128527"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-10-10"
 translation:
   method: "llm-draft"

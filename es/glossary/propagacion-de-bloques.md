@@ -34,7 +34,7 @@ relatedTerms:
 liveWidget: ~
 translationOf: block-propagation
 sourceHash: "06dec9ef1f27"
-sourceCommit: "b64a242"
+sourceCommit: "92657f2"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"
