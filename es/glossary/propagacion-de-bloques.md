@@ -34,9 +34,9 @@ relatedTerms:
   - stale-block
 liveWidget: ~
 translationOf: block-propagation
-sourceHash: "06dec9ef1f27"
-sourceCommit: "92657f2"
-sourceUpdated: "2026-10-13"
+sourceHash: "cd9215dda329"
+sourceCommit: "b130ed0"
+sourceUpdated: "2026-12-22"
 translation:
   method: "llm-draft"
 ---

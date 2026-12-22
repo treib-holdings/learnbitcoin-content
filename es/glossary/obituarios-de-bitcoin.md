@@ -41,9 +41,9 @@ sameAs:
   - "https://99bitcoins.com/bitcoin-obituaries/"
 liveWidget: ~
 translationOf: bitcoin-obituaries
-sourceHash: "6dc72a9280bc"
-sourceCommit: "b984104"
-sourceUpdated: "2026-10-12"
+sourceHash: "6cb36ed96d02"
+sourceCommit: "b130ed0"
+sourceUpdated: "2026-12-22"
 translation:
   method: "llm-draft"
 ---
