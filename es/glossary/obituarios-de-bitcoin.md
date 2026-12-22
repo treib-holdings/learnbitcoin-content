@@ -42,7 +42,7 @@ sameAs:
 liveWidget: ~
 translationOf: bitcoin-obituaries
 sourceHash: "6cb36ed96d02"
-sourceCommit: "b130ed0"
+sourceCommit: "3d32737"
 sourceUpdated: "2026-12-22"
 translation:
   method: "llm-draft"

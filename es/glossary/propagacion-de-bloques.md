@@ -35,7 +35,7 @@ relatedTerms:
 liveWidget: ~
 translationOf: block-propagation
 sourceHash: "cd9215dda329"
-sourceCommit: "b130ed0"
+sourceCommit: "3d32737"
 sourceUpdated: "2026-12-22"
 translation:
   method: "llm-draft"
