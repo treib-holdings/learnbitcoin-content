@@ -68,11 +68,12 @@ abusos, limitar la frecuencia de los bots y servir páginas desde su
 caché. Guarda sus propios registros según su propia política de
 retención. Cuando una búsqueda mira dentro de los mensajes de las
 listas de correo, de las reuniones de desarrolladores o de los
-boletines de Bitcoin Optech, tu
-navegador pide archivos pequeños y numerados que corresponden a tus
-palabras, al año o a la persona que hayas elegido y a los mensajes o
-apartados de boletín que te muestra, así que esos registros podrían
-mostrar buena parte de lo que buscaste.
+boletines de Bitcoin Optech, o entre las preguntas de
+Bitcoin Stack Exchange, tu navegador pide archivos pequeños y
+numerados que corresponden a tus palabras, al año o a la persona que
+hayas elegido y a los mensajes, apartados de boletín o preguntas que
+te muestra, así que esos registros podrían mostrar buena parte de lo
+que buscaste.
 
 **Visitas agregadas por página, con Plausible.** Usamos [Plausible Analytics](https://plausible.io/data-policy),
 que no usa cookies, no toma la huella digital (fingerprint) de tu

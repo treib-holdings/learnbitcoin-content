@@ -65,6 +65,17 @@ opening lines stand as posted, cut short. LearnBitcoin is not part of
 the forum. If a topic is yours and you want its lines taken out,
 [write to us](#takedown-or-correction).
 
+**Bitcoin Stack Exchange:** Search also finds questions on
+[Bitcoin Stack Exchange](https://bitcoin.stackexchange.com). Questions
+and answers belong to the people who wrote them, who license them under
+[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) or
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as
+marked on each result. They are not under this site's license. Each
+result names who asked and who answered, and when, links to their
+profiles where they still have one, and leads to the question or to the
+answer it names. LearnBitcoin is not part of Stack Exchange. If a post is yours and you want it taken out,
+[write to us](#takedown-or-correction).
+
 ## What this site is not
 
 We teach. We do not advise. Specifically, **nothing on this site is**:
