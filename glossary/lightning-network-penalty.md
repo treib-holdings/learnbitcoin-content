@@ -7,8 +7,8 @@ linkText:
   - "Lightning Network Penalty"
   - "Penalty Transaction"
 draft: false
-updated: "2026-12-21"
-shortDefinition: "The rule that keeps Lightning channels honest: publish an old, cancelled channel state and your partner can take all the money in the channel."
+updated: "2026-12-22"
+shortDefinition: "The rule that keeps Lightning channels honest: a channel partner who cheats by publishing an old, cancelled state is punished, because the other side can then take all the money in the channel."
 keyTakeaways:
   - "Developers call the design LN-Penalty; the idea comes from the 2016 Lightning paper by Joseph Poon and Thaddeus Dryja"
   - "Each time the balance changes, both sides hand over a secret that revokes their previous state"
