@@ -1,5 +1,222 @@
 [
   {
+    "id": "2026-12-22-zkcp-zero-knowledge-contingent-payment",
+    "date": "2026-12-22",
+    "page": "/glossary/zkcp-zero-knowledge-contingent-payment",
+    "title": "ZKCP (Zero-Knowledge Contingent Payment)",
+    "wrong": "The entry said the protocol was designed by Greg Maxwell in 2016 and demonstrated that year by Sean Bowe selling a solution for 0.4 BTC.",
+    "fixed": "Maxwell proposed it in 2011. The first one was carried out in February 2016, when he bought a Sudoku solution from Sean Bowe for 0.10 BTC.",
+    "commit": "3d32737",
+    "source": "https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/"
+  },
+  {
+    "id": "2026-12-22-bip-8",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-8",
+    "title": "BIP-8 (Version Bits with Lock-in by Height)",
+    "wrong": "The entry said BIP 8 was still a draft, and described it as the BIP 148 playbook turned into a reusable mechanism.",
+    "fixed": "BIP 8 was marked Complete in August 2026. The general method came first, in February 2017; BIP 148 applied it to SegWit.",
+    "commit": "3d32737",
+    "source": "https://github.com/bitcoin/bips/blob/master/bip-0008.mediawiki"
+  },
+  {
+    "id": "2026-12-22-bip-102-2mb-block-size",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-102-2mb-block-size",
+    "title": "BIP 102 (2MB Block Size)",
+    "wrong": "The entry said the block size would change at a fixed flag-day height.",
+    "fixed": "BIP 102 names a day and a time, never a block height, and its present text also needs 95 percent of the last 1,000 blocks to signal.",
+    "commit": "3d32737",
+    "source": "https://github.com/bitcoin/bips/blob/master/bip-0102.mediawiki"
+  },
+  {
+    "id": "2026-12-22-bip-125-replace-fee",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-125-replace-fee",
+    "title": "BIP 125 (Replace-by-Fee)",
+    "wrong": "The entry called opt-in replace-by-fee a 2016 concession.",
+    "fixed": "The change was merged in November 2015. 2016 is the year of the release that carried it.",
+    "commit": "3d32737",
+    "source": "https://github.com/bitcoin/bitcoin/pull/6871"
+  },
+  {
+    "id": "2026-12-22-bip-148-uasf",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-148-uasf",
+    "title": "BIP 148 (UASF)",
+    "wrong": "The entry said BIP 148 was given its number on March 12, 2017, and counted its author among those who hold that it proved nodes have the final say.",
+    "fixed": "March 12, 2017 is the day the draft was first posted, without a number; it was merged as BIP 148 on March 20. The sentence on what the BIP proved no longer speaks for its author, who wrote that April that it was not what a user-activated soft fork should look like.",
+    "commit": "3d32737",
+    "source": "https://github.com/bitcoin/bips/pull/501"
+  },
+  {
+    "id": "2026-12-22-bip-340",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-340",
+    "title": "BIP-340 (Schnorr Signatures for secp256k1)",
+    "wrong": "The entry read as if Pieter Wuille, Jonas Nick and Tim Ruffing wrote the draft of July 2018 together.",
+    "fixed": "Wuille posted that draft alone. Nick and Ruffing joined him as authors in December 2019.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-bip-39",
+    "date": "2026-12-22",
+    "page": "/glossary/bip-39",
+    "title": "BIP 39 (Mnemonic Seed)",
+    "wrong": "The entry said the four authors wrote it and that it was assigned its number on September 10, 2013.",
+    "fixed": "September 10, 2013 is the day the draft was first posted. The entry now says its header lists the four as authors.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-great-consensus-cleanup",
+    "date": "2026-12-22",
+    "page": "/glossary/great-consensus-cleanup",
+    "title": "Great Consensus Cleanup",
+    "wrong": "The entry said the finished text was numbered in 2025, and told as fact that the 2019 proposal would have invalidated some pre-signed transactions.",
+    "fixed": "A draft was numbered in 2025 and the text was marked complete in 2026. That the script restrictions could invalidate pre-signed transactions was an objection raised against the proposal, and the entry now says so.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-asicboost",
+    "date": "2026-12-22",
+    "page": "/glossary/asicboost",
+    "title": "ASICBoost",
+    "wrong": "The entry said Greg Maxwell observed that mining hardware from one manufacturer appeared to use covert ASICBoost.",
+    "fixed": "His message of April 5, 2017 reported that a chip contained the ability to use it, and named no manufacturer. The entry now cites the message.",
+    "commit": "3d32737",
+    "source": "https://www.learnbitcoin.com/archive/m/CAAS2fgR84898xD0nyq7ykJnB7qkdoCJYnFg6z5WZEUu0%2B-%3DmMA%40mail.gmail.com"
+  },
+  {
+    "id": "2026-12-22-block-size-war",
+    "date": "2026-12-22",
+    "page": "/glossary/block-size-war",
+    "title": "Block Size War",
+    "wrong": "The entry said the people it had just named shipped Bitcoin XT, Bitcoin Classic and Bitcoin Unlimited.",
+    "fixed": "The camp's developers shipped that software. Its companies and miners ran and promoted it.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-bitcoin-pizza-day",
+    "date": "2026-12-22",
+    "page": "/glossary/bitcoin-pizza-day",
+    "title": "Bitcoin Pizza Day",
+    "wrong": "The rewrite of December 21 again called jercos a forum member, twice, after the correction of December 17 had taken those words out.",
+    "fixed": "Both lines now say only jercos. No forum account of that name is on record.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-satoshi-nakamoto",
+    "date": "2026-12-22",
+    "page": "/glossary/satoshi-nakamoto",
+    "title": "Satoshi Nakamoto",
+    "wrong": "The entry stated as fact that Hal Finney was the first person besides Satoshi to run Bitcoin.",
+    "fixed": "Finney wrote that he thought he was. The entry now says so by his own account, as the entry on his Running bitcoin post already did.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-segwit2x",
+    "date": "2026-12-22",
+    "page": "/glossary/segwit2x",
+    "title": "SegWit2x",
+    "wrong": "The entry called six named people the organizers who published the message suspending the fork, and said the btc1 software was led by Jeff Garzik.",
+    "fixed": "Mike Belshe sent the message of November 8, 2017, signed with six names; it gives none of them a role. Garzik made btc1's releases. The entry now cites the message.",
+    "commit": "3d32737",
+    "source": "https://www.learnbitcoin.com/archive/lists/segwit2x/t/2017/segwit2x-final-steps#m-e7b6eb8c"
+  },
+  {
+    "id": "2026-12-22-bitcoin-obituaries",
+    "date": "2026-12-22",
+    "page": "/glossary/bitcoin-obituaries",
+    "title": "Bitcoin Obituaries",
+    "wrong": "The entry said Mike Hearn had been a core developer for five years.",
+    "fixed": "His own words are that he was a Bitcoin developer. The entry now says a Bitcoin developer for about five years.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-block-propagation",
+    "date": "2026-12-22",
+    "page": "/glossary/block-propagation",
+    "title": "Block Propagation",
+    "wrong": "The entry dated a measurement of block propagation to 2013, and said in its own voice that the FIBRE network sat dormant for most of a decade.",
+    "fixed": "The measurement was published in 2013; the blocks it covers are of 2012. That the network had been in a stasis for almost a decade is the claim of its new operators, and the entry now gives it as theirs.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-coin-selection",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/coin-selection",
+    "title": "Which Coins Does Your Wallet Spend?",
+    "wrong": "The chapter said Mark Erhardt wrote CoinGrinder after the fee spikes of 2023 produced a transaction with 856 inputs, and the CoinGrinder entry put those spikes down to Ordinals.",
+    "fixed": "The 856-input case he described is from 2020. Neither his pull request nor his post gives the fees of 2023, or Ordinals, as the reason. The chapter also now says his thesis is dated October 31, 2016, not that it was submitted that day.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-time-warp",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/time-warp",
+    "title": "The Time Warp: How Lying About the Time Could Break Bitcoin's Difficulty",
+    "wrong": "The chapter dated Bitcoin Core 32.1 to October 28, 2026.",
+    "fixed": "The project dates the release October 27, 2026.",
+    "commit": "3d32737",
+    "source": "https://bitcoincore.org/en/releases/32.1/"
+  },
+  {
+    "id": "2026-12-22-how-taproot-works",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/how-taproot-works",
+    "title": "How Taproot Actually Works",
+    "wrong": "The chapter named the developer who made the second Taproot spend, with no source, and gave a remark of Pieter Wuille's without his hedge.",
+    "fixed": "The chain names nobody, so the sentence no longer does. Wuille called the choice perhaps the most controversial one in the proposal.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-bitcoin-is-dead",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/bitcoin-is-dead",
+    "title": "Is Bitcoin Dead? Rat Poison, Tulips and a Pet Rock, Checked",
+    "wrong": "The chapter said Mike Hearn predicted in January 2016 that rising fees would soon make bitcoin unusable in shops, and that Jeff Garzik had warned in 2011 that bitcoin is not anonymous.",
+    "fixed": "Hearn's remark about shops was about payments that can be reversed, not about fees; the chapter now quotes what he wrote about fees. The line about Garzik had no source and is gone.",
+    "commit": "3d32737",
+    "source": "https://web.archive.org/web/20160116005312/https://medium.com/@octskyward/the-resolution-of-the-bitcoin-experiment-dabb30201f7"
+  },
+  {
+    "id": "2026-12-22-2013-chain-fork",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/2013-chain-fork",
+    "title": "The 2013 Chain Fork",
+    "wrong": "The chapter credited a point about old nodes and their databases to Greg Maxwell with no source.",
+    "fixed": "The sentence is gone. Nothing in the chapter's sources carries it.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-decentralization",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/decentralization",
+    "title": "Decentralization",
+    "wrong": "The chapter said the 2x hard fork was cancelled nine days before it was due, and called the message that did it Mike Belshe's cancellation email.",
+    "fixed": "The message suspended the fork. Belshe sent it over six names. The Block Size War chapter's label for the same message is mended too.",
+    "commit": "3d32737",
+    "source": "https://www.learnbitcoin.com/archive/lists/segwit2x/t/2017/segwit2x-final-steps#m-e7b6eb8c"
+  },
+  {
+    "id": "2026-12-22-bip-process",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/bip-process",
+    "title": "The BIP Process",
+    "wrong": "The chapter said BIP 8 generalized the user-activated soft fork after the fight over SegWit.",
+    "fixed": "BIP 8 was first drafted in February 2017, before the flag day.",
+    "commit": "3d32737"
+  },
+  {
+    "id": "2026-12-22-brain-wallets",
+    "date": "2026-12-22",
+    "page": "/rabbit-hole/brain-wallets",
+    "title": "Brain Wallets: Why a Passphrase You Made Up Is a Key Someone Can Guess",
+    "wrong": "The chapter said the researchers ran their cracker on their own desktop, and that their first one found the tongue twister with word lists they already had.",
+    "fixed": "Their slides say only their machine. The fuller account they wrote says the find came from phrases scraped from the web.",
+    "commit": "3d32737"
+  },
+  {
     "id": "2026-12-22-liquidity-ads",
     "date": "2026-12-22",
     "page": "/glossary/liquidity-ads",
