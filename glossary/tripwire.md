@@ -5,7 +5,7 @@ linkText:
   - "Tripwire"
 draft: false
 published: "2026-12-08"
-updated: "2026-12-18"
+updated: "2026-12-21"
 shortDefinition: "A proposed consensus rule that switches off a kind of signature the moment someone proves it is broken. The proof is a spend from an address whose private key nobody has, which can only be done by breaking the math. A draft idea, not part of Bitcoin."
 keyTakeaways:
   - "A one-way trigger: once tripped, the elliptic-curve spending paths it covers stop working from the next block, for everyone"
@@ -24,6 +24,7 @@ sources:
   - { label: "BIP-341 - Taproot: the NUMS point, whose X coordinate is the SHA256 hash of the base point's encoding", url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki" }
   - { label: "BIP-9 - Version bits with timeout and delay: the miner-signaling method the draft reuses", url: "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki" }
   - { label: "Pieter Wuille, for the group behind the December 7 design - Waystone: Bitcoin cryptography upgrade proposal (Delving Bitcoin, December 17, 2026; first post edited 23:56 UTC that day, read December 18, 2026): the Tripwire and the expectation of disabling removed after push-back; a SHRINCS backup branch no longer required; an opt-in tripwire left for a separate proposal or a later change", url: "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" }
+  - { label: "shafemtol - Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire (Delving Bitcoin, December 20, 2026; first post edited 23:07 UTC that day, read December 21, 2026): a secp256k1 key type for Waystone; a trigger that invalidates ordinary signatures by such keys from the next block; a hidden inner key whose reveal stays valid after the trigger; called by its author a quick draft; replies 9 to 15", url: "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838" }
 relatedTerms:
   - nums-point
   - shrincs
@@ -73,6 +74,8 @@ A little over a day after the design was posted, its authors edited it to add op
 **In the plans that followed.** Three of the plans posted in the week after the December 7 design handle the tripwire in other ways. Hashcover, posted on Delving Bitcoin on December 11, leaves it out: the post calls it complex and, in its authors' view, close to the argument over freezing coins. The same day Brandon Black, one of the people named on the Hashcover post, set out a longer path as three separate changes: Hashcover first, and, as an optional later step, tripwires that would switch off only the keys an owner had chosen to place under them. [Golditree](/archive/t/2026/golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin#m-8e398306), posted to the bitcoin-dev list on December 14, has no tripwire. Our [reader's guide](/archive/guides/post-quantum) follows these plans as they change.
 
 **Dropped from the design.** On December 17 the group revised its design, named it Waystone, and took the tripwire out, along with the stated expectation that the larger curve could be switched off if it came under threat. The post, by Pieter Wuille, says the group met a lot of push-back on this part, and that a change of this kind needs agreement and adoption to get anywhere. With the tripwire went the rule that wallets must include a SHRINCS path; an owner may still add one. The post names the cost and its reason: the revision makes the larger curve easier to adopt and could make a later move to still stronger cryptography harder, which, it says, very recent developments that cast doubt on smaller curves justify. It leaves the idea open. A tripwire that owners opt into could be proposed by itself, or added by a later change.
+
+**Proposed again, with an override.** On December 20 a forum member posted Stonehedge, a variation on Waystone that would bring a tripwire back in a narrower form. It adds what Waystone leaves out, a secp256k1 key usable by itself in the new output type, and puts only that kind of key under a tripwire. Anyone able to prove a break of the curve could trip it, and from the next block ordinary signatures by such keys would be invalid. An owner could prepare by building the key around a hidden second key: a spend that reveals the hidden key would still be valid after the trigger. The aim is to stop a thief who knows only the public key without locking out the owner. The post calls itself a quick draft. Among the replies, Hunter Beast, an author of [BIP-360](/glossary/bip-360), objected that a warning of this kind belongs in wallet software and not in consensus, though Hunter Beast would accept a voluntary tripwire under a separate output version. Replies in the Waystone thread have also asked for an opt-in tripwire as part of the same change. Pieter Wuille, who had written that one could come in a later change, prefers a separate kind of leaf for it to a flag on each key.
 
 Whether coins in today's old address types should ever be frozen is argued separately. See [BIP-361](/glossary/bip-361). The December design says it takes no position on that.
 
