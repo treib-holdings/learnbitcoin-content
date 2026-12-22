@@ -330,6 +330,34 @@
     }
   },
   {
+    "id": "2009-begins-teaching-economics-at-the-lebanese-american",
+    "date": "2009",
+    "title": "Begins teaching economics at the Lebanese American University",
+    "line": "His About page: \"He taught economics at the Lebanese American University from 2009 to 2019.\" The 2017 draft of his book and his publisher's page for the book call him a professor of economics there.",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - About (read December 21, 2026)",
+      "url": "https://saifedean.com/about",
+      "publisher": "his site"
+    },
+    "support": [
+      {
+        "label": "The Bitcoin Standard, fourth draft, July 2017, as the Internet Archive captured it on November 18, 2017",
+        "url": "https://web.archive.org/web/20171118144422/http://saifedean.com/Saifedean%20Ammous%20The%20Bitcoin%20Standard.pdf",
+        "publisher": "the 2017 draft"
+      },
+      {
+        "label": "Wiley - The Bitcoin Standard (read December 21, 2026)",
+        "url": "https://www.wiley.com/en-us/The+Bitcoin+Standard%3A+The+Decentralized+Alternative+to+Central+Banking-p-9781119473862",
+        "publisher": "his publisher's page"
+      }
+    ]
+  },
+  {
     "id": "2009-01-03-genesis-block-starts-the-chain-at-50",
     "date": "2009-01-03",
     "title": "Genesis block starts the chain at 50 BTC per block",
@@ -3946,6 +3974,23 @@
     ]
   },
   {
+    "id": "2015-publishes-his-earliest-paper-on-bitcoin-that-we-found",
+    "date": "2015",
+    "title": "Publishes his earliest paper on Bitcoin that we found",
+    "line": "\"Bitcoin is the first technology for the final transfer of digital goods online\", it says. Of other coins: bitcoin will likely stay the leader, though the opposite \"cannot be discounted\".",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous, The Journal of Private Enterprise, Fall 2015 - Economics beyond Financial Intermediation: Digital Currencies' Possibilities for Growth, Poverty Alleviation, and International Development",
+      "url": "https://journal.apee.org/article/2015_journal_of_private_enterprise_vol_30_no_3_parte2/",
+      "publisher": "The Journal of Private Enterprise"
+    },
+    "support": []
+  },
+  {
     "id": "2015-01-21-proposes-strict-der-signatures-bip-66",
     "date": "2015-01-21",
     "title": "Proposes strict DER signatures, BIP 66",
@@ -5501,6 +5546,23 @@
     ]
   },
   {
+    "id": "2016-08-08-asks-what-blockchain-technology-is-good-for",
+    "date": "2016-08-08",
+    "title": "Asks what blockchain technology is good for",
+    "line": "His paper concludes that a blockchain is a design \"whose only advantage is in removing third party intermediation to allow for the creation of digital cash\".",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - Blockchain Technology: What is it Good for? (written August 8, 2016), SSRN as the Internet Archive captured it on October 22, 2017",
+      "url": "https://web.archive.org/web/20171022132758/https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2832751",
+      "publisher": "SSRN, archived copy"
+    },
+    "support": []
+  },
+  {
     "id": "2016-08-18-answers-a-proposed-hardware-wallet-standard",
     "date": "2016-08-18",
     "title": "Answers a proposed hardware wallet standard: \"clear NACK\"",
@@ -5543,6 +5605,29 @@
         "label": "The paper as revised for NDSS 2017 (February 26 to March 1, 2017)",
         "url": "https://www.ndss-symposium.org/wp-content/uploads/2017/09/ndss201701-4RuffingPaper.pdf",
         "publisher": "NDSS"
+      }
+    ]
+  },
+  {
+    "id": "2016-08-compares-five-cryptocurrencies-as-money",
+    "date": "2016-08",
+    "title": "Compares five cryptocurrencies as money",
+    "line": "A Columbia working paper: \"Of the five, only Bitcoin could serve as a store of value\". The others' traits \"make them unlikely to fulfil monetary functions\". A version appears in a journal in 2018.",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - Can Cryptocurrencies Fulfil the Functions of Money?, Columbia University, Center on Capitalism and Society, Working Paper No. 92, August 2016; SSRN as captured on June 1, 2018",
+      "url": "https://web.archive.org/web/20180601223641/https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2832769",
+      "publisher": "SSRN, archived copy"
+    },
+    "support": [
+      {
+        "label": "The Quarterly Review of Economics and Finance, volume 70 (2018), pages 38-51; read in the publisher's record, the journal's page refused our request",
+        "url": "https://doi.org/10.1016/j.qref.2018.05.010",
+        "publisher": "the journal"
       }
     ]
   },
@@ -6313,6 +6398,40 @@
     "support": []
   },
   {
+    "id": "2017-07-the-fourth-draft-of-the-bitcoin-standard-dated",
+    "date": "2017-07",
+    "title": "The fourth draft of The Bitcoin Standard, dated July 2017",
+    "line": "It stood on his site by November 18, 2017. In it: \"Bitcoin can thus be understood as a technology that converts electricity to truthful records, via the expenditure of processing power.\"",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - The Bitcoin Standard, fourth draft, July 2017, as the Internet Archive captured it from his site on November 18, 2017",
+      "url": "https://web.archive.org/web/20171118144422/http://saifedean.com/Saifedean%20Ammous%20The%20Bitcoin%20Standard.pdf",
+      "publisher": "his site, archived copy"
+    },
+    "support": []
+  },
+  {
+    "id": "2017-07-the-draft-on-changing-bitcoin-s-fundamental",
+    "date": "2017-07",
+    "title": "The draft on changing Bitcoin's fundamental parameters",
+    "line": "Under \"Can Bitcoin Scale?\" the draft says: \"it will be extremely hard to have any hard forks that change the fundamental parameters of Bitcoin in a way that is backward compatible\".",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - The Bitcoin Standard, fourth draft, July 2017, the section Can Bitcoin Scale?",
+      "url": "https://web.archive.org/web/20171118144422/http://saifedean.com/Saifedean%20Ammous%20The%20Bitcoin%20Standard.pdf",
+      "publisher": "his site, archived copy"
+    },
+    "support": []
+  },
+  {
     "id": "2017-08-01-bitcoin-cash-forks-off-with-bigger-blocks",
     "date": "2017-08-01",
     "title": "Bitcoin Cash forks off with bigger blocks",
@@ -6898,6 +7017,23 @@
     }
   },
   {
+    "id": "2018-03-saifedean-ammous-s-the-bitcoin-standard-is",
+    "date": "2018-03",
+    "title": "Saifedean Ammous's The Bitcoin Standard is published",
+    "line": "Its subtitle: \"The Decentralized Alternative to Central Banking\". The publisher, Wiley, dates the e-book to March 2018 and the hardcover, 304 pages, to April 2018.",
+    "page": "/people/saifedean-ammous",
+    "importance": 2,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Wiley - The Bitcoin Standard: The Decentralized Alternative to Central Banking (read December 21, 2026)",
+      "url": "https://www.wiley.com/en-us/The+Bitcoin+Standard%3A+The+Decentralized+Alternative+to+Central+Banking-p-9781119473862",
+      "publisher": "the publisher's page"
+    },
+    "support": []
+  },
+  {
     "id": "2018-04-05-answers-questions-about-his-years-in-bitcoin",
     "date": "2018-04-05",
     "title": "Answers questions about his years in Bitcoin",
@@ -6992,6 +7128,23 @@
         "publisher": "Blockstream's blog"
       }
     ]
+  },
+  {
+    "id": "2018-06-24-starts-the-bitcoin-standard-podcast",
+    "date": "2018-06-24",
+    "title": "Starts The Bitcoin Standard Podcast",
+    "line": "The oldest item in its feed is titled \"A Sneak Preview of Saifedean Ammous' The Bitcoin Standard Podcast\". Numbered episodes begin on August 22, 2020.",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "The Bitcoin Standard Podcast - its feed, oldest item of June 24, 2018, 23:10 UTC (read December 21, 2026)",
+      "url": "https://feeds.buzzsprout.com/1849151.rss",
+      "publisher": "the podcast's feed"
+    },
+    "support": []
   },
   {
     "id": "2018-07-06-posts-the-schnorr-signatures-draft",
@@ -7697,6 +7850,23 @@
         "publisher": "BIP 327"
       }
     ]
+  },
+  {
+    "id": "2021-publishes-the-fiat-standard",
+    "date": "2021",
+    "title": "Publishes The Fiat Standard",
+    "line": "His bio: \"In 2021, he published The Fiat Standard: The Debt Slavery Alternative to Human Civilization.\"",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - Bio (read December 21, 2026)",
+      "url": "https://saifedean.com/bio",
+      "publisher": "his site"
+    },
+    "support": []
   },
   {
     "id": "2021-01-04-writes-i-m-no-longer-affiliated-with-slush-pool",
@@ -8428,6 +8598,23 @@
         "publisher": "the announcement"
       }
     ]
+  },
+  {
+    "id": "2023-publishes-principles-of-economics",
+    "date": "2023",
+    "title": "Publishes Principles of Economics",
+    "line": "His About page calls it \"a textbook in the Austrian school tradition\".",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous - About (read December 21, 2026)",
+      "url": "https://saifedean.com/about",
+      "publisher": "his site"
+    },
+    "support": []
   },
   {
     "id": "2023-01-03-pleads-not-guilty",
@@ -10207,6 +10394,23 @@
     "support": []
   },
   {
+    "id": "2026-07-27-recalls-his-appointment-at-columbia-s-center-on",
+    "date": "2026-07-27",
+    "title": "Recalls his appointment at Columbia's Center on Capitalism and Society",
+    "line": "In a post in memory of Edmund Phelps: \"he appointed me a visiting scholar at his Center on Capitalism and Society.\" It \"allowed me to spend the summer of 2011 with him at Columbia\".",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous, his blog - Edmund Phelps, 1933-2026: A Scholar and a Gentleman (July 27, 2026)",
+      "url": "https://saifedean.com/blog/edmund-phelps-19332026-a-scholar-and-a-gentleman",
+      "publisher": "his blog"
+    },
+    "support": []
+  },
+  {
     "id": "2026-07-29-weak-coldcard-mk2-and-mk3-seeds-are",
     "date": "2026-07-29",
     "title": "Weak COLDCARD Mk2 and Mk3 seeds are drained",
@@ -10398,6 +10602,23 @@
     ]
   },
   {
+    "id": "2026-09-15-writes-that-bitcoin-s-electricity-use-may-have",
+    "date": "2026-09-15",
+    "title": "Writes that Bitcoin's electricity use may have peaked",
+    "line": "\"Bitcoin electricity consumption may have peaked, and bitcoin may never consume as much electricity as it did in 2024-2025.\" He says later estimates from Cambridge could prove the claim false.",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous, his blog - Bitcoin Electricity Consumption May Have Peaked (September 15, 2026)",
+      "url": "https://saifedean.com/blog/bitcoin-electricity-consumption-may-have-peaked",
+      "publisher": "his blog"
+    },
+    "support": []
+  },
+  {
     "id": "2026-09-17-explains-bip-361-s-five-years",
     "date": "2026-09-17",
     "title": "Explains BIP 361's five years",
@@ -10410,6 +10631,23 @@
     "source": {
       "label": "Jameson Lopp, his blog - Bitcoin's Quantum Migration Debate (September 17, 2026)",
       "url": "https://blog.lopp.net/bitcoin-quantum-migration-debate/",
+      "publisher": "his blog"
+    },
+    "support": []
+  },
+  {
+    "id": "2026-10-13-answers-lawrence-h-white-on-bitcoin-s-fixed",
+    "date": "2026-10-13",
+    "title": "Answers Lawrence H. White on Bitcoin's fixed supply",
+    "line": "On whether a fixed supply makes Bitcoin too volatile to be money: \"I am grateful to Professor White for responding and for writing this book\". And: \"Yet I remain unpersuaded.\"",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous, his blog - Does Bitcoin's Fixed Supply Make It Too Volatile to Be Money? A Response to Professor White (October 13, 2026)",
+      "url": "https://saifedean.com/blog/does-bitcoins-fixed-supply-make-it-too-volatile-to-be-money",
       "publisher": "his blog"
     },
     "support": []
@@ -10512,5 +10750,22 @@
         "publisher": "the BIPs repository"
       }
     ]
+  },
+  {
+    "id": "2026-11-09-publishes-the-essay-money-number-go-up",
+    "date": "2026-11-09",
+    "title": "Publishes the essay Money & Number Go Up Technology",
+    "line": "\"In my view, bitcoin can't become money without its value rising, and its value can't keep rising without it becoming money.\"",
+    "page": "/people/saifedean-ammous",
+    "importance": 3,
+    "people": [
+      "saifedean-ammous"
+    ],
+    "source": {
+      "label": "Saifedean Ammous, his blog - Money & Number Go Up Technology (November 9, 2026)",
+      "url": "https://saifedean.com/blog/money-number-go-up-technology",
+      "publisher": "his blog"
+    },
+    "support": []
   }
 ]
