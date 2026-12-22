@@ -2,12 +2,15 @@
 title: "Bitcoin Bond"
 slug: bitcoin-bond
 draft: false
+updated: "2026-12-23"
 shortDefinition: "A debt instrument denominated in or collateralized by Bitcoin, such as El Salvador's 'Volcano Bonds.'"
 keyTakeaways:
   - "Combines debt issuance with Bitcoin's price dynamics"
   - "Can leverage BTC as collateral or payout currency"
   - "Reflects Bitcoin's broader integration into finance"
-sources: []
+sources:
+  - { label: "Strategy Inc - Form 10-K for 2025, filed February 19, 2026: its convertible notes, among them $3.0 billion of 0% notes due 2029", url: "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm" }
+  - { label: "MicroStrategy - Form 8-K filed December 11, 2020: 0.750% convertible notes due 2025, sold to buy bitcoin", url: "https://www.sec.gov/Archives/edgar/data/1050446/000119312520315971/d225117d8k.htm" }
 relatedTerms:
   - bitlicense
   - cbdc-central-bank-digital-currency
@@ -23,7 +26,7 @@ A Bitcoin bond is a debt instrument either denominated in BTC, collateralized by
 Notable examples:
 
 - **El Salvador's "Volcano Bonds"** - announced in 2021, repeatedly delayed, finally launched in 2025. Tie proceeds to a sovereign Bitcoin treasury and a planned geothermal Bitcoin mining operation. Returns are pegged to a combination of bond coupon and BTC price exposure.
-- **MicroStrategy convertible notes** - corporate debt issued in USD, used by Michael Saylor's MicroStrategy specifically to acquire BTC. Bondholders get conventional yield; the company gets leveraged Bitcoin exposure. Multiple issuances 2020-2026.
+- **Strategy's convertible notes** - corporate debt issued in USD by Strategy (named MicroStrategy until 2025), which said it would use the proceeds to buy BTC and for general corporate purposes. Some of the notes pay interest and some pay none; holders can convert them into shares. The company gets leveraged Bitcoin exposure. Issued from 2020 to 2025.
 - **BitBonds (proposed)** - various proposals for US government bonds that include partial Bitcoin treasury exposure on the issuer side. Discussed by some policy circles; not yet issued.
 - **Corporate / municipal pilots.** Several smaller corporate and municipal issuances have experimented with BTC-linked structures.
 
