@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-22-liquidity-ads",
+    "date": "2026-12-22",
+    "page": "/glossary/liquidity-ads",
+    "title": "Liquidity Ads",
+    "wrong": "The entry said liquidity ads had landed in the official Lightning specification as part of BOLT 2, that the routing node opens the channel, and that command-line tools of LND and Core Lightning's bookkeeper show the ads.",
+    "fixed": "Liquidity ads are still a proposal. The first draft for the specification was closed in October 2024 without being merged, and a second design was still open on December 22, 2026. Core Lightning and Eclair have implementations. The buyer opens the channel and the seller adds its funds to it.",
+    "commit": "bea336d",
+    "source": "https://github.com/lightning/bolts/pull/1153"
+  },
+  {
+    "id": "2026-12-22-lurking-wife-mode",
+    "date": "2026-12-22",
+    "page": "/glossary/lurking-wife-mode",
+    "title": "Lurking Wife Mode",
+    "wrong": "The entry called Lurking Wife Mode a Bitcoin Core feature, and credited it to a developer and a 2015 pull request that had nothing to do with it.",
+    "fixed": "The name is Wasabi Wallet's, from its version 1.1.4 of April 2019. Bitcoin Core's setting of the same kind is called Mask Values and came from pull request 16432 by Hennadii Stepanov, merged on May 29, 2020. The pull request the entry cited, number 6489, is an unrelated change.",
+    "commit": "bea336d",
+    "source": "https://github.com/bitcoin/bitcoin/pull/16432"
+  },
+  {
+    "id": "2026-12-22-payment-point",
+    "date": "2026-12-22",
+    "page": "/glossary/payment-point",
+    "title": "Payment Point",
+    "wrong": "The entry's summary described a payment point as a public key derived from a payment's hash preimage and tied it to HTLCs, and the entry said Lightning implementations were rolling PTLCs out.",
+    "fixed": "A payment point is the public key that locks a PTLC, which would replace the hash lock of an HTLC. PTLCs are still a proposal: on December 22, 2026 Lightning's peer protocol still added payments to a channel as HTLCs.",
+    "commit": "bea336d",
+    "source": "https://bitcoinops.org/en/topics/ptlc/"
+  },
+  {
+    "id": "2026-12-22-resource-exhaustion-attack",
+    "date": "2026-12-22",
+    "page": "/glossary/resource-exhaustion-attack",
+    "title": "Resource Exhaustion Attack",
+    "wrong": "The entry said Bitcoin Core allows 125 connections by default.",
+    "fixed": "Version 32.0, released in October 2026, raised the default to 200. It was 125 before. The Peer Management entry, which gives the defaults of version 31.1, now says so too.",
+    "commit": "bea336d",
+    "source": "https://github.com/bitcoin/bitcoin/blob/v32.0/doc/release-notes.md"
+  },
+  {
+    "id": "2026-12-22-mt-gox",
+    "date": "2026-12-22",
+    "page": "/glossary/mt-gox",
+    "title": "Mt. Gox",
+    "wrong": "The entry, and the chapter Mt. Gox to FTX, said Mt. Gox was handling about 70 percent of all Bitcoin trades 'by 2013'.",
+    "fixed": "The figure is for April 2013. The Wired report it comes from, published that November, put the exchange's share at closer to 14 percent by then. Both pages now say April 2013.",
+    "commit": "bea336d",
+    "source": "https://www.wired.com/2013/11/mtgox/"
+  },
+  {
+    "id": "2026-12-22-centralized-exchange-cex",
+    "date": "2026-12-22",
+    "page": "/glossary/centralized-exchange-cex",
+    "title": "Centralized Exchange (CEX)",
+    "wrong": "The entry listed Celsius, Voyager, BlockFi and Genesis under centralized exchanges that failed.",
+    "fixed": "Celsius, BlockFi and Genesis were lenders and Voyager was a brokerage. The list is now of companies that failed while they held customers' coins, and it says that it takes in exchanges, lenders and a brokerage.",
+    "commit": "bea336d"
+  },
+  {
     "id": "2026-12-20-bitcoin-units",
     "date": "2026-12-20",
     "page": "/rabbit-hole/bitcoin-units",
