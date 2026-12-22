@@ -35,7 +35,6 @@ sources:
 relatedTerms:
   - asic-application-specific-integrated-circuit
   - asicboost
-  - mining-front-end
   - mining-pool
   - mining-software
   - mining-rig

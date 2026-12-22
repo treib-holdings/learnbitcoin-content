@@ -25,7 +25,6 @@ sources:
 relatedTerms:
   - chain-analysis
   - competitive-block-propagation
-  - competitive-mining
   - fee-sniping
   - hidden-miner-tax
   - mining

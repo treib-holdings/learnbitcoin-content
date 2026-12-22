@@ -15,7 +15,6 @@ relatedTerms:
   - bip-113
   - checklocktimeverify-cltv
   - checksequenceverify-csv
-  - delayed-payment-channel
   - nlocktime
   - nsequence
   - payment-channel

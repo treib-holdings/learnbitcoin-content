@@ -27,7 +27,6 @@ relatedTerms:
   - block-time
   - chain-death-spiral
   - coin-control
-  - competitive-mining
   - consensus-parameter
   - difficulty-retargeting
   - double-spend

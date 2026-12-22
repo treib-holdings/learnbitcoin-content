@@ -12,7 +12,6 @@ relatedTerms:
   - asic-application-specific-integrated-circuit
   - block-reward
   - competitive-block-propagation
-  - competitive-mining
   - corrupted-chain-state
   - counterparty-risk
   - decentralization

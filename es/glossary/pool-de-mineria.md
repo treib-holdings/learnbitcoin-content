@@ -19,7 +19,6 @@ relatedTerms:
   - mining-algorithm
   - mining-colocation
   - mining-centralization
-  - mining-front-end
   - mining-rig
   - mining-software
   - mining-subsidy
@@ -50,6 +49,6 @@ En el año que terminó en octubre de 2026, los cuatro pools más grandes (Found
 
 El contrapeso es que **los operadores de pools no son mineros**. El hashrate de un pool viene de mineros individuales que pueden cambiarse de pool cuando quieran. Si un pool empieza a portarse mal, los mineros pueden migrar a otro en cuestión de horas, y lo hacen. También hay trabajo en marcha para devolverles el poder a los mineros individuales: **Stratum V2** es una actualización del protocolo que permite que sean los mineros (y no los operadores del pool) quienes elijan qué transacciones entran en los bloques que están minando. Su despliegue ha sido lento, pero es la solución estructural.
 
-Del lado del operador, la capa que de verdad gestiona las conexiones al pool, la distribución del trabajo y el monitoreo de cada ASIC es el [front-end de minería (en inglés)](/glossary/mining-front-end): para un aficionado con un solo ASIC es simplemente el firmware de fábrica; para un operador industrial que maneja miles, una plataforma dedicada de gestión de flota.
+Del lado del operador, la capa que de verdad gestiona las conexiones al pool, la distribución del trabajo y el monitoreo de cada ASIC es el [software de minería (en inglés)](/glossary/mining-software): para un aficionado con un solo ASIC es simplemente el firmware de fábrica; para un operador industrial que maneja miles, una plataforma dedicada de gestión de flota.
 
 A octubre de 2026, la situación es incómoda pero no catastrófica. Consulta la [sección 8 del tema a fondo sobre minería (en inglés)](/rabbit-hole/mining) para una mirada más detenida a la centralización de la minería y a cómo está evolucionando en realidad.

@@ -19,7 +19,6 @@ relatedTerms:
   - mining-algorithm
   - mining-colocation
   - mining-centralization
-  - mining-front-end
   - mining-rig
   - mining-software
   - mining-subsidy
@@ -45,6 +44,6 @@ Over the year to October 2026, the four biggest pools - Foundry USA, AntPool, F2
 
 The counterweight is that **pool operators are not miners**. The hash rate in a pool comes from individual miners who can switch pools at will. If a pool starts misbehaving, miners can - and do - migrate elsewhere within hours. There's also work happening to push power back to individual miners: **Stratum V2** is a protocol upgrade that lets miners (not pool operators) choose which transactions go into the blocks they're hashing on. It's been slow to deploy but is the structural fix.
 
-On the operator side, the layer that actually manages pool connections, work distribution, and per-ASIC monitoring is the [mining front-end](/glossary/mining-front-end) - just stock firmware for a hobbyist with one ASIC, a dedicated fleet-management stack for industrial operators running thousands.
+On the operator side, the layer that actually manages pool connections, work distribution, and per-ASIC monitoring is [mining software](/glossary/mining-software) - just stock firmware for a hobbyist with one ASIC, a dedicated fleet-management stack for industrial operators running thousands.
 
 As of October 2026, the state of things is uncomfortable but not catastrophic. See [Mining rabbit hole section 8](/rabbit-hole/mining) for a longer look at mining centralization and how it's actually evolving.

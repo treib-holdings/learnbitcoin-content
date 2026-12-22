@@ -14,7 +14,6 @@ relatedTerms:
   - block-header
   - bloom-filter
   - merkle-block
-  - merkle-inclusion-proof
   - merkleized-abstract-syntax-tree-mast
   - merkle-proof
   - merkle-root

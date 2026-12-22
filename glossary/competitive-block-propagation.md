@@ -10,7 +10,6 @@ keyTakeaways:
 sources: []
 relatedTerms:
   - block-propagation
-  - competitive-mining
   - miner-extractable-value-mev
   - mining-algorithm
   - mining-centralization

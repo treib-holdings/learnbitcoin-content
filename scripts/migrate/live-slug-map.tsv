@@ -183,7 +183,6 @@ Colored Coins	colored-coins
 commit-reveal rescue	commit-reveal-rescue
 commit/reveal rescue	commit-reveal-rescue
 Competitive Block Propagation	competitive-block-propagation
-Competitive Mining	competitive-mining
 Consensus Cleanup	great-consensus-cleanup
 Consensus Parameter	consensus-parameter
 Consolidation Transaction	consolidation-transaction
@@ -216,7 +215,6 @@ decentralized coinbase payout protocols	decentralized-coinbase-payout-protocol
 Decentralized Exchange (DEX)	decentralized-exchange-dex
 Dedicated IP (for Nodes)	dedicated-ip-nodes
 Delayed Justice Transaction	delayed-justice-transaction
-Delayed Payment Channel	delayed-payment-channel
 demand response	demand-response
 demand-response	demand-response
 Deployment Threshold (Soft Fork)	deployment-threshold-soft-fork
@@ -256,7 +254,6 @@ Emergency Difficulty Adjustment	emergency-difficulty-adjustment-eda
 emergency difficulty adjustment (EDA)	emergency-difficulty-adjustment-eda
 Energy FUD	energy-fud
 Escrow	escrow
-Escrowed Lightning Channel	escrowed-lightning-channel
 Estimated Confirmation Blocks	estimated-confirmation-blocks
 ETF	etf-exchange-traded-fund
 ETFs	etf-exchange-traded-fund
@@ -407,7 +404,6 @@ Mempool	mempool
 Merchant Adoption	merchant-adoption
 Merged Mining	merged-mining
 Merkle Block	merkle-block
-Merkle Inclusion Proof	merkle-inclusion-proof
 Merkle Proof	merkle-proof
 Merkle Root	merkle-root
 Merkle Tree / Merkle Root	merkle-tree-merkle-root
@@ -425,7 +421,6 @@ Mining	mining
 Mining Algorithm	mining-algorithm
 Mining Centralization	mining-centralization
 Mining Colocation	mining-colocation
-Mining Front-End	mining-front-end
 Mining Pool	mining-pool
 Mining Rig	mining-rig
 Mining Software	mining-software
@@ -538,7 +533,6 @@ rehypothecation	rehypothecation
 Reorg (Reorganization)	reorg-reorganization
 Replace-by-Fee (RBF)	replace-fee-rbf
 Replay Attack	replay-attack
-Rescue Transaction	rescue-transaction
 Resource Exhaustion Attack	resource-exhaustion-attack
 Retail Mining	retail-mining
 Revenue per TH/s	revenue-ths

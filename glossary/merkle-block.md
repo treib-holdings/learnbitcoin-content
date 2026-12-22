@@ -23,7 +23,6 @@ relatedTerms:
   - bip-158
   - block-header
   - bloom-filter
-  - merkle-inclusion-proof
   - merkle-tree-merkle-root
   - merkle-proof
   - merkle-root

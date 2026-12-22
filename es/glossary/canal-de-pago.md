@@ -20,10 +20,8 @@ sources:
   - { label: "Christian Decker, Rusty Russell and Olaoluwa Osuntokun - eltoo: A Simple Layer2 Protocol for Bitcoin (2018)", url: "https://blockstream.com/eltoo.pdf" }
   - { label: "Bitcoin Optech - Eltoo (LN-Symmetry) topic: lets any later channel state replace any earlier one without a penalty mechanism", url: "https://bitcoinops.org/en/topics/eltoo/" }
 relatedTerms:
-  - delayed-payment-channel
   - eltoo
   - escrow
-  - escrowed-lightning-channel
   - htlc-hashed-time-locked-contract
   - lightning-channel
   - lightning-channel-splicing

@@ -29,7 +29,6 @@ relatedTerms:
   - block-time
   - blockchain
   - competitive-block-propagation
-  - competitive-mining
   - reorg-reorganization
   - stale-block
 liveWidget: ~

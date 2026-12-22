@@ -12,7 +12,6 @@ relatedTerms:
   - asic-application-specific-integrated-circuit
   - asic-resistance
   - asicboost
-  - competitive-mining
   - cpu-mining
   - gui-miner
   - miner

@@ -24,7 +24,6 @@ relatedTerms:
   - chain-visualization
   - hash
   - merkle-block
-  - merkle-inclusion-proof
   - merkle-tree-merkle-root
   - merkleized-abstract-syntax-tree-mast
   - merkle-proof

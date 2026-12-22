@@ -24,7 +24,6 @@ sources:
   - { label: "LearnBitcoin - Is Bitcoin Dead? Rat Poison, Tulips and a Pet Rock, Checked (rabbit hole), section 'The mining death spiral': a State Council committee called for a crackdown on May 21, 2021; the seven-day average hash rate fell 53 percent in seven weeks; blocks slowed but never stopped; difficulty adjusted down by 27.94 percent on July 3, 2021, the largest cut on record; the hash rate passed its May level in December 2021", url: "https://www.learnbitcoin.com/rabbit-hole/bitcoin-is-dead" }
 relatedTerms:
   - competitive-block-propagation
-  - competitive-mining
   - decentralization
   - energy-fud
   - mining

@@ -45,9 +45,7 @@ relatedTerms:
   - churn-lightning
   - core-lightning-c-lightning
   - custodial-lightning-wallet
-  - delayed-payment-channel
   - eltoo
-  - escrowed-lightning-channel
   - fraudulent-channel-close
   - gossip-protocol-lightning
   - htlc-hashed-time-locked-contract

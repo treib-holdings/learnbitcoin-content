@@ -18,7 +18,6 @@ relatedTerms:
   - churn-lightning
   - custodial-lightning-wallet
   - eltoo
-  - escrowed-lightning-channel
   - fraudulent-channel-close
   - htlc-hashed-time-locked-contract
   - htlc-invoice

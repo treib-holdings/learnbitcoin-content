@@ -16,7 +16,6 @@ relatedTerms:
   - bridge-node-lightning
   - churn-lightning
   - core-lightning-c-lightning
-  - delayed-payment-channel
   - gossip-protocol-lightning
   - htlc-hashed-time-locked-contract
   - htlc-invoice

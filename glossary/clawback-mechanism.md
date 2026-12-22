@@ -14,7 +14,6 @@ relatedTerms:
   - colored-coins
   - covenants
   - escrow
-  - escrowed-lightning-channel
   - quorum-signatures
 liveWidget: ~
 ---

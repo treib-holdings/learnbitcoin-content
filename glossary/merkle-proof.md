@@ -16,7 +16,6 @@ relatedTerms:
   - fraud-proof
   - hash
   - merkle-block
-  - merkle-inclusion-proof
   - merkle-tree-merkle-root
   - merkle-root
 liveWidget: ~

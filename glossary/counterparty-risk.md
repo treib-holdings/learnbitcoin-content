@@ -39,7 +39,6 @@ relatedTerms:
   - custodial-lightning-wallet
   - custodial-wallet
   - escrow
-  - escrowed-lightning-channel
   - mining-colocation
   - one-way-peg
   - sidechain

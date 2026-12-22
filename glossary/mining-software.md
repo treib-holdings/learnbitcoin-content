@@ -10,7 +10,6 @@ keyTakeaways:
 sources: []
 relatedTerms:
   - asic-application-specific-integrated-circuit
-  - competitive-mining
   - cpu-mining
   - gui-miner
   - merged-mining

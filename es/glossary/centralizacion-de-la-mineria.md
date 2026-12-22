@@ -22,7 +22,6 @@ sources:
   - { label: "0xB10C - Six OFAC-sanctioned transactions missing: four transactions missing from F2Pool blocks were likely filtered; a co-founder confirmed the filtering and said it would be disabled; miners can switch to a different pool (November 20, 2023, updated November 23, 2023)", url: "https://b10c.me/observations/08-missing-sanctioned-transactions/" }
 relatedTerms:
   - competitive-block-propagation
-  - competitive-mining
   - decentralization
   - energy-fud
   - geographic-mining-distribution

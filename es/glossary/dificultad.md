@@ -16,7 +16,6 @@ sources:
   - { label: "mempool.space API - every difficulty change since 2009 (466 changes through October 2026, about 1.3 x 10^14 in mid-2026)", url: "https://mempool.space/api/v1/mining/hashrate/all" }
 relatedTerms:
   - coin-control
-  - competitive-mining
   - consensus-parameter
   - difficulty-retargeting
   - double-spend

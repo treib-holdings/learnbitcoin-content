@@ -15,7 +15,6 @@ relatedTerms:
   - bolt-11
   - bridge-node-lightning
   - churn-lightning
-  - delayed-payment-channel
   - htlc-hashed-time-locked-contract
   - htlc-invoice
   - htlc-preimage-manager

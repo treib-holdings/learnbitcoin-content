@@ -30,7 +30,7 @@ The pattern that makes it work:
 - **Identity layer:** participants connect only via pseudonymous handles (random usernames, generated avatars, public keys). No KYC, no real-name accounts.
 - **Network layer:** traffic runs over Tor to hide IP addresses.
 - **Settlement layer:** Bitcoin (and especially [Lightning](/glossary/lightning-network)) handles payment without requiring traditional financial-system identifiers.
-- **Escrow layer:** [multisig](/glossary/escrowed-lightning-channel) or HTLC-based escrow holds funds during the trade. A trusted (but not custodial) third party can mediate disputes.
+- **Escrow layer:** multisig or HTLC-based [escrow](/glossary/escrow) holds funds during the trade. A trusted (but not custodial) third party can mediate disputes.
 
 Peer-to-peer bitcoin trading is one case: platforms where a buyer and a seller find each other and settle the trade between themselves, with the coins in [escrow](/glossary/escrow) and a mediator to call on if it goes wrong. This site recommends none of them. You would be trading with someone you do not know, which is how many scams begin, and a bitcoin payment typically cannot be reversed: [If You Decide to Hold Some](/journey/using-bitcoin) shows the careful way to buy.
 

@@ -12,7 +12,6 @@ sources:
   - { label: "Mining rabbit hole", url: "https://www.learnbitcoin.com/rabbit-hole/mining" }
   - { label: "mempool.space API - daily network hash rate since 2009 (June to August 2026 average about 9.1 x 10^20 H/s)", url: "https://mempool.space/api/v1/mining/hashrate/all" }
 relatedTerms:
-  - competitive-mining
   - cpu-mining
   - geographic-mining-distribution
   - hash-rate

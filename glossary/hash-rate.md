@@ -15,7 +15,6 @@ sources:
 relatedTerms:
   - asic-application-specific-integrated-circuit
   - competitive-block-propagation
-  - competitive-mining
   - cpu-mining
   - hash
   - hash-rate-derivative

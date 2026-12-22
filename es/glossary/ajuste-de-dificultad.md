@@ -29,7 +29,6 @@ relatedTerms:
   - block-time
   - block-timestamp-rules
   - chain-death-spiral
-  - competitive-mining
   - consensus-parameter
   - difficulty
   - emergency-difficulty-adjustment-eda

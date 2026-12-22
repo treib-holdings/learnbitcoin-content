@@ -13,7 +13,6 @@ relatedTerms:
   - bip-bitcoin-improvement-proposal
   - bloom-filter
   - merkle-block
-  - merkle-inclusion-proof
   - merkle-proof
   - merkle-root
   - spv-simplified-payment-verification

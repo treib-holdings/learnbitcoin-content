@@ -29,7 +29,6 @@ sources:
 relatedTerms:
   - fraudulent-channel-close
   - htlc-hashed-time-locked-contract
-  - merkle-inclusion-proof
   - merkle-proof
   - penalty-transaction
   - spv-simplified-payment-verification

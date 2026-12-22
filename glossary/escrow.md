@@ -22,7 +22,6 @@ relatedTerms:
   - coin-freeze
   - counterparty-risk
   - custodial-wallet
-  - escrowed-lightning-channel
   - htlc-hashed-time-locked-contract
   - payment-channel
   - zkcp-zero-knowledge-contingent-payment

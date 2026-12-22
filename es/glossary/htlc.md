@@ -30,7 +30,6 @@ relatedTerms:
   - checklocktimeverify-cltv
   - eltoo
   - escrow
-  - escrowed-lightning-channel
   - fraud-proof
   - fraudulent-channel-close
   - griefing-attack

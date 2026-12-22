@@ -11,7 +11,6 @@ sources: []
 relatedTerms:
   - asic-application-specific-integrated-circuit
   - asic-resistance
-  - competitive-mining
   - cpu-mining
   - difficulty-retargeting
   - energy-fud

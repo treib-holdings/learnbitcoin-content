@@ -23,8 +23,6 @@ relatedTerms:
   - bolt-11
   - core-lightning-c-lightning
   - custodial-lightning-wallet
-  - delayed-payment-channel
-  - escrowed-lightning-channel
   - fraudulent-channel-close
   - gossip-protocol-lightning
   - lightning-channel
