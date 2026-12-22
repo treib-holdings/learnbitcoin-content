@@ -33,8 +33,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Hash_per_second"
 liveWidget: ~
 translationOf: hash-rate
-sourceHash: "85aecef139f6"
-sourceCommit: "a6f2119"
+sourceHash: "7631d3445534"
+sourceCommit: "b64a242"
 sourceUpdated: "2026-11-19"
 translation:
   method: "llm-draft"

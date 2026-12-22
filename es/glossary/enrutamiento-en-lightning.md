@@ -43,8 +43,8 @@ relatedTerms:
   - onion-routing-lightning
 liveWidget: ~
 translationOf: lightning-routing
-sourceHash: "abbd4096fbe1"
-sourceCommit: "f73ff00"
+sourceHash: "88b6d4b581f5"
+sourceCommit: "b64a242"
 translation:
   method: "llm-draft"
 ---

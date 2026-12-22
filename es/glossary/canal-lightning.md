@@ -51,8 +51,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Payment_channels"
 liveWidget: ~
 translationOf: lightning-channel
-sourceHash: "73359119202f"
-sourceCommit: "c546920"
+sourceHash: "546bd0128527"
+sourceCommit: "b64a242"
 sourceUpdated: "2026-10-10"
 translation:
   method: "llm-draft"

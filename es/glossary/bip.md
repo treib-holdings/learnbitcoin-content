@@ -38,8 +38,8 @@ aliases:
   - "propuesta de mejora de Bitcoin"
   - "propuestas de mejora de Bitcoin"
 translationOf: bip-bitcoin-improvement-proposal
-sourceHash: "f1c27d3a286b"
-sourceCommit: "c52bac9"
+sourceHash: "65e1f1f2aa83"
+sourceCommit: "38d6b9b"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

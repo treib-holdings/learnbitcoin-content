@@ -27,8 +27,8 @@ sameAs:
   - "https://github.com/lightning/bolts"
 liveWidget: ~
 translationOf: bolt
-sourceHash: "165bc37d3ba3"
-sourceCommit: "645416e"
+sourceHash: "2e5832cbe107"
+sourceCommit: "844e5f5"
 sourceUpdated: "2026-10-10"
 translation:
   method: "llm-draft"

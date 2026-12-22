@@ -42,8 +42,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Fork"
 liveWidget: ~
 translationOf: fork
-sourceHash: "129d5f8be1e2"
-sourceCommit: "e722e85"
+sourceHash: "98107eca8a81"
+sourceCommit: "38d6b9b"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

@@ -39,8 +39,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Mining"
 liveWidget: ~
 translationOf: mining
-sourceHash: "f8c17a3e9544"
-sourceCommit: "1abeee5"
+sourceHash: "8ad160092f61"
+sourceCommit: "b64a242"
 sourceUpdated: "2026-10-09"
 translation:
   method: "llm-draft"

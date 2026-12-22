@@ -35,8 +35,8 @@ relatedTerms:
   - spv-simplified-payment-verification
 liveWidget: ~
 translationOf: merkle-root
-sourceHash: "d0364b2f5dd3"
-sourceCommit: "d12964a"
+sourceHash: "5463019d74a1"
+sourceCommit: "b64a242"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

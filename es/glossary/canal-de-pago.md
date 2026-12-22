@@ -31,8 +31,8 @@ relatedTerms:
   - submarine-swap
 liveWidget: ~
 translationOf: payment-channel
-sourceHash: "9c9af82e63d5"
-sourceCommit: "e722e85"
+sourceHash: "24c1331e13c2"
+sourceCommit: "38d6b9b"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"

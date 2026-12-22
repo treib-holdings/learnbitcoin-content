@@ -48,8 +48,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Protocol_rules"
 liveWidget: ~
 translationOf: difficulty-retargeting
-sourceHash: "ef8bb43b8336"
-sourceCommit: "e722e85"
+sourceHash: "1edc8a5ce5d3"
+sourceCommit: "b64a242"
 sourceUpdated: "2026-11-05"
 translation:
   method: "llm-draft"

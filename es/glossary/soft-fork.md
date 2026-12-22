@@ -37,8 +37,8 @@ sameAs:
   - "https://en.bitcoin.it/wiki/Softfork"
 liveWidget: ~
 translationOf: soft-fork
-sourceHash: "a41c45895fe4"
-sourceCommit: "c52bac9"
+sourceHash: "0aa9149aa8f3"
+sourceCommit: "38d6b9b"
 sourceUpdated: "2026-10-13"
 translation:
   method: "llm-draft"
