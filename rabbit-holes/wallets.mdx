@@ -3,7 +3,7 @@ title: "Wallets: A Short, Dated List"
 slug: wallets
 draft: false
 published: "2026-11-17"
-updated: "2026-11-18"
+updated: "2026-12-22"
 status: live
 section: rabbit-hole
 category: custody-privacy
@@ -29,7 +29,6 @@ sources:
   - { label: "BlueWallet source code at version 8.0.2 - the screen shown once a wallet is made: the instruction to write the words down, the words and one button", url: "https://github.com/BlueWallet/BlueWallet/blob/v8.0.2/screen/wallets/PleaseBackup.tsx" }
   - { label: "BlueWallet source code at version 8.0.2 - when imported words were never used, the app offers a new wallet of its standard kind", url: "https://github.com/BlueWallet/BlueWallet/blob/v8.0.2/class/wallet-import.ts" }
   - { label: "BlueWallet source code at version 8.0.2 - the Buy Bitcoin button, added October 1, 2026: shown on a Bitcoin wallet's screen; it opens a selling company's page with the wallet's receive address", url: "https://github.com/BlueWallet/BlueWallet/blob/v8.0.2/components/BuyBitcoinButton.tsx" }
-  - { label: "BlueWallet pull request 9083 - check what a server reports about a pending payment before Speed Up or Cancel replaces it (opened November 2, 2026, merged November 7, 2026)", url: "https://github.com/BlueWallet/BlueWallet/pull/9083" }
   - { label: "BlueWallet releases on GitHub (read November 18, 2026): the newest marked version is v8.0.2", url: "https://github.com/BlueWallet/BlueWallet/releases" }
   - { label: "BlueWallet source code at version 8.0.2 - Android: the phone's own backup of the app's data is switched off", url: "https://github.com/BlueWallet/BlueWallet/blob/v8.0.2/android/app/src/main/AndroidManifest.xml" }
   - { label: "BlueWallet source code at version 8.0.2 - iPhone: the app's stored data is marked for this device only", url: "https://github.com/BlueWallet/BlueWallet/blob/v8.0.2/class/blue-app.ts" }
@@ -160,7 +159,6 @@ In order: open the maker's website on your phone and read the address your brows
 
 - **Do not tap Buy Bitcoin.** By the app's published code, the program text anyone can read, this button opens a bitcoin seller's website and passes it your wallet's next address. [If You Decide to Hold Some](/journey/using-bitcoin) shows a more careful way to buy.
 - **Reports.** By its privacy policy, the app sends its maker crash reports and basic usage data until you turn on Disable Analytics.
-- **Do not tap Speed Up or Cancel yet.** They change a payment that is still waiting. A safety fix makes the app check what another computer tells it first. The maker finished it on November 7, 2026, and it is not in the stores yet. It will come as an ordinary update in your phone's store. Until this page says it has arrived, tap neither: a slow payment can wait.
 - **On Google Play,** a box called About the developer shows a person's name, not the company. That box is not the check: the name under the app's title is.
 
 **That is all you need for the phone app.** Two rules from further down belong here too: "support" that contacts you first is not support, and anything that asks for the words of a wallet you already have is theft. The rest of this page is about hardware wallets, what to stay away from, a wallet for a computer, how the list was made, and what this page cannot tell you.
