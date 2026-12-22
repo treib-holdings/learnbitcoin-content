@@ -84,7 +84,7 @@ Miners in a pool supply the hashing, and the operator normally builds the block.
 
 ## What to watch out for
 
-**Concentration.** Over the year to December 22, 2026, by mempool.space's count, the largest pool, Foundry USA, found 27.6% of all blocks, and the four largest (with AntPool, F2Pool and ViaBTC) found 68.9% between them. Its [pool ranking](https://mempool.space/graphs/mining/pools) shows today's split.
+**Concentration.** Over the year to December 22, 2026, by the count of [mempool.space](https://mempool.space/graphs/mining/pools), the largest pool, Foundry USA, found 27.6% of all blocks, and the four largest (with AntPool, F2Pool and ViaBTC) found 68.9% between them. Its pool ranking shows today's split.
 
 **A pool near half the hash rate.** For a few hours on June 13, 2014, the pool GHash.io held 51% of the network's mining power, enough in theory to reverse its own recent payments. Some members moved their machines away and its share fell to about 40%. The Guardian reported "no evidence" that the pool had tried to abuse its position.
 
