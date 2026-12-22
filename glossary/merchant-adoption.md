@@ -2,6 +2,7 @@
 title: "Merchant Adoption"
 slug: merchant-adoption
 draft: false
+updated: "2026-12-22"
 shortDefinition: "The ongoing trend of businesses accepting Bitcoin for goods/services, broadening mainstream usage."
 keyTakeaways:
   - "Enables paying for goods/services directly in BTC"
@@ -25,10 +26,10 @@ Merchant adoption is the slow, uneven process of businesses accepting Bitcoin as
 
 What real merchant adoption looks like in 2026:
 
-- **Lightning-first acceptance.** [Lightning](/glossary/lightning-network) solves the practical problems on-chain Bitcoin can't: payments confirm in seconds, fees are sub-cent, and price exposure is minimal because settlement is instant. Strike, Phoenix, Cash App, and others have made Lightning acceptance trivial to add.
-- **El Salvador's experiment.** Bitcoin has been legal tender in El Salvador since 2021. Adoption has been mixed - widespread tourist use, more limited everyday domestic use, infrastructure (Chivo) had teething issues. As a real-world test of "what happens when a nation-state actively pushes Bitcoin acceptance," it's been informative.
-- **Tail of small merchants.** Coffee shops, freelancers, small businesses worldwide. Often Lightning-enabled via Strike, Phoenix, or similar. Hard to quantify globally but the visible long tail keeps growing.
-- **Recurring Bitcoin-payroll services.** Bitwage, Strike's payroll product, and others let employees route a fraction of paychecks straight into BTC.
+- **Lightning-first acceptance.** [Lightning](/glossary/lightning-network) solves the practical problems on-chain Bitcoin can't: payments confirm in seconds, fees are sub-cent, and price exposure is minimal because settlement is instant. Payment apps and point-of-sale services built on Lightning have made it simple to add.
+- **El Salvador's experiment.** Bitcoin has been legal tender in El Salvador since 2021. Adoption has been mixed - widespread tourist use, more limited everyday domestic use, the government's own wallet app had teething issues. As a real-world test of "what happens when a nation-state actively pushes Bitcoin acceptance," it's been informative.
+- **Tail of small merchants.** Coffee shops, freelancers, small businesses worldwide. Often they take Lightning through a wallet or payment app on a phone. Hard to quantify globally but the visible long tail keeps growing.
+- **Recurring Bitcoin-payroll services.** Payroll services let employees have a part of each paycheck paid in BTC.
 - **Crypto-friendly cards.** Spend-from-BTC debit cards that convert to fiat at the merchant. Not "Bitcoin payment" in the purest sense (the merchant still receives fiat) but a workable hybrid.
 
 What slows broader adoption:

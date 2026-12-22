@@ -2,14 +2,14 @@
 title: "Lightning Channel Capacity"
 slug: lightning-channel-capacity
 draft: false
-updated: "2026-10-12"
+updated: "2026-12-22"
 shortDefinition: "The amount of BTC locked in a Lightning channel, determining how much can be sent or received via that channel."
 keyTakeaways:
   - "Represents total locked funds available for off-chain payments"
   - "Imbalance in capacity distribution can hamper sending or receiving"
   - "Rebalancing strategies keep channels usable for both directions"
 sources:
-  - { label: "Lightning Labs docs - How to Get Inbound Capacity on the Lightning Network: the channel opener starts with zero inbound capacity, every satoshi spent out becomes inbound capacity, Loop Out raises inbound capacity (checked October 12, 2026)", url: "https://docs.lightning.engineering/the-lightning-network/liquidity/how-to-get-inbound-capacity-on-the-lightning-network" }
+  - { label: "Lightning Labs docs - How to Get Inbound Capacity on the Lightning Network: the channel opener starts with zero inbound capacity, every satoshi spent out becomes inbound capacity, its swap-out service raises inbound capacity (checked October 12, 2026)", url: "https://docs.lightning.engineering/the-lightning-network/liquidity/how-to-get-inbound-capacity-on-the-lightning-network" }
 relatedTerms:
   - bolt
   - bridge-node-lightning
@@ -42,7 +42,7 @@ For users who only send (e.g., shopping on Lightning), outbound matters. For use
 
 - Routing some payments outbound first, shifting balance to the other side.
 - A [submarine swap](/glossary/submarine-swap) out, Lightning to on-chain, which moves balance to the other side and so "buys" inbound liquidity.
-- A liquidity service like Lightning Pool, Magma, or LSP-based onboarding (Phoenix, Breez do this automatically).
+- A liquidity service: a marketplace where node operators sell inbound capacity, or a wallet whose Lightning service provider (LSP) opens the channel for the user.
 - [Channel splicing](/glossary/lightning-channel-splicing) to expand capacity while you're at it.
 
 Modern wallets hide most of this from end users. Power users running their own routing nodes work with capacity and rebalancing more directly. Either way, channel capacity is the foundational quantity behind everything in Lightning routing.
