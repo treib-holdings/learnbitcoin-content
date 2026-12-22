@@ -2,36 +2,36 @@
 title: "Lurking Wife Mode"
 slug: lurking-wife-mode
 draft: false
-shortDefinition: "An unofficial Bitcoin Core GUI setting that hides wallet balance, as a playful inside joke/commit among developers."
+updated: "2026-12-22"
+shortDefinition: "Wasabi Wallet's original name for a setting that hides balances and amounts on screen. Bitcoin Core has a setting of the same kind, called Mask Values."
 keyTakeaways:
-  - "Reflects dev humor, not a mainstream or official feature"
-  - "Used to conceal balance from the GUI view"
-  - "An example of Bitcoin Core's open-source culture"
-sources: []
+  - "The name is Wasabi Wallet's, from version 1.1.4 in April 2019; one of its developers later called it a silly internal joke"
+  - "Bitcoin Core's own setting is called Mask Values and was merged in May 2020"
+  - "It guards against someone reading your screen, and nothing more"
+sources:
+  - { label: "Wasabi Wallet v1.1.4 release notes (April 23, 2019): 'Added Lurking Wife Mode, which masks sensitive information if someone would be looking at your wallet. You can activate it from the settings or by simply clicking on your wallet balance.'", url: "https://github.com/WalletWasabi/WalletWasabi/releases/tag/v1.1.4" }
+  - { label: "WalletWasabi - pull request 2561, Renaming 'Lurking Wife' to 'Shielded Screen' (opened November 17, 2019; closed the next day without being merged)", url: "https://github.com/WalletWasabi/WalletWasabi/pull/2561" }
+  - { label: "WalletWasabi - issue 4291, 'Lurking Wife Mode' could be more inclusive (September 3, 2020): a Wasabi developer replies that the name 'was born as silly internal joke' and that it will not be changed", url: "https://github.com/WalletWasabi/WalletWasabi/issues/4291" }
+  - { label: "Wasabi Wallet v2.0.1.2 release notes (July 13, 2022): the list of changes includes 'Discreet Mode for wallet coins'", url: "https://github.com/WalletWasabi/WalletWasabi/releases/tag/v2.0.1.2" }
+  - { label: "bitcoin/bitcoin - pull request 16432, qt: Add privacy to the Overview page, by Hennadii Stepanov, opened July 22, 2019 and merged May 29, 2020: it 'allows to hide/reveal values on the Overviewpage by checking/unchecking Menu->Settings-> Mask Values'; a commenter notes that the 'lurking wife mode' of Wasabi Wallet is 'basically the same'", url: "https://github.com/bitcoin/bitcoin/pull/16432" }
+  - { label: "Bitcoin Core 0.21.0 release notes: the change list includes '#16432 Add privacy to the Overview page (hebasto)'", url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.21.0.md" }
 relatedTerms:
   - bitcoin-core
+  - wasabi-wallet
   - bitcoin-knots
   - coin-control
   - wallet
 liveWidget: ~
 ---
 
-"Lurking Wife Mode" is a real (and shipped) Bitcoin Core feature: a UI toggle in the Qt GUI that hides wallet balances and transaction amounts from view. The point is privacy from someone looking over your shoulder - the namesake "lurking wife," but in practice anyone who shouldn't see your account.
+"Lurking Wife Mode" is the name Wasabi Wallet gave to a setting that hides balances and amounts on screen, so that someone looking over your shoulder cannot read them. Bitcoin Core has a setting of the same kind, but it has never carried this name there: it is called Mask Values.
 
-The feature was added by Sjors Provoost in 2015 (PR #6489). The original commit message and the GitHub discussion both lean into the humor: the name is a self-aware joke about the very specific real-world situation of "your spouse walked into the room while you were checking on your Bitcoin." Bitcoin Core's dev culture is otherwise quite serious about code; this is one of the entries where the human side shows through.
+Where the name comes from. Wasabi Wallet added the mode in version 1.1.4, released in April 2019. The release notes say it "masks sensitive information if someone would be looking at your wallet", and that it could be switched on in the settings or by clicking the wallet balance. Not everyone liked the name. A change that would have renamed it "Shielded Screen" was proposed in November 2019 and closed without being merged. When the question came up again in September 2020, a Wasabi developer answered that the name "was born as silly internal joke" and that it would stay. Wasabi's later release notes call the feature Discreet Mode.
 
-What it actually does in the current Bitcoin Core GUI:
+Bitcoin Core's version. A change by Hennadii Stepanov, opened in July 2019 and merged on May 29, 2020, added a Mask Values item to the Settings menu that hides or shows the values on the wallet's Overview page. It is listed among the changes in version 0.21.0. During its review one commenter pointed out that Wasabi's "lurking wife mode" was "basically the same" and was switched on the same way.
 
-- Replaces all displayed BTC amounts (balance, individual transactions, fees) with a generic mask like `*****`.
-- Stays in effect for the current session until you toggle it off.
-- Doesn't change anything in the wallet's actual state; the amounts are simply not rendered.
+What a setting like this does, and what it does not:
 
-Found under the Settings menu, often labeled "Hide values" or "Privacy mode" in modern Bitcoin Core versions (the explicit "Lurking Wife Mode" string has been softened in user-visible labels but the underlying feature and codename remain).
-
-Limitations:
-
-- **Doesn't hide much from a sophisticated observer.** Anyone with access to your computer can still inspect the wallet file or look at the chain to derive balances.
-- **Doesn't substitute for actual privacy practices.** Address rotation, CoinJoin, separate wallets for different identities, hardware wallets, Tor connectivity - these are the real privacy tools. Lurking Wife Mode is a shoulder-surfer defense, nothing more.
-- **It's a Bitcoin Core GUI feature only.** Other wallets have their own version (often called "balance privacy" or "stealth mode" or just an icon-toggle), each with different scope.
-
-The cultural footnote: the feature is sometimes cited as evidence that the protocol is built by humans who think about the lived reality of Bitcoin users. The straight-laced version of the same feature ("Hide Wallet Values") would have been just another menu item; the goofy name made it memorable and made the human story behind a privacy feature legible.
+- **It hides figures on the screen.** Nothing in the wallet changes; the amounts are simply not shown.
+- **It does not stop someone who can use the computer.** Anyone with access to the machine or the wallet file can still find the balances.
+- **It is no substitute for real privacy practice.** A fresh address for each payment, [coin control](/glossary/coin-control) and separate wallets for separate purposes do the real work. A masked screen is a defense against a glance.

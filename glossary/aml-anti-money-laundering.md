@@ -9,7 +9,7 @@ keyTakeaways:
   - "Often paired with KYC checks at exchanges"
   - "Balances legal compliance with user privacy"
 sources:
-  - { label: "FinCEN - FIN-2013-G001 (March 18, 2013): an exchanger of virtual currency is a money services business, with registration, reporting and recordkeeping duties; a user is not, and that includes a person who creates the coins by their own computing effort and spends them", url: "https://www.fincen.gov/sites/default/files/shared/FIN-2013-G001.pdf" }
+  - { label: "FinCEN - FIN-2013-G001 (March 18, 2013): an exchanger of virtual currency is a money services business, with registration, reporting and recordkeeping duties; a user is not, and that includes a person who creates the coins by their own computing effort and spends them", url: "https://www.fincen.gov/system/files/shared/FIN-2013-G001.pdf" }
   - { label: "US Federal Trade Commission - What To Know About Cryptocurrency and Scams: scams often start on social media or a dating app, or with an unexpected text, email or call", url: "https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams" }
   - { label: "CNBC - Coinbase says hackers bribed staff to steal customer data and are demanding $20 million ransom (2025-05-15)", url: "https://www.cnbc.com/2025/05/15/coinbase-says-hackers-bribed-staff-to-steal-customer-data-and-are-demanding-20-million-ransom.html" }
 relatedTerms:

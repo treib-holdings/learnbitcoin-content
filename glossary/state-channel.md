@@ -2,6 +2,7 @@
 title: "State Channel"
 slug: state-channel
 draft: false
+updated: "2026-12-22"
 shortDefinition: "A generic off-chain mechanism letting participants transact privately, then settle the final state on-chain. LN channels are a prime example."
 keyTakeaways:
   - "Converts repeated on-chain transactions into private off-chain updates"
@@ -29,6 +30,6 @@ The basic mechanism:
 
 The cheating problem: what stops a party from broadcasting an old commitment that pays them more? In Lightning's design, each commitment is asymmetric and includes a punishment path: if you broadcast an old state, your counterparty can spend your entire balance (the "justice transaction"). The deterrent makes cheating economically irrational.
 
-Bitcoin's Lightning Network is the most-deployed state channel construction in existence. It specializes the generic state-channel idea to payment routing (HTLCs, multi-hop payments, gossip-based pathfinding) but the underlying primitive is the same.
+Bitcoin's Lightning Network is built from channels of this kind. It specializes the generic state-channel idea to payment routing (HTLCs, multi-hop payments, gossip-based pathfinding) but the underlying primitive is the same.
 
-State channels are part of the layer-2 family alongside sidechains, rollups, and other off-chain settlement designs. The base layer provides settlement and dispute resolution; the channel provides volume and speed. For payments, the tradeoff has been worth it: Lightning settles millions of dollars in daily volume that the base layer simply couldn't carry at acceptable fees.
+State channels are part of the layer-2 family alongside sidechains, rollups, and other off-chain settlement designs. The base layer provides settlement and dispute resolution; the channel provides volume and speed. For payments, that is the tradeoff Lightning makes: small, frequent payments move off the chain, and the chain is used to open channels, close them and settle disputes.

@@ -7,7 +7,7 @@ linkText:
   - "Mt. Gox"
 draft: false
 published: "2026-06-18"
-updated: "2026-12-20"
+updated: "2026-12-22"
 shortDefinition: "The Tokyo exchange that once handled most of the world's Bitcoin trading until it collapsed in 2014 with roughly 850,000 BTC missing. The original 'not your keys, not your coins' catastrophe."
 keyTakeaways:
   - "At its peak it handled around 70 percent of global Bitcoin trades; it halted withdrawals in February 2014 and filed for bankruptcy protection with roughly 850,000 BTC gone (about 750,000 customer, 100,000 company)"
@@ -54,7 +54,7 @@ sameAs:
 liveWidget: ~
 ---
 
-Mt. Gox was a Bitcoin exchange in Tokyo that, by 2013, was handling roughly 70 percent of all Bitcoin trades in the world. It froze withdrawals in February 2014 and collapsed with roughly 850,000 BTC gone. It was the first big Bitcoin disaster.
+Mt. Gox was a Bitcoin exchange in Tokyo that, in April 2013, was handling roughly 70 percent of all Bitcoin trades in the world. It froze withdrawals in February 2014 and collapsed with roughly 850,000 BTC gone. It was the first big Bitcoin disaster.
 
 ## From trading cards to the biggest exchange
 

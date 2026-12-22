@@ -3,7 +3,7 @@ title: "Centralized Exchange (CEX)"
 searchTitle: "Centralized Exchange (CEX): What It Is and the Risks"
 slug: centralized-exchange-cex
 draft: false
-updated: "2026-10-12"
+updated: "2026-12-22"
 shortDefinition: "A crypto trading platform run by a single company, holding user funds and matching orders internally."
 keyTakeaways:
   - "Easier user experience but custodial by nature"
@@ -41,7 +41,7 @@ What CEXs are not:
 
 - **Where you should keep Bitcoin you actually want to own.** A CEX balance is a *claim* on Bitcoin, not Bitcoin itself. The exchange's solvency, custody practices, and regulatory good standing are all between you and your money.
 
-The historical record on CEXs failing is long and continuing: [Mt. Gox](/glossary/mt-gox) (2014), QuadrigaCX (2019), Celsius, Voyager, BlockFi and [FTX](/glossary/ftx) (2022), Genesis (froze in 2022, filed in 2023). The [2022 contagion](/glossary/celsius-genesis-3ac-cluster) alone locked up billions of dollars of customer balances for years. Celsius halted withdrawals with $4.7 billion of customer assets on its platform, and FTX turned out to have a hole of about $8 billion where customer money should have been. See [Counterparty Risk](/glossary/counterparty-risk) for the broader framing and for what customers eventually got back.
+The historical record of companies failing while they held customers' coins is long and continuing, and it takes in exchanges, lenders and a brokerage: [Mt. Gox](/glossary/mt-gox) (2014), QuadrigaCX (2019), Celsius, Voyager, BlockFi and [FTX](/glossary/ftx) (2022), Genesis (froze in 2022, filed in 2023). The [2022 contagion](/glossary/celsius-genesis-3ac-cluster) alone locked up billions of dollars of customer balances for years. Celsius halted withdrawals with $4.7 billion of customer assets on its platform, and FTX turned out to have a hole of about $8 billion where customer money should have been. See [Counterparty Risk](/glossary/counterparty-risk) for the broader framing and for what customers eventually got back.
 
 The pragmatic approach: CEXs are useful on-ramps. Use one to convert fiat to BTC. Withdraw to a self-custody [wallet](/glossary/wallet) (ideally a [hardware wallet](/glossary/hardware-wallet)) for any meaningful amount. Don't treat the exchange balance as savings.
 
