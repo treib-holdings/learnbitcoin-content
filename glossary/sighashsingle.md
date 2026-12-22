@@ -38,7 +38,7 @@ relatedTerms:
   - input-transaction-input
   - output-transaction-output
   - htlc-hashed-time-locked-contract
-  - lightning-anchor-commitment
+  - anchor-outputs
   - bip-143
   - bip-341
   - segwit-segregated-witness-bip-141
@@ -65,7 +65,7 @@ Leaving the inputs open takes a second flag. Combined with [SIGHASH_ANYONECANPAY
 
 Mostly that combination, going by the 2025 count below. A signature over one input and its matching output is a self-contained pair that other inputs and outputs can be placed around.
 
-Lightning is the everyday example. In channels with [anchor outputs](/glossary/lightning-anchor-commitment), each [HTLC](/glossary/htlc-hashed-time-locked-contract) transaction is signed in advance by the channel partner with `SIGHASH_SINGLE|SIGHASH_ANYONECANPAY` and carries no fee. BOLT 5 gives the reason for the type: it "allows HTLC transactions to be combined with other transactions". Whoever broadcasts one adds an input to pay the fee.
+Lightning is the everyday example. In channels with [anchor outputs](/glossary/anchor-outputs), each [HTLC](/glossary/htlc-hashed-time-locked-contract) transaction is signed in advance by the channel partner with `SIGHASH_SINGLE|SIGHASH_ANYONECANPAY` and carries no fee. BOLT 5 gives the reason for the type: it "allows HTLC transactions to be combined with other transactions". Whoever broadcasts one adds an input to pay the fee.
 
 Used alone, the type leaves everything beyond the one signed output unprotected by that signature.
 

@@ -10,7 +10,7 @@ keyTakeaways:
   - "Can form complex contracts with features like multisig or time locks"
 sources: []
 relatedTerms:
-  - adapter-signature
+  - adaptor-signature
   - p2sh
   - checklocktimeverify-cltv
   - bip-68-relative-locktime

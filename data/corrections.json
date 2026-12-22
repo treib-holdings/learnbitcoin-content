@@ -2419,7 +2419,7 @@
   {
     "id": "2026-10-09-lightning-anchor-commitment",
     "date": "2026-10-09",
-    "page": "/glossary/lightning-anchor-commitment",
+    "page": "/glossary/anchor-outputs",
     "title": "Lightning Anchor Commitment",
     "wrong": "The entry said a channel's commitment transaction is pre-signed when the channel opens, that anchor outputs became standard in the BOLT specs around 2021-2022, and that force-closes during fee storms work reliably.",
     "fixed": "Both sides sign a fresh commitment every time the channel balance changes. Anchors entered the spec in 2020 and became LND's default in June 2021, and force-closes are far more reliable, though they depend on the node having on-chain bitcoin for the fee bump and can still be hit by pinning attacks.",

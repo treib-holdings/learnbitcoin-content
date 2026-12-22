@@ -1,13 +1,16 @@
 ---
-title: "Adapter Signature"
-searchTitle: "Adapter (Adaptor) Signatures: How They Work in Bitcoin"
-searchDescription: "An adapter signature, usually spelled adaptor signature, is an incomplete signature that gives up a secret when completed. How it works and what it is used for."
-slug: adapter-signature
+title: "Adaptor Signature"
+searchTitle: "Adaptor Signatures: How They Work in Bitcoin"
+searchDescription: "An adaptor signature, also spelled adapter signature, is an incomplete signature that gives up a secret when completed. How it works and what it is for."
+slug: adaptor-signature
+linkText:
+  - "Adaptor Signature"
+  - "Adapter Signature"
 draft: false
-updated: "2026-12-21"
-shortDefinition: "An incomplete signature locked to a secret. The secret completes it, and the completed signature reveals the secret. Usually spelled adaptor signature."
+updated: "2026-12-22"
+shortDefinition: "An incomplete signature locked to a secret. The secret completes it, and the completed signature reveals the secret. Sometimes spelled adapter signature."
 keyTakeaways:
-  - "Usually spelled adaptor signature; also called a signature adaptor or a pre-signature"
+  - "Also called a signature adaptor or a pre-signature; sometimes spelled adapter signature"
   - "The receiver can check, without knowing the secret, that the secret would turn it into a valid signature"
   - "Once the completed signature is public, whoever holds the adaptor can work out the secret by subtraction"
   - "Does the job of a hash lock with nothing extra on the chain and nothing linking the payments"
@@ -45,7 +48,7 @@ relatedTerms:
 liveWidget: ~
 ---
 
-An adapter signature, more often spelled adaptor signature, is an incomplete digital signature locked to a secret number. Anyone who learns the secret can complete the signature, and anyone who sees the completed signature can work out the secret. That two-way link lets one Bitcoin payment depend on another without any condition being written on the blockchain.
+An adaptor signature, sometimes spelled adapter signature, is an incomplete digital signature locked to a secret number. Anyone who learns the secret can complete the signature, and anyone who sees the completed signature can work out the secret. That two-way link lets one Bitcoin payment depend on another without any condition being written on the blockchain.
 
 ## The names
 
@@ -90,15 +93,15 @@ Discreet log contract projects have used adaptor signatures since at least 2021,
 
 ## Questions people ask
 
-### What is an adapter signature?
+### What is an adaptor signature?
 
-It is a signature with one piece held back, a secret number. With the secret, the signature can be finished. Once the finished signature is public, the secret can be worked out from it. The usual spelling is "adaptor signature".
+It is a signature with one piece held back, a secret number. With the secret, the signature can be finished. Once the finished signature is public, the secret can be worked out from it.
 
-### How does an adapter signature work?
+### How does an adaptor signature work?
 
 The signer commits to the public form of a secret and leaves the secret itself out of the signature. The receiver can verify that the secret would complete it. Completing and publishing the signature then gives the secret to whoever holds the adaptor, by subtraction.
 
-### What are adapter signatures used for?
+### What are adaptor signatures used for?
 
 They link payments so that both happen or neither does. The main uses are atomic swaps between chains, the point time-locked contracts proposed for Lightning, and discreet log contracts settled by an oracle's signature.
 

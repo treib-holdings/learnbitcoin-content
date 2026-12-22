@@ -15,7 +15,7 @@ relatedTerms:
   - bolt
   - bolt-11
   - core-lightning-c-lightning
-  - lightning-anchor-commitment
+  - anchor-outputs
   - gossip-protocol-lightning
   - htlc-hashed-time-locked-contract
   - lightning-channel

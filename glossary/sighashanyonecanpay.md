@@ -37,7 +37,7 @@ relatedTerms:
   - input-transaction-input
   - output-transaction-output
   - htlc-hashed-time-locked-contract
-  - lightning-anchor-commitment
+  - anchor-outputs
   - fee-bumping
   - anyprevout
   - psbt
@@ -66,7 +66,7 @@ Each signature has its own type, so one transaction can mix them.
 
 **Crowdfunding.** The textbook case is the assurance contract on the Bitcoin Wiki, where a project is paid only if enough people pledge. Each backer signs a transaction that spends some of their coins to the project's address with `SIGHASH_ALL | SIGHASH_ANYONECANPAY`, and sets the output to the full target amount. A pledge cannot be mined alone, because it pays out more than it puts in. Once the pledges add up to the target they are merged into one valid transaction.
 
-**Fees on Lightning.** Lightning channel partners sign certain transactions for each other in advance, before anyone knows what fee they will need. In channels with [anchor outputs](/glossary/lightning-anchor-commitment) (`option_anchors` in the specification), the partner's signature on each [HTLC](/glossary/htlc-hashed-time-locked-contract) transaction is made with `SIGHASH_SINGLE|SIGHASH_ANYONECANPAY`, and the transaction's one input and one output have the same value. BOLT 5 spells out the result: "they have a zero fee and MUST be combined with other inputs to arrive at a reasonable fee." Whoever broadcasts the transaction adds a coin of their own to pay the going rate.
+**Fees on Lightning.** Lightning channel partners sign certain transactions for each other in advance, before anyone knows what fee they will need. In channels with [anchor outputs](/glossary/anchor-outputs) (`option_anchors` in the specification), the partner's signature on each [HTLC](/glossary/htlc-hashed-time-locked-contract) transaction is made with `SIGHASH_SINGLE|SIGHASH_ANYONECANPAY`, and the transaction's one input and one output have the same value. BOLT 5 spells out the result: "they have a zero fee and MUST be combined with other inputs to arrive at a reasonable fee." Whoever broadcasts the transaction adds a coin of their own to pay the going rate.
 
 ## Is it safe?
 

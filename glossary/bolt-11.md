@@ -24,7 +24,7 @@ relatedTerms:
   - bip-bitcoin-improvement-proposal
   - bolt
   - core-lightning-c-lightning
-  - lightning-anchor-commitment
+  - anchor-outputs
   - htlc-hashed-time-locked-contract
   - lightning-channel
   - lightning-channel-splicing

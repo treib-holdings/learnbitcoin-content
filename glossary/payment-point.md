@@ -14,7 +14,7 @@ sources:
   - { label: "Lightning specification - BOLT 2, peer protocol for channel management (read December 22, 2026): payments are added to a channel with the update_add_htlc message; the document does not mention PTLCs", url: "https://github.com/lightning/bolts/blob/master/02-peer-protocol.md" }
 relatedTerms:
   - htlc-hashed-time-locked-contract
-  - adapter-signature
+  - adaptor-signature
   - lightning-routing
   - lightning-sphinx
   - schnorr-signature
@@ -34,4 +34,4 @@ What PTLCs would bring:
 - **Multipath payments** whose parts either all complete or none do.
 - **Less block space.** The lock can be folded into the keys and signatures a spend already needs, so a point lock can take no extra room on-chain.
 
-Where it stands. A point lock is opened with an [adaptor signature](/glossary/adapter-signature), which is far easier to build with the Schnorr signatures that Taproot brought to Bitcoin in 2021. Lightning has not made the change. On December 22, 2026 its peer protocol still added payments to a channel as HTLCs, and Optech's record of the PTLC work is a list of proposals and discussions.
+Where it stands. A point lock is opened with an [adaptor signature](/glossary/adaptor-signature), which is far easier to build with the Schnorr signatures that Taproot brought to Bitcoin in 2021. Lightning has not made the change. On December 22, 2026 its peer protocol still added payments to a channel as HTLCs, and Optech's record of the PTLC work is a list of proposals and discussions.

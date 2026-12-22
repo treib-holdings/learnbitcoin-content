@@ -35,7 +35,7 @@ relatedTerms:
   - signature-aggregation
   - key-aggregation
   - interactive-multi-sig
-  - adapter-signature
+  - adaptor-signature
   - scriptless-scripts
   - nonce-reuse
   - taproot
@@ -82,7 +82,7 @@ A PSBT partial signature is a real signature, and it approves one exact transact
 
 In MuSig2 the danger is the one-time secret. BIP 327 warns that the signing step must never be run twice with the same one, or "it is possible to extract the secret signing key from the two partial signatures". It is the same failure as [nonce reuse](/glossary/nonce-reuse) in ordinary signatures.
 
-An [adaptor signature](/glossary/adapter-signature) is a third kind of unfinished signature: what it lacks is a secret number.
+An [adaptor signature](/glossary/adaptor-signature) is a third kind of unfinished signature: what it lacks is a secret number.
 
 ## Questions people ask
 

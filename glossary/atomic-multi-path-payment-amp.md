@@ -14,7 +14,7 @@ relatedTerms:
   - audiobook-model-lightning
   - autopilot-lightning
   - core-lightning-c-lightning
-  - lightning-anchor-commitment
+  - anchor-outputs
   - lightning-channel-capacity
   - lightning-network
   - lightning-node

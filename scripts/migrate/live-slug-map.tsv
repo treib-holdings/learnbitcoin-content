@@ -3,7 +3,8 @@
 Absolute Fee	absolute-fee
 Absolute Locktime	absolute-locktime
 Accelerator	accelerator
-Adapter Signature	adapter-signature
+Adapter Signature	adaptor-signature
+Adaptor Signature	adaptor-signature
 Address	address
 Address Clustering	address-clustering
 Address Derivation Path	address-derivation-path
@@ -15,6 +16,7 @@ algorithm agility	cryptographic-agility
 Alt Season	alt-season
 Altcoin	altcoin
 AML (Anti-Money Laundering)	aml-anti-money-laundering
+Anchor Outputs	anchor-outputs
 Anti-Sybil Mechanism	anti-sybil-mechanism
 ANYPREVOUT	anyprevout
 ASIC (Application-Specific Integrated Circuit)	asic-application-specific-integrated-circuit
@@ -362,7 +364,7 @@ KYC (Know Your Customer)	kyc-know-your-customer
 Lamport signature	one-time-signature
 Lamport signatures	one-time-signature
 Layer 1	layer-1
-Lightning Anchor Commitment	lightning-anchor-commitment
+Lightning Anchor Commitment	anchor-outputs
 Lightning Channel	lightning-channel
 Lightning Channel Capacity	lightning-channel-capacity
 Lightning Channel Splicing	lightning-channel-splicing

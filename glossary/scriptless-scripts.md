@@ -32,7 +32,7 @@ relatedTerms:
   - covenants
   - op-code-operation-code
   - script
-  - adapter-signature
+  - adaptor-signature
   - schnorr-signature
   - bip-340
   - musig2
@@ -62,7 +62,7 @@ The scriptless-scripts repository that Blockstream Research keeps on GitHub name
 
 **Multisignatures.** With [Schnorr signatures](/glossary/schnorr-signature), several people can combine their keys into one key and jointly produce one signature for it. "All of us must agree" is about the simplest contract there is, and it leaves no trace: BIP 340 says such multisignatures, "from a verifier's perspective, are no different from ordinary signatures". [MuSig2](/glossary/musig2), specified in BIP 327, is a standard protocol for making them.
 
-**Adaptor signatures.** An [adaptor signature](/glossary/adapter-signature) is an incomplete signature tied to a secret: finishing it reveals the secret, and knowing the secret finishes it. That lets one payment depend on another, the job a hash and its secret do in an [HTLC](/glossary/htlc-hashed-time-locked-contract). Its own entry explains the mechanics.
+**Adaptor signatures.** An [adaptor signature](/glossary/adaptor-signature) is an incomplete signature tied to a secret: finishing it reveals the secret, and knowing the secret finishes it. That lets one payment depend on another, the job a hash and its secret do in an [HTLC](/glossary/htlc-hashed-time-locked-contract). Its own entry explains the mechanics.
 
 Both rest on one property of Schnorr signatures, linearity: keys can be added together, partial signatures can be added together, and the sums still verify. ECDSA, the signature scheme Bitcoin began with, has "the same basic shape" in Poelstra's description but is not linear. Bitcoin gained Schnorr signatures when [Taproot](/glossary/taproot) went live on November 14, 2021.
 

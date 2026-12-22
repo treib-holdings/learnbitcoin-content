@@ -12,7 +12,7 @@ relatedTerms:
   - autopilot-lightning
   - bridge-node-lightning
   - core-lightning-c-lightning
-  - lightning-anchor-commitment
+  - anchor-outputs
   - gossip-protocol-lightning
   - lightning-channel
   - lightning-channel-capacity

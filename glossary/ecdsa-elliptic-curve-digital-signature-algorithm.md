@@ -18,7 +18,7 @@ sources:
   - { label: "BIP-342 - Validation of Taproot Scripts: OP_CHECKSIG and OP_CHECKSIGVERIFY are modified to operate on Schnorr public keys and signatures instead of ECDSA (2020)", url: "https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki" }
   - { label: "Peter W. Shor - Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer (1995)", url: "https://arxiv.org/abs/quant-ph/9508027" }
 relatedTerms:
-  - adapter-signature
+  - adaptor-signature
   - bip-66
   - constant-time
   - elliptic-curve

@@ -1,11 +1,14 @@
 ---
-title: "Lightning Anchor Commitment"
+title: "Anchor Outputs"
 searchTitle: "Anchor Outputs: How Lightning Channels Bump Fees"
 searchDescription: "Anchor outputs are two small outputs on a Lightning commitment transaction that let either side raise its fee with CPFP. Why channels need them, how they work."
-slug: lightning-anchor-commitment
+slug: anchor-outputs
+linkText:
+  - "Anchor Outputs"
+  - "Lightning Anchor Commitment"
 draft: false
-updated: "2026-12-21"
-shortDefinition: "A Lightning commitment transaction with anchor outputs: two small outputs that let either side raise the fee after broadcast, using CPFP."
+updated: "2026-12-22"
+shortDefinition: "Two small outputs on a Lightning commitment transaction, one for each side of the channel, that let either side raise the fee after broadcast, using CPFP."
 keyTakeaways:
   - "The usual name is anchor outputs: one 330-satoshi output for each side of the channel on every commitment transaction"
   - "A commitment transaction is signed long before it is broadcast, so its fee is a guess; an anchor lets its owner add fees later with a child transaction (CPFP)"

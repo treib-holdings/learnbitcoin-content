@@ -28,7 +28,7 @@ sources:
 relatedTerms:
   - counterparty-risk
   - security
-  - adapter-signature
+  - adaptor-signature
   - scriptless-scripts
   - schnorr-signature
   - multisig
@@ -54,7 +54,7 @@ The steps below follow the interoperability specification, a shared effort that 
 
 1. **The oracle announces.** Ahead of the event it publishes its public key, a one-time value for that event, and what it will sign and when.
 2. **The parties fund the contract.** Each pays into one output that can only be spent with both of their signatures.
-3. **They sign every payout in advance.** For each outcome they prepare a contract execution transaction, or CET, that splits the output the agreed way. Each CET carries an [adaptor signature](/glossary/adapter-signature): a signature left incomplete, which only the oracle's signature for that outcome can finish.
+3. **They sign every payout in advance.** For each outcome they prepare a contract execution transaction, or CET, that splits the output the agreed way. Each CET carries an [adaptor signature](/glossary/adaptor-signature): a signature left incomplete, which only the oracle's signature for that outcome can finish.
 4. **The oracle signs.** After the event it publishes one signature over the outcome.
 5. **One payout becomes valid.** That signature completes the CET for the outcome that happened, and either party can broadcast it without the other's help.
 
@@ -102,4 +102,4 @@ The parties fall back on the refund transaction they signed at the start. It bec
 
 Users reported DLC transactions on mainnet in 2020. Use has stayed limited, and the specification is still marked a work in progress.
 
-[Adaptor signature](/glossary/adapter-signature) and [scriptless scripts](/glossary/scriptless-scripts) cover the cryptography, and [How Taproot Actually Works](/rabbit-hole/how-taproot-works) explains the Schnorr signatures the original design used.
+[Adaptor signature](/glossary/adaptor-signature) and [scriptless scripts](/glossary/scriptless-scripts) cover the cryptography, and [How Taproot Actually Works](/rabbit-hole/how-taproot-works) explains the Schnorr signatures the original design used.

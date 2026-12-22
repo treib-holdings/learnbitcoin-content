@@ -14,7 +14,7 @@ sources:
 relatedTerms:
   - bolt-11
   - core-lightning-c-lightning
-  - lightning-anchor-commitment
+  - anchor-outputs
   - gossip-protocol-lightning
   - lightning-channel
   - lightning-channel-capacity
