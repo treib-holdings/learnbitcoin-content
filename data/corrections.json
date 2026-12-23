@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-23-bitcoin-bond",
+    "date": "2026-12-23",
+    "page": "/glossary/bitcoin-bond",
+    "title": "Bitcoin Bond",
+    "wrong": "The entry said MicroStrategy's convertible notes were used 'specifically to acquire BTC', that bondholders get a conventional yield, and that there were 'multiple issuances 2020-2026'. It gave no source.",
+    "fixed": "The company's filings say the proceeds were for buying bitcoin and for general corporate purposes. Some of the notes pay interest and some pay none, among them $3.0 billion of 0% notes due 2029. The last issue the annual report for 2025 lists is from 2025. The entry now says so, names the company Strategy, and cites two of its filings.",
+    "commit": "237ed03",
+    "source": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm"
+  },
+  {
     "id": "2026-12-22-zkcp-zero-knowledge-contingent-payment",
     "date": "2026-12-22",
     "page": "/glossary/zkcp-zero-knowledge-contingent-payment",
