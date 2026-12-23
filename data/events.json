@@ -65,6 +65,29 @@
     }
   },
   {
+    "id": "1989-11-founds-microstrategy",
+    "date": "1989-11",
+    "title": "Founds MicroStrategy",
+    "line": "From its first registration statement, of April 1998: \"MicroStrategy was founded in 1989 by its President, CEO and Chairman, Michael J. Saylor.\" The company sells shares to the public in June 1998.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy Incorporated - Form S-1, filed April 10, 1998",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/0000950109-98-002523.txt",
+      "publisher": "SEC filing"
+    },
+    "support": [
+      {
+        "label": "MicroStrategy Incorporated - Form 10-K for 1998, filed March 25, 1999",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/0000928385-99-000941.txt",
+        "publisher": "its annual report for 1998"
+      }
+    ]
+  },
+  {
     "id": "1991-01-haber-and-stornetta-show-how-to-time",
     "date": "1991-01",
     "title": "Haber and Stornetta show how to time-stamp a digital document",
@@ -217,6 +240,23 @@
       "url": "https://web.archive.org/web/19991001094116/http://www.esat.kuleuven.ac.be:80/%7Evanroose/WIC/Symposium99/Programme.html",
       "publisher": "20th Symposium on Information Theory in the Benelux"
     }
+  },
+  {
+    "id": "2000-12-14-the-sec-files-a-settled-case-against-him-and",
+    "date": "2000-12-14",
+    "title": "The SEC files a settled case against him and two other officers",
+    "line": "It alleges MicroStrategy \"materially overstated its revenues and earnings\". \"Without admitting or denying the Commission's allegations\", the three consent to an injunction, disgorgement and penalties.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "US Securities and Exchange Commission - Litigation Release No. 16829 (December 14, 2000)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-16829",
+      "publisher": "the SEC's release"
+    },
+    "support": []
   },
   {
     "id": "2002-08-01-writes-the-hashcash-paper",
@@ -3071,6 +3111,23 @@
         "publisher": "bitcoin-development mailing list"
       }
     ]
+  },
+  {
+    "id": "2013-12-19-posts-that-bitcoin-s-days-are-numbered",
+    "date": "2013-12-19",
+    "title": "Posts that Bitcoin's days are numbered",
+    "line": "\"#Bitcoin days are numbered. It seems like just a matter of time before it suffers the same fate as online gambling.\" The earliest words of his on Bitcoin that we found; it was December 18 in US time.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Michael Saylor, post of December 19, 2013, 01:18 UTC, as the Internet Archive captured it on October 12, 2021",
+      "url": "https://web.archive.org/web/20211012205738/https://twitter.com/saylor/status/413478389329428480",
+      "publisher": "his post, archived copy"
+    },
+    "support": []
   },
   {
     "id": "2013-12-china-s-central-bank-bars-banks-from",
@@ -7786,6 +7843,23 @@
     ]
   },
   {
+    "id": "2020-08-11-microstrategy-led-by-michael-saylor-announces",
+    "date": "2020-08-11",
+    "title": "MicroStrategy, led by Michael Saylor, announces it has bought bitcoin",
+    "line": "The company \"has purchased 21,454 bitcoins at an aggregate purchase price of $250 million\". Saylor, its chief executive, cites \"long-term risks for our corporate treasury program\".",
+    "page": "/people/michael-saylor",
+    "importance": 2,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - press release of August 11, 2020, MicroStrategy Adopts Bitcoin as Primary Treasury Reserve Asset, filed with its Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312520215604/d921849dex991.htm",
+      "publisher": "SEC filing"
+    },
+    "support": []
+  },
+  {
     "id": "2020-09-11-libsecp256k1-merges-nick-s-schnorr-signature",
     "date": "2020-09-11",
     "title": "libsecp256k1 merges Nick's Schnorr signature module",
@@ -7810,6 +7884,29 @@
         "label": "bitcoin/bitcoin pull request 19953 - Implement BIP 340-342 validation (merged October 15, 2020)",
         "url": "https://github.com/bitcoin/bitcoin/pull/19953",
         "publisher": "Bitcoin's code repository"
+      }
+    ]
+  },
+  {
+    "id": "2020-09-11-the-board-adopts-a-treasury-reserve-policy",
+    "date": "2020-09-11",
+    "title": "The board adopts a Treasury Reserve Policy",
+    "line": "It names \"bitcoin serving as the primary treasury reserve asset on an ongoing basis, subject to market conditions and anticipated needs of the business\". Three days later: 16,796 more bitcoins.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - Form 8-K filed September 14, 2020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312520244732/d937119d8k.htm",
+      "publisher": "SEC filing"
+    },
+    "support": [
+      {
+        "label": "MicroStrategy - Form 8-K filed September 15, 2020",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312520245835/d42524d8k.htm",
+        "publisher": "the second purchase"
       }
     ]
   },
@@ -7864,6 +7961,23 @@
         "publisher": "BIP 327"
       }
     ]
+  },
+  {
+    "id": "2020-12-11-the-company-sells-its-first-convertible-notes",
+    "date": "2020-12-11",
+    "title": "The company sells its first convertible notes to buy bitcoin",
+    "line": "Notes of $650 million, due 2025. The company \"intends to invest the net proceeds from the sale of the notes in bitcoin in accordance with its Treasury Reserve Policy\", pending other corporate needs.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - Form 8-K filed December 11, 2020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312520315971/d225117d8k.htm",
+      "publisher": "SEC filing"
+    },
+    "support": []
   },
   {
     "id": "2021-publishes-the-fiat-standard",
@@ -8043,6 +8157,23 @@
     }
   },
   {
+    "id": "2021-05-convenes-the-meeting-that-leads-to-the-bitcoin",
+    "date": "2021-05",
+    "title": "Convenes the meeting that leads to the Bitcoin Mining Council",
+    "line": "The council's site: \"Michael Saylor convened a meeting attended by a number of large North American miners in May 2021 to discuss energy usage related to Bitcoin mining.\"",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Bitcoin Mining Council - its site as the Internet Archive captured it on June 10, 2021",
+      "url": "https://web.archive.org/web/20210610164712/https://bitcoinminingcouncil.com/",
+      "publisher": "the council's site, archived copy"
+    },
+    "support": []
+  },
+  {
     "id": "2021-06-12-taproot-locks-in-under-speedy-trial",
     "date": "2021-06-12",
     "title": "Taproot locks in under Speedy Trial",
@@ -8054,6 +8185,29 @@
       "url": "https://mempool.space/block/00000000000000000001fed67d51f261ca3ca19fb281e52c6173f1c5f889c84e",
       "publisher": "mempool.space, block 687,284"
     }
+  },
+  {
+    "id": "2021-06-14-secured-notes-and-an-agreement-to-sell-shares",
+    "date": "2021-06-14",
+    "title": "Secured notes, and an agreement to sell shares at the market",
+    "line": "Of $500 million of secured notes: \"The Company intends to use the net proceeds from the sale of the Notes to acquire additional bitcoin.\" The same day it agrees to sell up to $1.0 billion of shares.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - Form 8-K filed June 14, 2021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312521189600/d148411d8k.htm",
+      "publisher": "SEC filing"
+    },
+    "support": [
+      {
+        "label": "MicroStrategy - Form 8-K filed August 24, 2021, on the share sale agreement of June 14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312521254529/d384256d8k.htm",
+        "publisher": "the share sales"
+      }
+    ]
   },
   {
     "id": "2021-06-29-writes-down-descriptors-as-seven-bips-with",
@@ -8393,6 +8547,23 @@
     ]
   },
   {
+    "id": "2022-08-08-moves-from-chief-executive-to-executive",
+    "date": "2022-08-08",
+    "title": "Moves from chief executive to executive chairman",
+    "line": "The board \"approved Michael J. Saylor's transition from the position of Chief Executive Officer to the newly created office of Executive Chairman\". Phong Le becomes chief executive that day.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - Form 10-Q filed August 2, 2022, Part II, Item 5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459022027479/mstr-10q_20220630.htm",
+      "publisher": "SEC filing"
+    },
+    "support": []
+  },
+  {
     "id": "2022-08-24-the-delving-bitcoin-forum-set-up-by-towns-is",
     "date": "2022-08-24",
     "title": "The Delving Bitcoin forum, set up by Towns, is created",
@@ -8437,6 +8608,23 @@
         "publisher": "the project's repository"
       }
     ]
+  },
+  {
+    "id": "2022-09-publishes-a-letter-on-bitcoin-mining-and-the",
+    "date": "2022-09",
+    "title": "Publishes a letter on Bitcoin mining and the environment",
+    "line": "\"Bitcoin mining is neither the problem nor the solution to the challenge of reducing carbon emissions.\" It cites figures of the Bitcoin Mining Council. On his site by September 14, 2022.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Michael Saylor - Bitcoin Mining and the Environment, his site as the Internet Archive captured it on September 14, 2022",
+      "url": "https://web.archive.org/web/20220914172944/https://www.michael.com/en/resources/bitcoin-mining-and-the-environment",
+      "publisher": "his site, archived copy"
+    },
+    "support": []
   },
   {
     "id": "2022-10-11-jonas-nick-tells-the-list-of-an-attack-on-the",
@@ -8612,6 +8800,23 @@
         "publisher": "the announcement"
       }
     ]
+  },
+  {
+    "id": "2022-12-22-the-company-sells-bitcoin-the-earliest-sale-we",
+    "date": "2022-12-22",
+    "title": "The company sells bitcoin, the earliest sale we found",
+    "line": "A subsidiary, the filing says, \"sold approximately 704 bitcoins for cash proceeds of approximately $11.8 million\"; the loss, it says, may bring a tax benefit. Two days later it buys about 810.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "MicroStrategy - Form 8-K filed December 28, 2022",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312522313098/d398241d8k.htm",
+      "publisher": "SEC filing"
+    },
+    "support": []
   },
   {
     "id": "2023-publishes-principles-of-economics",
@@ -9348,6 +9553,29 @@
     ]
   },
   {
+    "id": "2024-06-03-the-district-of-columbia-announces-a-settlement",
+    "date": "2024-06-03",
+    "title": "The District of Columbia announces a settlement over his income taxes",
+    "line": "He and MicroStrategy agree to pay \"to resolve a tax fraud lawsuit\", its Attorney General says. The company reports that they \"do not admit to any of the allegations\" or \"any liability or wrongdoing\".",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Office of the Attorney General for the District of Columbia - release of June 3, 2024, on the settlement",
+      "url": "https://oag.dc.gov/release/attorney-general-schwalb-secures-40-million",
+      "publisher": "the Attorney General's release"
+    },
+    "support": [
+      {
+        "label": "MicroStrategy - Form 8-K filed June 3, 2024, on the consent order",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312524152373/d831586d8k.htm",
+        "publisher": "the company's filing"
+      }
+    ]
+  },
+  {
     "id": "2024-07-03-sends-the-list-bitcoin-core-s-policy-for",
     "date": "2024-07-03",
     "title": "Sends the list Bitcoin Core's policy for disclosing security bugs",
@@ -9552,6 +9780,34 @@
       "publisher": "his own site"
     },
     "support": []
+  },
+  {
+    "id": "2025-02-05-microstrategy-takes-the-name-strategy",
+    "date": "2025-02-05",
+    "title": "MicroStrategy takes the name Strategy",
+    "line": "The company \"today announced it is now doing business as Strategy\". The same day it issues a new class of preferred stock. Its legal name becomes Strategy Inc on August 11, 2025.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Strategy - press release of February 5, 2025, MicroStrategy is Now Strategy, as the Internet Archive captured it",
+      "url": "https://web.archive.org/web/20250207000623/https://www.strategy.com/press/microstrategy-is-now-strategy_02-05-2025",
+      "publisher": "the company's press release, archived copy"
+    },
+    "support": [
+      {
+        "label": "MicroStrategy - Form 8-K filed February 5, 2025, on the preferred stock",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312525020868/d791994d8k.htm",
+        "publisher": "the preferred stock"
+      },
+      {
+        "label": "Strategy - Form 8-K filed August 11, 2025, on the change of name",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312525177517/d938099d8k.htm",
+        "publisher": "the legal name"
+      }
+    ]
   },
   {
     "id": "2025-02-14-publishes-the-bitcoin-forking-guide",
@@ -10374,6 +10630,34 @@
     ]
   },
   {
+    "id": "2026-06-29-the-board-authorizes-sales-of-bitcoin",
+    "date": "2026-06-29",
+    "title": "The board authorizes sales of bitcoin",
+    "line": "The company \"may sell bitcoin from time to time for three primary purposes\". Sales had begun in May. A later report says they paid dividends on preferred stock and bought some of it back.",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Strategy - Form 8-K filed June 29, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526286871/mstr-20260629.htm",
+      "publisher": "SEC filing"
+    },
+    "support": [
+      {
+        "label": "Strategy - Form 8-K filed June 1, 2026, on sales in the week to May 31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526249768/mstr-20260530.htm",
+        "publisher": "the first sales"
+      },
+      {
+        "label": "Strategy - Form 10-Q filed November 2, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+        "publisher": "its quarterly report"
+      }
+    ]
+  },
+  {
     "id": "2026-07-01-looks-back-on-his-two-sides-of-the-block-size",
     "date": "2026-07-01",
     "title": "Looks back on his two sides of the block size fight",
@@ -10387,6 +10671,40 @@
       "label": "Jameson Lopp, his blog - Reflections Upon Bitcoin's Block Size Debate (July 1, 2026)",
       "url": "https://blog.lopp.net/reflections-upon-bitcoins-block-size-debate/",
       "publisher": "his blog"
+    },
+    "support": []
+  },
+  {
+    "id": "2026-07-05-writes-that-bitcoin-evolves-by-not-changing",
+    "date": "2026-07-05",
+    "title": "Writes that Bitcoin evolves by not changing",
+    "line": "\"Changes to the base layer should be rare, carefully examined, and supported only after overwhelming alignment.\" And: \"The most important feature is that it cannot be changed casually.\"",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Michael Saylor - Bitcoin Evolves by Not Changing (July 5, 2026; the page was last changed October 3, 2026)",
+      "url": "https://www.michael.com/articles/bitcoin-evolves-by-not-changing",
+      "publisher": "his site"
+    },
+    "support": []
+  },
+  {
+    "id": "2026-07-18-publishes-an-essay-against-bip-110",
+    "date": "2026-07-18",
+    "title": "Publishes an essay against BIP 110",
+    "line": "\"I share the objectives\", he writes of the proposal's supporters. \"I disagree about the remedy.\" And: \"This article critiques the proposal, not the people behind it.\"",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Michael Saylor - 110 Reasons BIP 110 Is a Bad Idea (July 18, 2026; the page was last changed October 3, 2026)",
+      "url": "https://www.michael.com/articles/110-reasons-bip-110-is-a-bad-idea",
+      "publisher": "his site"
     },
     "support": []
   },
@@ -10523,6 +10841,23 @@
         "publisher": "the BIPs repository"
       }
     ]
+  },
+  {
+    "id": "2026-08-24-writes-on-custody-and-lending",
+    "date": "2026-08-24",
+    "title": "Writes on custody and lending",
+    "line": "\"Self-custody remains a vital right and a competitive check\", he writes. \"It is not a universal duty.\" And: \"A bank can custody and lend against collateral.\"",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Michael Saylor - The Bitcoin Reformation (August 24, 2026; the page was last changed October 3, 2026)",
+      "url": "https://www.michael.com/articles/bitcoin-reformation",
+      "publisher": "his site"
+    },
+    "support": []
   },
   {
     "id": "2026-08-26-is-one-of-six-authors-of-the-shrincs-draft",
@@ -10781,5 +11116,28 @@
       "publisher": "his blog"
     },
     "support": []
+  },
+  {
+    "id": "2026-12-21-the-company-reports-855-000-bitcoin",
+    "date": "2026-12-21",
+    "title": "The company reports 855,000 bitcoin",
+    "line": "Its weekly filing gives the holdings as of December 20, 2026. Its annual report of February 2026 says: \"We are the largest corporate holder of bitcoin globally.\"",
+    "page": "/people/michael-saylor",
+    "importance": 3,
+    "people": [
+      "michael-saylor"
+    ],
+    "source": {
+      "label": "Strategy - Form 8-K filed December 21, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+      "publisher": "SEC filing"
+    },
+    "support": [
+      {
+        "label": "Strategy - Form 10-K for 2025, filed February 19, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm",
+        "publisher": "its annual report"
+      }
+    ]
   }
 ]
