@@ -541,6 +541,92 @@
     ]
   },
   {
+    "id": "2009-05-02-satoshi-nakamoto-answers-an-offer-of-help",
+    "date": "2009-05-02",
+    "title": "Satoshi Nakamoto answers an offer of help",
+    "line": "Malmi had written: \"I would like to help with Bitcoin, if there's something I can do.\" The reply, dated May 2, 2009: \"What we need most right now is website writing.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 1 (Satoshi Nakamoto, May 2, 2009; it quotes the letter it answers)",
+      "url": "https://mmalmi.github.io/satoshi/#email-1",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": []
+  },
+  {
+    "id": "2009-05-03-takes-on-the-website-and-the-faq",
+    "date": "2009-05-03",
+    "title": "Takes on the website and the FAQ",
+    "line": "\"All right, I can do the website and the FAQ. I'll start writing the FAQ now with the questions that I can think of.\" By May 11 a site with a FAQ page stands at the project's SourceForge address.",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 2 (Malmi, May 3, 2009)",
+      "url": "https://mmalmi.github.io/satoshi/#email-2",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": [
+      {
+        "label": "bitcoin.sourceforge.net as the Internet Archive captured it on May 11, 2009",
+        "url": "https://web.archive.org/web/20090511173000/http://bitcoin.sourceforge.net:80/",
+        "publisher": "the site, archived copy"
+      }
+    ]
+  },
+  {
+    "id": "2009-06-12-answers-satoshi-nakamoto-on-the-word",
+    "date": "2009-06-12",
+    "title": "Answers Satoshi Nakamoto on the word \"cryptocurrency\"",
+    "line": "Satoshi Nakamoto, June 11: \"Someone came up with the word\" and \"maybe it's a word we should use when describing Bitcoin, do you like it?\" Malmi, June 12: \"It sounds good.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 20 (Malmi, June 12, 2009)",
+      "url": "https://mmalmi.github.io/satoshi/#email-20",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 19 (Satoshi Nakamoto, June 11, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-19",
+        "publisher": "the mail of June 11"
+      }
+    ]
+  },
+  {
+    "id": "2009-08-30-makes-the-oldest-commit-in-bitcoin-core-s",
+    "date": "2009-08-30",
+    "title": "Makes the oldest commit in Bitcoin Core's repository",
+    "line": "The history in Bitcoin Core's repository begins with a commit by sirius-m: \"First commit\". It adds the existing code. Satoshi Nakamoto, October 21, of the SVN: \"thanks for setting that up\".",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - commit 4405b78 by sirius-m, August 30, 2009, 03:46 UTC (August 29 in US time): First commit",
+      "url": "https://github.com/bitcoin/bitcoin/commit/4405b78d6059e536c36974088a8ed4d9f0f29898",
+      "publisher": "the code's history"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 40 (Satoshi Nakamoto, October 21, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-40",
+        "publisher": "the mail of October 21"
+      }
+    ]
+  },
+  {
     "id": "2009-10-05-writes-dying-outside-about-his-diagnosis",
     "date": "2009-10-05",
     "title": "Writes \"Dying Outside\" about his diagnosis",
@@ -555,6 +641,108 @@
       "url": "https://www.lesswrong.com/posts/bshZiaLefDejvPKuS/dying-outside",
       "publisher": "LessWrong"
     }
+  },
+  {
+    "id": "2009-10-08-sends-satoshi-nakamoto-a-windows-installer",
+    "date": "2009-10-08",
+    "title": "Sends Satoshi Nakamoto a Windows installer",
+    "line": "\"I made a Windows installer for the latest version of Bitcoin\", with autostart and minimize to tray. The aim of those two, on August 24: \"so the number of nodes online would stay higher.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 34 (Malmi, October 8, 2009)",
+      "url": "https://mmalmi.github.io/satoshi/#email-34",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 27 (Malmi, August 24, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-27",
+        "publisher": "the mail of August 24"
+      }
+    ]
+  },
+  {
+    "id": "2009-11-22-the-new-bitcoin-forum-opens-on-a-server-run-by",
+    "date": "2009-11-22",
+    "title": "The new Bitcoin forum opens, on a server run by Martti Malmi",
+    "line": "Malmi, November 18: \"I installed both phpBB3 and Simple Machines Forum\". Satoshi Nakamoto configures the second and on November 22 posts: \"Welcome to the new Bitcoin forum!\"",
+    "page": "/people/martti-malmi",
+    "importance": 2,
+    "people": [
+      "martti-malmi",
+      "satoshi-nakamoto"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, the Bitcoin forum - Welcome to the new Bitcoin forum! (November 22, 2009)",
+      "url": "https://bitcointalk.org/index.php?topic=5.msg28#msg28",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 93 (Malmi, November 18, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-93",
+        "publisher": "the mail of November 18"
+      },
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 99 (Satoshi Nakamoto, November 20, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-99",
+        "publisher": "the mail of November 20"
+      },
+      {
+        "label": "Satoshi Nakamoto, the Bitcoin forum - Bitcoin 0.2 released! (December 16, 2009): thanks to Malmi for hosting the new site and this forum",
+        "url": "https://bitcointalk.org/index.php?topic=16.msg73#msg73",
+        "publisher": "the 0.2 announcement"
+      }
+    ]
+  },
+  {
+    "id": "2009-11-27-satoshi-nakamoto-reports-malmi-s-linux-port",
+    "date": "2009-11-27",
+    "title": "Satoshi Nakamoto reports Malmi's Linux port merged",
+    "line": "Malmi, November 3, of the port: \"there's still work to do.\" Satoshi Nakamoto, November 27: \"Martti's Linux port was merged into the main code branch and New Liberty Standard has been testing it.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, the Bitcoin forum - Re: Repost: Linux/UNIX compile (November 27, 2009)",
+      "url": "https://bitcointalk.org/index.php?topic=9.msg37#msg37",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 52 (Malmi, November 3, 2009)",
+        "url": "https://mmalmi.github.io/satoshi/#email-52",
+        "publisher": "the mail of November 3"
+      },
+      {
+        "label": "bitcoin/bitcoin - commit e874738 by sirius-m, October 31, 2009",
+        "url": "https://github.com/bitcoin/bitcoin/commit/e874738d3de335faacb83d0398cabdff7477bfa0",
+        "publisher": "the code's history"
+      }
+    ]
+  },
+  {
+    "id": "2009-12-16-bitcoin-0-2-is-released-with-thanks-to-malmi",
+    "date": "2009-12-16",
+    "title": "Bitcoin 0.2 is released with thanks to Malmi",
+    "line": "Satoshi Nakamoto: \"Major thanks to Martti Malmi (sirius-m) for all his coding work and for hosting the new site and this forum\". Five items stand under Malmi's name, the Linux version among them.",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, the Bitcoin forum - Bitcoin 0.2 released! (December 16, 2009)",
+      "url": "https://bitcointalk.org/index.php?topic=16.msg73#msg73",
+      "publisher": "the forum"
+    },
+    "support": []
   },
   {
     "id": "2010-04-14-joins-the-bitcoin-forum",
@@ -625,6 +813,23 @@
     ]
   },
   {
+    "id": "2010-05-14-reports-to-satoshi-nakamoto-on-the-forum-and",
+    "date": "2010-05-14",
+    "title": "Reports to Satoshi Nakamoto on the forum and the site",
+    "line": "\"I divided the forum into 6 boards\", Malmi writes, and tells of a new page on bitcoin.org for services accepting bitcoin. The reply, May 16: \"Glad that you've been handling things in my absence.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: the mails of May 14 (Malmi) and May 16, 2010 (Satoshi Nakamoto)",
+      "url": "https://mmalmi.github.io/satoshi/",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": []
+  },
+  {
     "id": "2010-05-18-offers-10-000-bitcoins-for-two-pizzas",
     "date": "2010-05-18",
     "title": "Offers 10,000 bitcoins for two pizzas",
@@ -667,6 +872,29 @@
         "label": "sirius, BitcoinTalk - reply of the same day",
         "url": "https://bitcointalk.org/index.php?topic=137.msg1196#msg1196",
         "publisher": "BitcoinTalk"
+      }
+    ]
+  },
+  {
+    "id": "2010-05-23-opens-an-exchange-service",
+    "date": "2010-05-23",
+    "title": "Opens an exchange service",
+    "line": "Malmi's post \"Bitcoin Exchange open\": \"it's now open for the public\". January 13, 2011: Malmi sees no need \"to restore the old\" service, given \"more advanced services accepting European bank wires\".",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "sirius, the Bitcoin forum - Bitcoin Exchange open (May 23, 2010)",
+      "url": "https://bitcointalk.org/index.php?topic=68.msg1202#msg1202",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "sirius, the Bitcoin forum - post of January 13, 2011, 02:19 UTC (January 12 in US time)",
+        "url": "https://bitcointalk.org/index.php?topic=2179.msg37575#msg37575",
+        "publisher": "the later post"
       }
     ]
   },
@@ -1054,6 +1282,29 @@
     }
   },
   {
+    "id": "2010-12-07-is-asked-onto-the-list-of-project-developers",
+    "date": "2010-12-07",
+    "title": "Is asked onto the list of Project Developers",
+    "line": "Satoshi Nakamoto: \"Mind if I add you to the Project Developers list on the Contact page? You wrote some code before so you should be there.\" By December 21 the page lists Malmi among five names.",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011: mail 245 (Satoshi Nakamoto, December 7, 2010)",
+      "url": "https://mmalmi.github.io/satoshi/#email-245",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": [
+      {
+        "label": "bitcoin.org - Contact / IRC, as the Internet Archive captured it on December 21, 2010",
+        "url": "https://web.archive.org/web/20101221173158/http://www.bitcoin.org/contact",
+        "publisher": "the page, archived copy"
+      }
+    ]
+  },
+  {
     "id": "2010-12-11-wikileaks-has-kicked-the-hornet-s-nest",
     "date": "2010-12-11",
     "title": "\"WikiLeaks has kicked the hornet's nest\"",
@@ -1236,6 +1487,29 @@
         "label": "Hal Finney, BitcoinTalk - Speeding up signature verification (February 7, 2011: where he starts)",
         "url": "https://bitcointalk.org/index.php?topic=3238.msg45461#msg45461",
         "publisher": "the thread's first post"
+      }
+    ]
+  },
+  {
+    "id": "2011-02-08-says-who-runs-what-at-bitcoin-org",
+    "date": "2011-02-08",
+    "title": "Says who runs what at bitcoin.org",
+    "line": "\"Satoshi owns the domain and I'm in charge of the server.\" On March 28 Malmi asks the forum for help: \"We need someone who has the time and skill to optimize and manage a high-traffic server.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "sirius, the Bitcoin forum - Re: Main page is a disaster (February 8, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=3230.msg45621#msg45621",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "sirius, the Bitcoin forum - Bitcoin.org server admins wanted (March 28, 2011)",
+        "url": "https://bitcointalk.org/index.php?topic=5052.msg73922#msg73922",
+        "publisher": "the call for help"
       }
     ]
   },
@@ -1632,6 +1906,29 @@
       "publisher": "BitcoinTalk"
     },
     "support": []
+  },
+  {
+    "id": "2011-08-01-the-forum-moves-to-bitcointalk-org-at-malmi-s",
+    "date": "2011-08-01",
+    "title": "The forum moves to bitcointalk.org at Malmi's request",
+    "line": "theymos: \"At the request of Sirius, who owns bitcoin.org and the server this forum is hosted on, I have moved forum.bitcoin.org to bitcointalk.org.\" Malmi, in 2013, calls it \"a good move\".",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "theymos, the Bitcoin forum - Forum moved to bitcointalk.org (August 1, 2011)",
+      "url": "https://bitcointalk.org/index.php?topic=33393.msg417531#msg417531",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "sirius, the Bitcoin forum - post of May 1, 2013",
+        "url": "https://bitcointalk.org/index.php?topic=181168.msg1998442#msg1998442",
+        "publisher": "Malmi's later post"
+      }
+    ]
   },
   {
     "id": "2011-08-19-mike-caldwell-announces-casascius-physical",
@@ -7671,6 +7968,29 @@
     ]
   },
   {
+    "id": "2019-11-04-recalls-writing-to-satoshi-nakamoto",
+    "date": "2019-11-04",
+    "title": "Recalls writing to Satoshi Nakamoto",
+    "line": "In a blog post about a later project: \"In 2009 I emailed Satoshi Nakamoto and offered to help however I could with Bitcoin.\" Malmi's About page: \"I worked with Bitcoin in 2009-2011.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - How To Fix Everything That's Wrong With the Internet (November 4, 2019)",
+      "url": "https://mmalmi.github.io/how-to-fix-everything-thats-wrong-with-the-internet",
+      "publisher": "Malmi's blog"
+    },
+    "support": [
+      {
+        "label": "Martti Malmi - About (read December 22, 2026)",
+        "url": "https://mmalmi.github.io/about/",
+        "publisher": "Malmi's About page"
+      }
+    ]
+  },
+  {
     "id": "2019-11-07-tells-the-developer-list-of-a-flaw-in-bech32",
     "date": "2019-11-07",
     "title": "Tells the developer list of a flaw in bech32",
@@ -9292,6 +9612,23 @@
     ]
   },
   {
+    "id": "2024-02-23-publishes-260-mails-from-the-years-with-satoshi",
+    "date": "2024-02-23",
+    "title": "Publishes 260 mails from the years with Satoshi Nakamoto",
+    "line": "\"I did not feel comfortable sharing private correspondence earlier, but decided to do so for an important trial in the UK in 2024 where I was a witness.\" Malmi adds: \"The archive is incomplete\".",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Martti Malmi - Satoshi - Sirius emails 2009-2011 (first committed February 23, 2024, 04:33 UTC; February 22 in US time)",
+      "url": "https://mmalmi.github.io/satoshi/",
+      "publisher": "Malmi's own page of the mails"
+    },
+    "support": []
+  },
+  {
     "id": "2024-02-27-opens-the-thread-that-leads-to-five-new-bip",
     "date": "2024-02-27",
     "title": "Opens the thread that leads to five new BIP editors",
@@ -9551,6 +9888,23 @@
         "publisher": "court docket"
       }
     ]
+  },
+  {
+    "id": "2024-05-20-a-high-court-judge-finds-malmi-s-evidence",
+    "date": "2024-05-20",
+    "title": "A High Court judge finds Malmi's evidence truthful",
+    "line": "Mr Justice Mellor, in COPA v Wright: \"He gave his evidence carefully and precisely. I was entirely satisfied he was telling the truth. His evidence was consistent with the contemporaneous documents.\"",
+    "page": "/people/martti-malmi",
+    "importance": 3,
+    "people": [
+      "martti-malmi"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraph 254",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "the judgment"
+    },
+    "support": []
   },
   {
     "id": "2024-06-03-the-district-of-columbia-announces-a-settlement",
