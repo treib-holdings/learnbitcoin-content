@@ -2458,6 +2458,23 @@
     }
   },
   {
+    "id": "2013-02-18-commits-an-early-draft-of-bip-39-the-seed-words",
+    "date": "2013-02-18",
+    "title": "Commits an early draft of BIP 39, the seed words",
+    "line": "The first commit of the python-mnemonic code holds a draft, \"Mnemonic code for deterministic keys\", naming him and Marek Palatinus. It says: \"Our proposal is inspired by Electrum implementation\".",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "trezor/python-mnemonic - commit 2179991 by Pavol Rusnak, February 18, 2013: init (it holds the file BIP_0039.txt)",
+      "url": "https://github.com/trezor/python-mnemonic/commit/217999150812f7d356169661e4ac0b2e09fecd1d",
+      "publisher": "the code's history"
+    },
+    "support": []
+  },
+  {
     "id": "2013-03-05-starts-libsecp256k1",
     "date": "2013-03-05",
     "title": "Starts libsecp256k1",
@@ -2808,6 +2825,34 @@
     "support": []
   },
   {
+    "id": "2013-04-13-launches-coinmap-a-map-of-places-that-accept",
+    "date": "2013-04-13",
+    "title": "Launches Coinmap, a map of places that accept bitcoin",
+    "line": "\"It's a map showing places where Bitcoin is accepted\", he posts; venues come from tags in OpenStreetMap. On September 15 he counts 327 venues. His projects page dates Coinmap 2013-2024.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "stick, BitcoinTalk - [ANN] CoinMap, post of April 13, 2013, as the Internet Archive captured it on June 30, 2013 (the live post was rewritten in 2015)",
+      "url": "https://web.archive.org/web/20130630083726/https://bitcointalk.org/index.php?topic=175900.0",
+      "publisher": "the forum, archived copy"
+    },
+    "support": [
+      {
+        "label": "stick, BitcoinTalk - post of September 15, 2013",
+        "url": "https://bitcointalk.org/index.php?topic=175900.msg3160819#msg3160819",
+        "publisher": "the later post"
+      },
+      {
+        "label": "Pavol Rusnak - Projects (read December 24, 2026)",
+        "url": "https://rusnak.io/projects/",
+        "publisher": "his projects page"
+      }
+    ]
+  },
+  {
     "id": "2013-04-16-proposes-replace-by-fee",
     "date": "2013-04-16",
     "title": "Proposes replace-by-fee",
@@ -2952,6 +2997,29 @@
         "label": "Andreas M. Antonopoulos, bitcoin-development mailing list - second reply, seventeen minutes later",
         "url": "https://www.learnbitcoin.com/archive/m/CAFmyj8zDCjGR6cLUXQnWP4G0k6A85vdNW03k5NPAVyoJj0eEnQ%40mail.gmail.com",
         "publisher": "bitcoin-development mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2013-06-14-announces-the-trezor-pre-sale",
+    "date": "2013-06-14",
+    "title": "Announces the Trezor pre-sale",
+    "line": "\"We have just launched the Pre-Sales of TREZOR\", he posts; shipping is a goal for autumn. Marek Palatinus announced it in that thread in November 2012 as \"a project I and stick\" had been working on.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "stick, BitcoinTalk - post of June 14, 2013 in the thread [ANN] Trezor: Bitcoin hardware wallet",
+      "url": "https://bitcointalk.org/index.php?topic=122438.msg2474068#msg2474068",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "slush, BitcoinTalk - the hardware wallet announcement of November 5, 2012, as captured on March 6, 2013",
+        "url": "http://web.archive.org/web/20130306144216/https://bitcointalk.org/index.php?topic=122438.0",
+        "publisher": "the announcement, archived copy"
       }
     ]
   },
@@ -3158,6 +3226,34 @@
         "label": "Thomas Voegtlin, bitcoin-development mailing list - Proposal to replace BIP0039 (October 24, 2013)",
         "url": "https://www.learnbitcoin.com/archive/m/trinity-ba3941a0-f758-4372-b431-c64e9b44328a-1382635758149%403capp-gmx-bs09",
         "publisher": "bitcoin-development mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2013-09-12-answers-the-list-on-bip-39-and-revises-its-word",
+    "date": "2013-09-12",
+    "title": "Answers the list on BIP 39 and revises its word list",
+    "line": "Marek Palatinus posts the draft and a reader objects to \"the aggressive words\". Rusnak, September 10: \"it's still not perfect.\" September 12: \"I revisited the wordlist and replaced around 67 words\".",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "Pavol Rusnak, bitcoin-development mailing list - mail of September 12, 2013 in the thread BIP0039 Mnemonic code for generating deterministic keys",
+      "url": "https://www.learnbitcoin.com/archive/m/5231AF5E.8080903%40gk2.sk",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak, bitcoin-development mailing list - mail of September 10, 2013",
+        "url": "https://www.learnbitcoin.com/archive/m/522F9049.3020703%40gk2.sk",
+        "publisher": "his mail of September 10"
+      },
+      {
+        "label": "slush, bitcoin-development mailing list - mail of September 10, 2013 on BIP 39",
+        "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgXPNa2UCO_edBzK%3DoY5-F%3D6LQVHap1Vk9XtGr09chy9Q%40mail.gmail.com",
+        "publisher": "Palatinus's mail"
       }
     ]
   },
@@ -3425,6 +3521,29 @@
       "publisher": "his post, archived copy"
     },
     "support": []
+  },
+  {
+    "id": "2013-12-29-speaks-on-trezor-at-the-chaos-communication",
+    "date": "2013-12-29",
+    "title": "Speaks on Trezor at the Chaos Communication Congress",
+    "line": "The congress's media site lists the talk \"Trezor: Bitcoin hardware wallet\", 26 minutes, under his name and the handle stick. His own talks page gives the same title and date.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "media.ccc.de - 30C3: Trezor: Bitcoin hardware wallet, December 29, 2013",
+      "url": "https://media.ccc.de/v/30C3_-_5545_-_en_-_saal_1_-_201312292200_-_trezor_bitcoin_hardware_wallet_-_pavol_stick_rusnak",
+      "publisher": "the congress's media site"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak - Talks (read December 24, 2026)",
+        "url": "https://rusnak.io/talks/",
+        "publisher": "his talks page"
+      }
+    ]
   },
   {
     "id": "2013-12-china-s-central-bank-bars-banks-from",
@@ -3885,6 +4004,57 @@
     ]
   },
   {
+    "id": "2014-04-24-bips-43-and-44-are-merged-from-his-pull-request",
+    "date": "2014-04-24",
+    "title": "BIPs 43 and 44 are merged from his pull request",
+    "line": "His pull request \"introduce BIP-0043 and BIP-0044\" is merged the day he opens it. Both BIPs name Marek Palatinus and him, in that order, and the commit that brings them in has Palatinus as its author.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "bitcoin/bips - pull request 53, introduce BIP-0043 and BIP-0044, opened and merged April 24, 2014",
+      "url": "https://github.com/bitcoin/bips/pull/53",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Marek Palatinus, Pavol Rusnak - BIP 43, Purpose Field for Deterministic Wallets",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0043.mediawiki",
+        "publisher": "BIP 43"
+      },
+      {
+        "label": "Marek Palatinus, Pavol Rusnak - BIP 44, Multi-Account Hierarchy for Deterministic Wallets",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki",
+        "publisher": "BIP 44"
+      }
+    ]
+  },
+  {
+    "id": "2014-04-29-commits-the-trezor-firmware-source-version-1-0",
+    "date": "2014-04-29",
+    "title": "Commits the Trezor firmware source, version 1.0.0",
+    "line": "The oldest commit in the trezor-mcu repository is his: \"import v1.0.0\". Two days earlier he told the forum: \"Firmware is ready for quite some time\". Of its 1,213 commits, 755 carry his name.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "trezor/trezor-mcu - commit 0d0a1ab by Pavol Rusnak, April 29, 2014: import v1.0.0",
+      "url": "https://github.com/trezor/trezor-mcu/commit/0d0a1ab5f2987a926c7a717b93a2a3e59bf3344b",
+      "publisher": "the code's history"
+    },
+    "support": [
+      {
+        "label": "stick, BitcoinTalk - post of April 27, 2014",
+        "url": "https://bitcointalk.org/index.php?topic=122438.msg6421521#msg6421521",
+        "publisher": "his post of April 27"
+      }
+    ]
+  },
+  {
     "id": "2014-05-07-announces-statoshi",
     "date": "2014-05-07",
     "title": "Announces Statoshi",
@@ -4049,6 +4219,29 @@
         "label": "slush, bitcoin-development mailing list - his earlier mail of June 19, 2014 (20:26 UTC), on a proposal he had read: miners checking the pool with a light client",
         "url": "https://www.learnbitcoin.com/archive/m/CAJna-HgNnwARH2AN_LJ1LFkrWL5n4X4Lo-koW0WdOWw1RUiGJA%40mail.gmail.com",
         "publisher": "bitcoin-development mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2014-07-03-explains-slips-satoshilabs-own-series-of",
+    "date": "2014-07-03",
+    "title": "Explains SLIPs, SatoshiLabs' own series of standards",
+    "line": "\"SLIP stands for SatoshiLabs Improvement Proposal\", he writes: \"for specifications which are not suitable for inclusion into BIP repository\". SLIP-0044, with Palatinus, lists coin types for BIP 44.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "stick, BitcoinTalk - post of July 3, 2014, 01:10 UTC (July 2 in US time)",
+      "url": "https://bitcointalk.org/index.php?topic=122438.msg7648743#msg7648743",
+      "publisher": "the forum"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak, Marek Palatinus - SLIP-0044, Registered coin types for BIP-0044",
+        "url": "https://github.com/satoshilabs/slips/blob/master/slip-0044.md",
+        "publisher": "SLIP-0044"
       }
     ]
   },
@@ -4878,6 +5071,29 @@
         "label": "Pieter Wuille, bitcoin-dev mailing list - Block size following technological growth (July 30, 2015), the proposal that is BIP 103",
         "url": "https://www.learnbitcoin.com/archive/t/2015/block-size-following-technological-growth",
         "publisher": "his proposal of July 30"
+      }
+    ]
+  },
+  {
+    "id": "2015-08-05-the-oldest-of-his-commits-in-bitcoin-core-is",
+    "date": "2015-08-05",
+    "title": "The oldest of his commits in Bitcoin Core is merged",
+    "line": "The uacomment setting lets whoever runs a node add comments to the user agent it reports. GitHub ties 16 commits in Bitcoin Core to his account, written between July 2015 and April 2022.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - pull request 6462, implement uacomment config parameter, merged August 5, 2015",
+      "url": "https://github.com/bitcoin/bitcoin/pull/6462",
+      "publisher": "Bitcoin Core"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin - the commits GitHub ties to his account (16 on December 24, 2026)",
+        "url": "https://github.com/bitcoin/bitcoin/commits?author=prusnak",
+        "publisher": "his commits"
       }
     ]
   },
@@ -7174,6 +7390,34 @@
     "support": []
   },
   {
+    "id": "2017-12-31-bip-84-by-pavol-rusnak-is-merged-key-paths-for",
+    "date": "2017-12-31",
+    "title": "BIP 84 by Pavol Rusnak is merged: key paths for native SegWit accounts",
+    "line": "It \"defines the derivation scheme for HD wallets using the P2WPKH\" format \"for segregated witness transactions\" (BIP 173 addresses). He opened the pull request on December 28 and is its only author.",
+    "page": "/people/pavol-rusnak",
+    "importance": 2,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "bitcoin/bips - pull request 620, BIP 84: Derivation scheme for P2WPKH based accounts, opened December 28 and merged December 31, 2017",
+      "url": "https://github.com/bitcoin/bips/pull/620",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak - BIP 84, Derivation scheme for P2WPKH based accounts",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0084.mediawiki",
+        "publisher": "BIP 84"
+      },
+      {
+        "label": "Pieter Wuille, Greg Maxwell - BIP 173, Base32 address format for native v0-16 witness outputs",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki",
+        "publisher": "BIP 173"
+      }
+    ]
+  },
+  {
     "id": "2017-12-bitcoin-futures-begin-trading-at-cme-and",
     "date": "2017-12",
     "title": "Bitcoin futures begin trading at CME and Cboe",
@@ -7221,6 +7465,29 @@
         "label": "Casa - home page: 'Founded in 2018' (read December 20, 2026)",
         "url": "https://casa.io/",
         "publisher": "Casa's page"
+      }
+    ]
+  },
+  {
+    "id": "2018-01-07-tells-the-list-he-is-drafting-slip-0039-a",
+    "date": "2018-01-07",
+    "title": "Tells the list he is drafting SLIP-0039, a backup split into shares",
+    "line": "\"I am currently drafting a new standard\", he writes, which \"will allow also Shamir Secret Scheme Splitting\". Its first commit, of December 19, 2017, is his. Today it lists six authors, his name first.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "Pavol Rusnak, bitcoin-dev mailing list - mail of January 7, 2018 in the thread BIP 39: Add language identifier strings for wordlists",
+      "url": "https://www.learnbitcoin.com/archive/m/d05bfa26-4f3d-77d1-5801-9ad59497f334%40satoshilabs.com",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "SatoshiLabs - SLIP-0039, Shamir's Secret-Sharing for Mnemonic Codes",
+        "url": "https://github.com/satoshilabs/slips/blob/master/slip-0039.md",
+        "publisher": "SLIP-0039"
       }
     ]
   },
@@ -7806,6 +8073,29 @@
         "label": "bitcoin-core/HWI - the repository's first commit (August 11, 2017, by achow101)",
         "url": "https://github.com/bitcoin-core/HWI/commit/81cc2ed74dc70b3e6a1561fef9d8c8595885d945",
         "publisher": "its first commit"
+      }
+    ]
+  },
+  {
+    "id": "2019-04-03-says-the-bip-39-word-list-is-his-and-free-to",
+    "date": "2019-04-03",
+    "title": "Says the BIP 39 word list is his and free to use",
+    "line": "Asked about a licence for the lists, he answers: \"I am the author of the wordlist. Feel free to use it without any restrictions.\" In 2013 he wrote that \"Three people went through the wordlist\".",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "Pavol Rusnak, bitcoin-dev mailing list - mail of April 3, 2019 in the thread License for BIP39 word lists",
+      "url": "https://www.learnbitcoin.com/archive/m/CAF90AvnKXZta0S%2BPxe6t9mGmf9vsm_Y_ZjF1PaAygUaCk%2BfM0A%40mail.gmail.com",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak, bitcoin-development mailing list - mail of September 10, 2013",
+        "url": "https://www.learnbitcoin.com/archive/m/522F9049.3020703%40gk2.sk",
+        "publisher": "his mail of 2013"
       }
     ]
   },
@@ -8396,6 +8686,46 @@
     "support": []
   },
   {
+    "id": "2021-01-26-tells-the-list-of-tropic-square-and-its-aim-of",
+    "date": "2021-01-26",
+    "title": "Tells the list of Tropic Square and its aim of open security chips",
+    "line": "In a thread on open chips: \"Recently, SatoshiLabs (creators of Trezor) spinned off a new entity Tropic Square\", with the goal \"to bring the truly open security chips to the general public.\"",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "Pavol Rusnak, bitcoin-dev mailing list - mail of January 26, 2021 in the thread Libre/Open blockchain / cryptographic ASICs",
+      "url": "https://www.learnbitcoin.com/archive/m/CAF90AvkTncMo0PUyGpizODGf0Sp8pH7epgWU3w3s3YiN0v6PkQ%40mail.gmail.com",
+      "publisher": "the developer list"
+    },
+    "support": []
+  },
+  {
+    "id": "2021-02-03-bip-39-now-discourages-word-lists-in-other",
+    "date": "2021-02-03",
+    "title": "BIP 39 now discourages word lists in other languages",
+    "line": "His pull request adds that it is \"strongly discouraged\" to use non-English wordlists. He had told the list in January 2018: \"I got persuaded to allow more languages when writing BIP39 spec\".",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "bitcoin/bips - pull request 1047, bip39: discourage from using localized wordlists, opened December 20, 2020 and merged February 3, 2021",
+      "url": "https://github.com/bitcoin/bips/pull/1047",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "Pavol Rusnak, bitcoin-dev mailing list - mail of January 7, 2018",
+        "url": "https://www.learnbitcoin.com/archive/m/d05bfa26-4f3d-77d1-5801-9ad59497f334%40satoshilabs.com",
+        "publisher": "his mail of 2018"
+      }
+    ]
+  },
+  {
     "id": "2021-02-19-weighs-in-on-how-taproot-should-activate",
     "date": "2021-02-19",
     "title": "Weighs in on how Taproot should activate",
@@ -8711,6 +9041,29 @@
         "label": "Bitcoin Core - release notes for version 25.0 (May 26, 2023): 'Descriptor wallets can now spend coins sent to P2WSH Miniscript descriptors.'",
         "url": "https://bitcoincore.org/en/releases/25.0/",
         "publisher": "the release notes"
+      }
+    ]
+  },
+  {
+    "id": "2022-02-14-bitcoin-core-merges-his-pull-request-for-sha",
+    "date": "2022-02-14",
+    "title": "Bitcoin Core merges his pull request for SHA-256 on ARMv8 chips",
+    "line": "\"This PR adds support for ARMv8 SHA2 Intrinsics.\" His credits: \"Integration part was done by me\", the original code and some optimizations to two other projects, and one transform to Pieter Wuille.",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - pull request 24115, ARMv8 SHA2 Intrinsics, opened January 20 and merged February 14, 2022",
+      "url": "https://github.com/bitcoin/bitcoin/pull/24115",
+      "publisher": "Bitcoin Core"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin at version 23.0 - src/crypto/sha256_arm_shani.cpp, the credits at its head",
+        "url": "https://github.com/bitcoin/bitcoin/blob/v23.0/src/crypto/sha256_arm_shani.cpp",
+        "publisher": "the file's credits"
       }
     ]
   },
@@ -9564,6 +9917,34 @@
       "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
       "publisher": "SEC"
     }
+  },
+  {
+    "id": "2024-01-13-answers-a-call-for-a-version-number-in-bip-39",
+    "date": "2024-01-13",
+    "title": "Answers a call for a version number in BIP 39",
+    "line": "\"BIP39 author here. Not having version was a design decision, not accidental omission.\" He cites \"maximum interoperability\". A section added by Anthony Towns in 2026 lists \"No versioning scheme\".",
+    "page": "/people/pavol-rusnak",
+    "importance": 3,
+    "people": [
+      "pavol-rusnak"
+    ],
+    "source": {
+      "label": "Pavol Rusnak, bitcoin-dev mailing list - mail of January 13, 2024 in the thread Introducing a version field to BIP39 mnemonic phrases",
+      "url": "https://www.learnbitcoin.com/archive/m/CAF90AvksvDTUNGZNNfo7tB6iHMpkTDh1TWQ-noJamyY7OAPF0Q%40mail.gmail.com",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "Anthony Towns - bitcoin/bips commit 0d1b892, BIP-39: Add shortcomings and related work section (written May 31, 2026; in the repository since July 24, 2026)",
+        "url": "https://github.com/bitcoin/bips/commit/0d1b892ddb21c22def4af4541bfed7a2a3480e4a",
+        "publisher": "the added section"
+      },
+      {
+        "label": "BIP 39 as it stands (read December 24, 2026)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki",
+        "publisher": "BIP 39"
+      }
+    ]
   },
   {
     "id": "2024-01-24-mentions-my-libre-relay-fork-on-the-list",
