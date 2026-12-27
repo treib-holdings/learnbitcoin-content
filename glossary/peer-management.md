@@ -2,7 +2,7 @@
 title: "Peer Management"
 slug: peer-management
 draft: false
-updated: "2026-12-22"
+updated: "2026-12-27"
 shortDefinition: "Node policies deciding how many connections to keep, which peers to evict, and how to respond to misbehavior or spam."
 keyTakeaways:
   - "Bitcoin Core keeps 11 of its default connection slots (200 since version 32.0, 125 before) for connections it opens itself, so incoming peers can never take them all"
@@ -35,7 +35,7 @@ Bitcoin Core's defaults, as of version 31.1:
 - 8 outbound full-relay peers, which the node trades everything with: blocks, transactions and addresses.
 - 2 outbound block-relay-only peers, which pass only blocks. Because they carry no transactions or addresses, outsiders have a harder time spotting these connections, which helps protect the node against attempts to cut it off from the rest of the network.
 - 1 outbound "feeler" connection, made about every two minutes, which briefly checks whether a known address is still online and then disconnects.
-- Up to 114 inbound peers. The `-maxconnections` setting (125 by default) caps the connections the node makes and accepts on its own, and the 11 outbound slots above come out of that total first. Version 32.0, released in October 2026, raised the default to 200, which leaves up to 189 inbound slots, and by default lets peers that relay transactions fill at most half of the inbound slots.
+- Up to 114 inbound peers. The `-maxconnections` setting (125 by default) caps the connections the node makes and accepts on its own, and the 11 outbound slots above come out of that total first. Version 32.0, tagged in October 2026, raised the default to 200, which leaves up to 189 inbound slots, and by default lets peers that relay transactions fill at most half of the inbound slots.
 - Up to 8 more connections to peers the operator names with `-addnode`, counted separately from `-maxconnections`.
 
 Outbound peers are spread out on purpose. On IPv4 and IPv6, Bitcoin Core connects out to only one peer in each address group, which for IPv4 means each /16 range (addresses that share their first two numbers). If the operator turns on the `-asmap` option, the groups follow the network operator an address belongs to instead (see [asmap](/glossary/asmap)). Version 31.0 started shipping that map inside the program, but the option is still off by default. The node also tries to keep at least one outbound peer on each network it can reach (IPv4, IPv6, Tor, I2P and CJDNS), opening an extra connection when one is missing. And every few minutes it briefly connects to one more peer just to check for new blocks. The code says the point is to make [eclipse attacks](/glossary/eclipse-attack), where an attacker takes over all of a node's connections, very difficult to pull off.
