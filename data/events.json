@@ -1463,6 +1463,29 @@
     ]
   },
   {
+    "id": "2011-01-silk-road-opens-taking-payment-only-in-bitcoin",
+    "date": "2011-01",
+    "title": "Silk Road opens, taking payment only in bitcoin",
+    "line": "Prosecutors: he \"created Silk Road in January 2011\". The appeals court: \"Transactions on Silk Road exclusively used Bitcoins\". At trial his lawyer conceded that he created the site.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+      "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+      "publisher": "the appeals court, archive copy"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, Southern District of New York - release of May 29, 2015, archive copy",
+        "url": "https://web.archive.org/web/20210105173631/https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison",
+        "publisher": "the prosecutors' release"
+      }
+    ]
+  },
+  {
     "id": "2011-02-08-writes-a-faster-signature-check-for-bitcoin-s",
     "date": "2011-02-08",
     "title": "Writes a faster signature check for Bitcoin's curve",
@@ -3309,6 +3332,29 @@
     ]
   },
   {
+    "id": "2013-10-01-is-arrested-in-san-francisco-the-site-is-shut",
+    "date": "2013-10-01",
+    "title": "Is arrested in San Francisco; the site is shut down the next day",
+    "line": "The appeals court: he \"was arrested in a San Francisco public library on October 1, 2013\". A complaint names three conspiracies. Prosecutors: he \"is presumed innocent unless and until proven guilty.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+      "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+      "publisher": "the appeals court, archive copy"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, Southern District of New York - release of October 25, 2013",
+        "url": "https://www.justice.gov/archive/usao/nys/pressreleases/October13/SilkRoadSeizurePR.php",
+        "publisher": "the prosecutors' release"
+      }
+    ]
+  },
+  {
     "id": "2013-10-15-warns-against-brain-wallets-in-capitals",
     "date": "2013-10-15",
     "title": "Warns against brain wallets, in capitals",
@@ -3364,6 +3410,23 @@
         "publisher": "the second mail"
       }
     ]
+  },
+  {
+    "id": "2013-10-25-prosecutors-announce-the-seizure-of-about-144",
+    "date": "2013-10-25",
+    "title": "Prosecutors announce the seizure of about 144,336 bitcoins",
+    "line": "From his computer hardware agents \"recovered a Bitcoin wallet containing approximately 144,336 Bitcoins\". With an earlier seizure that makes \"a total of approximately 173,991 Bitcoins\".",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Attorney's Office, Southern District of New York - release of October 25, 2013",
+      "url": "https://www.justice.gov/archive/usao/nys/pressreleases/October13/SilkRoadSeizurePR.php",
+      "publisher": "the prosecutors' release"
+    },
+    "support": []
   },
   {
     "id": "2013-10-a-fistful-of-bitcoins-shows-how-coins",
@@ -3675,6 +3738,23 @@
         "publisher": "bitcoin-development mailing list"
       }
     ]
+  },
+  {
+    "id": "2014-02-04-is-indicted-in-new-york-on-four-counts",
+    "date": "2014-02-04",
+    "title": "Is indicted in New York on four counts",
+    "line": "Narcotics conspiracy, a continuing criminal enterprise, computer hacking conspiracy and money laundering conspiracy. The release: \"The charges contained in the Indictments are merely accusations\".",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Attorney's Office, Southern District of New York - release of February 4, 2014, archive copy",
+      "url": "https://web.archive.org/web/20220121040127/https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-indictment-ross-ulbricht-creator-and-owner-silk-road",
+      "publisher": "the prosecutors' release"
+    },
+    "support": []
   },
   {
     "id": "2014-02-07-mt-gox-halts-withdrawals",
@@ -4223,6 +4303,39 @@
     ]
   },
   {
+    "id": "2014-06-27-the-marshals-offer-the-first-seized-bitcoins-at",
+    "date": "2014-06-27",
+    "title": "The Marshals offer the first seized bitcoins at auction",
+    "line": "The notice lists \"29,656.51306529 bitcoins\" from the site's servers. Later notices offer coins from his hardware, among them 50,000 on December 4, 2014. He had agreed to the sale of those coins.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Marshals Service - notice of the auction of June 27, 2014, archive copy",
+      "url": "https://web.archive.org/web/20140614173109/http://www.usmarshals.gov/assets/2014/bitcoins/",
+      "publisher": "the Marshals' notice"
+    },
+    "support": [
+      {
+        "label": "US Marshals Service - notice of the auction of December 4, 2014, archive copy",
+        "url": "https://web.archive.org/web/20150102162522/http://www.usmarshals.gov/assets/2014/dpr-bitcoins/",
+        "publisher": "the second notice"
+      },
+      {
+        "label": "US Marshals Service - notice of the auction of November 5, 2015, archive copy",
+        "url": "https://web.archive.org/web/20151207174736/http://www.usmarshals.gov/assets/2015/dpr-bitcoins/",
+        "publisher": "the notice of 2015"
+      },
+      {
+        "label": "United States v. Ulbricht et al., No. 13-cv-6919 (S.D.N.Y.) - the docket, RECAP copy",
+        "url": "https://archive.org/download/gov.uscourts.nysd.418116/gov.uscourts.nysd.418116.docket.html",
+        "publisher": "the clerk's docket"
+      }
+    ]
+  },
+  {
     "id": "2014-07-03-explains-slips-satoshilabs-own-series-of",
     "date": "2014-07-03",
     "title": "Explains SLIPs, SatoshiLabs' own series of standards",
@@ -4242,6 +4355,29 @@
         "label": "Pavol Rusnak, Marek Palatinus - SLIP-0044, Registered coin types for BIP-0044",
         "url": "https://github.com/satoshilabs/slips/blob/master/slip-0044.md",
         "publisher": "SLIP-0044"
+      }
+    ]
+  },
+  {
+    "id": "2014-07-09-a-court-rules-one-can-money-launder-using",
+    "date": "2014-07-09",
+    "title": "A court rules: \"One can money launder using Bitcoin\"",
+    "line": "He had argued that payments made in bitcoin could not be money laundering. The court denies his motion to dismiss the charges, and writes of bitcoin: \"The anonymity by itself is not a crime.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, 31 F. Supp. 3d 540 (S.D.N.Y.) - opinion of July 9, 2014, as the Internet Archive captured it on Casetext",
+      "url": "https://web.archive.org/web/20230921154628/https://casetext.com/case/united-states-v-ulbricht-11",
+      "publisher": "the trial court, archive copy"
+    },
+    "support": [
+      {
+        "label": "United States v. Ulbricht, No. 14-cr-68 (S.D.N.Y.) - the docket, RECAP copy",
+        "url": "https://archive.org/download/gov.uscourts.nysd.422823/gov.uscourts.nysd.422823.docket.html",
+        "publisher": "the clerk's docket"
       }
     ]
   },
@@ -4603,6 +4739,29 @@
     ]
   },
   {
+    "id": "2015-02-04-a-jury-finds-him-guilty-on-all-seven-counts",
+    "date": "2015-02-04",
+    "title": "A jury finds him guilty on all seven counts",
+    "line": "The appeals court: \"the jury returned a guilty verdict on all seven counts\". His defense was that he created the site, sold it in 2011 and was lured back near the end to take the blame.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+      "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+      "publisher": "the appeals court, archive copy"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, Southern District of New York - release of February 5, 2015",
+        "url": "https://www.justice.gov/archive/usao/nys/pressreleases/February15/UlbrichtRossVerdictPR.php?print=1",
+        "publisher": "the prosecutors' release"
+      }
+    ]
+  },
+  {
     "id": "2015-02-12-shows-that-bitcoinj-wallets-give-away-their",
     "date": "2015-02-12",
     "title": "Shows that BitcoinJ wallets give away their addresses",
@@ -4770,6 +4929,51 @@
         "publisher": "BIP 140"
       }
     ]
+  },
+  {
+    "id": "2015-05-29-ross-ulbricht-is-sentenced-to-life-in-prison",
+    "date": "2015-05-29",
+    "title": "Ross Ulbricht is sentenced to life in prison",
+    "line": "Two of the seven convictions are set aside as lesser included offenses. On the other five: two life terms and terms of 5, 15 and 20 years, all concurrent. He is ordered to forfeit $183,961,921.",
+    "page": "/people/ross-ulbricht",
+    "importance": 2,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Attorney's Office, Southern District of New York - release of May 29, 2015, archive copy",
+      "url": "https://web.archive.org/web/20210105173631/https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison",
+      "publisher": "the prosecutors' release"
+    },
+    "support": [
+      {
+        "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+        "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+        "publisher": "the appeals court, archive copy"
+      },
+      {
+        "label": "United States v. Ulbricht, No. 14-cr-68 (S.D.N.Y.) - the docket, RECAP copy",
+        "url": "https://archive.org/download/gov.uscourts.nysd.422823/gov.uscourts.nysd.422823.docket.html",
+        "publisher": "the clerk's docket"
+      }
+    ]
+  },
+  {
+    "id": "2015-05-29-the-judge-counts-uncharged-murder-for-hire",
+    "date": "2015-05-29",
+    "title": "The judge counts uncharged murder-for-hire allegations in the sentence",
+    "line": "Never charged in this case. He contested them; the judge found them proven \"by a preponderance of the evidence\". The appeals court: \"there is no evidence that any of the murders actually occurred\".",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+      "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+      "publisher": "the appeals court, archive copy"
+    },
+    "support": []
   },
   {
     "id": "2015-05-30-sets-out-extension-blocks-an-opt-in-block-size",
@@ -5508,6 +5712,34 @@
         "label": "Scaling Bitcoin, Hong Kong - the workshop's programme for December 7, 2015",
         "url": "https://hongkong2015.scalingbitcoin.org/",
         "publisher": "the workshop's own page"
+      }
+    ]
+  },
+  {
+    "id": "2015-12-07-two-federal-agents-from-the-investigation-are",
+    "date": "2015-12-07",
+    "title": "Two federal agents from the investigation are sentenced",
+    "line": "Carl Force of the DEA gets 78 months on October 19, Shaun Bridges of the Secret Service 71 on December 7; both pleaded guilty. The appeals court: he \"was not deprived of his right to a fair trial.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Department of Justice - release of December 7, 2015, archive copy",
+      "url": "https://web.archive.org/web/20221226065507/http://www.justice.gov/opa/pr/former-secret-service-agent-sentenced-71-months-scheme-related-silk-road-investigation",
+      "publisher": "the Department of Justice"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, Northern District of California - release of October 19, 2015, archive copy",
+        "url": "https://web.archive.org/web/20240521061131/https://www.justice.gov/usao-ndca/pr/former-silk-road-task-force-agent-sentenced-78-months-prison-extortion-money-laundering",
+        "publisher": "the release of October 19"
+      },
+      {
+        "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+        "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+        "publisher": "the appeals court, archive copy"
       }
     ]
   },
@@ -6807,6 +7039,23 @@
     ]
   },
   {
+    "id": "2017-05-31-the-appeals-court-affirms-the-conviction-and",
+    "date": "2017-05-31",
+    "title": "The appeals court affirms the conviction and the sentence",
+    "line": "The court \"might not have imposed the same sentence\" but calls life \"within the range of permissible decisions\". Its reasons include \"five attempted murders for hire\", which were not charged here.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 15-1815 (2d Cir.) - opinion of May 31, 2017, as the Internet Archive captured it on Justia",
+      "url": "https://web.archive.org/web/20250125030931/https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html",
+      "publisher": "the appeals court, archive copy"
+    },
+    "support": []
+  },
+  {
     "id": "2017-06-14-sends-the-list-his-first-status-update",
     "date": "2017-06-14",
     "title": "Sends the list his first status update",
@@ -7175,6 +7424,29 @@
       "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2025092212544680468/index.html",
       "publisher": "People's Bank of China"
     }
+  },
+  {
+    "id": "2017-09-29-gives-up-his-claim-to-the-seized-bitcoins",
+    "date": "2017-09-29",
+    "title": "Gives up his claim to the seized bitcoins",
+    "line": "In an agreed order he \"withdrew his claim to the Proceeds\": the $48,238,116 for which the Marshals had sold the coins found on his laptop. It is credited against the forfeiture ordered in 2015.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Attorney's Office, Southern District of New York - release of September 29, 2017, archive copy",
+      "url": "https://web.archive.org/web/20230127081251/https://www.justice.gov/usao-sdny/pr/acting-manhattan-us-attorney-announces-forfeiture-48-million-sale-silk-road-bitcoins",
+      "publisher": "the prosecutors' release"
+    },
+    "support": [
+      {
+        "label": "United States v. Ulbricht et al., No. 13-cv-6919 (S.D.N.Y.) - the docket, RECAP copy",
+        "url": "https://archive.org/download/gov.uscourts.nysd.418116/gov.uscourts.nysd.418116.docket.html",
+        "publisher": "the clerk's docket"
+      }
+    ]
   },
   {
     "id": "2017-10-09-answers-whether-there-will-be-a-chain-split",
@@ -7782,6 +8054,23 @@
     "support": []
   },
   {
+    "id": "2018-06-28-the-supreme-court-declines-to-hear-his-case",
+    "date": "2018-06-28",
+    "title": "The Supreme Court declines to hear his case",
+    "line": "His petition, docketed on January 4, 2018 as No. 17-950, ends with the entry: \"Petition DENIED.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "Supreme Court of the United States - docket for No. 17-950",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/17-950.html",
+      "publisher": "the Court's docket"
+    },
+    "support": []
+  },
+  {
     "id": "2018-07-06-posts-the-schnorr-signatures-draft",
     "date": "2018-07-06",
     "title": "Posts the Schnorr signatures draft",
@@ -7824,6 +8113,29 @@
         "label": "Jameson Lopp - index of his articles (read December 20, 2026)",
         "url": "https://www.lopp.net/articles",
         "publisher": "his index of articles"
+      }
+    ]
+  },
+  {
+    "id": "2018-07-20-the-government-moves-to-dismiss-its-maryland",
+    "date": "2018-07-20",
+    "title": "The government moves to dismiss its Maryland case against him",
+    "line": "The 2013 indictment, \"not a finding of guilt\", charged a drug conspiracy, attempted witness murder and use of interstate commerce in murder-for-hire. The docket shows the case closed on July 26, 2018.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "United States v. Ulbricht, No. 1:13-cr-00222 (D. Md.) - docket record on CourtListener",
+      "url": "https://www.courtlistener.com/?type=r&q=ulbricht&court=mdd",
+      "publisher": "the docket record"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, District of Maryland - release of November 7, 2013, archive copy",
+        "url": "https://web.archive.org/web/20201020185249/https://www.justice.gov/usao-md/pr/administrator-silk-road-website-and-drug-vendor-plead-guilty-drug-conspiracy",
+        "publisher": "the prosecutors' release"
       }
     ]
   },
@@ -8258,6 +8570,29 @@
     ]
   },
   {
+    "id": "2019-09-writes-the-essay-bitcoin-equals-freedom",
+    "date": "2019-09",
+    "title": "Writes the essay \"Bitcoin Equals Freedom\"",
+    "line": "\"Bitcoin was consciously, yet spontaneously taken up as money while no one was watching, and our world will never be the same.\" The site that publishes his writings lists it under September 2019.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "Ross Ulbricht - Bitcoin Equals Freedom (2019), FreeRoss.org",
+      "url": "https://freeross.org/bitcoin-equals-freedom/",
+      "publisher": "his essay"
+    },
+    "support": [
+      {
+        "label": "FreeRoss.org - Writings from Ross",
+        "url": "https://freeross.org/writings-from-ross/",
+        "publisher": "the list of his writings"
+      }
+    ]
+  },
+  {
     "id": "2019-11-04-recalls-writing-to-satoshi-nakamoto",
     "date": "2019-11-04",
     "title": "Recalls writing to Satoshi Nakamoto",
@@ -8569,6 +8904,29 @@
         "label": "Jonas Nick, Tim Ruffing, Elliott Jin - BIP 327: 'A scheme very similar to MuSig2 and with two-point nonces was independently proven secure' by Alper and Burdges",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki",
         "publisher": "BIP 327"
+      }
+    ]
+  },
+  {
+    "id": "2020-11-05-the-government-sues-to-forfeit-more-bitcoin",
+    "date": "2020-11-05",
+    "title": "The government sues to forfeit more bitcoin traced to Silk Road",
+    "line": "Not from him: \"thousands of Bitcoins\", seized on November 3. By the government's account, a person it calls Individual X hacked them from Silk Road. A 2021 seizure from another man: about 50,676.",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Attorney's Office, Northern District of California - release of November 5, 2020, archive copy",
+      "url": "https://web.archive.org/web/20221209223827/https://www.justice.gov/usao-ndca/pr/united-states-files-civil-action-forfeit-cryptocurrency-valued-over-one-billion-us",
+      "publisher": "the prosecutors' release"
+    },
+    "support": [
+      {
+        "label": "US Attorney's Office, Southern District of New York - release of November 7, 2022, archive copy",
+        "url": "https://web.archive.org/web/20240108112331/https://www.justice.gov/usao-sdny/pr/us-attorney-announces-historic-336-billion-cryptocurrency-seizure-and-conviction",
+        "publisher": "the release of 2022"
       }
     ]
   },
@@ -9320,6 +9678,29 @@
         "label": "Jonas Nick, bitcoin-dev mailing list - mail of November 3, 2022: 'We updated the MuSig2 BIP draft to fix the vulnerability'",
         "url": "https://www.learnbitcoin.com/archive/m/0d4bb432-771d-8b8e-f2f8-f86dca9f41c5%40gmail.com",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2022-10-calls-making-silk-road-the-biggest-mistake-of-my",
+    "date": "2022-10",
+    "title": "Calls making Silk Road \"the biggest mistake of my life\"",
+    "line": "\"I thought I was putting Bitcoin to good use and giving people privacy and freedom.\" And: \"I have faced the fact that, by making Silk Road, I played a role in damaging many lives.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "Ross Ulbricht - Block By Block (2022), FreeRoss.org",
+      "url": "https://freeross.org/block-by-block/",
+      "publisher": "his essay"
+    },
+    "support": [
+      {
+        "label": "FreeRoss.org - Writings from Ross",
+        "url": "https://freeross.org/writings-from-ross/",
+        "publisher": "the list of his writings"
       }
     ]
   },
@@ -10517,6 +10898,29 @@
     "support": []
   },
   {
+    "id": "2025-01-21-ross-ulbricht-is-pardoned",
+    "date": "2025-01-21",
+    "title": "Ross Ulbricht is pardoned",
+    "line": "The Pardon Attorney's list for President Trump records \"1 Pardon\" that day: his, for five offenses, the sentence \"Life imprisonment; lifetime supervised release\". His site: \"full and unconditional\".",
+    "page": "/people/ross-ulbricht",
+    "importance": 2,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "US Department of Justice, Office of the Pardon Attorney - Clemency Grants by President Donald J. Trump (2025-Present), as updated December 14, 2026",
+      "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present",
+      "publisher": "the Pardon Attorney's list"
+    },
+    "support": [
+      {
+        "label": "rossulbricht.com as the Internet Archive captured it on May 12, 2026",
+        "url": "https://web.archive.org/web/20260512131100/https://rossulbricht.com/",
+        "publisher": "his site, archive copy"
+      }
+    ]
+  },
+  {
     "id": "2025-02-05-microstrategy-takes-the-name-strategy",
     "date": "2025-02-05",
     "title": "MicroStrategy takes the name Strategy",
@@ -10834,6 +11238,29 @@
       "publisher": "bitcoin-dev mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2025-05-29-speaks-at-the-bitcoin-2025-conference",
+    "date": "2025-05-29",
+    "title": "Speaks at the Bitcoin 2025 conference",
+    "line": "His first public appearance since his release, by his site. His note the next day: \"Ten years ago to the day, I was sentenced to die in prison. Instead I gave my first public speech in freedom.\"",
+    "page": "/people/ross-ulbricht",
+    "importance": 3,
+    "people": [
+      "ross-ulbricht"
+    ],
+    "source": {
+      "label": "rossulbricht.com as the Internet Archive captured it on May 12, 2026",
+      "url": "https://web.archive.org/web/20260512131100/https://rossulbricht.com/",
+      "publisher": "his site, archive copy"
+    },
+    "support": [
+      {
+        "label": "Ross Ulbricht (RealRossU), Nostr - note of May 30, 2025, 22:27 GMT",
+        "url": "https://njump.me/nevent1qqsy2emj5836hau0p29qzlmxtgacv3hkwj8z4zautv3fsxcutyaz54qzyqyggdkdqw0l3yr5g68axfl6ea38snhtxaysuzs332ulznyayervc5et0nt",
+        "publisher": "his note"
+      }
+    ]
   },
   {
     "id": "2025-07-12-jameson-lopp-proposes-a-post-quantum-migration",
