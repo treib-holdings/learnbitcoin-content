@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-27-silk-road",
+    "date": "2026-12-27",
+    "page": "/glossary/silk-road",
+    "title": "Silk Road",
+    "wrong": "The entry said Ross Ulbricht was sentenced to 'two life terms plus forty years', that he was pardoned 'on the argument that the sentence had been out of proportion to the crime', and that the two convicted agents 'went to prison in 2015'. It also named the buyer of the first lot of bitcoin the Marshals auctioned, with no source for it.",
+    "fixed": "The court's judgment, as the clerk entered it, gives two life terms and terms of 5, 15 and 20 years, all running concurrently: the entry now says life in prison. The Pardon Attorney's record of the pardon of January 21, 2025 gives no reason, so the entry gives none. The agents were sentenced in 2015. The buyer is no longer named. The appeals court's opinion and the release that carries the sales and commission figures are now among the sources.",
+    "commit": "0edcf87",
+    "source": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+  },
+  {
     "id": "2026-12-23-bitcoin-bond",
     "date": "2026-12-23",
     "page": "/glossary/bitcoin-bond",
