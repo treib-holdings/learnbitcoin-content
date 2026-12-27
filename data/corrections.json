@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-27-peer-management",
+    "date": "2026-12-27",
+    "page": "/glossary/peer-management",
+    "title": "Peer Management",
+    "wrong": "The entry said Bitcoin Core 32.0 was 'released in October 2026'. This log's record of December 22 for the Resource Exhaustion Attack entry said the same.",
+    "fixed": "Version 32.0 was tagged on October 21, 2026 and never released: the release notes of 32.1, which came out on October 27, open by saying so. The entry and that record now say 'tagged'.",
+    "commit": "c48ee4e",
+    "source": "https://github.com/bitcoin/bitcoin/blob/v32.1/doc/release-notes.md"
+  },
+  {
     "id": "2026-12-27-silk-road",
     "date": "2026-12-27",
     "page": "/glossary/silk-road",
@@ -272,7 +282,7 @@
     "page": "/glossary/resource-exhaustion-attack",
     "title": "Resource Exhaustion Attack",
     "wrong": "The entry said Bitcoin Core allows 125 connections by default.",
-    "fixed": "Version 32.0, released in October 2026, raised the default to 200. It was 125 before. The Peer Management entry, which gives the defaults of version 31.1, now says so too.",
+    "fixed": "Version 32.0, tagged in October 2026, raised the default to 200. It was 125 before. The Peer Management entry, which gives the defaults of version 31.1, now says so too.",
     "commit": "bea336d",
     "source": "https://github.com/bitcoin/bitcoin/blob/v32.0/doc/release-notes.md"
   },
