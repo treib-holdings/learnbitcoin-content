@@ -315,7 +315,12 @@ The glossary and the rabbit holes come after that, a page at a time.
 2. **Translate.** In a chapter that is everything under the second `---`
    line, and above it only the text of `title` and `tagline` (in a page of
    `pages/`: `title`, `heading` and `description`). Leave every other
-   line above it as it is, `slug` and `sources` included. In your
+   line above it as it is, `slug` and `sources` included. Two exceptions.
+   The list of sources changes where you changed what the page says for
+   your country (see "Say what is true where your readers live" below).
+   And a line that begins `searchTitle` or `searchDescription` is the
+   English page's line for search results: take it out, or write it in
+   your language. The command above leaves both out. In your
    `interface.json`, translate the text between the quotes on the right.
    Leave the names on the left alone, and keep anything in `{braces}`,
    moving it where your grammar wants it: `"Chapter {n} of {total}"` is
@@ -358,13 +363,26 @@ The glossary and the rabbit holes come after that, a page at a time.
   other language the link opens the English step: say "(in English)", in
   your language, after it. This holds for a line in a rabbit hole as for
   one in a Journey chapter.
-- **Pictures.** The Journey's drawings have English words inside them.
-  Leave each `<img>` line as it is and translate only its `alt` text and
-  the caption under it. Ask us for the drawing files if you want to make
-  them in your language.
+- **Pictures.** The Journey's five drawings have English words inside
+  them. Leave each `<img>` line as it is and translate only its `alt`
+  text and the caption under it. To make the drawings in your language,
+  ask us for the files: each is a small text file (SVG) in which you
+  replace the words. Save yours under the same name with your language's
+  code at the end (`journey-seed-words-hi.svg`), name that file in the
+  chapter's `<img>` line, and send the drawings to us: they are kept
+  with the website's code, not in this repository. Or send us the words
+  alone and we set them into the drawings.
 - **Say what is true where your readers live.** Chapter 6 names companies
-  for a first purchase in the United States. Change that for your
-  country, and tell us what you changed.
+  for a first purchase in the United States, and sends its reader to
+  offices of the United States and the United Kingdom to check a company
+  and for tax. Change that for your country, and tell us what you
+  changed. Begin a line that holds for one country only with that
+  country's name ("In India:"). Give every such line a source: add it at
+  the end of the chapter's `sources`, written like the lines already
+  there, with its `label` in English (who published it, a hyphen, what
+  it shows). We check every source ourselves, in a language we read.
+  Where you took a sentence out, take its source out too, so that the
+  list matches the page.
 - **Write for someone starting from nothing.** Plain words and short
   sentences, in the tone of the English page. Where a Bitcoin term has no
   settled word in your language, keep the English word and explain it
@@ -408,6 +426,13 @@ translation:
 "the English version was updated" notice), so it must be exact. Write the
 `translation:` block in block form, one key per line; the check does not
 read the one-line `{ ... }` form.
+
+`scripts/start-translation.mjs` leaves three kinds of line out of the
+copy it makes: the English page's dates (`published`, `updated`), which a
+translation gets on its own day, and its two search lines (`searchTitle`,
+`searchDescription`, see "Search titles"), which would put English into
+the translated page's `<title>` and description. Without them the page
+shows its own title and tagline there.
 
 Which languages there are, and everything technical about each (its
 addresses, the letters its files may hold, its fonts, whether it is

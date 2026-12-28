@@ -31,7 +31,11 @@
  *                   switched on. Leave it; we change it on the day.
  *
  * The dates of the English page (published, updated) are taken out: a
- * translation gets its own on the day it goes live.
+ * translation gets its own on the day it goes live. So are its two search
+ * lines (searchTitle, searchDescription): they are written for what
+ * people type in English. A translated page shows its own title and
+ * tagline in their place, until its translator writes the two lines in
+ * the language (CONTRIBUTING.md, "Search titles").
  *
  * Then translate: the text under the second "---", and in the part above
  * it only the values of title, tagline, heading and description. Leave
@@ -175,6 +179,9 @@ for (const rel of sources()) {
   for (const line of block.split('\n')) {
     // A translation is dated the day it goes live, not the day its source did.
     if (/^(published|updated):/.test(line)) continue;
+    // The English search lines would put English into the translated page's
+    // <title> and description. Left out, the page shows its own title and tagline.
+    if (/^(searchTitle|searchDescription):/.test(line)) continue;
     if (/^draft:/.test(line)) {
       lines.push('draft: true');
       sawDraft = true;
