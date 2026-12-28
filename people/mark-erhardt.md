@@ -22,7 +22,7 @@ ownWords:
   - { title: "Zawy's Alternating Timestamp Attack", date: "2024-08-09", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/zawy-s-alternating-timestamp-attack/1062" }
   - { title: "BIP 3: Updated BIP Process", date: "2025-01-09", where: "BIPs repository", url: "https://github.com/bitcoin/bips/blob/master/bip-0003.md" }
   - { title: "RFC: Two years of BIP Editing, time for some new faces?", date: "2026-04-22", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/3cfa2ee0-07ae-43db-8664-a817af477c95%40murch.one" }
-photo: null
+photo: { file: "mark-erhardt.jpg", alt: "Mark Erhardt at a table, smiling, making a peace sign.", credit: "Bitcoin Optech's about page", creditUrl: "https://bitcoinops.org/en/about/" }
 archive: "murch"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

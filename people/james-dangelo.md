@@ -22,7 +22,7 @@ ownWords:
   - { title: "Bitcoin 101 - Elliptic Curve Cryptography - Part 4 - Generating the Public Key (in Python)", date: "2014-06-08", where: "YouTube", url: "https://www.youtube.com/watch?v=iB3HcPgm_FI" }
   - { title: "Bitcoin 101 - Quindecillions & The Amazing Math Of Bitcoin's Private Keys", date: "2014-10-17", where: "YouTube", url: "https://www.youtube.com/watch?v=ZloHVKk7DHk" }
   - { title: "Bitcoin Nodes vs. Noses - An Axiom For Discussing Bitcoin's Scaling & Centralization Problem", date: "2015-11-11", where: "YouTube", url: "https://www.youtube.com/watch?v=J52AM5SrOHw" }
-photo: null
+photo: { file: "james-dangelo.jpg", alt: "James D'Angelo in 2019, smiling, in a blue shirt.", credit: "Congressional Research Institute bio page", creditUrl: "https://congressionalresearch.org/JamesDangelo.html" }
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
 sources:

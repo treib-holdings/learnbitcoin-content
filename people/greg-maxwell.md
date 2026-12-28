@@ -23,7 +23,7 @@ ownWords:
   - { title: "Taproot: Privacy preserving switchable scripting", date: "2018-01-23", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAAS2fgTXg5kk6TyUM9dS%3Dtf5N0_Z-GKVmzMLwTW1HxUgrqdo%2BQ%40mail.gmail.com" }
   - { title: "Graftroot: Private and efficient surrogate scripts under the taproot assumption", date: "2018-02-05", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/CAAS2fgSnfd%2B%2B94%2B40vnSRxQfi9fk8N6%2B2-DbjVpssHxFvYveFQ%40mail.gmail.com" }
   - { title: "Re: Relax OP_RETURN standardness restrictions", date: "2025-05-02", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/9c50244f-0ca0-40a5-8b76-01ba0d67ec1bn%40googlegroups.com" }
-photo: null
+photo: { file: "greg-maxwell.jpg", alt: "Greg Maxwell, with a long beard.", credit: "Greg Maxwell's own site", creditUrl: "https://nt4tn.net/" }
 archive: "greg-maxwell"
 published: "2026-12-10"
 reviewedAt: "2026-11-27"

@@ -16,7 +16,7 @@ ownWords:
   - { title: "Bitcoin Equals Freedom", date: "2019-09", where: "FreeRoss.org", url: "https://freeross.org/bitcoin-equals-freedom/" }
   - { title: "Block By Block: Facing Life In Prison, Bitcoin's Resilience Inspires Me", date: "2022-10", where: "FreeRoss.org", url: "https://freeross.org/block-by-block/" }
   - { title: "Note on his first public speech in freedom", date: "2025-05-30", where: "Nostr", url: "https://njump.me/nevent1qqsy2emj5836hau0p29qzlmxtgacv3hkwj8z4zautv3fsxcutyaz54qzyqyggdkdqw0l3yr5g68axfl6ea38snhtxaysuzs332ulznyayervc5et0nt" }
-photo: null
+photo: { file: "ross-ulbricht.jpg", alt: "Ross Ulbricht at an event in Las Vegas, May 2025.", credit: "Gage Skidmore", creditUrl: "https://commons.wikimedia.org/wiki/File:Ross_Ulbricht_by_Gage_Skidmore.jpg", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/", note: "Cropped." }
 published: "2026-12-27"
 reviewedAt: "2026-12-22"
 sources:

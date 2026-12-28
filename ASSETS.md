@@ -219,7 +219,7 @@ Operator-shot photos of real hardware, stored at `learnbitcoin-web/public/photos
 
 ### Profile photographs (People of Bitcoin)
 
-Other people's photographs, each used under the licence its own page on Wikimedia Commons states, stored at `learnbitcoin-web/public/people/<slug>.jpg` and named by the profile's `photo` field (file, alt, credit, creditUrl, licence, licenceUrl, note). The profile prints the credit with a link to the source page and the licence with a link to its text. Each file is a square cut from the 960-pixel copy Commons serves, redrawn without the camera data the original held. A profile with no photograph shows the person's initials; a pseudonym never gets one. Fetched and checked December 10, 2026 (the licence, the author and the absence of a deletion request were read on each file's page that day).
+Other people's photographs, each used under the licence its own page on Wikimedia Commons states, stored at `learnbitcoin-web/public/people/<slug>.jpg` and named by the profile's `photo` field (file, alt, credit, creditUrl, licence, licenceUrl, note). The profile prints the credit with a link to the source page and the licence with a link to its text. Each file is a square cut from the 960-pixel copy Commons serves, redrawn without the camera data the original held. A profile with no photograph shows the person's initials; a pseudonym never gets one. Fetched and checked December 10, 2026, unless a row gives a later day (the licence, the author and the absence of a deletion request were read on each file's page the day it was fetched).
 
 | Person | File | Author, as credited | Licence | Source page | Taken | Changed |
 |---|---|---|---|---|---|---|
@@ -228,8 +228,13 @@ Other people's photographs, each used under the licence its own page on Wikimedi
 | Gavin Andresen | `gavin-andresen.jpg` | Stephen McCarthy / SPORTSFILE / Web Summit | CC BY 2.0 | [File:Gavin Andresen at 2014 Web Summit.jpg](https://commons.wikimedia.org/wiki/File:Gavin_Andresen_at_2014_Web_Summit.jpg) | November 6, 2014 | cropped to a square |
 | Roger Ver | `roger-ver.jpg` | Roger Ver (permission on file at Wikimedia, ticket 2017120210008023) | CC BY-SA 4.0 | [File:Roger Ver.jpg](https://commons.wikimedia.org/wiki/File:Roger_Ver.jpg) | December 18, 2016 | cropped to a square; the cropped file is under the same licence |
 | Sam Bankman-Fried | `sam-bankman-fried.jpg` | Cointelegraph (a frame of its video interview, published on YouTube under CC BY) | CC BY 3.0 | [File:Sam Bankman-Fried (cropped).png](https://commons.wikimedia.org/wiki/File:Sam_Bankman-Fried_(cropped).png) | June 2021 | cropped to a square, saved as JPEG |
+| Jameson Lopp | `jameson-lopp.jpg` | Gage Skidmore | CC BY-SA 3.0 | [File:Jameson Lopp by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Jameson_Lopp_by_Gage_Skidmore.jpg) | May 2025 | cropped to a square; added December 21, 2026 |
+| Saifedean Ammous | `saifedean-ammous.jpg` | Nadezhda Hope Boginya | CC BY-SA 4.0 | [File:Saifedean-ammous-portrait.jpg](https://commons.wikimedia.org/wiki/File:Saifedean-ammous-portrait.jpg) | July 2020 | cropped to a square; added December 22, 2026 |
+| Michael Saylor | `michael-saylor.jpg` | Gage Skidmore | CC BY-SA 2.0 | [File:Michael Saylor (54558494477).jpg](https://commons.wikimedia.org/wiki/File:Michael_Saylor_(54558494477).jpg) | May 2025 | cropped to a square; added December 23, 2026 |
+| Ross Ulbricht | `ross-ulbricht.jpg` | Gage Skidmore | CC BY-SA 3.0 | [File:Ross Ulbricht by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Ross_Ulbricht_by_Gage_Skidmore.jpg) | May 29, 2025 | cropped to a square from the 1920-pixel copy; fetched December 28, 2026 |
+| Anthony Towns | `anthony-towns.jpg` | Simon Lyall | Public domain (released by its author) | [File:Anthony Towns.jpg](https://commons.wikimedia.org/wiki/File:Anthony_Towns.jpg) | January 16, 2007 | cropped to a square; fetched December 28, 2026 |
 
-**Pictures with no licence stated.** The eleven below were published by the person, or by an organisation the person works with or spoke for, on the page linked; none states a licence that allows reuse. Each is shown on its profile with a credit that names and links that page. Fetched December 10, 2026.
+**Pictures with no licence stated.** The pictures below were published by the person, or by an organisation the person works with or spoke for, on the page linked; none states a licence that allows reuse. Each is shown on its profile with a credit that names and links that page. Fetched December 10, 2026, unless its row gives a later day.
 
 | Person | File | Published on | Terms stated there | Changed |
 |---|---|---|---|---|
@@ -244,6 +249,13 @@ Other people's photographs, each used under the licence its own page on Wikimedi
 | Jeff Garzik | `jeff-garzik.jpg` | [Bloq team page](https://bloq.com/team/) | all rights reserved (site footer) | as published (a round picture, laid on white), saved as JPEG without metadata |
 | Jonas Nick | `jonas-nick.jpg` | [bitcoin++ speaker profile](https://btcpp.dev/whois/jonasnick) | the speaker keeps the rights (site terms, section 4) | as published, saved as JPEG without metadata |
 | Mike Belshe | `mike-belshe.jpg` | [Mike Belshe's GitHub profile](https://github.com/mbelshe) | none stated | as published, saved as JPEG without metadata |
+| Martti Malmi | `martti-malmi.jpg` | [Martti Malmi's GitHub profile](https://github.com/mmalmi) | none stated | as published, saved as JPEG without metadata; added December 24, 2026 |
+| Pavol Rusnak | `pavol-rusnak.jpg` | [SatoshiLabs press kit](https://www.satoshilabs.com/presskit) | all rights reserved (site footer) | scaled down to 640 pixels, saved as JPEG without metadata; added December 26, 2026 |
+| David A. Harding | `david-harding.jpg` | [Bitcoin Optech's about page](https://bitcoinops.org/en/about/) | none stated for the picture | as published, saved as JPEG without metadata; fetched December 28, 2026 |
+| Mark Erhardt | `mark-erhardt.jpg` | [Bitcoin Optech's about page](https://bitcoinops.org/en/about/) | none stated for the picture | as published, saved as JPEG without metadata; fetched December 28, 2026 |
+| Christian Decker | `christian-decker.jpg` | [BTC Prague speaker page](https://btcprague.com/speakers/christian-decker/) | none stated | a stylised portrait as published, scaled down to 640 pixels, saved as JPEG without metadata; fetched December 28, 2026 |
+| Greg Maxwell | `greg-maxwell.jpg` | [Greg Maxwell's own site](https://nt4tn.net/) | none stated | as published, saved as JPEG without metadata; fetched December 28, 2026 |
+| James D'Angelo | `james-dangelo.jpg` | [Congressional Research Institute bio page](https://congressionalresearch.org/JamesDangelo.html) | none stated | as published, saved as JPEG without metadata; fetched December 28, 2026 |
 
 To add one: the file's own page must name the person and state the licence; fetch the copy, cut it with the People tools (`_scratch/people-pilot-2026-11-27/tools/photo_crop.py`), put it in the web repo first, then name it in the profile, then add its row here.
 

@@ -22,7 +22,7 @@ ownWords:
   - { title: "BIP sighash_noinput", date: "2018-04-30", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/871sewirni.fsf%40gmail.com" }
   - { title: "Mail of September 30, 2019 on NOINPUT and ANYPREVOUT", date: "2019-09-30", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/87wodp7w9f.fsf%40gmail.com" }
   - { title: "Reply of April 13, 2026 on an eltoo demonstration", date: "2026-04-13", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/eltoo-state-chain-on-signet-three-rounds-six-transactions-apo-ctv/2413/2" }
-photo: null
+photo: { file: "christian-decker.jpg", alt: "Christian Decker, a stylised portrait drawn in dark blue lines.", credit: "BTC Prague speaker page", creditUrl: "https://btcprague.com/speakers/christian-decker/" }
 archive: "christian-decker"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"

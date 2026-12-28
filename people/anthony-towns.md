@@ -20,7 +20,7 @@ ownWords:
   - { title: "Bitcoin Forking Guide", date: "2025-02-14", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/bitcoin-forking-guide/1451/1" }
   - { title: "Reply of April 30, 2025 in the thread on OP_RETURN limits", date: "2025-04-30", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/aBJR3YHgHrycPfAp%40erisian.com.au" }
   - { title: "Bitcoin Inqusition 29.2", date: "2026-02-07", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/bitcoin-inqusition-29-2/2236/1" }
-photo: null
+photo: { file: "anthony-towns.jpg", alt: "Anthony Towns in January 2007.", credit: "Simon Lyall", creditUrl: "https://commons.wikimedia.org/wiki/File:Anthony_Towns.jpg", licence: "Public domain", licenceUrl: "https://commons.wikimedia.org/wiki/Template:PD-self", note: "Cropped." }
 archive: "anthony-towns"
 published: "2026-12-10"
 reviewedAt: "2026-11-28"
