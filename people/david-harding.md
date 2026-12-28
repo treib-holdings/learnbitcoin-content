@@ -20,6 +20,7 @@ ownWords:
   - { title: "Automatically reverting ('transitory') soft forks, e.g. for CTV", date: "2022-04-21", where: "bitcoin-dev mailing list", url: "https://www.learnbitcoin.com/archive/m/64a34b4d46461da322be51b53ec2eb01%40dtrt.org" }
   - { title: "Announcing Mastering Bitcoin, Third Edition", date: "2023-11-02", where: "his own site", url: "https://dtrt.org/posts/mb3e-announcement/" }
   - { title: "Disclosure: irrevocable fees - stealing from LN using revoked commitment transactions", date: "2024-12-11", where: "Delving Bitcoin", url: "https://delvingbitcoin.org/t/disclosure-irrevocable-fees-stealing-from-ln-using-revoked-commitment-transactions/1314" }
+photo: { file: "david-harding.jpg", alt: "David A. Harding, in a dark collared shirt.", credit: "Bitcoin Optech's about page", creditUrl: "https://bitcoinops.org/en/about/" }
 published: "2026-12-28"
 reviewedAt: "2026-12-27"
 sources:
