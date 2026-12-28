@@ -4227,6 +4227,29 @@
     ]
   },
   {
+    "id": "2014-05-26-announces-the-bitcoin-org-developer",
+    "date": "2014-05-26",
+    "title": "Announces the Bitcoin.org Developer Documentation",
+    "line": "\"The first version of the Bitcoin.org Developer Documentation is now live\", he tells the list: \"about 130 pages long\". He signs for all its contributors: \"All work has been done by volunteers\".",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, bitcoin-development mailing list - Announce: Bitcoin.org Developer Documentation Now Live (May 26, 2014)",
+      "url": "https://www.learnbitcoin.com/archive/m/20140526210128.GB24336%40localhost.localdomain",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - pull request 393, Add Developer Guide To Bitcoin.org, opened May 11 and merged May 24, 2014",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/393",
+        "publisher": "the pull request"
+      }
+    ]
+  },
+  {
     "id": "2014-06-08-publishes-elliptic-curve-lessons-with-their",
     "date": "2014-06-08",
     "title": "Publishes elliptic curve lessons with their code",
@@ -5112,6 +5135,34 @@
     ]
   },
   {
+    "id": "2015-06-16-writes-the-hard-fork-policy-that-bitcoin-org",
+    "date": "2015-06-16",
+    "title": "Writes the hard fork policy that Bitcoin.org adopts",
+    "line": "Bitcoin.org \"will not promote software or services that will leave the previous consensus because of an intentional and contentious hard fork attempt.\" He wrote it and merged it over objections.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "Bitcoin.org - Bitcoin.org Hard Fork Policy, posted June 16, 2015",
+      "url": "https://bitcoin.org/en/posts/hard-fork-policy",
+      "publisher": "Bitcoin.org"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - pull request 894, Blog: Bitcoin.org Position On Hard Forks, opened by harding June 15 and merged by him June 16, 2015, 01:04 UTC; the objections stand in its comments",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/894",
+        "publisher": "the pull request"
+      },
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - commit 054727f by David A. Harding, June 13, 2015",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/commit/054727fcf5de5a416e446f839cfbc26dd7f2ddb6",
+        "publisher": "his first commit"
+      }
+    ]
+  },
+  {
     "id": "2015-06-19-tells-the-list-a-large-pool-has-turned-on-full",
     "date": "2015-06-19",
     "title": "Tells the list a large pool has turned on full replace-by-fee",
@@ -5614,6 +5665,29 @@
     "support": []
   },
   {
+    "id": "2015-11-13-opens-a-public-issue-on-plans-for-advertising",
+    "date": "2015-11-13",
+    "title": "Opens a public issue on plans for advertising on Bitcoin.org",
+    "line": "On the list he writes \"as one of the Bitcoin.org maintainers\". In his issue that day: \"this isn't my proposal; I'm just making an explicit issue for a goal the domain owners are working towards.\"",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, bitcoin-dev mailing list - mail of November 13, 2015 in the thread Ads on bitcoin.org website",
+      "url": "https://www.learnbitcoin.com/archive/m/20151113155915.GA3822%40localhost.localdomain",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - issue 1139, opened by harding on November 13, 2015",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/issues/1139",
+        "publisher": "the issue"
+      }
+    ]
+  },
+  {
     "id": "2015-11-17-describes-opt-in-replace-by-fee-to-the-list",
     "date": "2015-11-17",
     "title": "Describes opt-in replace-by-fee to the list",
@@ -5883,6 +5957,44 @@
     ]
   },
   {
+    "id": "2015-12-22-writes-the-faq-for-the-capacity-increases",
+    "date": "2015-12-22",
+    "title": "Writes the FAQ for the capacity increases roadmap",
+    "line": "The roadmap is a mail Gregory Maxwell sent the list on December 7. A statement added by his pull request the day before the FAQ says: \"We, the undersigned, support the roadmap\". His name is on it.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoin-dot-org/bitcoin.org - commit 0934026 by David A. Harding, December 22, 2015: Add capacity increses FAQ",
+      "url": "https://github.com/bitcoin-dot-org/bitcoin.org/commit/09340267782a8e47a82a3f59dbd99fe3fba039a8",
+      "publisher": "the site's history"
+    },
+    "support": [
+      {
+        "label": "Gregory Maxwell, bitcoin-dev mailing list - Capacity increases for the Bitcoin system (December 7, 2015)",
+        "url": "https://www.learnbitcoin.com/archive/m/CAAS2fgQyVs1fAEj%2Bvqp8E2%3DFRnqsgs7VUKqALNBHNxRMDsHdVg%40mail.gmail.com",
+        "publisher": "the roadmap"
+      },
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - pull request 1165, opened by harding December 20 and merged December 21, 2015",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1165",
+        "publisher": "his pull request"
+      },
+      {
+        "label": "Bitcoin Core - Capacity increases for the Bitcoin system, the statement and its signers (read December 27, 2026)",
+        "url": "https://bitcoincore.org/en/2015/12/21/capacity-increase/",
+        "publisher": "the statement"
+      },
+      {
+        "label": "Bitcoin Core - Capacity increases FAQ",
+        "url": "https://bitcoincore.org/en/2015/12/23/capacity-increases-faq/",
+        "publisher": "the FAQ today"
+      }
+    ]
+  },
+  {
     "id": "2016-bitfinex-loses-119-754-btc-to-theft",
     "date": "2016",
     "title": "Bitfinex loses 119,754 BTC to theft",
@@ -5943,6 +6055,39 @@
         "label": "Jameson Lopp, developers' mailing list - mail of June 24, 2015; its signature names BitGo, Inc",
         "url": "https://www.learnbitcoin.com/archive/m/558B06C1.1040409%40gmail.com",
         "publisher": "his signature of 2015"
+      }
+    ]
+  },
+  {
+    "id": "2016-01-08-bip-125-is-merged-its-draft-text-is-his",
+    "date": "2016-01-08",
+    "title": "BIP 125 is merged; its draft text is his",
+    "line": "At a developers' meeting, December 3, 2015: \"I'll write something and coordinate with petertodd\". The BIP names him and Peter Todd. In 2025 he recalls: \"I wrote the draft text for what became BIP125\".",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoin/bips - pull request 261, BIP 125: Opt-in Full Replace-by-Fee Signaling, opened December 11, 2015 and merged January 8, 2016",
+      "url": "https://github.com/bitcoin/bips/pull/261",
+      "publisher": "the BIPs repository"
+    },
+    "support": [
+      {
+        "label": "The log of the Bitcoin Core developers meeting of December 3, 2015",
+        "url": "http://www.erisian.com.au/meetbot/bitcoin-dev/2015/bitcoin-dev.2015-12-03-18.59.log.html",
+        "publisher": "the meeting log"
+      },
+      {
+        "label": "David A. Harding, Peter Todd - BIP 125, Opt-in Full Replace-by-Fee Signaling",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0125.mediawiki",
+        "publisher": "BIP 125"
+      },
+      {
+        "label": "David A. Harding, bitcoin-dev mailing list - mail of November 19, 2025 UTC",
+        "url": "https://www.learnbitcoin.com/archive/m/d0eb41a70b2ef94c2645b3f0a4b12c30%40dtrt.org",
+        "publisher": "his mail of 2025"
       }
     ]
   },
@@ -6574,6 +6719,34 @@
     "support": []
   },
   {
+    "id": "2016-10-27-writes-the-segregated-witness-upgrade-guide",
+    "date": "2016-10-27",
+    "title": "Writes the Segregated Witness Upgrade Guide",
+    "line": "The commit that adds the guide to bitcoincore.org is his. It was written for Bitcoin Core 0.13.1; his own list describes it: \"Instructions to help upgrade, or for those who don't want to upgrade\".",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "Bitcoin Core - Segregated Witness Upgrade Guide, October 27, 2016",
+      "url": "https://bitcoincore.org/en/2016/10/27/segwit-upgrade-guide/",
+      "publisher": "the guide"
+    },
+    "support": [
+      {
+        "label": "bitcoin-core/bitcoincore.org - commit 290d0c4 by David A. Harding, October 26, 2016: Add segwit upgrade guide",
+        "url": "https://github.com/bitcoin-core/bitcoincore.org/commit/290d0c43739d9b7e394eb76ac3d05da019939ad4",
+        "publisher": "his commit"
+      },
+      {
+        "label": "David A. Harding - Publications",
+        "url": "https://dtrt.org/pubs/",
+        "publisher": "his own list"
+      }
+    ]
+  },
+  {
     "id": "2016-10-31-his-thesis-on-coin-selection-proposes-branch",
     "date": "2016-10-31",
     "title": "His thesis on coin selection proposes Branch and Bound",
@@ -7165,6 +7338,39 @@
         "label": "bitcoin/bitcoin pull request 10772 - Implementation of BIP8, by shaolinfry (opened July 8, 2017; closed November 16, 2017)",
         "url": "https://github.com/bitcoin/bitcoin/pull/10772",
         "publisher": "the Bitcoin Core repository"
+      }
+    ]
+  },
+  {
+    "id": "2017-07-12-drafts-bitcoin-org-s-warning-about-august-1",
+    "date": "2017-07-12",
+    "title": "Drafts Bitcoin.org's warning about August 1, 2017",
+    "line": "His draft's banner: \"Warning: Bitcoin may be unsafe to use on August 1st (click here for details)\". It is changed before the alert is merged. His commit for the change: \"I object to this change\".",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoin-dot-org/bitcoin.org - pull request 1674, Alerts: add warning for potential 2017-08-01 BIP148 split, opened by harding July 12 and merged July 13, 2017, 01:15 UTC",
+      "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1674",
+      "publisher": "the pull request"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - commit 6666afd by David A. Harding, July 12, 2017: his first draft",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/commit/6666afd42f41f59a8186e190df5a5c8171662caa",
+        "publisher": "the first draft"
+      },
+      {
+        "label": "bitcoin-dot-org/bitcoin.org - commit 9ddfa8d by David A. Harding, July 12, 2017: Alerts: BIP148/92: change title over objection",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/commit/9ddfa8defe4cbf8e7159c828992e5077098a3cf2",
+        "publisher": "the change he objected to"
+      },
+      {
+        "label": "Bitcoin.org - the alert as it stands today",
+        "url": "https://bitcoin.org/en/alert/2017-07-12-potential-split",
+        "publisher": "the page today"
       }
     ]
   },
@@ -8014,6 +8220,34 @@
     ]
   },
   {
+    "id": "2018-06-08-the-bitcoin-optech-newsletter-begins-with-a",
+    "date": "2018-06-08",
+    "title": "The Bitcoin Optech newsletter begins with a trial issue",
+    "line": "It was \"a preview run of the Optech newsletter\". David A. Harding calls himself its co-author; Mike Schmidt, on its podcast in 2025: \"Dave was the primary author all the way through 375, I believe.\"",
+    "page": "/people/david-harding",
+    "importance": 2,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "Bitcoin Optech - newsletter of June 8, 2018",
+      "url": "https://bitcoinops.org/en/newsletters/2018/06/08/",
+      "publisher": "the newsletter"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Optech - podcast of December 23, 2025",
+        "url": "https://bitcoinops.org/en/podcast/2025/12/23/",
+        "publisher": "the podcast of December 2025"
+      },
+      {
+        "label": "Bitcoin Optech - podcast of January 28, 2025",
+        "url": "https://bitcoinops.org/en/podcast/2025/01/28/",
+        "publisher": "the podcast of January 2025"
+      }
+    ]
+  },
+  {
     "id": "2018-06-24-tags-c-lightning-0-6",
     "date": "2018-06-24",
     "title": "Tags c-lightning 0.6",
@@ -8526,6 +8760,29 @@
         "label": "Pieter Wuille, Andrew Poelstra, Sanket Kanjalkar, Antoine Poinsot, Ava Chow - BIP 379, Miniscript",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0379.md",
         "publisher": "BIP 379"
+      }
+    ]
+  },
+  {
+    "id": "2019-08-24-his-pull-request-preparing-the-0-19-release",
+    "date": "2019-08-24",
+    "title": "His pull request preparing the 0.19 release notes is merged",
+    "line": "It \"adds the PR number(s) after each entry to make it easier for both reviewers and end-user readers to look up the details\". Seventeen commits in Bitcoin Core carry his name, 2014 to 2019.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - pull request 16690, Prepare release notes for 0.19, merged August 24, 2019, 02:40 UTC (August 23 in US time)",
+      "url": "https://github.com/bitcoin/bitcoin/pull/16690",
+      "publisher": "Bitcoin Core"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bitcoin - the commits under his name",
+        "url": "https://github.com/bitcoin/bitcoin/commits?author=harding",
+        "publisher": "his commits"
       }
     ]
   },
@@ -9152,6 +9409,46 @@
     ]
   },
   {
+    "id": "2021-03-06-writes-up-speedy-trial-a-plan-for-activating",
+    "date": "2021-03-06",
+    "title": "Writes up Speedy Trial, a plan for activating Taproot",
+    "line": "He credits Russell O'Connor with \"a modification\" of an idea discussed in the channel \"last July\", and offers \"my attempt at a description\". The channel's log shows the name as his suggestion.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, bitcoin-dev mailing list - Taproot activation proposal 'Speedy Trial', March 6, 2021, 03:43 UTC (March 5 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/20210306034343.fhwrxmq6gbb2os5m%40ganymede",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "The ##taproot-activation channel log of March 5, 2021, as the Internet Archive captured it on May 9, 2021",
+        "url": "https://web.archive.org/web/20210509100701/https://gnusha.org/taproot-activation/2021-03-05.log",
+        "publisher": "the channel log, archived copy"
+      }
+    ]
+  },
+  {
+    "id": "2021-04-08-explains-the-coin-toss-he-proposed-in-the",
+    "date": "2021-04-08",
+    "title": "Explains the coin toss he proposed in the Taproot activation talks",
+    "line": "\"Actually, the coin toss was my idea\", he tells the list, a method he had used \"for over seven years\" to get past side arguments. He adds: \"in this occassion, we didn't actually need the coin toss.\"",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, bitcoin-dev mailing list - mail of April 8, 2021",
+      "url": "https://www.learnbitcoin.com/archive/m/20210408215605.5qdcpwkay6cxyyvr%40ganymede",
+      "publisher": "the developer list"
+    },
+    "support": []
+  },
+  {
     "id": "2021-05-21-china-calls-for-a-crackdown-on-bitcoin",
     "date": "2021-05-21",
     "title": "China calls for a crackdown on Bitcoin mining",
@@ -9459,6 +9756,29 @@
         "label": "Jonas Nick, Tim Ruffing, Elliott Jin - BIP 327, MuSig2 for BIP340-compatible Multi-Signatures (merged March 27, 2023)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0327.mediawiki",
         "publisher": "BIP 327"
+      }
+    ]
+  },
+  {
+    "id": "2022-04-21-asks-whether-a-soft-fork-could-expire-unless",
+    "date": "2022-04-21",
+    "title": "Asks whether a soft fork could expire unless renewed",
+    "line": "\"Could those concerns be mitigated by making CTV an automatically reverting consensus change with an option to renew?\" The newsletter he co-wrote: \"No respondents were in favor of this approach\".",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, bitcoin-dev mailing list - Automatically reverting ('transitory') soft forks, e.g. for CTV, April 21, 2022, 01:04 UTC (April 20 in US time)",
+      "url": "https://www.learnbitcoin.com/archive/m/64a34b4d46461da322be51b53ec2eb01%40dtrt.org",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Optech - newsletter of April 27, 2022",
+        "url": "https://bitcoinops.org/en/newsletters/2022/04/27/",
+        "publisher": "the newsletter"
       }
     ]
   },
@@ -10186,6 +10506,29 @@
     ]
   },
   {
+    "id": "2023-11-02-announces-the-third-edition-of-mastering",
+    "date": "2023-11-02",
+    "title": "Announces the third edition of Mastering Bitcoin",
+    "line": "\"I'm pleased to announce the release of Mastering Bitcoin, Third Edition, published by O'Reilly Media and co-authored by Andreas Antonopoulos and myself.\" The title page names both authors.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding - Announcing Mastering Bitcoin, Third Edition (November 2, 2023)",
+      "url": "https://dtrt.org/posts/mb3e-announcement/",
+      "publisher": "his own site"
+    },
+    "support": [
+      {
+        "label": "bitcoinbook/bitcoinbook - the title page of the third edition",
+        "url": "https://github.com/bitcoinbook/bitcoinbook/blob/third_edition_print1/titlepage.html",
+        "publisher": "the title page"
+      }
+    ]
+  },
+  {
     "id": "2023-11-28-relaunches-eligius-as-the-ocean-mining-pool",
     "date": "2023-11-28",
     "title": "Relaunches Eligius as the OCEAN mining pool",
@@ -10841,6 +11184,29 @@
     ]
   },
   {
+    "id": "2024-12-11-discloses-a-flaw-in-old-versions-of-four",
+    "date": "2024-12-11",
+    "title": "Discloses a flaw in old versions of four Lightning implementations",
+    "line": "Old versions of \"all four major LN implementations\" could let a miner \"steal up to 98% of a channel's funds.\" It lists 2024 fixes in three; Core Lightning stays exposed under a non-default setting.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "David A. Harding, Delving Bitcoin - Disclosure: irrevocable fees, December 11, 2024, 00:18 UTC (December 10 in US time)",
+      "url": "https://delvingbitcoin.org/t/disclosure-irrevocable-fees-stealing-from-ln-using-revoked-commitment-transactions/1314",
+      "publisher": "Delving Bitcoin"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Optech - newsletter of December 13, 2024",
+        "url": "https://bitcoinops.org/en/newsletters/2024/12/13/",
+        "publisher": "the newsletter"
+      }
+    ]
+  },
+  {
     "id": "2024-12-14-writes-that-large-quantum-computers-are-not",
     "date": "2024-12-14",
     "title": "Writes that large quantum computers are \"not remotely close\"",
@@ -10877,6 +11243,29 @@
         "label": "bitcoinbook/bitcoinbook commit 94c9ba64 - Third edition: relicense to CC-BY-SA 4.0 International (David A. Harding, December 26, 2024)",
         "url": "https://github.com/bitcoinbook/bitcoinbook/commit/94c9ba64b454eb79ca77904a48251bd4efab73cf",
         "publisher": "the book's repository"
+      }
+    ]
+  },
+  {
+    "id": "2024-12-26-the-third-edition-s-text-is-relicensed-under-cc",
+    "date": "2024-12-26",
+    "title": "The third edition's text is relicensed under CC BY-SA",
+    "line": "His commit \"Third edition: relicense to CC-BY-SA 4.0 International\" is merged by Andreas M. Antonopoulos. In 2023 he had said the text would come under that license a year after the print edition.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoinbook/bitcoinbook - commit 94c9ba6 by David A. Harding, merged December 26, 2024",
+      "url": "https://github.com/bitcoinbook/bitcoinbook/commit/94c9ba64b454eb79ca77904a48251bd4efab73cf",
+      "publisher": "the book's repository"
+    },
+    "support": [
+      {
+        "label": "David A. Harding - Announcing Mastering Bitcoin, Third Edition (November 2, 2023)",
+        "url": "https://dtrt.org/posts/mb3e-announcement/",
+        "publisher": "his announcement of 2023"
       }
     ]
   },
@@ -11373,6 +11762,39 @@
         "label": "Dathon Ohm - BIP 110, Reduced Data Temporary Softfork (merged February 7, 2026 UTC; status Closed since August 2026). Its Credits section reads: 'Original draft and advice: Luke-Jr'",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
         "publisher": "BIP 110"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-10-issue-375-of-the-optech-newsletter-carries-his",
+    "date": "2025-10-10",
+    "title": "Issue 375 of the Optech newsletter carries his newest commit",
+    "line": "On Optech's podcast that December Mark Erhardt thanks him as its primary author for most of its years, \"who recently started not regularly contributing anymore.\" His own page gives 2018-2025.",
+    "page": "/people/david-harding",
+    "importance": 3,
+    "people": [
+      "david-harding"
+    ],
+    "source": {
+      "label": "bitcoinops/bitcoinops.github.io - commit edfe0ca by David A. Harding, October 10, 2025 UTC: News375: add news items (his newest commit there when read on December 27, 2026)",
+      "url": "https://github.com/bitcoinops/bitcoinops.github.io/commit/edfe0ca2ca480a0d6766908b2c329fcf2c8e8246",
+      "publisher": "the newsletter's history"
+    },
+    "support": [
+      {
+        "label": "Bitcoin Optech - podcast of December 23, 2025",
+        "url": "https://bitcoinops.org/en/podcast/2025/12/23/",
+        "publisher": "the podcast"
+      },
+      {
+        "label": "David A. Harding - his home page (read December 27, 2026)",
+        "url": "https://dtrt.org/",
+        "publisher": "his own page"
+      },
+      {
+        "label": "Bitcoin Optech - About (read December 27, 2026): he is listed among the former contributors",
+        "url": "https://bitcoinops.org/en/about/",
+        "publisher": "Optech's page"
       }
     ]
   },
