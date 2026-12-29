@@ -3,7 +3,7 @@ title: "Quantum and Bitcoin"
 slug: quantum-and-bitcoin
 draft: false
 published: "2026-06-11"
-updated: "2026-12-27"
+updated: "2026-12-29"
 status: live
 section: rabbit-hole
 category: hard-questions
@@ -34,6 +34,7 @@ sources:
   - { label: "Ryan Babbush and eight co-authors - Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations (arXiv, March 30, 2026): a 256-bit elliptic curve with fewer than 1,450 logical qubits; on superconducting hardware, minutes using fewer than half a million physical qubits; the first fast machines would enable attacks on the mempool transactions of some cryptocurrencies", url: "https://arxiv.org/abs/2603.28846" }
   - { label: "Madelyn Cain and eight co-authors - Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits (arXiv, March 30, 2026): a few days for a 256-bit curve with 26,000 physical qubits; experiments so far compute on arrays of hundreds of qubits and trap arrays of more than 6,000", url: "https://arxiv.org/abs/2603.28627" }
   - { label: "Thomas Haner and thirteen co-authors at IonQ - Computing 256-bit elliptic curve discrete logarithms in 26 days on a fault-tolerant trapped-ion quantum computer with 20,000 qubits (IACR ePrint 2026/1916, September 2026): secp256k1 in about 25.7 days using 19,397 physical qubits, with an estimated 63 percent chance of success", url: "https://eprint.iacr.org/2026/1916" }
+  - { label: "Axel Pappalardo, Dahmun Goudarzi and eight co-authors - Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days (IACR ePrint 2026/2665, a preprint received October 28, 2026 and revised November 19, 2026; abstract read December 29, 2026): 'solving ECDLP on secp256k1 requires at most 30 000 cat qubits and 1 hour', an estimate that reuses the operations compiled for RSA-2048, on superconducting cat qubits, assuming a 1-microsecond cycle, phase-flip noise of 5 in 10,000 and no bit-flips, 'a bit-flip time of about 100 years'; relaxing that to about one hour raises the RSA-2048 figure from about 23,000 to about 45,000 cat qubits", url: "https://eprint.iacr.org/2026/2665" }
   - { label: "Craig Gidney - The French have the Quantum Circuits (June 1, 2026): a quantum computer able to break today's cryptography 'within years' is possible (over 10 percent) but not likely (not over 50 percent)", url: "https://algassert.com/post/2602" }
   - { label: "NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2, 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" }
   - { label: "NSA - Immediate Actions to Push Toward Post-Quantum (cybersecurity advisory PP-26-4956, December 2026, version 1.0; PDF, seven pages): the inventory step and its examples; the appendix of CNSA 2.0 and CNSA 1.0 algorithms", url: "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" }
@@ -170,15 +171,16 @@ The signature is the weak link, not the hash. That is the entire story of why "p
 
 No [cryptographically-relevant quantum computer (CRQC)](/glossary/crqc-cryptographically-relevant-quantum-computer) has been demonstrated. What changed in 2026 is the estimate of how big one has to be.
 
-For years the working figure was millions of physical qubits. Three papers in 2026 cut it sharply, each for a different kind of machine:
+For years the working figure was millions of physical qubits. Four papers in 2026 put it far lower, each for a different design:
 
 - **Superconducting:** fewer than half a million physical qubits, running for minutes.
 - **Neutral atoms:** about 26,000, running for a few days, for a 256-bit curve of the same size as Bitcoin's.
 - **Trapped ions:** 19,397, running for about 26 days a try, with an estimated 63 percent chance of success.
+- **Superconducting "cat" qubits:** at most 30,000, running for about an hour, in an estimate built on work done for another kind of key, and assuming that one of the two kinds of qubit error almost never occurs. The authors say that can be relaxed at the cost of more qubits.
 
 The first and third papers put the job at roughly 1,200 to 1,450 error-corrected logical qubits kept alive through 40 to 90 million operations. The first paper adds a point that bears on the in-flight attack described above: it says the first machines that fast would be able to attack the transactions of some cryptocurrencies while they wait in the mempool.
 
-Those are designs on paper, and the laboratory is short of them. The neutral-atom paper, whose title says the job is possible with as few as 10,000 qubits, sums up the experiments in its own field as fault-tolerant operations below the error-correction threshold, computation on arrays of hundreds of qubits, and arrays of more than 6,000 atoms trapped. It adds that "substantial engineering challenges remain". So the gap has two parts. In raw qubit count it has narrowed a great deal, on paper. In running a long error-corrected computation it is still wide. The [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer) entry gives each figure with its source.
+Those are designs on paper, and the laboratory is short of them. The neutral-atom paper, whose title says the job is possible with as few as 10,000 qubits, sums up the experiments in its own field as fault-tolerant operations below the error-correction threshold, computation on arrays of hundreds of qubits, and arrays of more than 6,000 atoms trapped. It adds that "substantial engineering challenges remain". So the gap has two parts. In raw qubit count it has narrowed a great deal, on paper. In running a long error-corrected computation it is still wide. The [CRQC](/glossary/crqc-cryptographically-relevant-quantum-computer) entry gives each figure with its source, and a December 2026 paper that costed many of the circuits again on one footing.
 
 How long, then? Nobody can say. One of the researchers behind the new estimates wrote in June 2026 that such a machine "within years" is possible, meaning over a 10 percent chance, though not likely, meaning not over 50. The same post adds: "if your job is security then that's dispositive". BIP-361's authors cite a 2027 to 2030 window, sourced to McKinsey's Quantum Technology Monitor 2025. Pessimistic accounts push to the 2040s or later.
 
