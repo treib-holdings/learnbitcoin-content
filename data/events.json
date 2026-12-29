@@ -180,6 +180,45 @@
     }
   },
   {
+    "id": "1995-10-08-describes-anonymous-digital-cash-without-blind",
+    "date": "1995-10-08",
+    "title": "Describes anonymous digital cash without blind signatures",
+    "line": "To the cypherpunks list: \"You can combine a traceable cash system with an anonymous communication system in a fairly obvious way to get a fully (both payer and payee) anonymous cash system.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai, cypherpunks mailing list - anonymous cash without blinding, dated Sun, 8 Oct 95 14:20:40 PDT (the cryptoanarchy.wiki archive)",
+      "url": "https://mailing-list-archive.cryptoanarchy.wiki/archive/1995/10/056e08ce641a9d6cdf08827dcb2fbd7aaca483c65c796a4acf9109f6c870280c",
+      "publisher": "Cypherpunks mailing list"
+    }
+  },
+  {
+    "id": "1995-11-04-re-releases-the-crypto-library-as-version-1-1",
+    "date": "1995-11-04",
+    "title": "Re-releases the Crypto++ library as version 1.1",
+    "line": "The project's history says version 1.0 was \"Withdrawn at the request of RSA DSI over patent claims\". Wei Dai tells the list the new one comes \"with RC4, RC5, RSA removed\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai, cypherpunks mailing list - Crypto++ 1.1, November 4, 1995 (the cryptoanarchy.wiki archive)",
+      "url": "https://mailing-list-archive.cryptoanarchy.wiki/archive/1995/11/741813b63d633aeea0f21a7a314c2b65b193672162e104954515e19e752b0883",
+      "publisher": "Cypherpunks mailing list"
+    },
+    "support": [
+      {
+        "label": "weidai11/cryptopp - History.txt: version 1.0, first public release",
+        "url": "https://github.com/weidai11/cryptopp/blob/master/History.txt",
+        "publisher": "the project's history"
+      }
+    ]
+  },
+  {
     "id": "1997-03-28-announces-hashcash-to-the-cypherpunks-list",
     "date": "1997-03-28",
     "title": "Adam Back announces Hashcash to the cypherpunks list",
@@ -226,7 +265,56 @@
       "label": "Wei Dai - PipeNet 1.1 and b-money, cypherpunks mailing list, dated Thu, 26 Nov 1998 15:33:49 -0800 (the cypherpunks.venona.com archive, as saved by the Internet Archive on February 11, 2026)",
       "url": "https://web.archive.org/web/20260211205927/http://cypherpunks.venona.com/date/1998/11/msg00941.html",
       "publisher": "Cypherpunks mailing list"
-    }
+    },
+    "people": [
+      "wei-dai"
+    ]
+  },
+  {
+    "id": "1998-12-06-answers-adam-back-s-objections-to-b-money",
+    "date": "1998-12-06",
+    "title": "Answers Adam Back's objections to b-money",
+    "line": "Back lists problems with b-money, though hashcash \"would be a candidate function for Wei's decentralised minting idea\". Wei Dai, on the first: it \"has already been accounted for in the protocol.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai, cypherpunks mailing list - Re: Wei Dei's \"b-money\" protocol, dated Sun, 6 Dec 1998 15:49:03 -0800 (the cypherpunks.venona.com archive, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20210920222630/https://cypherpunks.venona.com/date/1998/12/msg00226.html",
+      "publisher": "Cypherpunks mailing list"
+    },
+    "support": [
+      {
+        "label": "Adam Back, cypherpunks mailing list - Re: Wei Dei's \"b-money\" protocol, dated Sun, 6 Dec 1998 00:08:04 GMT (the name is misspelled in the subject)",
+        "url": "https://web.archive.org/web/20221224200406/http://cypherpunks.venona.com/date/1998/12/msg00203.html",
+        "publisher": "Back's mail"
+      }
+    ]
+  },
+  {
+    "id": "1999-adds-an-appendix-on-how-b-money-is-created",
+    "date": "1999",
+    "title": "Adds an appendix on how b-money is created",
+    "line": "Between two archive captures, of February 19 and May 2, 1999: \"One of the more problematic parts in the b-money protocol is money creation.\" The appendix sets the cost of new money \"by an auction\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai - b-money, as saved by the Internet Archive on May 2, 1999: Appendix A, alternative b-money creation",
+      "url": "https://web.archive.org/web/19990502140406/http://www.eskimo.com/%7Eweidai/bmoney.txt",
+      "publisher": "the capture with the appendix"
+    },
+    "support": [
+      {
+        "label": "Wei Dai - b-money, as saved by the Internet Archive on February 19, 1999: no appendix",
+        "url": "https://web.archive.org/web/19990219124653/http://www.eskimo.com:80/%7Eweidai/bmoney.txt",
+        "publisher": "the capture without it"
+      }
+    ]
   },
   {
     "id": "1999-05-a-belgian-design-chains-rounds-of-time",
@@ -322,6 +410,22 @@
     ]
   },
   {
+    "id": "2008-08-22-satoshi-asks-which-year-to-cite-for-b-money",
+    "date": "2008-08-22",
+    "title": "Satoshi asks which year to cite for b-money",
+    "line": "From a 2024 judgment: \"I'm getting ready to release a paper that expands on your ideas into a complete working system.\" The reply: \"b-money was announced on the cypherpunks mailing list in 1998.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 666 and 668, which print the two mails; the reply is undated (\"at some point afterwards\")",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "The National Archives, case law"
+    }
+  },
+  {
     "id": "2008-10-31-satoshi-announces-the-bitcoin-whitepaper",
     "date": "2008-10-31",
     "title": "Satoshi announces the Bitcoin whitepaper",
@@ -335,6 +439,29 @@
     },
     "people": [
       "satoshi-nakamoto"
+    ]
+  },
+  {
+    "id": "2008-10-31-the-whitepaper-cites-b-money-as-its-first",
+    "date": "2008-10-31",
+    "title": "The whitepaper cites b-money as its first reference",
+    "line": "Reference [1] of the paper Satoshi announces that day is \"b-money\", dated 1998. The paper cites it at the words \"transactions must be publicly announced [1]\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto - Bitcoin: A Peer-to-Peer Electronic Cash System: reference [1]",
+      "url": "https://bitcoin.org/bitcoin.pdf",
+      "publisher": "bitcoin.org"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto, Cryptography Mailing List - Bitcoin P2P e-cash paper (the announcement, October 31, 2008)",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html",
+        "publisher": "the announcement"
+      }
     ]
   },
   {
@@ -427,6 +554,39 @@
     },
     "people": [
       "satoshi-nakamoto"
+    ]
+  },
+  {
+    "id": "2009-01-08-bitcoin-0-1-0-ships-with-sha-256-code-from",
+    "date": "2009-01-08",
+    "title": "Bitcoin 0.1.0 ships with SHA-256 code from Crypto++",
+    "line": "A file in the first release, sha.cpp, says: \"Steve Reid implemented SHA-1. Wei Dai implemented SHA-2.\" Wei Dai in 2023, of Satoshi: \"he probably just downloaded and used it without telling me.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "bitcoin/bitcoin - sha.cpp in the oldest commit of the repository that has the file (August 30, 2009), with the same header as the 0.1.0 source",
+      "url": "https://github.com/bitcoin/bitcoin/blob/4405b78d6059e536c36974088a8ed4d9f0f29898/sha.cpp",
+      "publisher": "the file"
+    },
+    "support": [
+      {
+        "label": "Satoshi Nakamoto Institute - the source code of Bitcoin 0.1.0, a published copy",
+        "url": "https://satoshi.nakamotoinstitute.org/code/",
+        "publisher": "the 0.1.0 source"
+      },
+      {
+        "label": "Satoshi Nakamoto, Cryptography Mailing List - Bitcoin v0.1 released (January 8, 2009)",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html",
+        "publisher": "the release"
+      },
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraph 673: Wei Dai's email to lawyers of October 2023",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+        "publisher": "the 2023 email"
+      }
     ]
   },
   {
@@ -1047,6 +1207,22 @@
     ]
   },
   {
+    "id": "2010-07-20-satoshi-calls-bitcoin-an-implementation-of-b",
+    "date": "2010-07-20",
+    "title": "Satoshi calls Bitcoin an implementation of b-money",
+    "line": "On the forum, in a thread about Wikipedia's article: \"Bitcoin is an implementation of Wei Dai's b-money proposal\", and of \"Nick Szabo's Bitgold proposal\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Satoshi Nakamoto, BitcoinTalk - post of July 20, 2010 (last edited July 22, 2010) in the thread on Wikipedia's Bitcoin article",
+      "url": "https://bitcointalk.org/index.php?topic=342.msg4508#msg4508",
+      "publisher": "BitcoinTalk"
+    }
+  },
+  {
     "id": "2010-08-04-stops-trading-bitcoins-for-pizza",
     "date": "2010-08-04",
     "title": "Stops trading bitcoins for pizza",
@@ -1550,6 +1726,22 @@
       "label": "Hal Finney, BitcoinTalk - Re: Best practice for fast transaction acceptance - how high is the risk? (February 13, 2011)",
       "url": "https://bitcointalk.org/index.php?topic=3441.msg48384#msg48384",
       "publisher": "BitcoinTalk"
+    }
+  },
+  {
+    "id": "2011-02-25-calls-the-connection-with-bitcoin-quite-limited",
+    "date": "2011-02-25",
+    "title": "Calls the connection with Bitcoin \"quite limited\"",
+    "line": "On LessWrong, giving it as \"my understanding\", of Satoshi: \"He learned about it afterward and credited me in his paper. So my connection with the project is quite limited.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai - comment on LessWrong, February 25, 2011, on the post Making money with Bitcoin?",
+      "url": "https://www.lesswrong.com/posts/ijr8rsyvJci2edxot/making-money-with-bitcoin?commentId=hbEu9ue9eymNzaF2J",
+      "publisher": "LessWrong"
     }
   },
   {
@@ -2916,6 +3108,29 @@
     "support": []
   },
   {
+    "id": "2013-04-20-says-bitcoin-has-failed-with-regard-to-its",
+    "date": "2013-04-20",
+    "title": "Says Bitcoin has failed with regard to its monetary policy",
+    "line": "\"the policy causes high price volatility which imposes a heavy cost on its users\". Next day: \"pretty suboptimal\"; yet \"in the short run it seems close to optimal\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai - comment on LessWrong, April 20, 2013, on the post Bitcoins are not digital greenbacks",
+      "url": "https://www.lesswrong.com/posts/P9jggxRZTMJcjnaPw/bitcoins-are-not-digital-greenbacks?commentId=3XvTroRzb23NpHQDc",
+      "publisher": "LessWrong"
+    },
+    "support": [
+      {
+        "label": "Wei Dai - comment on LessWrong, April 21, 2013, in the same thread",
+        "url": "https://www.lesswrong.com/posts/P9jggxRZTMJcjnaPw/bitcoins-are-not-digital-greenbacks?commentId=suqcEqtoaj5aNjxWg",
+        "publisher": "the next day"
+      }
+    ]
+  },
+  {
     "id": "2013-04-22-floats-a-bitcoin-book-on-the-forum",
     "date": "2013-04-22",
     "title": "Floats a Bitcoin book on the forum",
@@ -3151,6 +3366,29 @@
         "label": "Mike Hearn, bitcoin-development mailing list - mail of October 2, 2012: 'I've been thinking about the requirements for a payment protocol lately.'",
         "url": "https://www.learnbitcoin.com/archive/m/CANEZrP3aArZV1jCL8OsksGxQO03Cs%3DCKM_4L3NB1%3DqGo%3DGMHdA%40mail.gmail.com",
         "publisher": "his mail of 2012"
+      }
+    ]
+  },
+  {
+    "id": "2013-07-29-publishes-an-early-b-money-told-as-a-parable",
+    "date": "2013-07-29",
+    "title": "Publishes an early b-money, told as a parable",
+    "line": "It \"was sent on Jan 16, 1998 to a private mailing list (libtech) run by Nick Szabo\", Wei Dai writes. Later that day: \"it seems clear that Nick already had similar ideas when I posted that message\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai - comment on LessWrong, July 29, 2013, in an open thread",
+      "url": "https://www.lesswrong.com/posts/P7dbSNuBaNtHhtKLM/open-thread-july-23-29-2013?commentId=sEgHGA5smJFER2uAW",
+      "publisher": "LessWrong"
+    },
+    "support": [
+      {
+        "label": "Wei Dai - a second comment in the same thread, July 29, 2013",
+        "url": "https://www.lesswrong.com/posts/P7dbSNuBaNtHhtKLM/open-thread-july-23-29-2013?commentId=yrgRCRkYsRZQyGYLm",
+        "publisher": "the second comment"
       }
     ]
   },
@@ -3927,6 +4165,29 @@
         "label": "World Bitcoin Network, YouTube - Bitcoin 101 - Multi-Signature Addresses pt2 - Spending, Protocol & Coding (published March 15, 2014)",
         "url": "https://www.youtube.com/watch?v=OSA1pwlaypc",
         "publisher": "the channel's video page"
+      }
+    ]
+  },
+  {
+    "id": "2014-03-15-takes-public-questions-says-why-b-money-was",
+    "date": "2014-03-15",
+    "title": "Takes public questions; says why b-money was never coded",
+    "line": "\"I didn't take any steps to code up b-money.\" One reason given: \"I had actually grown somewhat disillusioned with cryptoanarchy by the time I finished writing up b-money\".",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Wei Dai - comment on LessWrong, March 15, 2014, in the thread AALWA: Ask any LessWronger anything",
+      "url": "https://www.lesswrong.com/posts/YdfpDyRpNyypivgdu/aalwa-ask-any-lesswronger-anything?commentId=XKwphuwm366RegQ3d",
+      "publisher": "LessWrong"
+    },
+    "support": [
+      {
+        "label": "Wei Dai - the comment of March 15, 2014 (UTC) in that thread that invites questions",
+        "url": "https://www.lesswrong.com/posts/YdfpDyRpNyypivgdu/aalwa-ask-any-lesswronger-anything?commentId=TLvSTxuypiHBuoCLM",
+        "publisher": "the invitation"
       }
     ]
   },
@@ -5246,6 +5507,22 @@
       "publisher": "the developers' mailing list"
     },
     "support": []
+  },
+  {
+    "id": "2015-06-crypto-passes-to-its-community",
+    "date": "2015-06",
+    "title": "Crypto++ passes to its community",
+    "line": "The project's readme: \"Wei Dai turned the library over to the community.\" Wei \"is no longer involved with the daily operations of the project\" and \"still provides guidance when we have questions.\"",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "weidai11/cryptopp - Readme.txt: June 2015, Changing of the guard",
+      "url": "https://github.com/weidai11/cryptopp/blob/master/Readme.txt",
+      "publisher": "the project's readme"
+    }
   },
   {
     "id": "2015-07-04-miners-build-on-an-invalid-block-during",
@@ -11010,6 +11287,22 @@
       "publisher": "the judgment"
     },
     "support": []
+  },
+  {
+    "id": "2024-05-20-a-high-court-judgment-prints-what-wei-dai-told",
+    "date": "2024-05-20",
+    "title": "A High Court judgment prints what Wei Dai told the lawyers",
+    "line": "From emails of October 2023: \"I did not play a significant role in the development process of Bitcoin.\" And: \"I did not directly supply any code to Satoshi.\" The judge accepts the evidence.",
+    "page": "/people/wei-dai",
+    "importance": 3,
+    "people": [
+      "wei-dai"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 275.7 and 670 to 674",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "The National Archives, case law"
+    }
   },
   {
     "id": "2024-06-03-the-district-of-columbia-announces-a-settlement",
