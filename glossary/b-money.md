@@ -24,6 +24,7 @@ sources:
   - { label: "Wei Dai - b-money as the Internet Archive saved it on February 19, 1999, from his earlier page: the text without its appendix, which is in the copy saved on May 2, 1999", url: "https://web.archive.org/web/19990219124653/http://www.eskimo.com:80/%7Eweidai/bmoney.txt" }
 relatedTerms:
   - hashcash
+  - bit-gold
   - blind-signatures
   - crypto-anarchist-manifesto
   - double-spend

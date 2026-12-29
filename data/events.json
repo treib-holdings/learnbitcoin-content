@@ -387,6 +387,26 @@
     ]
   },
   {
+    "id": "2005-12-29-nick-szabo-describes-bit-gold-a-design",
+    "date": "2005-12-29",
+    "title": "Nick Szabo describes bit gold, a design for money he dates to 1998",
+    "line": "His blog post sets out bits made scarce by computing work, time-stamped and entered in a public registry of owners. In 2010 Satoshi called Bitcoin an implementation of it and of Wei Dai's b-money.",
+    "page": "/glossary/bit-gold",
+    "importance": 2,
+    "source": {
+      "label": "Nick Szabo - Bit gold, Unenumerated, Thursday, December 29, 2005, as the Internet Archive saved it on March 29, 2006 (his blog now shows the post under December 27, 2008; its address and its first comments keep the 2005 date)",
+      "url": "https://web.archive.org/web/20060329122942/http://unenumerated.blogspot.com/2005/12/bit-gold.html",
+      "publisher": "Unenumerated, Nick Szabo's blog"
+    },
+    "support": [
+      {
+        "label": "Nick Szabo - Bitcoin, what took ye so long?, Unenumerated, May 28, 2011: he came up with the bit gold ideas in 1998, on a private mailing list, and they 'were mostly not described in public until 2005'",
+        "url": "https://unenumerated.blogspot.com/2011/05/bitcoin-what-took-ye-so-long.html",
+        "publisher": "Unenumerated, Nick Szabo's blog"
+      }
+    ]
+  },
+  {
     "id": "2008-08-20-a-mail-under-satoshi-s-name-asks-him-to-check",
     "date": "2008-08-20",
     "title": "A mail under Satoshi's name asks him to check the citation",

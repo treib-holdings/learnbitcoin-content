@@ -93,6 +93,7 @@ BIP-363	shrincs
 BIP-54	great-consensus-cleanup
 BIP-65	checklocktimeverify-cltv
 BIP-8	bip-8
+Bit gold	bit-gold
 Bitcoin ATM	bitcoin-atm
 Bitcoin Bond	bitcoin-bond
 Bitcoin Bridge	bitcoin-bridge
@@ -117,6 +118,7 @@ Bitcoin Script	bitcoin-script
 Bitcoin SV	bitcoin-sv-bsv
 Bitcoin Vault	bitcoin-vault
 Bitcoin's governance	bitcoin-governance
+Bitgold	bit-gold
 BitLicense	bitlicense
 blind signature	blind-signatures
 blind signatures	blind-signatures
