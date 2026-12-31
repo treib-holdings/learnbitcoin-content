@@ -6132,6 +6132,22 @@
     "support": []
   },
   {
+    "id": "2015-12-08-wired-then-gizmodo-name-him-as-the-possible",
+    "date": "2015-12-08",
+    "title": "Wired, then Gizmodo, name him as the possible Satoshi",
+    "line": "A 2024 judgment's chronology: Wired \"indicated a belief that Dr Wright was the person behind the Satoshi pseudonym\". In mid-December both \"published further articles which sought to cast doubt\".",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 41.2 and 41.3 (the chronology of agreed or generally accepted facts)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2015-12-14-checklocktimeverify-takes-effect-at-block-388",
     "date": "2015-12-14",
     "title": "CHECKLOCKTIMEVERIFY takes effect at block 388,381",
@@ -6644,6 +6660,22 @@
     ]
   },
   {
+    "id": "2016-04-holds-private-signing-sessions-for-gavin-andresen",
+    "date": "2016-04",
+    "title": "Holds private signing sessions for Gavin Andresen and journalists",
+    "line": "The judge in 2024: \"there were numerous flaws in the signing sessions\". For the journalists he \"used just his own laptop and adopted a method which would have been very easy to fake.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 43.2 to 43.6 (the sessions, each disputed) and 848 to 852 (the findings)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2016-05-02-writes-that-he-believes-craig-wright-invented",
     "date": "2016-05-02",
     "title": "Writes that he believes Craig Wright invented Bitcoin",
@@ -6700,6 +6732,22 @@
     ]
   },
   {
+    "id": "2016-05-02-says-in-public-that-he-is-satoshi-nakamoto",
+    "date": "2016-05-02",
+    "title": "Says in public that he is Satoshi Nakamoto",
+    "line": "The blog post offered as proof, the judge found in 2024, \"presented a signature which had simply been lifted from the public blockchain\". Both sides' experts agreed that it \"proved nothing\".",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 43.8 (the day) and 886 to 889 (the findings)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2016-05-06-writes-on-the-removal-of-gavin-andresen-s",
     "date": "2016-05-06",
     "title": "Writes on the removal of Gavin Andresen's access",
@@ -6715,6 +6763,22 @@
       "publisher": "her blog"
     },
     "support": []
+  },
+  {
+    "id": "2016-05-06-his-blog-says-he-does-not-have-the-courage-to",
+    "date": "2016-05-06",
+    "title": "His blog says he does \"not have the courage\" to publish proof",
+    "line": "The judge's account in 2024: on May 3 a post in his name had promised proof over the following days. \"However, that proof never came.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 885 and 889",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    }
   },
   {
     "id": "2016-05-11-argues-against-changing-the-rules-over",
@@ -8351,6 +8415,34 @@
     ]
   },
   {
+    "id": "2018-02-14-the-estate-of-david-kleiman-sues-him-in-florida",
+    "date": "2018-02-14",
+    "title": "The estate of David Kleiman sues him in Florida",
+    "line": "The complaint says the case \"concerns the rightful ownership of hundreds of thousands of bitcoins\" and \"intellectual property rights\", and alleges the two men were partners. A jury decides in 2021.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Kleiman v. Wright, No. 9:18-cv-80176 (S.D. Fla.) - the complaint of February 14, 2018 (CourtListener, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20251105073117/https://www.courtlistener.com/docket/6309656/1/kleiman-v-wright/",
+      "publisher": "US District Court, Southern District of Florida"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraph 44, which quotes the Florida court's summary of the complaint",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+        "publisher": "the summary"
+      },
+      {
+        "label": "Kleiman v. Wright, No. 9:18-cv-80176 (S.D. Fla.) - the magistrate judge's report of March 14, 2022, which sums up the verdict of December 6, 2021 (CourtListener, as saved by the Internet Archive)",
+        "url": "https://web.archive.org/web/20220315012535/https://www.courtlistener.com/docket/6309656/890/kleiman-v-wright/",
+        "publisher": "the verdict"
+      }
+    ]
+  },
+  {
     "id": "2018-02-16-the-history-of-rust-lightning-begins-with-his",
     "date": "2018-02-16",
     "title": "The history of rust-lightning begins with his commit",
@@ -8810,6 +8902,29 @@
     ]
   },
   {
+    "id": "2018-11-backs-bitcoin-sv-roger-ver-favors-bitcoin-abc",
+    "date": "2018-11",
+    "title": "Backs Bitcoin SV; Roger Ver favors Bitcoin ABC",
+    "line": "The Court of Appeal in 2020: \"Dr Wright favoured Bitcoin SV.\" When Roger Ver did not support it, \"there was a falling out which appears to have been in November 2018.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Wright v Ver, [2020] EWCA Civ 672, judgment of May 29, 2020, paragraph 8",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/672",
+      "publisher": "Court of Appeal of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraph 331: the hard forks that created Bitcoin Cash and Bitcoin SV",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+        "publisher": "the forks"
+      }
+    ]
+  },
+  {
     "id": "2018-12-01-runs-his-first-test-of-how-fast-node-software",
     "date": "2018-12-01",
     "title": "Runs his first test of how fast node software syncs",
@@ -8939,6 +9054,52 @@
         "label": "Pavol Rusnak, bitcoin-development mailing list - mail of September 10, 2013",
         "url": "https://www.learnbitcoin.com/archive/m/522F9049.3020703%40gk2.sk",
         "publisher": "his mail of 2013"
+      }
+    ]
+  },
+  {
+    "id": "2019-04-11-a-us-copyright-registration-for-the-whitepaper",
+    "date": "2019-04-11",
+    "title": "A US copyright registration for the whitepaper is issued to him",
+    "line": "One for a computer file follows on April 13. The Copyright Office in May: each is \"a claim to an interest in a work protected by copyright law, not a determination of the truth of the claims therein.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "US Copyright Office - press updates of May 2019 on the two registrations",
+      "url": "https://www.copyright.gov/press-media-info/press-updates.html",
+      "publisher": "US Copyright Office"
+    },
+    "support": [
+      {
+        "label": "Wright v Ver, [2020] EWCA Civ 672, paragraph 28, which quotes the release issued for him: the two works are the White Paper and the code",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/672",
+        "publisher": "his release, as a court quotes it"
+      }
+    ]
+  },
+  {
+    "id": "2019-04-17-sues-peter-mccormack-for-libel",
+    "date": "2019-04-17",
+    "title": "Sues Peter McCormack for libel",
+    "line": "McCormack drops his defense of truth for want of money, so \"the identity of Satoshi is not among the issues\". A judge in 2025 holds this and \"the other six defamation claims\" totally without merit.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Wright v McCormack, [2022] EWHC 2068 (QB), judgment of August 1, 2022 (BAILII, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20260312131341/https://www.bailii.org/ew/cases/EWHC/QB/2022/2068.html",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraph 57",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
+        "publisher": "the 2025 judgment"
       }
     ]
   },
@@ -9080,6 +9241,29 @@
         "label": "bitcoin/bitcoin - the commits under his name",
         "url": "https://github.com/bitcoin/bitcoin/commits?author=harding",
         "publisher": "his commits"
+      }
+    ]
+  },
+  {
+    "id": "2019-08-27-a-us-magistrate-judge-rejects-his-testimony",
+    "date": "2019-08-27",
+    "title": "A US magistrate judge rejects his testimony",
+    "line": "\"I completely reject Dr. Wright's testimony about the alleged Tulip Trust\". The judge \"does not decide\" if he is Satoshi. In 2020 the district judge agrees on credibility, but vacates two sanctions.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Kleiman v. Wright, No. 9:18-cv-80176 (S.D. Fla.) - order of August 27, 2019, ECF No. 277 (CourtListener, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20251114042621/https://www.courtlistener.com/docket/6309656/277/kleiman-v-wright/",
+      "publisher": "US District Court, Southern District of Florida"
+    },
+    "support": [
+      {
+        "label": "Kleiman v. Wright, No. 9:18-cv-80176 (S.D. Fla.) - order of January 10, 2020, ECF No. 373 (CourtListener, as saved by the Internet Archive)",
+        "url": "https://web.archive.org/web/20251011104814/https://www.courtlistener.com/docket/6309656/373/kleiman-v-wright/",
+        "publisher": "the district judge"
       }
     ]
   },
@@ -9746,6 +9930,29 @@
     "support": []
   },
   {
+    "id": "2021-04-09-the-crypto-open-patent-alliance-sues-him-in",
+    "date": "2021-04-09",
+    "title": "The Crypto Open Patent Alliance sues him in London",
+    "line": "His solicitors had asked COPA and its members to \"remove the Bitcoin White Paper from their respective websites\". COPA goes to the High Court \"seeking negative declarations and injunctive relief\".",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 46.7 and 48",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraph 24",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
+        "publisher": "a later judgment, on why COPA sued"
+      }
+    ]
+  },
+  {
     "id": "2021-05-21-china-calls-for-a-crackdown-on-bitcoin",
     "date": "2021-05-21",
     "title": "China calls for a crackdown on Bitcoin mining",
@@ -9808,6 +10015,29 @@
         "label": "MicroStrategy - Form 8-K filed August 24, 2021, on the share sale agreement of June 14",
         "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312521254529/d384256d8k.htm",
         "publisher": "the share sales"
+      }
+    ]
+  },
+  {
+    "id": "2021-06-28-wins-a-default-judgment-over-the-whitepaper-on",
+    "date": "2021-06-28",
+    "title": "Wins a default judgment over the whitepaper on bitcoin.org",
+    "line": "The site's operator had filed no defense. The order bars \"making the Paper available for download\". In July 2024 the judge sets it aside: it \"was obtained in a claim which was fraudulent.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraph 917",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1809 (Ch), judgment of July 16, 2024, paragraph 221",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1809",
+        "publisher": "the order set aside"
       }
     ]
   },
@@ -9913,6 +10143,29 @@
     ]
   },
   {
+    "id": "2021-12-06-a-florida-jury-finds-no-partnership-one-claim",
+    "date": "2021-12-06",
+    "title": "A Florida jury finds no partnership; one claim succeeds",
+    "line": "The jury finds for him \"on all seven claims brought by Plaintiff Ira Kleiman\" and for the company W&K on one: \"it awarded damages in the amount of $100 million.\" The estate's appeal fails in 2023.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Kleiman v. Wright, No. 9:18-cv-80176 (S.D. Fla.) - the magistrate judge's report of March 14, 2022, which sums up the verdict (CourtListener, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20220315012535/https://www.courtlistener.com/docket/6309656/890/kleiman-v-wright/",
+      "publisher": "US District Court, Southern District of Florida"
+    },
+    "support": [
+      {
+        "label": "Kleiman v. Wright, No. 22-11150 (11th Cir.) - opinion of October 26, 2023 (Justia, as saved by the Internet Archive)",
+        "url": "https://web.archive.org/web/20240306140106/https://law.justia.com/cases/federal/appellate-courts/ca11/23-11318/23-11318-2023-10-26.html",
+        "publisher": "the appeal"
+      }
+    ]
+  },
+  {
     "id": "2021-12-08-listed-as-a-witness-before-a-house-committee",
     "date": "2021-12-08",
     "title": "Listed as a witness before a House committee",
@@ -9955,6 +10208,29 @@
         "label": "bitcoin/bitcoin pull request #23798 - contrib: add achow101 to trusted keys (opened December 16, 2021; merged December 20, 2021)",
         "url": "https://github.com/bitcoin/bitcoin/pull/23798",
         "publisher": "Bitcoin Core pull request #23798"
+      }
+    ]
+  },
+  {
+    "id": "2022-sues-bitcoin-developers-coinbase-and-kraken",
+    "date": "2022",
+    "title": "Sues Bitcoin developers, Coinbase and Kraken",
+    "line": "One names \"14 individuals, 10 companies and COPA\" and a partnership \"which was never established to exist\". All three end after the judge declares in March 2024 that he is not Satoshi.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraphs 25, 26 and 29 (the year is that of the claim numbers)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1809 (Ch), judgment of July 16, 2024, paragraph 3: two of the claims are discontinued on April 23, 2024",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1809",
+        "publisher": "how they ended"
       }
     ]
   },
@@ -10191,6 +10467,29 @@
         "label": "Peter Todd, bitcoin-dev mailing list - the same essay, sent the same day",
         "url": "https://www.learnbitcoin.com/archive/m/Ysl4t9K8lfxRSsNM%40petertodd.org",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2022-08-01-wins-one-pound-in-damages-from-peter-mccormack",
+    "date": "2022-08-01",
+    "title": "Wins one pound in damages from Peter McCormack",
+    "line": "The judge: \"because he advanced a deliberately false case and put forward deliberately false evidence until days before trial, he will recover only nominal damages.\" His appeal fails in 2023.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Wright v McCormack, [2022] EWHC 2068 (QB), judgment of August 1, 2022 (BAILII, as saved by the Internet Archive)",
+      "url": "https://web.archive.org/web/20260312131341/https://www.bailii.org/ew/cases/EWHC/QB/2022/2068.html",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Wright v McCormack, [2023] EWCA Civ 892, judgment of July 26, 2023",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/892",
+        "publisher": "the appeal"
       }
     ]
   },
@@ -10559,6 +10858,29 @@
         "label": "Tim Ruffing, bitcoin-dev mailing list - mail of October 11, 2023 on two updates to BIP 324, signed 'Dhruv, Tim, and Pieter'",
         "url": "https://www.learnbitcoin.com/archive/m/1c32b9c17a7a3ad6646994335c69155b65ac4f8f.camel%40timruffing.de",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2023-02-03-an-appeal-court-lets-his-company-s-claim",
+    "date": "2023-02-03",
+    "title": "An appeal court lets his company's claim against developers go on",
+    "line": "Tulip Trading wants developers made to restore its control of coins. The court finds \"only that the case advanced raises a serious issue to be tried\", not a duty in law. Dropped in April 2024.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Tulip Trading Ltd v Bitcoin Association for BSV and others, [2023] EWCA Civ 83, judgment of February 3, 2023, paragraphs 1, 2 and 91",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/83",
+      "publisher": "Court of Appeal of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1809 (Ch), judgment of July 16, 2024, paragraph 3: the claim is discontinued on April 16, 2024",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1809",
+        "publisher": "how it ended"
       }
     ]
   },
@@ -11057,14 +11379,17 @@
     "id": "2024-03-14-uk-court-rejects-craig-wright-s-claim",
     "date": "2024-03-14",
     "title": "UK court rejects Craig Wright's claim to be Satoshi",
-    "line": "",
+    "line": "The judge declares that he \"is not the author of the Bitcoin White Paper\" and \"is not the person who adopted or operated under the pseudonym Satoshi Nakamoto in the period between 2008 and 2011\".",
     "page": "/rabbit-hole/block-size-war",
     "importance": 2,
     "source": {
       "label": "High Court of Justice of England and Wales (published by The National Archives, Find Case Law) - Crypto Open Patent Alliance v Craig Steven Wright [2024] EWHC 1198 (Ch)",
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
       "publisher": "High Court judgment"
-    }
+    },
+    "people": [
+      "craig-wright"
+    ]
   },
   {
     "id": "2024-03-17-posts-about-his-new-book-hijacking-bitcoin",
@@ -11325,6 +11650,22 @@
     }
   },
   {
+    "id": "2024-05-20-the-written-judgment-finds-lies-and-forged",
+    "date": "2024-05-20",
+    "title": "The written judgment finds lies and forged documents",
+    "line": "Mr Justice Mellor: \"Dr Wright lied to the Court extensively and repeatedly. Most of his lies related to the documents he had forged\". Of 47 allegations of forgery: \"I have found all of them proved.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), judgment of May 20, 2024, paragraphs 2 and 921",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2024-06-03-the-district-of-columbia-announces-a-settlement",
     "date": "2024-06-03",
     "title": "The District of Columbia announces a settlement over his income taxes",
@@ -11400,6 +11741,38 @@
     ]
   },
   {
+    "id": "2024-07-16-barred-from-bringing-claims-that-rest-on-being",
+    "date": "2024-07-16",
+    "title": "Barred from bringing claims that rest on being Satoshi",
+    "line": "One barred ground: \"that Dr Wright is the or an author of the Bitcoin White Paper\". The judge also orders a notice of the findings \"on the homepage of his website\" for six months.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1809 (Ch), judgment of July 16, 2024, paragraphs 105, 116 and 182",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1809",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
+    "id": "2024-07-16-the-judge-refers-the-papers-to-prosecutors",
+    "date": "2024-07-16",
+    "title": "The judge refers the papers to prosecutors",
+    "line": "The judge refers them to the Crown Prosecution Service \"for consideration of whether a prosecution should be commenced\" for perjury and forgery. \"All those matters are to be decided by the CPS.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 1809 (Ch), judgment of July 16, 2024, paragraph 199",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1809",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2024-08-09-writes-up-zawy-s-alternating-timestamp-attack",
     "date": "2024-08-09",
     "title": "Writes up Zawy's alternating timestamp attack",
@@ -11442,6 +11815,29 @@
         "label": "Ava Chow, bitcoin-dev mailing list - Bitcoin Core 28.0 Released (October 4, 2024)",
         "url": "https://www.learnbitcoin.com/archive/t/2024/bitcoin-core-28-0-released",
         "publisher": "her announcement"
+      }
+    ]
+  },
+  {
+    "id": "2024-10-10-sues-again-for-more-than-911-billion-pounds",
+    "date": "2024-10-10",
+    "title": "Sues again, for more than 911 billion pounds",
+    "line": "Against \"BTC Core\" and SquareUp Europe. His claim form: \"This claim addresses the wrongful passing off of BTC as Bitcoin.\" In December the court strikes it out \"as being an abuse of process\".",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 3315 (Ch), judgment of December 19, 2024, paragraphs 55 to 57",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/3315",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright - the order of December 20, 2024 (Courts and Tribunals Judiciary)",
+        "url": "https://www.judiciary.uk/judgments/crypto-open-patent-alliance-v-wright-order/",
+        "publisher": "the order striking it out"
       }
     ]
   },
@@ -11497,6 +11893,22 @@
     ]
   },
   {
+    "id": "2024-11-the-court-of-appeal-refuses-permission-to-appeal",
+    "date": "2024-11",
+    "title": "The Court of Appeal refuses permission to appeal",
+    "line": "Lord Justice Arnold, as a later judgment quotes his order: \"the appeals have no prospect of success whatever and there is no other reason to hear them.\"",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraph 38, which quotes the order (one judgment dates it November 28, another November 29)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
+      "publisher": "High Court of England and Wales"
+    }
+  },
+  {
     "id": "2024-12-11-discloses-a-flaw-in-old-versions-of-four",
     "date": "2024-12-11",
     "title": "Discloses a flaw in old versions of four Lightning implementations",
@@ -11535,6 +11947,34 @@
       "publisher": "X"
     },
     "support": []
+  },
+  {
+    "id": "2024-12-19-found-in-contempt-of-court-a-prison-term-is",
+    "date": "2024-12-19",
+    "title": "Found in contempt of court; a prison term is suspended",
+    "line": "His October claim asserted \"that Dr Wright is Satoshi Nakamoto\". The sentence: \"a term of imprisonment of Dr Wright of 12 months, suspended for two years\", to December 20, 2026, if he keeps the order.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 3316 (Ch), the judgment on sentence, paragraph 76",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/3316",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Crypto Open Patent Alliance v Wright, [2024] EWHC 3315 (Ch), the findings of contempt, paragraph 136",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/3315",
+        "publisher": "the findings"
+      },
+      {
+        "label": "Crypto Open Patent Alliance v Wright - the order of December 20, 2024 (Courts and Tribunals Judiciary)",
+        "url": "https://www.judiciary.uk/judgments/crypto-open-patent-alliance-v-wright-order/",
+        "publisher": "the order"
+      }
+    ]
   },
   {
     "id": "2024-12-26-the-third-edition-is-released-under-cc-by-sa",
@@ -11685,6 +12125,34 @@
       "url": "https://www.federalregister.gov/documents/2025/03/11/2025-03992/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile",
       "publisher": "Federal Register"
     }
+  },
+  {
+    "id": "2025-03-07-put-under-a-general-civil-restraint-order-for",
+    "date": "2025-03-07",
+    "title": "Put under a general civil restraint order for three years",
+    "line": "It bars \"issuing any claim or making any application\" without a judge's permission and \"will remain in effect for three years, until 7 March 2028.\" The official list of December 23, 2026 carries it.",
+    "page": "/people/craig-wright",
+    "importance": 3,
+    "people": [
+      "craig-wright"
+    ],
+    "source": {
+      "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraphs 1 and 97",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
+      "publisher": "High Court of England and Wales"
+    },
+    "support": [
+      {
+        "label": "Civil Procedure Rules, Practice Direction 3C, paragraph 4.2: what a general civil restraint order does",
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part03/pd_part03c",
+        "publisher": "the rule"
+      },
+      {
+        "label": "HM Courts & Tribunals Service - List of general civil restraint orders, updated December 23, 2026",
+        "url": "https://www.gov.uk/government/publications/general-civil-restraint-orders-in-force/list-of-general-civil-restraint-orders--2",
+        "publisher": "the official list"
+      }
+    ]
   },
   {
     "id": "2025-03-16-publishes-against-allowing-quantum-recovery-of",
