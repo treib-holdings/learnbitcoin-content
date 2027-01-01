@@ -1993,6 +1993,22 @@
     ]
   },
   {
+    "id": "2011-06-06-writes-that-he-fell-in-love-with-bitcoin",
+    "date": "2011-06-06",
+    "title": "Writes that he \"fell in love\" with bitcoin",
+    "line": "On his blog: \"when I first used it to tip a website, I fell in love.\" He likes its \"clever algorithms\" and \"near-zero transaction fees\", and hopes that after a crash \"the speculators will move on.\"",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, his blog - Waiting For The Great Bitcoin Crash (GBC), June 6, 2011",
+      "url": "https://rusty.ozlabs.org/2011/06/06/waiting-for-the-great-bitcoin-crash-gbc.html",
+      "publisher": "his blog"
+    }
+  },
+  {
     "id": "2011-06-12-announces-the-developers-new-mailing-list",
     "date": "2011-06-12",
     "title": "Announces the developers' new mailing list",
@@ -4015,6 +4031,29 @@
     "support": []
   },
   {
+    "id": "2014-02-05-describes-pettycoin-an-experiment-in-small",
+    "date": "2014-02-05",
+    "title": "Describes pettycoin, an experiment in small payments",
+    "line": "On his blog: \"an experiment to shard a bitcoin-like network\", meant \"only for small amounts where fraud is less worthwhile.\" On July 29: \"today I tagged the first version of pettycoin.\"",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, his blog - Pettycoin and working with limited visibility, February 5, 2014",
+      "url": "https://rusty.ozlabs.org/2014/02/05/pettycoin-and-working-with-limited-visibility.html",
+      "publisher": "his blog"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, his blog - Pettycoin Alpha01 Tagged, July 29, 2014",
+        "url": "https://rusty.ozlabs.org/2014/07/29/pettycoin-alpha01-tagged.html",
+        "publisher": "the first version"
+      }
+    ]
+  },
+  {
     "id": "2014-02-07-mt-gox-halts-withdrawals",
     "date": "2014-02-07",
     "title": "Mt. Gox halts withdrawals",
@@ -4529,6 +4568,22 @@
         "publisher": "the pull request"
       }
     ]
+  },
+  {
+    "id": "2014-06-03-posts-to-the-developer-list-his-oldest-mail-in",
+    "date": "2014-06-03",
+    "title": "Posts to the developer list: his oldest mail in our archive",
+    "line": "\"I normally just lurk, but I looked at this issue last year, so thought I'd chime in.\" The thread asks what to do if Bitcoin's hash function were broken; he sketches \"a gradual transition\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, bitcoin-development mailing list - mail of June 3, 2014, the oldest under his name in our archive",
+      "url": "https://www.learnbitcoin.com/archive/m/87iooi40ws.fsf%40rustcorp.com.au",
+      "publisher": "the developer list"
+    }
   },
   {
     "id": "2014-06-08-publishes-elliptic-curve-lessons-with-their",
@@ -5140,6 +5195,29 @@
     ]
   },
   {
+    "id": "2015-03-30-explains-the-lightning-paper-in-four-blog-posts",
+    "date": "2015-03-30",
+    "title": "Explains the Lightning paper in four blog posts",
+    "line": "\"The promise of this work is exceptional: instant reliable transactions across the bitcoin network.\" The fourth post, of April 8, says: \"A server implementation needs to be written.\"",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, his blog - Lightning Networks Part I: Revocable Transactions, March 30, 2015",
+      "url": "https://rusty.ozlabs.org/2015/03/30/lightning-networks-part-i-revocable-transactions.html",
+      "publisher": "his blog"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, his blog - Lightning Networks Part IV: Summary, April 8, 2015",
+        "url": "https://rusty.ozlabs.org/2015/04/08/lightning-networks-part-iv-summary.html",
+        "publisher": "the fourth post"
+      }
+    ]
+  },
+  {
     "id": "2015-04-22-joins-the-mit-media-lab-s-digital-currency",
     "date": "2015-04-22",
     "title": "Joins the MIT Media Lab's Digital Currency Initiative",
@@ -5231,6 +5309,29 @@
         "label": "Christian Decker - BIP 140, Normalized TXID (status Closed)",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0140.mediawiki",
         "publisher": "BIP 140"
+      }
+    ]
+  },
+  {
+    "id": "2015-05-26-makes-the-first-commit-of-what-becomes-core",
+    "date": "2015-05-26",
+    "title": "Makes the first commit of what becomes Core Lightning",
+    "line": "Its message: \"Initial silly cmdline util to create an openchannel packet.\" On June 3 his blog carries the line \"Disclaimer: I Work For BlockStream, on Lightning Networks\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "ElementsProject/lightning - commit 1c4fdce, the oldest in the repository (Rusty Russell, May 26, 2015)",
+      "url": "https://github.com/ElementsProject/lightning/commit/1c4fdce514d8209fe6a58dd0316472505c0f8c54",
+      "publisher": "the repository"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, his blog - post of June 3, 2015, with the disclaimer",
+        "url": "https://rusty.ozlabs.org/2015/06/03/what-transactions-get-crowded-out-if-blocks-fill.html",
+        "publisher": "his blog, June 3"
       }
     ]
   },
@@ -5864,6 +5965,34 @@
     ]
   },
   {
+    "id": "2015-09-13-posts-a-revised-version-bits-proposal-which",
+    "date": "2015-09-13",
+    "title": "Posts a revised version bits proposal, which becomes BIP 9",
+    "line": "Its authors: Pieter Wuille, Peter Todd, Greg Maxwell and he. Merged on September 27. In 2016 he calls himself \"one of the authors/bikeshedders of BIP9, which Pieter Wuille recently refined\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, bitcoin-dev mailing list - mail of September 13, 2015 with the revised draft",
+      "url": "https://www.learnbitcoin.com/archive/m/87mvwqb132.fsf%40rustcorp.com.au",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bips pull request 207 - versionbits: the BIP (opened by him September 24, merged September 27, 2015)",
+        "url": "https://github.com/bitcoin/bips/pull/207",
+        "publisher": "the pull request"
+      },
+      {
+        "label": "Rusty Russell, his blog - BIP9: versionbits In a Nutshell, April 1, 2016",
+        "url": "https://rusty.ozlabs.org/2016/04/01/bip9-versionbits-in-a-nutshell.html",
+        "publisher": "his blog, 2016"
+      }
+    ]
+  },
+  {
     "id": "2015-09-17-cftc-holds-that-bitcoin-is-a-commodity",
     "date": "2015-09-17",
     "title": "CFTC holds that bitcoin is a commodity",
@@ -5896,6 +6025,29 @@
         "label": "Eric Lombrozo, Johnson Lau, Pieter Wuille - BIP 141, Segregated Witness (Consensus layer): 'Special thanks to ... Luke-Jr for figuring out how to deploy this as a soft fork'",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
         "publisher": "BIP 141"
+      }
+    ]
+  },
+  {
+    "id": "2015-10-22-announces-moderation-of-the-developer-list",
+    "date": "2015-10-22",
+    "title": "Announces moderation of the developer list",
+    "line": "\"Currently 5 moderators. BtcDrak, me, G1lius, Kanzure and Johnathan.\" And: \"We will make mistakes, we are human, so please be patient.\" He opens the promised three-month review on January 21, 2016.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, bitcoin-dev mailing list - mail of October 22, 2015",
+      "url": "https://www.learnbitcoin.com/archive/m/878u6velnc.fsf%40rustcorp.com.au",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, bitcoin-dev mailing list - mail of January 21, 2016: the three-month review",
+        "url": "https://www.learnbitcoin.com/archive/m/87si1rycux.fsf%40rustcorp.com.au",
+        "publisher": "the review"
       }
     ]
   },
@@ -7040,6 +7192,22 @@
     "support": []
   },
   {
+    "id": "2016-10-05-reports-a-test-payment-across-a-lightning",
+    "date": "2016-10-05",
+    "title": "Reports a test payment across a Lightning network",
+    "line": "On Blockstream's blog: Christian Decker opens a channel with 0.01 test bitcoin and pays 100 satoshis for a cat picture, \"the first end-to-end test of a lightning micropayment network\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, Blockstream's blog - Lightning First Strike: Christian Bought a Cat, October 5, 2016",
+      "url": "https://blog.blockstream.com/en-blockstream-lightning-first-strike",
+      "publisher": "Blockstream's blog"
+    }
+  },
+  {
     "id": "2016-10-08-reports-his-company-s-pool-mining-with-bitcoin",
     "date": "2016-10-08",
     "title": "Reports his company's pool mining with Bitcoin Unlimited",
@@ -7061,6 +7229,22 @@
         "publisher": "Reddit"
       }
     ]
+  },
+  {
+    "id": "2016-10-18-reports-the-lightning-developers-summit-in",
+    "date": "2016-10-18",
+    "title": "Reports the Lightning developers' summit in Milan",
+    "line": "Held on October 10 and 11 \"to nail down a specification so we can all work together\". \"Over a dozen Lightning system developers participated in the summit\", some from six projects he names.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, Blockstream's blog - Outcomes from Lightning Protocol Summit in Milan, October 18, 2016",
+      "url": "https://blog.blockstream.com/en-outcomes-from-lightning-protocol-summit-milan",
+      "publisher": "Blockstream's blog"
+    }
   },
   {
     "id": "2016-10-27-announces-0-13-1-with-segwit-s-activation",
@@ -7123,6 +7307,29 @@
       "publisher": "the thesis"
     },
     "support": []
+  },
+  {
+    "id": "2016-11-15-moves-most-of-the-lightning-specification-s",
+    "date": "2016-11-15",
+    "title": "Moves most of the Lightning specification's text into its repository",
+    "line": "His commit: \"Transfer from google doc.\" Two by Christian Decker are a few hours older; others follow within days. In July 2017 he opens the call, held every two weeks, \"to a wider audience\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "lightning/bolts - commit 76dfd37, Transfer from google doc. (Rusty Russell, November 15, 2016)",
+      "url": "https://github.com/lightning/bolts/commit/76dfd378ff",
+      "publisher": "the repository"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, lightning-dev mailing list - Lightning Developers Biweekly Meeting Announce, mail of July 12, 2017",
+        "url": "https://www.learnbitcoin.com/archive/m/87mv898cdz.fsf%40rustcorp.com.au",
+        "publisher": "the Lightning developers' list"
+      }
+    ]
   },
   {
     "id": "2016-12-15-puts-bip-2-his-rewrite-of-the-bip-process-into",
@@ -8189,6 +8396,29 @@
     ]
   },
   {
+    "id": "2017-12-07-looks-back-from-the-paper-to-a-release",
+    "date": "2017-12-07",
+    "title": "Looks back from the paper to a release candidate",
+    "line": "\"I felt compelled to implement it, and I spent a year experimenting\". Then \"Joseph suggested we collaborate on a specification\". Blockstream's notice of the release candidate is dated December 6.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, his blog - Celebrating Lightning Development, December 7, 2017",
+      "url": "https://rusty.ozlabs.org/2017/12/07/celebrating-lightning-development.html",
+      "publisher": "his blog"
+    },
+    "support": [
+      {
+        "label": "Blockstream's blog - the notice of the release candidate, dated December 6, 2017",
+        "url": "https://blog.blockstream.com/en-lightning-spec-electrifies-bitcoin-with-release-candidate",
+        "publisher": "the notice"
+      }
+    ]
+  },
+  {
     "id": "2017-12-20-says-on-cnbc-that-bitcoin-may-halt-if-mining",
     "date": "2017-12-20",
     "title": "Says on CNBC that Bitcoin may halt if mining moves to Bitcoin Cash",
@@ -8989,6 +9219,29 @@
     ]
   },
   {
+    "id": "2019-02-18-tags-version-1-0-of-the-lightning-specification",
+    "date": "2019-02-18",
+    "title": "Tags version 1.0 of the Lightning specification",
+    "line": "The tag carries his name, and its message says \"As decided at\" a developers' meeting that day. On his own site he says he \"chaired the Lightning Protocol Spec effort for several years\".",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "lightning/bolts - tag v1.0 (tagger Rusty Russell, February 18, 2019)",
+      "url": "https://github.com/lightning/bolts/releases/tag/v1.0",
+      "publisher": "the repository"
+    },
+    "support": [
+      {
+        "label": "Rusty Russell, his blog - About",
+        "url": "https://rusty.ozlabs.org/about/",
+        "publisher": "his own summary"
+      }
+    ]
+  },
+  {
     "id": "2019-03-06-proposes-the-great-consensus-cleanup",
     "date": "2019-03-06",
     "title": "Proposes the Great Consensus Cleanup",
@@ -9350,6 +9603,29 @@
         "label": "Martti Malmi - About (read December 22, 2026)",
         "url": "https://mmalmi.github.io/about/",
         "publisher": "Malmi's About page"
+      }
+    ]
+  },
+  {
+    "id": "2019-11-05-posts-a-first-draft-of-offers-bolt-12",
+    "date": "2019-11-05",
+    "title": "Posts a first draft of offers, BOLT 12",
+    "line": "To the Lightning list, as a very rough draft: \"it might be BOLT 13 by the time it's finalized though!\" He opens the pull request in August 2020 and merges it on September 24, 2024.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, lightning-dev mailing list - BOLT 12: Offers, mail of November 5, 2019 (its subject line is marked VERY ROUGH DRAFT)",
+      "url": "https://www.learnbitcoin.com/archive/m/87zhhb2bpf.fsf%40rustcorp.com.au",
+      "publisher": "the Lightning developers' list"
+    },
+    "support": [
+      {
+        "label": "lightning/bolts pull request 798 - Offers (opened August 31, 2020; merged September 24, 2024)",
+        "url": "https://github.com/lightning/bolts/pull/798",
+        "publisher": "the pull request"
       }
     ]
   },
@@ -10379,6 +10655,29 @@
     ]
   },
   {
+    "id": "2022-04-26-publishes-the-first-release-named-core",
+    "date": "2022-04-26",
+    "title": "Publishes the first release named Core Lightning",
+    "line": "Version 0.11.0.1, published from his account. Blockstream had announced the new name on March 31: \"From today, c-lightning will be known as\" Core Lightning.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "ElementsProject/lightning - release v0.11.0.1, published April 26, 2022",
+      "url": "https://github.com/ElementsProject/lightning/releases/tag/v0.11.0.1",
+      "publisher": "the release"
+    },
+    "support": [
+      {
+        "label": "Blockstream's blog - c-lightning is now Core Lightning, March 31, 2022",
+        "url": "https://blog.blockstream.com/en-c-lightning-is-now-core-lightning",
+        "publisher": "the new name"
+      }
+    ]
+  },
+  {
     "id": "2022-05-06-explains-the-waste-metric",
     "date": "2022-05-06",
     "title": "Explains the waste metric",
@@ -11288,6 +11587,22 @@
         "publisher": "BIP 39"
       }
     ]
+  },
+  {
+    "id": "2024-01-19-proposes-restoring-bitcoin-script-with-a-varops",
+    "date": "2024-01-19",
+    "title": "Proposes restoring Bitcoin Script with a varops budget",
+    "line": "\"Script was hobbled back in v0.3.1 due to denial-of-service issues: this has been a long-ongoing source of regret\". He proposes a budget that \"applies to operations on variable-length operands.\"",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, his blog - Restoring Bitcoin's Full Script Power, January 19, 2024",
+      "url": "https://rusty.ozlabs.org/2024/01/19/the-great-opcode-restoration.html",
+      "publisher": "his blog"
+    }
   },
   {
     "id": "2024-01-24-mentions-my-libre-relay-fork-on-the-list",
@@ -12524,6 +12839,39 @@
     ]
   },
   {
+    "id": "2025-09-27-posts-four-draft-bips-to-restore-script-with",
+    "date": "2025-09-27",
+    "title": "Posts four draft BIPs to restore Script, with Julian Moik",
+    "line": "He and Moik offer \"a framework to restore bitcoin's scripting language to its original power.\" Two of the four are published as BIPs 440 and 441 on April 7, 2026; both remain drafts.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, bitcoin-dev mailing list - [0/4] A Bitcoin Scripting Proposal BIP Quartet, September 27, 2025",
+      "url": "https://www.learnbitcoin.com/archive/m/877bxknwk6.fsf%40rustcorp.com.au",
+      "publisher": "the developer list"
+    },
+    "support": [
+      {
+        "label": "bitcoin/bips pull request 2118 - BIP 440 and BIP 441 (merged April 7, 2026)",
+        "url": "https://github.com/bitcoin/bips/pull/2118",
+        "publisher": "the pull request"
+      },
+      {
+        "label": "BIP 440 - Varops Budget For Script Runtime Constraint (Rusty Russell, Julian Moik; status Draft)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0440.mediawiki",
+        "publisher": "BIP 440"
+      },
+      {
+        "label": "BIP 441 (Rusty Russell, Julian Moik; status Draft)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0441.mediawiki",
+        "publisher": "BIP 441"
+      }
+    ]
+  },
+  {
     "id": "2025-10-03-sets-out-a-temporary-soft-fork-to-limit-data-in",
     "date": "2025-10-03",
     "title": "Sets out a temporary soft fork to limit data in transactions",
@@ -12909,6 +13257,34 @@
       "publisher": "the Bitcoin Knots repository"
     },
     "support": []
+  },
+  {
+    "id": "2026-05-13-announces-that-he-is-leaving-blockstream",
+    "date": "2026-05-13",
+    "title": "Announces that he is leaving Blockstream",
+    "line": "On Nostr: \"So I'm leaving Blockstream at the end of the month, to try to start up Century Metadata.\" Code he wrote in August and September is merged into Core Lightning later in the year.",
+    "page": "/people/rusty-russell",
+    "importance": 3,
+    "people": [
+      "rusty-russell"
+    ],
+    "source": {
+      "label": "Rusty Russell, Nostr - note of May 13, 2026 (read through damus.io)",
+      "url": "https://damus.io/nevent1qqsgxucdkyu8zu9ntgl4gpvxcfesx8pua56ahmf2d5qrwcgwnjtlx3gzyrchy4vx5spvq6hvsxx3g79yt24qmstv02wys6we0s6sxdk3d78yx5hspxf",
+      "publisher": "Nostr"
+    },
+    "support": [
+      {
+        "label": "Blockstream's blog - Rusty Russell: Eleven Years of Lightning at Blockstream, June 9, 2026",
+        "url": "https://blog.blockstream.com/rusty-russell-eleven-years-of-lightning-at-blockstream",
+        "publisher": "Blockstream's farewell"
+      },
+      {
+        "label": "ElementsProject/lightning - his commits (read December 31, 2026): written to September 14, 2026, merged to December 1",
+        "url": "https://github.com/ElementsProject/lightning/commits?author=rustyrussell",
+        "publisher": "his later commits"
+      }
+    ]
   },
   {
     "id": "2026-05-22-marks-the-text-of-bip-54-complete",
