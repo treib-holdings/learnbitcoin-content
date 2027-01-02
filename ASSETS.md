@@ -234,6 +234,7 @@ Other people's photographs, each used under the licence its own page on Wikimedi
 | Ross Ulbricht | `ross-ulbricht.jpg` | Gage Skidmore | CC BY-SA 3.0 | [File:Ross Ulbricht by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Ross_Ulbricht_by_Gage_Skidmore.jpg) | May 29, 2025 | cropped to a square from the 1920-pixel copy; fetched December 28, 2026 |
 | Anthony Towns | `anthony-towns.jpg` | Simon Lyall | Public domain (released by its author) | [File:Anthony Towns.jpg](https://commons.wikimedia.org/wiki/File:Anthony_Towns.jpg) | January 16, 2007 | cropped to a square; fetched December 28, 2026 |
 | Rusty Russell | `rusty-russell.jpg` | Karora | Public domain (released by its author; also marked CC0) | [File:Rusty Russell-lca2011+crop.jpg](https://commons.wikimedia.org/wiki/File:Rusty_Russell-lca2011%2Bcrop.jpg) | January 24, 2011 | cropped to a square from the original file; fetched December 31, 2026 |
+| Brian Armstrong | `brian-armstrong.jpg` | TechCrunch | CC BY 2.0 | [File:Brian Armstrong - TechCrunch Disrupt 2018 01.jpg](https://commons.wikimedia.org/wiki/File:Brian_Armstrong_-_TechCrunch_Disrupt_2018_01.jpg) | September 7, 2018 | cropped to a square from the original file; fetched January 1, 2027 |
 
 **Pictures with no licence stated.** The pictures below were published by the person, or by an organisation the person works with or spoke for, on the page linked; none states a licence that allows reuse. Each is shown on its profile with a credit that names and links that page. Fetched December 10, 2026, unless its row gives a later day.
 

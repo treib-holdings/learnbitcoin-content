@@ -1816,6 +1816,22 @@
     ]
   },
   {
+    "id": "2011-03-23-writes-of-an-early-idea-for-a-business-built-on",
+    "date": "2011-03-23",
+    "title": "Writes of an early idea for a business built on Bitcoin",
+    "line": "On Hacker News: reading about Bitcoin \"a while back\", he thought of building online banking and mobile apps around it, but \"got discouraged after reading some things about the failed e-gold project\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Hacker News - comment of March 23, 2011 from the account barmstrong, which describes itself as Coinbase's co-founder and chief executive",
+      "url": "https://news.ycombinator.com/item?id=2358542",
+      "publisher": "Hacker News, the account barmstrong"
+    }
+  },
+  {
     "id": "2011-04-12-first-commit-of-his-own-is-merged",
     "date": "2011-04-12",
     "title": "First commit of his own is merged",
@@ -2138,6 +2154,29 @@
         "label": "casascius, GitHub - Bitcoin-Address-Utility, first commit August 3, 2011",
         "url": "https://github.com/casascius/Bitcoin-Address-Utility",
         "publisher": "GitHub"
+      }
+    ]
+  },
+  {
+    "id": "2011-07-06-releases-bitcoin-android-a-bitcoin-client-for",
+    "date": "2011-07-06",
+    "title": "Releases Bitcoin Android, a Bitcoin client for phones",
+    "line": "The repository's first commit is his, of May 17, 2011; commits by Brandon Iles follow. His later note there: \"The app below was an early experiment in bitcoin\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "barmstrong/bitcoin-android - the repository, on the GitHub account his own site lists",
+      "url": "https://github.com/barmstrong/bitcoin-android",
+      "publisher": "the repository"
+    },
+    "support": [
+      {
+        "label": "Hacker News - Bitcoin Android Released, posted July 6, 2011 from the account barmstrong",
+        "url": "https://news.ycombinator.com/item?id=2732708",
+        "publisher": "the announcement"
       }
     ]
   },
@@ -2478,6 +2517,34 @@
     "support": []
   },
   {
+    "id": "2012-06-29-posts-coinbase-then-in-y-combinator-to-hacker",
+    "date": "2012-06-29",
+    "title": "Posts Coinbase, then in Y Combinator, to Hacker News",
+    "line": "The title: \"Coinbase (YC S12) seeks to bring Bitcoin to the masses\". He had applied to Y Combinator on March 29, as Bitbank. The company's 2021 filing names a second co-founder, Frederick Ehrsam.",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Hacker News - Coinbase (YC S12) seeks to bring Bitcoin to the masses, posted June 29, 2012 from the account barmstrong",
+      "url": "https://news.ycombinator.com/item?id=4177605",
+      "publisher": "Hacker News, the account barmstrong"
+    },
+    "support": [
+      {
+        "label": "Y Combinator - Coinbase: from YC to IPO, by Dalton Caldwell, April 14, 2021",
+        "url": "https://www.ycombinator.com/blog/coinbase-from-yc-to-ipo/",
+        "publisher": "Y Combinator"
+      },
+      {
+        "label": "Coinbase Global, Inc. - Form S-1, filed with the SEC February 25, 2021: Management",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000162828021003168/coinbaseglobalincs-1.htm",
+        "publisher": "the filing"
+      }
+    ]
+  },
+  {
     "id": "2012-07-21-opens-the-pull-request-that-starts-the-move-to",
     "date": "2012-07-21",
     "title": "Opens the pull request that starts the move to LevelDB",
@@ -2605,6 +2672,29 @@
         "label": "Mike Hearn, Matt Corallo - BIP 37, Connection Bloom filtering",
         "url": "https://github.com/bitcoin/bips/blob/master/bip-0037.mediawiki",
         "publisher": "BIP 37"
+      }
+    ]
+  },
+  {
+    "id": "2012-10-26-announces-buying-and-selling-bitcoin-from-a-us",
+    "date": "2012-10-26",
+    "title": "Announces buying and selling bitcoin from a US bank account",
+    "line": "His post: \"Buy Or Sell Bitcoin By Connecting Any U.S. Bank Account\". The 2021 filing on the company's start: \"anyone, anywhere, should be able to easily and securely send and receive Bitcoin\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Hacker News - Buy Or Sell Bitcoin By Connecting Any U.S. Bank Account, posted October 26, 2012 from the account barmstrong",
+      "url": "https://news.ycombinator.com/item?id=4703443",
+      "publisher": "Hacker News, the account barmstrong"
+    },
+    "support": [
+      {
+        "label": "Coinbase Global, Inc. - Form S-1, filed with the SEC February 25, 2021: Prospectus Summary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000162828021003168/coinbaseglobalincs-1.htm",
+        "publisher": "the filing"
       }
     ]
   },
@@ -5409,6 +5499,22 @@
     ]
   },
   {
+    "id": "2015-05-30-gavin-andresen-reports-his-support-for-bigger",
+    "date": "2015-05-30",
+    "title": "Gavin Andresen reports his support for bigger blocks",
+    "line": "In Andresen's words, he \"said that smaller blocks drive centralization towards services like Coinbase\" but backs bigger ones, as \"more transactions on our existing decentralized network is better.\"",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Gavin Andresen, bitcoin-development mailing list - mail of May 30, 2015",
+      "url": "https://www.learnbitcoin.com/archive/m/CABsx9T3qPiQ%2BPL3ZNT%2BQJzw4ALEzKjMjC4%3DuEKTG%2B4vVPdXr-g%40mail.gmail.com",
+      "publisher": "the developer list"
+    }
+  },
+  {
     "id": "2015-06-01-writes-that-bitcoin-is-inherently-a-political",
     "date": "2015-06-01",
     "title": "Writes that Bitcoin \"is inherently a political phenomenon\"",
@@ -6460,6 +6566,29 @@
     ]
   },
   {
+    "id": "2015-12-27-bitcoin-org-takes-coinbase-off-its-wallet-page",
+    "date": "2015-12-27",
+    "title": "bitcoin.org takes Coinbase off its wallet page over Bitcoin XT",
+    "line": "The change's author, as Cobra-Bitcoin: \"Coinbase is now running Bitcoin XT\", and \"Bitcoin.org should only promote Bitcoin services.\" Armstrong backs the proposal to undo it: \"ACK\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "bitcoin-dot-org/bitcoin.org pull request 1178 - Remove Coinbase from the \"Choose your Wallet\" page (opened and merged December 27, 2015)",
+      "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1178",
+      "publisher": "bitcoin.org's repository"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org pull request 1180 - his comment of December 27, 2015",
+        "url": "https://github.com/bitcoin-dot-org/Bitcoin.org/pull/1180#issuecomment-167445625",
+        "publisher": "his comment"
+      }
+    ]
+  },
+  {
     "id": "2016-bitfinex-loses-119-754-btc-to-theft",
     "date": "2016",
     "title": "Bitfinex loses 119,754 BTC to theft",
@@ -6553,6 +6682,29 @@
         "label": "David A. Harding, bitcoin-dev mailing list - mail of November 19, 2025 UTC",
         "url": "https://www.learnbitcoin.com/archive/m/d0eb41a70b2ef94c2645b3f0a4b12c30%40dtrt.org",
         "publisher": "his mail of 2025"
+      }
+    ]
+  },
+  {
+    "id": "2016-01-12-bitcoin-org-restores-coinbase-he-answers-there",
+    "date": "2016-01-12",
+    "title": "bitcoin.org restores Coinbase; he answers there",
+    "line": "Sixteen days after the removal. Armstrong writes there: \"Coinbase will always stay on the longest valid chain. But we will also publicly discuss and vote on various proposals to improve bitcoin.\"",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "bitcoin-dot-org/bitcoin.org pull request 1180 - his comment of January 12, 2016",
+      "url": "https://github.com/bitcoin-dot-org/Bitcoin.org/pull/1180#issuecomment-170998436",
+      "publisher": "his comment"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org pull request 1180 - Revert the removal (merged January 12, 2016)",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1180",
+        "publisher": "the pull request"
       }
     ]
   },
@@ -6679,6 +6831,22 @@
     ]
   },
   {
+    "id": "2016-02-13-posts-slides-titled-bitcoin-is-not-splitting-in",
+    "date": "2016-02-13",
+    "title": "Posts slides titled \"Bitcoin is not splitting in two, it is upgrading\"",
+    "line": "A link post to Hacker News. The slides are no longer at the address it links to.",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Hacker News - Bitcoin is not splitting in two, it is upgrading, posted February 13, 2016 from the account barmstrong",
+      "url": "https://news.ycombinator.com/item?id=11092650",
+      "publisher": "Hacker News, the account barmstrong"
+    }
+  },
+  {
     "id": "2016-02-21-hong-kong-roundtable-ends-in-a-segwit",
     "date": "2016-02-21",
     "title": "Hong Kong roundtable ends in a SegWit-for-2 MB deal",
@@ -6787,6 +6955,22 @@
         "publisher": "the project's site"
       }
     ]
+  },
+  {
+    "id": "2016-03-04-after-the-satoshi-roundtable-calls-for-2-mb",
+    "date": "2016-03-04",
+    "title": "After the Satoshi Roundtable, calls for 2 MB blocks and a new team",
+    "line": "As \"my personal opinion\", on Coinbase's blog: \"we need to do an immediate upgrade to 2MB blocks\", by way of Bitcoin Classic. \"Long term, we need to form a new team to work on the bitcoin protocol.\"",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Brian Armstrong - What Happened At The Satoshi Roundtable, March 4, 2016 (The Coinbase Blog on Medium)",
+      "url": "https://medium.com/the-coinbase-blog/what-happened-at-the-satoshi-roundtable-6c11a10d8cdf",
+      "publisher": "his post"
+    }
   },
   {
     "id": "2016-03-05-speaks-at-the-mit-bitcoin-expo",
@@ -8219,6 +8403,34 @@
         "label": "United States v. Ulbricht et al., No. 13-cv-6919 (S.D.N.Y.) - the docket, RECAP copy",
         "url": "https://archive.org/download/gov.uscourts.nysd.418116/gov.uscourts.nysd.418116.docket.html",
         "publisher": "the clerk's docket"
+      }
+    ]
+  },
+  {
+    "id": "2017-10-05-bitcoin-org-names-coinbase-among-the-supporters",
+    "date": "2017-10-05",
+    "title": "bitcoin.org names Coinbase among the supporters of Segwit2x",
+    "line": "The site takes the New York Agreement's companies off its pages and lists Coinbase among \"companies known to support S2X\". The warning ends November 13: \"there will no longer be a 2X-related fork\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "bitcoin.org - its post on Segwit2x, October 2017",
+      "url": "https://bitcoin.org/en/posts/denounce-segwit2x",
+      "publisher": "bitcoin.org"
+    },
+    "support": [
+      {
+        "label": "bitcoin-dot-org/bitcoin.org pull request 1836 - Remove NYA companies, add blog post (merged October 5, 2017)",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1836",
+        "publisher": "the removal"
+      },
+      {
+        "label": "bitcoin-dot-org/bitcoin.org pull request 1910 - Drop 2X alert from tops of pages (written November 10, merged November 13, 2017)",
+        "url": "https://github.com/bitcoin-dot-org/bitcoin.org/pull/1910",
+        "publisher": "the end"
       }
     ]
   },
@@ -10024,6 +10236,22 @@
     ]
   },
   {
+    "id": "2021-01-14-says-bitcoin-will-stay-at-21-million-coins",
+    "date": "2021-01-14",
+    "title": "Says Bitcoin will stay at 21 million coins",
+    "line": "In an interview, of a fork to make more: \"I don't think it will fork, at least nothing with substantial adoption. There will only be 21 million bitcoins, and that's how that's going to stay.\"",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Conversations with Tyler - Brian Armstrong, recorded January 14, 2021 (transcript)",
+      "url": "https://conversationswithtyler.com/episodes/brian-armstrong/",
+      "publisher": "the interview"
+    }
+  },
+  {
     "id": "2021-01-20-has-the-white-paper-removed-from-bitcoincore",
     "date": "2021-01-20",
     "title": "Has the white paper removed from bitcoincore.org",
@@ -10189,6 +10417,22 @@
     ]
   },
   {
+    "id": "2021-03-19-the-cftc-orders-coinbase-to-pay-6-5-million",
+    "date": "2021-03-19",
+    "title": "The CFTC orders Coinbase to pay $6.5 million",
+    "line": "The order: from 2015 to 2018 the company \"recklessly delivered false, misleading, or inaccurate reports concerning transactions in digital assets, including Bitcoin\". Settled.",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Commodity Futures Trading Commission - release 8369-21, March 19, 2021",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/8369-21",
+      "publisher": "CFTC"
+    }
+  },
+  {
     "id": "2021-04-08-explains-the-coin-toss-he-proposed-in-the",
     "date": "2021-04-08",
     "title": "Explains the coin toss he proposed in the Taproot activation talks",
@@ -10225,6 +10469,34 @@
         "label": "Crypto Open Patent Alliance v Wright, [2025] EWHC 1139 (Ch), judgment of May 12, 2025, paragraph 24",
         "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/1139",
         "publisher": "a later judgment, on why COPA sued"
+      }
+    ]
+  },
+  {
+    "id": "2021-04-14-coinbase-s-shares-begin-trading-its-filing",
+    "date": "2021-04-14",
+    "title": "Coinbase's shares begin trading; its filing names Satoshi Nakamoto",
+    "line": "A direct listing on Nasdaq. The filing of February 25, which he signed, ends its list of people to be sent copies with \"Satoshi Nakamoto\" and, where an address would stand, a Bitcoin address.",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Coinbase Global, Inc. - Form S-1, filed with the SEC February 25, 2021: the cover",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000162828021003168/coinbaseglobalincs-1.htm",
+      "publisher": "the filing"
+    },
+    "support": [
+      {
+        "label": "Coinbase Global, Inc. - prospectus of April 14, 2021",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000162828021006850/coinbaseglobalinc424b.htm",
+        "publisher": "the prospectus"
+      },
+      {
+        "label": "Coinbase Global, Inc. - annual report for 2025: the day trading began",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm",
+        "publisher": "the annual report"
       }
     ]
   },
@@ -11295,6 +11567,29 @@
         "label": "Tim Ruffing, bitcoin-dev mailing list - libsecp256k1 0.3.2 released (May 14, 2023)",
         "url": "https://www.learnbitcoin.com/archive/m/cf010a83bf60a16e66e40f78494fc7b7b17a336a.camel%40timruffing.de",
         "publisher": "bitcoin-dev mailing list"
+      }
+    ]
+  },
+  {
+    "id": "2023-06-06-the-sec-sues-coinbase-the-case-is-dismissed-in",
+    "date": "2023-06-06",
+    "title": "The SEC sues Coinbase; the case is dismissed in February 2025",
+    "line": "The charge: running \"an unregistered national securities exchange, broker, and clearing agency\". Both sides file to dismiss it in February 2025, \"not on any assessment of the merits\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Securities and Exchange Commission - release 2023-102, June 6, 2023",
+      "url": "https://www.sec.gov/newsroom/press-releases/2023-102",
+      "publisher": "SEC"
+    },
+    "support": [
+      {
+        "label": "Securities and Exchange Commission - release 2025-47, February 27, 2025",
+        "url": "https://www.sec.gov/newsroom/press-releases/2025-47",
+        "publisher": "the dismissal"
       }
     ]
   },
@@ -13093,6 +13388,22 @@
     ]
   },
   {
+    "id": "2026-02-12-coinbase-reports-15-389-bitcoin-of-its-own",
+    "date": "2026-02-12",
+    "title": "Coinbase reports 15,389 bitcoin of its own",
+    "line": "In the annual report he signs: 15,389 bitcoin held for investment at the end of 2025, against 6,885 a year before. The report, of 2025: \"we have actively increased our investment in Bitcoin\".",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Coinbase Global, Inc. - annual report (Form 10-K) for 2025, filed February 12, 2026: Note 8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm",
+      "publisher": "the annual report"
+    }
+  },
+  {
     "id": "2026-02-13-writes-on-the-limits-of-cryptographic-agility",
     "date": "2026-02-13",
     "title": "Writes on the limits of cryptographic agility",
@@ -13857,6 +14168,22 @@
       "publisher": "his blog"
     },
     "support": []
+  },
+  {
+    "id": "2026-12-07-coinbase-commits-1-million-to-post-quantum-work",
+    "date": "2026-12-07",
+    "title": "Coinbase commits $1 million to post-quantum work on Bitcoin",
+    "line": "Localhost Research, which receives it: \"Today, they have committed $1,000,000 to our organization\", for its \"effort to support Bitcoin's Post-Quantum migration.\"",
+    "page": "/people/brian-armstrong",
+    "importance": 3,
+    "people": [
+      "brian-armstrong"
+    ],
+    "source": {
+      "label": "Localhost Research - its post of December 7, 2026",
+      "url": "https://lclhost.org/blog/gratitude-004/",
+      "publisher": "Localhost Research"
+    }
   },
   {
     "id": "2026-12-21-the-company-reports-855-000-bitcoin",
